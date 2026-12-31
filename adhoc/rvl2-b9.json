@@ -1,0 +1,11 @@
+{
+ "tool": "rv2lean",
+ "commit": "edc4ce84f6053853c2fdef1890ccfbc2dc40929e",
+ "script": "scratch/build.sh",
+ "args": [
+  "gate",
+  "cross"
+ ],
+ "build": false,
+ "minutes": 20
+}
