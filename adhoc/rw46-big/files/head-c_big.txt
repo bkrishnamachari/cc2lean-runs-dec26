@@ -1,0 +1,40 @@
+218949 note tree leaves 2 bad [2] fixed 0
+218955 note tree leaves 1 bad [] fixed 1
+218955 note any contents of the data segments: leaves 1, only steer: false
+218955 note data changes the end: stops 2 at Wasm2Lean.Contract.T.o32
+218956 note the case 0 needs the data segments
+219386 note tree leaves 2 bad [2] fixed 0
+219387 note constant tables under conditions of the path: 4 leaves
+219387 note finish
+bounds: 5 facts, lower #[1048576, 1048576], upper #[18446744073709551615, 4294967295, 4294967295], of x0.toNat
+219402 note table index: at most 8190, table to 8190
+219414 note table index: at most 78847, table to 87039
+219418 note block rule: 20 bits
+tt: bits 20, nodes 45, facts 1
+tt: block: 45 nodes, stretches #[8, 7, 1], tables #[23, 27]
+tt: block: 2^8, table 23: index 0 + 2 high + 0 low + 0 entry, shift 0
+tt: block: 2^8, table 27: index 0 + 0 high + 1 low + 256 entry, shift 0
+219425 tt: block: start, table node 27
+219590 tt: block: first entries of 4096 blocks
+219683 tt: block: values of 78848 entries
+220654 tt: block: tables
+220662 tt: block: planes checked
+220664 tt: block: blocks checked
+220683 tt: block: done
+tt: block rule, node 30: blocks of 2^8, 4096 of them, 78848 entries, 4 planes
+tt: runs: the argument is not the input
+tt: bits 20, nodes 1845, facts 1
+tt: block: 1845 nodes, stretches #[8, 7, 1], tables #[23, 27]
+tt: block: 2^8, table 23: index 0 + 2 high + 0 low + 0 entry, shift 0
+tt: block: 2^8, table 27: index 0 + 0 high + 1 low + 256 entry, shift 0
+220831 tt: block: start, table node 27
+221003 tt: block: first entries of 4096 blocks
+221099 tt: block: values of 78848 entries
+222070 tt: block: tables
+222078 tt: block: planes checked
+222080 tt: block: blocks checked
+222099 tt: block: done
+tt: block rule, node 30: blocks of 2^8, 4096 of them, 78848 entries, 4 planes
+222791 note time block rule 3377 ms
+222791 note time leaf 3377 ms
+222794 note time finish 3407 ms

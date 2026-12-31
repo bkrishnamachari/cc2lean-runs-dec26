@@ -1,0 +1,42 @@
+{
+ "name": "rw46-big",
+ "tool": "wasm2lean",
+ "tool_commit": "6ccb9d606d8381506f06313fbf52a8d49a5b67a5",
+ "script": "scratch/run.sh",
+ "stage": "script",
+ "args": [
+  "base,head",
+  "290",
+  "c_big",
+  "c_bigj",
+  "c_bigp"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V74 80-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 127.5,
+ "lines_total": 5,
+ "output_bytes_total": 244,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2267,
+ "cgroup_peak_mb": 3785,
+ "oom_kills": 0,
+ "lines_left_out": 3,
+ "lines_published": 3,
+ "files": [
+  "0rows.txt",
+  "build-base.txt",
+  "build-head.txt",
+  "head-c_big.txt",
+  "head-c_bigj.txt",
+  "head-c_bigp.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53044301931,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53044301931",
+ "runner_result": "success"
+}
