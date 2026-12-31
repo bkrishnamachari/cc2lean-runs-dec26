@@ -1,0 +1,71 @@
+{
+ "label": "unconditional",
+ "sha256": "53e683ef08f674ba2475dda252cce8892885d5a1020e1f806f166b38b09689ba",
+ "seconds": 10.7,
+ "cpu": 12.5,
+ "rss_mb": 2152.99609375,
+ "premises": [
+  "global 0 (the stack pointer) has its start value 66560; every function of the module puts it back before it returns, but a call that traps may not"
+ ],
+ "written": [
+  [
+   66544,
+   66560
+  ]
+ ],
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "all_lengths": false,
+ "stages": {
+  "prove": 7.5,
+  "check": 3.3,
+  "prepare": 0.4
+ },
+ "together": 11.2,
+ "peak_mb": 2152.99609375,
+ "check_clock": "inside the limit",
+ "id": "D47",
+ "cause": "",
+ "commit": "7afaaf89913a728f379906b6f1dea65054bd9bed",
+ "limit": 300,
+ "hosted": {
+  "id": "D47",
+  "tool": "wasm2lean",
+  "profile": "wasm",
+  "tool_commit": "7afaaf89913a728f379906b6f1dea65054bd9bed",
+  "label": "unconditional",
+  "judge": "accepted",
+  "seconds": 10.7,
+  "judge_seconds": null,
+  "peak_mb": 2153,
+  "image_sha256": "53e683ef08f674ba2475dda252cce8892885d5a1020e1f806f166b38b09689ba",
+  "wall_seconds": 11.5,
+  "cpu": "AMD EPYC 7763 64-Core Processor",
+  "cores": "0,2",
+  "log_tail": [
+   "-- check.log",
+   "[1 lines with terms left out]",
+   "-- lean.log",
+   "[1 lines with terms left out]",
+   "assumes the start values of globals [0], data segments: false",
+   "[2 lines with terms left out]",
+   "note time flat atom 669 ms",
+   "note time flat element 66 ms",
+   "note time flat element 87 ms",
+   "note time flat element 98 ms",
+   "note time flat element 106 ms",
+   "note time flat element 171 ms",
+   "note time flat element 219 ms",
+   "note time flat element 167 ms",
+   "note time flat element 143 ms",
+   "note time word 290 ms",
+   "note time word 186 ms",
+   "note time flat 5054 ms",
+   "note time leaf 5173 ms",
+   "note time finish 5231 ms"
+  ]
+ }
+}

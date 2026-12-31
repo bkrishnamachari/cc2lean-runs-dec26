@@ -1,0 +1,85 @@
+{
+ "label": "unconditional",
+ "sha256": "74d62814c138363daa5748d19863276bdfd6f3a1bc514f5090ae09ef404683b5",
+ "seconds": 4.3,
+ "cpu": 5.2,
+ "rss_mb": 1991.65625,
+ "premises": [
+  "global 0 (the stack pointer) has its start value 66704; every function of the module puts it back before it returns, but a call that traps may not"
+ ],
+ "written": [
+  [
+   66696,
+   66704
+  ]
+ ],
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "all_lengths": false,
+ "stages": {
+  "prove": 2.3,
+  "check": 2.0,
+  "prepare": 0.4
+ },
+ "together": 4.7,
+ "peak_mb": 1991.65625,
+ "check_clock": "inside the limit",
+ "id": "D49",
+ "cause": "",
+ "commit": "7afaaf89913a728f379906b6f1dea65054bd9bed",
+ "limit": 300,
+ "hosted": {
+  "id": "D49",
+  "tool": "wasm2lean",
+  "profile": "wasm",
+  "tool_commit": "7afaaf89913a728f379906b6f1dea65054bd9bed",
+  "label": "unconditional",
+  "judge": "accepted",
+  "seconds": 4.3,
+  "judge_seconds": null,
+  "peak_mb": 1992,
+  "image_sha256": "74d62814c138363daa5748d19863276bdfd6f3a1bc514f5090ae09ef404683b5",
+  "wall_seconds": 5.0,
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "cores": "0,2",
+  "log_tail": [
+   "-- check.log",
+   "[1 lines with terms left out]",
+   "-- lean.log",
+   "[1 lines with terms left out]",
+   "assumes the start values of globals [0], data segments: false",
+   "[3 lines with terms left out]",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note time splitGoal 127 ms",
+   "note time leaf 156 ms",
+   "note time finish 180 ms",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note time splitGoal 114 ms",
+   "note time leaf 135 ms",
+   "note time finish 151 ms",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note time splitGoal 80 ms",
+   "note time leaf 99 ms",
+   "note time finish 116 ms",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note time splitGoal 76 ms",
+   "note time leaf 96 ms",
+   "note time finish 112 ms",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note time splitGoal 50 ms",
+   "note time leaf 68 ms",
+   "note time finish 85 ms",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note time splitGoal 43 ms",
+   "note time leaf 60 ms",
+   "note time finish 77 ms",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note time finish 56 ms",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note time finish 42 ms"
+  ]
+ }
+}
