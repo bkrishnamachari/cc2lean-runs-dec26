@@ -1,0 +1,13 @@
+{
+ "tool": "wasm2lean",
+ "commit": "63f582f91833d477486c1e4b363213e60864f6a0",
+ "script": "scratch/force.sh",
+ "args": [
+  "sq_2100",
+  "sq_mask",
+  "dn_value",
+  "sq_bad"
+ ],
+ "build": true,
+ "minutes": 45
+}
