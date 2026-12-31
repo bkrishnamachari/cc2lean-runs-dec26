@@ -1,0 +1,36 @@
+{
+ "name": "rv61-ctl",
+ "tool": "rv2lean",
+ "tool_commit": "3ab50352f7038fb147a891cc2076068bde64007b",
+ "script": "scratch/r61.sh",
+ "stage": "script",
+ "args": [
+  "head,6f089fc44231e5c9e2390bdffee5c98aebfeb0d8",
+  "plateau,mirror,jumble,drawer,plateaux"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 265.8,
+ "lines_total": 20,
+ "output_bytes_total": 674,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2368,
+ "cgroup_peak_mb": 2496,
+ "oom_kills": 0,
+ "lines_left_out": 8,
+ "lines_published": 20,
+ "files": [
+  "build-6f089fc44231e5c9e2390bdffee5c98aebfeb0d8.txt",
+  "build-head.txt",
+  "rows.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53042997485,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53042997485",
+ "runner_result": "success"
+}
