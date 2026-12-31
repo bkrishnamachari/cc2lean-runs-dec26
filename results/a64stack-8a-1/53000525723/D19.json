@@ -1,0 +1,58 @@
+{
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "bytes_checked": 5301,
+ "callable": true,
+ "check_seconds": 20.3,
+ "claim": "meets any data",
+ "contract_sha256": "ab1bf0993a8a8996db7ed5d419bacaa3bca0715c8a0ed4e36be8d94549e1a1a7",
+ "elf_sha256": "cac649ad2b4e319b2978c1ee112dde98bc3456dba158752f19c34feadee58efb",
+ "label": "unconditional",
+ "limits": {
+  "memory_mb": 6144,
+  "seconds": 300
+ },
+ "peak_mb": 2543,
+ "prover_commit": "3b29238b6d1b7b87f7b6c08728d445263b6081e2",
+ "prover_sha256": "84794be8cf4859bf3db28a5a5666b193bf5f9a72ab65503e1b677f0d657bf6fc",
+ "runner_commit": "ae599a15ba213771f1b30110b9297728ec19273a",
+ "runner_sha256": "8ece20b5f572cb3f7396d8b6aaf380a0db11f7f65aef93c1270687a5a85877af",
+ "seconds": 192.9,
+ "signature_sha256": "06afe62a0d52b8263e02cb5cc18bf2f466b3019210f7b2644f3200caf4bbb048",
+ "upgrade_needs": 74.0,
+ "upgrade_seconds": 72.7,
+ "writable_data": true,
+ "hosted": {
+  "id": "D19",
+  "tool": "arm2lean",
+  "profile": "a64",
+  "tool_commit": "3b29238b6d1b7b87f7b6c08728d445263b6081e2",
+  "label": "unconditional",
+  "judge": "accepted",
+  "seconds": 192.9,
+  "judge_seconds": 20.3,
+  "peak_mb": 2543,
+  "image_sha256": "cac649ad2b4e319b2978c1ee112dde98bc3456dba158752f19c34feadee58efb",
+  "wall_seconds": 214.6,
+  "cpu": "AMD EPYC 7763 64-Core Processor",
+  "cores": "0,2",
+  "log_tail": [
+   "-- messages.txt",
+   "D19_meets_any.lean:10: error: a loop with a summary",
+   "start data was read as unknown bytes: the run with loop summaries is left to a later attempt",
+   "'Cohort.A64.D19.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]",
+   "loops: 7 summaries, 29 trial runs, at most 3 open conditions at one branch of a path",
+   "the run with loop summaries started after 9598 ms",
+   "'Cohort.A64.D19.meets' depends on axioms: [propext, Classical.choice, Quot.sound]",
+   "'Cohort.A64.D19.start' depends on axioms: [propext, Classical.choice, Quot.sound]",
+   "'Cohort.A64.D19.callable' depends on axioms: [propext, Classical.choice, Quot.sound]",
+   "loops: 7 summaries, 23 trial runs, at most 1 open conditions at one branch of a path",
+   "'Cohort.A64.D19.meets' depends on axioms: [propext, Classical.choice, Quot.sound]",
+   "'Cohort.A64.D19.callable' depends on axioms: [propext, Classical.choice, Quot.sound]",
+   "[2 lines with terms left out]"
+  ]
+ }
+}
