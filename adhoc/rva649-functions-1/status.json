@@ -1,0 +1,33 @@
+{
+ "name": "rva649-functions-1",
+ "tool": "arm2lean",
+ "tool_commit": "ccb859c4fa1fff8c823e546b977a5483fc545930",
+ "script": "scratch/review-a64-9/run.sh",
+ "stage": "script",
+ "args": [
+  "functions"
+ ],
+ "build": true,
+ "minutes": 30,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 96.8,
+ "lines_total": 16,
+ "output_bytes_total": 4264,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2321,
+ "cgroup_peak_mb": 2382,
+ "oom_kills": 0,
+ "lines_left_out": 16,
+ "lines_published": 1,
+ "files": [
+  "probes.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53005259563,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53005259563",
+ "runner_result": "success"
+}
