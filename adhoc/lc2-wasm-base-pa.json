@@ -1,0 +1,15 @@
+{
+ "tool": "wasm2lean",
+ "commit": "44101f473cc931b7ce3d4b75247f613a88dbe077",
+ "script": "scratch/run.sh",
+ "args": [
+  "p_r_shift",
+  "p_own_scale",
+  "p_r_scale",
+  "p_own_loop",
+  "p_ledger",
+  "p_drop"
+ ],
+ "build": true,
+ "minutes": 45
+}
