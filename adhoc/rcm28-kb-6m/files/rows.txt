@@ -1,0 +1,28 @@
+k_small armv6m unconditional |  | 1.7 1552 meets ['Classical.choice', 'Quot.sound', 'propext']
+    blocks 0 values 1 loopsum 0
+k_mask armv6m inconclusive | contract goal not solved | 1.5 1551  
+    blocks 0 values 1 loopsum 0
+     end: /tmp/tmp.EunNy3FZ9G/k_mask/Proof/Image_meets.lean:10:68: error: not solved: case refine_3 b : Word E : CortexM.Prove.Env r : Reg → Word f : Flags fS : Nat → Byte hb : (BitVec.toNat b + 8192) % 8 = 0 x0 : BitVec 32 hE : E.Ok image [(b, 8192)] hbd : BitVec.toNat b + 8192 < 2 ^ 32 halign : ∀ (k : Nat), (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧ (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧ (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 
+k_unused armv6m inconclusive | memory limit | 36.8 6145  
+    blocks 0 values 0 loopsum 0
+     end:  /tmp/tmp.EunNy3FZ9G/k_unused/Proof/Image_fails.lean:10:72: error: no counterexample at the edges of the types 'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound] {"seconds": 36.8, "peak_mb": 6145, "label": "inconclusive", "cause": "memory limit", "elf_sha256": "5ec15a65b1d759702840a62989a9eb1771b03cb2126659f211ad2f2c0cb98f65", "bytes_checked": 8212, "prover_sha256": "8d2a71f8052e97f9b5c07aad8db535f3b9e2dd567525f480cbe8f14cfeba7115", "prover_commit": "de60eac5
+k_either armv6m inconclusive | memory limit | 33.5 6145  
+    blocks 0 values 0 loopsum 0
+     end:  /tmp/tmp.EunNy3FZ9G/k_either/Proof/Image_fails.lean:10:72: error: no counterexample at the edges of the types 'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound] {"seconds": 33.5, "peak_mb": 6145, "label": "inconclusive", "cause": "memory limit", "elf_sha256": "d0cbb7809ea856fbfd23b7ec8a27ca84b14ebb5440efaf97c55708fded542e70", "bytes_checked": 8216, "prover_sha256": "8d2a71f8052e97f9b5c07aad8db535f3b9e2dd567525f480cbe8f14cfeba7115", "prover_commit": "de60eac5
+k_loop armv6m unconditional |  | 3.4 1585 meets ['Classical.choice', 'Quot.sound', 'propext']
+    blocks 0 values 21 loopsum 0
+k_prod armv6m unconditional |  | 4.7 1607 meets ['Classical.choice', 'Quot.sound', 'propext']
+    blocks 0 values 3 loopsum 0
+k_turns armv6m unconditional |  | 6.6 1665 meets ['Classical.choice', 'Quot.sound', 'propext']
+    blocks 0 values 50 loopsum 0
+k_two armv6m inconclusive | contract goal not solved | 1.5 1545  
+    blocks 0 values 1 loopsum 0
+     end: /tmp/tmp.EunNy3FZ9G/k_two/Proof/Image_meets.lean:10:67: error: not solved: case refine_3 b : Word E : CortexM.Prove.Env r : Reg → Word f : Flags fS : Nat → Byte hb : (BitVec.toNat b + 8192) % 8 = 0 x0 x1 : BitVec 32 hE : E.Ok image [(b, 8192)] hbd : BitVec.toNat b + 8192 < 2 ^ 32 halign : ∀ (k : Nat), (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧ (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧ (k % 4 = 0 → b + BitVec.ofNat 32 k &&
+k_4096 armv6m inconclusive | contract goal not solved | 1.6 1543  
+    blocks 0 values 3 loopsum 0
+     end: /tmp/tmp.EunNy3FZ9G/k_4096/Proof/Image_meets.lean:10:68: error: not solved: case refine_3 b : Word E : CortexM.Prove.Env r : Reg → Word f : Flags fS : Nat → Byte hb : (BitVec.toNat b + 8192) % 8 = 0 x0 : BitVec 32 hE : E.Ok image [(b, 8192)] hbd : BitVec.toNat b + 8192 < 2 ^ 32 halign : ∀ (k : Nat), (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧ (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧ (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 
+k_chain armv6m unconditional |  | 1.6 1549 meets ['Classical.choice', 'Quot.sound', 'propext']
+    blocks 0 values 1 loopsum 0
+k_far armv6m inconclusive | contract goal not solved | 1.6 1548  
+    blocks 0 values 2 loopsum 0
+     end: /tmp/tmp.EunNy3FZ9G/k_far/Proof/Image_meets.lean:10:67: error: not solved: case refine_3 b : Word E : CortexM.Prove.Env r : Reg → Word f : Flags fS : Nat → Byte hb : (BitVec.toNat b + 8192) % 8 = 0 x0 : BitVec 32 hE : E.Ok image [(b, 8192)] hbd : BitVec.toNat b + 8192 < 2 ^ 32 halign : ∀ (k : Nat), (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧ (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧ (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3
