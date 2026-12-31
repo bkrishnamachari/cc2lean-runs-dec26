@@ -1,0 +1,12 @@
+{
+ "tool": "arm2lean",
+ "commit": "b5d7379c672897ea77defe670186635f6db70bfe",
+ "script": "scratch/run.sh",
+ "args": [
+  "300",
+  "quot_mid",
+  "quot_start"
+ ],
+ "build": true,
+ "minutes": 45
+}
