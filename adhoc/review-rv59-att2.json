@@ -1,0 +1,14 @@
+{
+ "tool": "rv2lean",
+ "commit": "5dc8b3f3d5e9a2fc8aacdde22b0145bbdd49ba4f",
+ "script": "scratch/run.sh",
+ "args": [
+  "ok_lobe",
+  "no_lobe1",
+  "no_stage",
+  "no_out",
+  "no_next"
+ ],
+ "build": true,
+ "minutes": 20
+}
