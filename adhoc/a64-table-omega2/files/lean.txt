@@ -1,0 +1,48 @@
+scratch/Omega.lean:8:22: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  0 ≤ e ≤ 2147483647
+  d ≥ 17
+  -65535 ≤ 65536*d - e ≤ 0
+  -18446744073709551615 ≤ 18446744073709551616*c - e ≤ 0
+  -4294967295 ≤ 4294967296*b + 18446744073709551616*c - e ≤ 0
+  0 ≤ a ≤ 1114111
+where
+ a := ↑(if 2 * X < 2 ^ 32 then X else 0)
+ b := ↑Y / 4294967296
+ c := ↑x0n / 18446744073709551616
+ d := ↑x0n / 65536
+ e := if 2 * x0n < 2 ^ 32 then ↑x0n else ↑x0n - ↑(2 ^ 32)
+scratch/Omega.lean:18:77: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  e ≤ 0
+  0 ≤ d ≤ 2147483647
+  c ≥ 17
+  -65535 ≤ 65536*c - d ≤ 0
+  -18446744073709551615 ≤ 18446744073709551616*b - d ≤ 0
+  -4294967295 ≤ 4294967296*a + 18446744073709551616*b - d ≤ 0
+where
+ a := ↑(BitVec.setWidth 64 x0).toNat / 4294967296
+ b := ↑x0.toNat / 18446744073709551616
+ c := ↑x0.toNat / 65536
+ d := if 2 * x0.toNat < 2 ^ 32 then ↑x0.toNat else ↑x0.toNat - ↑(2 ^ 32)
+ e := (BitVec.setWidth 32 (BitVec.setWidth 64 x0)).toInt
+scratch/Omega.lean:27:77: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  e ≤ 0
+  d ≥ 17
+  0 ≤ b ≤ 4294967295
+  0 ≤ b - 18446744073709551616*c ≤ 18446744073709551615
+  0 ≤ b - 65536*d ≤ 65535
+  -4294967295 ≤ 4294967296*a - b + 18446744073709551616*c ≤ 0
+where
+ a := ↑(BitVec.setWidth 64 x0).toNat / 4294967296
+ b := ↑x0.toNat
+ c := ↑x0.toNat / 18446744073709551616
+ d := ↑x0.toNat / 65536
+ e := (BitVec.setWidth 32 (BitVec.setWidth 64 x0)).toInt
+scratch/Omega.lean:34:62: warning: Variable name `h4` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h4
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
