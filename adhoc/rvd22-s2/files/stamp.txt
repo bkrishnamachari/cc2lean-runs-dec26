@@ -1,0 +1,318 @@
+Build completed successfully (23 jobs).
+{
+ "id": "stamp",
+ "elf_sha256": "740e3e4eb2045e6a019dad56594cde3232455af510233f9c2a468860de164e7a",
+ "label": "inconclusive",
+ "cause": "proof: contract_arith: open case left.refine_1 r0\u271d r1\u271d r2\u271d : List (BitVec 8) p0\u271d p1\u271d p2\u271d : Nat s\u271d : Machine.RiscV.State i\u271d\u00b2 i\u271d\u00b9 i\u271d : Nat f\u271d\u00b2\u2077 : r0\u271d.length = 40 f\u271d\u00b2\u2076 : r2\u271d.length = 40 f\u271d\u00b2\u2075 : List.idxOf (32#8) r1\u271d < r1\u271d.length f\u271d\u00b2\u2074 : List.idxOf (32#8) r1\u271d < 39 f\u271d\u00b2\u00b3 : look s\u271d 2 % 16 = 0 f\u271d\u00b2\u00b2 : look s\u271d 2 \u2264 s\u271d.memory.length f\u271d\u00b2\u00b9 : s\u271d.memory.length \u2264 4294967296 f\u271d\u00b2\u2070 : p0\u271d + r0\u271d.length < 4294967296 f\u271d\u00b9\u2079 : p1\u271d +",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 3,
+  "loops": 3,
+  "ms": 1810,
+  "omega": 197,
+  "omega_ms": 1512,
+  "paths": 1,
+  "steps": 37,
+  "written": []
+ },
+ "run": {
+  "frame": 0,
+  "leaf_ms": 877,
+  "loaded": [],
+  "loop_trials": 3,
+  "loops": 3,
+  "ms": 2811,
+  "omega": 205,
+  "omega_ms": 1591,
+  "paths": 1,
+  "steps": 37,
+  "written": []
+ },
+ "seconds": 7.6
+}
+
+== json
+{
+ "id": "stamp",
+ "elf_sha256": "740e3e4eb2045e6a019dad56594cde3232455af510233f9c2a468860de164e7a",
+ "label": "inconclusive",
+ "cause": "proof: contract_arith: open case left.refine_1 r0\u271d r1\u271d r2\u271d : List (BitVec 8) p0\u271d p1\u271d p2\u271d : Nat s\u271d : Machine.RiscV.State i\u271d\u00b2 i\u271d\u00b9 i\u271d : Nat f\u271d\u00b2\u2077 : r0\u271d.length = 40 f\u271d\u00b2\u2076 : r2\u271d.length = 40 f\u271d\u00b2\u2075 : List.idxOf (32#8) r1\u271d < r1\u271d.length f\u271d\u00b2\u2074 : List.idxOf (32#8) r1\u271d < 39 f\u271d\u00b2\u00b3 : look s\u271d 2 % 16 = 0 f\u271d\u00b2\u00b2 : look s\u271d 2 \u2264 s\u271d.memory.length f\u271d\u00b2\u00b9 : s\u271d.memory.length \u2264 4294967296 f\u271d\u00b2\u2070 : p0\u271d + r0\u271d.length < 4294967296 f\u271d\u00b9\u2079 : p1\u271d +",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 3,
+  "loops": 3,
+  "ms": 1810,
+  "omega": 197,
+  "omega_ms": 1512,
+  "paths": 1,
+  "steps": 37,
+  "written": []
+ },
+ "run": {
+  "frame": 0,
+  "leaf_ms": 877,
+  "loaded": [],
+  "loop_trials": 3,
+  "loops": 3,
+  "ms": 2811,
+  "omega": 205,
+  "omega_ms": 1591,
+  "paths": 1,
+  "steps": 37,
+  "written": []
+ },
+ "seconds": 7.6
+}
+== trace Probe
+contract-run {"frame":0,"leaf_ms":0,"loaded":[],"loop_trials":3,"loops":3,"ms":1866,"omega":197,"omega_ms":1564,"paths":1,"steps":37,"written":[]}
+[RV2Lean.loop] loop at 131242: no plan: a store at V.add p0 i at pc 131246 may change a value at a known place
+[RV2Lean.loop] loop at 131226: a plan
+[RV2Lean.loop] loop at 131242: a plan
+[RV2Lean.loop] loop at 131278: a plan
+TProbestamp.lean:24:8: warning: declaration uses `sorry`
+== trace Meets
+TMeetsstamp.lean:29:33: error: contract_arith: open
+case left.refine_1
+r0✝ r1✝ r2✝ : List (BitVec 8)
+p0✝ p1✝ p2✝ : Nat
+s✝ : Machine.RiscV.State
+i✝² i✝¹ i✝ : Nat
+f✝²⁷ : r0✝.length = 40
+f✝²⁶ : r2✝.length = 40
+f✝²⁵ : List.idxOf (32#8) r1✝ < r1✝.length
+f✝²⁴ : List.idxOf (32#8) r1✝ < 39
+f✝²³ : look s✝ 2 % 16 = 0
+f✝²² : look s✝ 2 ≤ s✝.memory.length
+f✝²¹ : s✝.memory.length ≤ 4294967296
+f✝²⁰ : p0✝ + r0✝.length < 4294967296
+f✝¹⁹ : p1✝ + r1✝.length < 4294967296
+f✝¹⁸ : p2✝ + r2✝.length < 4294967296
+f✝¹⁷ : 0 < p0✝
+f✝¹⁶ : 0 < p1✝
+f✝¹⁵ : 0 < p2✝
+f✝¹⁴ : List.idxOf (32#8) r1✝ < r1✝.length
+f✝¹³ : i✝² < 4294967296
+f✝¹² : i✝² ≤ 39
+f✝¹¹ : i✝¹ < 4294967296
+f✝¹⁰ : i✝¹ ≤ List.idxOf (32#8) r1✝
+f✝⁹ : i✝ < 4294967296
+f✝⁸ : i✝ ≤ 39
+f✝⁷ : V.add (V.add p0✝ i✝²) 1 = V.add p0✝ 40
+f✝⁶ : V.add (V.add p2✝ i✝) 1 = V.add p2✝ 40
+f✝⁵ : List.idxOf (32#8) r1✝ ≤ i✝¹
+f✝⁴ : True
+f✝³ : r0✝ = [] ∨ p0✝ + r0✝.length ≤ s✝.memory.length
+f✝² : r1✝ = [] ∨ p1✝ + r1✝.length ≤ s✝.memory.length
+f✝¹ : r2✝ = [] ∨ p2✝ + r2✝.length ≤ s✝.memory.length
+f✝ : (r1✝[i✝¹]?.getD 0#8).toNat = 32
+hpre✝ : ((r0✝.length = 40 ∧ r2✝.length = 40) ∧ List.idxOf (32#8) r1✝ < r1✝.length) ∧ List.idxOf (32#8) r1✝ < 39
+⊢ r0✝.length =
+    min (List.idxOf (32#8) r1✝) r1✝.length +
+      (58#8 :: (List.replicate (38 - List.idxOf (32#8) r1✝) 45#8 ++ [35#8])).length
+omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  n ≥ 0
+  0 ≤ m ≤ 38
+  m + n ≥ 41
+  0 ≤ l ≤ 39
+  0 ≤ k ≤ 268435455
+  h ≥ 0
+  -1 ≤ h - 4294967296*i ≤ 4294967294
+  -1 ≤ h - 4294967296*i ≤ 4294967294
+  40 ≤ h - 4294967296*i + 4294967296*j ≤ 4294967294
+  0 ≤ g ≤ 39
+  0 ≤ f ≤ 4294967296
+  f - 16*k ≥ 0
+  c ≥ 0
+  -1 ≤ c - 4294967296*d ≤ 4294967294
+  -1 ≤ c - 4294967296*d ≤ 4294967294
+  40 ≤ c - 4294967296*d + 4294967296*e ≤ 4294967294
+  b ≥ 1
+  a ≥ 0
+  a - m ≥ 1
+  a + b ≤ 4294967295
+where
+ a := ↑x4
+ b := ↑x12
+ c := ↑x20
+ d := ↑(x20 + 1) / 4294967296
+ e := ↑(x10 + 40) / 4294967296
+ f := ↑x24
+ g := ↑x39
+ h := ↑x44
+ i := ↑(x44 + 1) / 4294967296
+ j := ↑(x26 + 40) / 4294967296
+ k := ↑x33 / 16
+ l := ↑x47
+ m := ↑x1
+ n := ↑x6
+TMeetsstamp.lean:29:33: error: contract_arith: open
+case right.refine_2.isTrue
+r0✝ r1✝ r2✝ : List (BitVec 8)
+p0✝ p1✝ p2✝ : Nat
+s✝ : Machine.RiscV.State
+i✝² i✝¹ i✝ : Nat
+f✝²⁷ : r0✝.length = 40
+f✝²⁶ : r2✝.length = 40
+f✝²⁵ : List.idxOf (32#8) r1✝ < r1✝.length
+f✝²⁴ : List.idxOf (32#8) r1✝ < 39
+f✝²³ : look s✝ 2 % 16 = 0
+f✝²² : look s✝ 2 ≤ s✝.memory.length
+f✝²¹ : s✝.memory.length ≤ 4294967296
+f✝²⁰ : p0✝ + r0✝.length < 4294967296
+f✝¹⁹ : p1✝ + r1✝.length < 4294967296
+f✝¹⁸ : p2✝ + r2✝.length < 4294967296
+f✝¹⁷ : 0 < p0✝
+f✝¹⁶ : 0 < p1✝
+f✝¹⁵ : 0 < p2✝
+f✝¹⁴ : List.idxOf (32#8) r1✝ < r1✝.length
+f✝¹³ : i✝² < 4294967296
+f✝¹² : i✝² ≤ 39
+f✝¹¹ : i✝¹ < 4294967296
+f✝¹⁰ : i✝¹ ≤ List.idxOf (32#8) r1✝
+f✝⁹ : i✝ < 4294967296
+f✝⁸ : i✝ ≤ 39
+f✝⁷ : V.add (V.add p0✝ i✝²) 1 = V.add p0✝ 40
+f✝⁶ : V.add (V.add p2✝ i✝) 1 = V.add p2✝ 40
+f✝⁵ : List.idxOf (32#8) r1✝ ≤ i✝¹
+f✝⁴ : True
+f✝³ : r0✝ = [] ∨ p0✝ + r0✝.length ≤ s✝.memory.length
+f✝² : r1✝ = [] ∨ p1✝ + r1✝.length ≤ s✝.memory.length
+f✝¹ : r2✝ = [] ∨ p2✝ + r2✝.length ≤ s✝.memory.length
+f✝ : (r1✝[i✝¹]?.getD 0#8).toNat = 32
+hpre✝ : ((r0✝.length = 40 ∧ r2✝.length = 40) ∧ List.idxOf (32#8) r1✝ < r1✝.length) ∧ List.idxOf (32#8) r1✝ < 39
+j : Nat
+hj : j < r2✝.length
+h✝ : 39 ≤ j - 0 ∧ j - 0 < 39 + 1
+⊢ 35 % 2 ^ 8 =
+    ((mout r0✝.length fun j =>
+              if j = 39 then 35
+              else
+                if i✝¹ ≤ j ∧ j < i✝¹ + 1 then 58 / 256 ^ (j - i✝¹) % 256
+                else
+                  if 0 ≤ j ∧ j < 0 + (i✝¹ + 1) then (r1✝[j - 0]?.getD 0#8).toNat
+                  else if 0 ≤ j ∧ j < 0 + (i✝² + 1) then 45 else (r0✝[j]?.getD 0#8).toNat)[j]?.getD
+        0#8).toNat
+omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  0 ≤ a ≤ 255
+  a ≥ 36
+where
+ a := ↑x2
+TMeetsstamp.lean:29:33: error: contract_arith: open
+case right.refine_2.isFalse.isTrue
+r0✝ r1✝ r2✝ : List (BitVec 8)
+p0✝ p1✝ p2✝ : Nat
+s✝ : Machine.RiscV.State
+i✝² i✝¹ i✝ : Nat
+f✝²⁷ : r0✝.length = 40
+f✝²⁶ : r2✝.length = 40
+f✝²⁵ : List.idxOf (32#8) r1✝ < r1✝.length
+f✝²⁴ : List.idxOf (32#8) r1✝ < 39
+f✝²³ : look s✝ 2 % 16 = 0
+f✝²² : look s✝ 2 ≤ s✝.memory.length
+f✝²¹ : s✝.memory.length ≤ 4294967296
+f✝²⁰ : p0✝ + r0✝.length < 4294967296
+f✝¹⁹ : p1✝ + r1✝.length < 4294967296
+f✝¹⁸ : p2✝ + r2✝.length < 4294967296
+f✝¹⁷ : 0 < p0✝
+f✝¹⁶ : 0 < p1✝
+f✝¹⁵ : 0 < p2✝
+f✝¹⁴ : List.idxOf (32#8) r1✝ < r1✝.length
+f✝¹³ : i✝² < 4294967296
+f✝¹² : i✝² ≤ 39
+f✝¹¹ : i✝¹ < 4294967296
+f✝¹⁰ : i✝¹ ≤ List.idxOf (32#8) r1✝
+f✝⁹ : i✝ < 4294967296
+f✝⁸ : i✝ ≤ 39
+f✝⁷ : V.add (V.add p0✝ i✝²) 1 = V.add p0✝ 40
+f✝⁶ : V.add (V.add p2✝ i✝) 1 = V.add p2✝ 40
+f✝⁵ : List.idxOf (32#8) r1✝ ≤ i✝¹
+f✝⁴ : True
+f✝³ : r0✝ = [] ∨ p0✝ + r0✝.length ≤ s✝.memory.length
+f✝² : r1✝ = [] ∨ p1✝ + r1✝.length ≤ s✝.memory.length
+f✝¹ : r2✝ = [] ∨ p2✝ + r2✝.length ≤ s✝.memory.length
+f✝ : (r1✝[i✝¹]?.getD 0#8).toNat = 32
+hpre✝ : ((r0✝.length = 40 ∧ r2✝.length = 40) ∧ List.idxOf (32#8) r1✝ < r1✝.length) ∧ List.idxOf (32#8) r1✝ < 39
+j : Nat
+hj : j < r2✝.length
+h✝¹ : ¬(39 ≤ j - 0 ∧ j - 0 < 39 + 1)
+h✝ : i✝¹ ≤ j - 0 ∧ j - 0 < i✝¹ + 1
+⊢ 58 % 2 ^ 8 =
+    ((mout r0✝.length fun j =>
+              if j = 39 then 35
+              else
+                if i✝¹ ≤ j ∧ j < i✝¹ + 1 then 58 / 256 ^ (j - i✝¹) % 256
+                else
+                  if 0 ≤ j ∧ j < 0 + (i✝¹ + 1) then (r1✝[j - 0]?.getD 0#8).toNat
+                  else if 0 ≤ j ∧ j < 0 + (i✝² + 1) then 45 else (r0✝[j]?.getD 0#8).toNat)[j]?.getD
+        0#8).toNat
+omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  0 ≤ a ≤ 255
+  a ≥ 59
+where
+ a := ↑x2
+TMeetsstamp.lean:29:33: error: contract_arith: open
+case right.refine_2.isFalse.isFalse.isTrue
+r0✝ r1✝ r2✝ : List (BitVec 8)
+p0✝ p1✝ p2✝ : Nat
+s✝ : Machine.RiscV.State
+i✝² i✝¹ i✝ : Nat
+f✝²⁷ : r0✝.length = 40
+f✝²⁶ : r2✝.length = 40
+f✝²⁵ : List.idxOf (32#8) r1✝ < r1✝.length
+f✝²⁴ : List.idxOf (32#8) r1✝ < 39
+f✝²³ : look s✝ 2 % 16 = 0
+f✝²² : look s✝ 2 ≤ s✝.memory.length
+f✝²¹ : s✝.memory.length ≤ 4294967296
+f✝²⁰ : p0✝ + r0✝.length < 4294967296
+f✝¹⁹ : p1✝ + r1✝.length < 4294967296
+f✝¹⁸ : p2✝ + r2✝.length < 4294967296
+f✝¹⁷ : 0 < p0✝
+f✝¹⁶ : 0 < p1✝
+f✝¹⁵ : 0 < p2✝
+f✝¹⁴ : List.idxOf (32#8) r1✝ < r1✝.length
+f✝¹³ : i✝² < 4294967296
+f✝¹² : i✝² ≤ 39
+f✝¹¹ : i✝¹ < 4294967296
+f✝¹⁰ : i✝¹ ≤ List.idxOf (32#8) r1✝
+f✝⁹ : i✝ < 4294967296
+f✝⁸ : i✝ ≤ 39
+f✝⁷ : V.add (V.add p0✝ i✝²) 1 = V.add p0✝ 40
+f✝⁶ : V.add (V.add p2✝ i✝) 1 = V.add p2✝ 40
+f✝⁵ : List.idxOf (32#8) r1✝ ≤ i✝¹
+f✝⁴ : True
+f✝³ : r0✝ = [] ∨ p0✝ + r0✝.length ≤ s✝.memory.length
+f✝² : r1✝ = [] ∨ p1✝ + r1✝.length ≤ s✝.memory.length
+f✝¹ : r2✝ = [] ∨ p2✝ + r2✝.length ≤ s✝.memory.length
+f✝ : (r1✝[i✝¹]?.getD 0#8).toNat = 32
+hpre✝ : ((r0✝.length = 40 ∧ r2✝.length = 40) ∧ List.idxOf (32#8) r1✝ < r1✝.length) ∧ List.idxOf (32#8) r1✝ < 39
+j : Nat
+hj : j < r2✝.length
+h✝² : ¬(39 ≤ j - 0 ∧ j - 0 < 39 + 1)
+h✝¹ : ¬(i✝¹ ≤ j - 0 ∧ j - 0 < i✝¹ + 1)
+h✝ : 0 ≤ j - 0 ∧ j - 0 < 0 + (i✝¹ + 1)
+⊢ (r1✝[j - 0]?.getD 0#8).toNat =
+    ((mout r0✝.length fun j =>
+              if j = 39 then 35
+              else
+                if i✝¹ ≤ j ∧ j < i✝¹ + 1 then 58 / 256 ^ (j - i✝¹) % 256
+                else
+                  if 0 ≤ j ∧ j < 0 + (i✝¹ + 1) then (r1✝[j - 0]?.getD 0#8).toNat
+                  else if 0 ≤ j ∧ j < 0 + (i✝² + 1) then 45 else (r0✝[j]?.getD 0#8).toNat)[j]?.getD
+        0#8).toNat
+omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  0 ≤ b ≤ 255
+  0 ≤ a ≤ 255
+  a - b ≤ -1
+where
+ a := ↑x0
+ b := ↑x2
+TMeetsstamp.lean:29:33: error: contract_arith: open
+case right.refine_2
