@@ -1,0 +1,13 @@
+{
+ "tool": "cortexm2lean",
+ "commit": "247a7a34e7cce0e3731b19a09e8be35d7c3570ad",
+ "script": "scratch/span.sh",
+ "args": [
+  "armv6m/D48",
+  "armv6m/D26",
+  "armv6m/D12",
+  "armv6m/D14"
+ ],
+ "build": true,
+ "minutes": 20
+}
