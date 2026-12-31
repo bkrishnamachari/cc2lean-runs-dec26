@@ -1,0 +1,33 @@
+{
+ "name": "rc24e-loopn",
+ "tool": "cortexm2lean",
+ "tool_commit": "84a726dd5ba27ad411c190e4a1ee8c42b8c892dc",
+ "script": "scratch/try.sh",
+ "stage": "script",
+ "args": [
+  "loopn_bad"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 580.7,
+ "lines_total": 18,
+ "output_bytes_total": 1678,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2300,
+ "cgroup_peak_mb": 2363,
+ "oom_kills": 0,
+ "lines_left_out": 4,
+ "lines_published": 10,
+ "files": [
+  "all.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53021778869,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53021778869",
+ "runner_result": "success"
+}

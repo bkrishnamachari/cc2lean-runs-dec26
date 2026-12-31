@@ -1,0 +1,18 @@
+loopn_bad armv6m exit 1 seconds 290
+
+'Proof.Image.fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+fails; no data; Classical.choice, Quot.sound, propext
+
+{"seconds": 285.8, "peak_mb": 1602, "check_seconds": 3.5, "label": "contradicted", "claim": "fails", "axioms": ["Classical.choice", "Quot.sound", "propext"], "input": "found", "elf_sha256": "94de68319233d05551a206d57095a1a808693e2c67c2152873ca1d28a32e2c20", "bytes_checked": 70, "prover_sha256": "69698b00479050b5e364659fedfb2aec38ff4e3d7cf4c6a2cefe09915af09105", "prover_commit": "b799db5e6e4a1535cd13d0dbd572c9f1368c8bdf", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.JfZtQ06LHH/Proof/Image_fails.lean
+
+----
+loopn_bad armv7m exit 1 seconds 291
+
+'Proof.Image.fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+fails; no data; Classical.choice, Quot.sound, propext
+
+{"seconds": 285.8, "peak_mb": 1603, "check_seconds": 3.6, "label": "contradicted", "claim": "fails", "axioms": ["Classical.choice", "Quot.sound", "propext"], "input": "found", "elf_sha256": "01923292004526054ae77e2be5753222db60a3feb17031a119e700dafce3b0a4", "bytes_checked": 72, "prover_sha256": "69698b00479050b5e364659fedfb2aec38ff4e3d7cf4c6a2cefe09915af09105", "prover_commit": "b799db5e6e4a1535cd13d0dbd572c9f1368c8bdf", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.el9yp850nY/Proof/Image_fails.lean
+
+----
