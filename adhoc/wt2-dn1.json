@@ -1,0 +1,24 @@
+{
+ "tool": "wasm2lean",
+ "commit": "5e20ddbc3997094fc73b1f4fa5a9cfb0b9dbd83b",
+ "script": "scratch/run.sh",
+ "args": [
+  "dn_small",
+  "dn_steer",
+  "dn_ranges",
+  "dn_rel",
+  "dn_large",
+  "dn_value",
+  "lab_drop_1900",
+  "lab_drop_2100",
+  "lab_drop_2600",
+  "lab_drop_any",
+  "lab_bound",
+  "lab_steer",
+  "ok_one",
+  "ok_two",
+  "ok_export"
+ ],
+ "build": true,
+ "minutes": 30
+}
