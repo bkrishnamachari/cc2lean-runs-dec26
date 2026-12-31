@@ -1,0 +1,35 @@
+{
+ "name": "cmd45-pk1",
+ "tool": "cortexm2lean",
+ "tool_commit": "32a5e6fe2c0037fa366614ea3e659d7eaef4d894",
+ "script": "scratch/peek.sh",
+ "stage": "script",
+ "args": [
+  "tank_fill",
+  "armv7m",
+  "scratch/pre.tac"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 1.8,
+ "lines_total": 3,
+ "output_bytes_total": 116,
+ "memory_limit_mb": 6144,
+ "peak_mb": 72,
+ "cgroup_peak_mb": 149,
+ "oom_kills": 0,
+ "lines_left_out": 1,
+ "lines_published": 2,
+ "files": [
+  "tank_fill-armv7m.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53043557001,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53043557001",
+ "runner_result": "success"
+}
