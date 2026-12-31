@@ -1,0 +1,18 @@
+{
+ "tool": "cortexm2lean",
+ "commit": "d9c84cb8ba4e23bfd3c1dbd715be550332d85a01",
+ "script": "scratch/rcm23/run.sh",
+ "args": [
+  "word_ok",
+  "word_w_byte",
+  "word_w_order",
+  "wover_ok",
+  "wover_w_old",
+  "keep_ok",
+  "past_ok",
+  "past_w",
+  "spill_w"
+ ],
+ "build": true,
+ "minutes": 40
+}
