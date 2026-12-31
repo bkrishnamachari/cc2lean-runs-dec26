@@ -1,0 +1,10 @@
+{
+ "tool": "wasm2lean",
+ "commit": "b66cc5964aaca9a031c06fa6be0d4ecfec4f8bab",
+ "script": "scratch/diag.sh",
+ "args": [
+  "D45"
+ ],
+ "build": true,
+ "minutes": 10
+}
