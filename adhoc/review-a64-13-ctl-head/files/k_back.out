@@ -1,0 +1,15 @@
+loops: 0 summaries, 6 trial runs, at most 11 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; unconditional; -; Classical.choice, Quot.sound, propext
+callable; no data; -; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 8.7, "peak_mb": 1750, "callable": true, "check_seconds": 3.4, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "1ff373dc695b8b7d39ed45d977022ce66bd4a359ee1c4b56f21e3f710c55d019", "bytes_checked": 44, "prover_sha256": "f78ee03d67b08e2a81b7221d71b7903583b827034427be9e280c2722cfab0574", "prover_commit": "9ba3dce9ce873e3ad39f1677c66a4dc6b96bc6a5", "runner_sha256": "a9fb11cdda9737b4c50251e6ae6a65795b507e0211c3b9ba87f902459ea31f28", "runner_commit": "b0bf45b351253aa762dbd73ca88d99527292d737", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.Yw8sPEaa0o/k_back/Proof/Image_callable.lean
+---- trace
+loop 268435472: no summary: stores are not next to each other
+loop 268435472: a way through: #[¬x0 = 2#32], contents [Arm64.Prove.Mm.base fS,
+loop 268435472: a way through: #[¬x0 = 3#32], contents [Arm64.Prove.Mm.base fS,
+loop 268435472: no summary with a counter in memory: stores
+loop 268435472: a way through: #[¬x0 = 4#32], contents [Arm64.Prove.Mm.base fS,
