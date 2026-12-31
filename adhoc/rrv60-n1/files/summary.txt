@@ -1,0 +1,5 @@
+case c-flag exit 0 judge accepted {"frame": 0, "conditional": false, "elf_sha256": "552272f9fc3a81c34ff6c87cb438986eda30d778d1e9cae2777dbedd2b4f12a6"} unconditional 50.9 loops 7 paths 8 omega 542 cause 
+case c-flag-r exit 0 judge accepted {"frame": 0, "conditional": false, "elf_sha256": "552272f9fc3a81c34ff6c87cb438986eda30d778d1e9cae2777dbedd2b4f12a6"} unconditional 50.2 loops 7 paths 8 omega 542 cause 
+case c-flag-if exit 0 judge accepted {"frame": 0, "conditional": false, "elf_sha256": "552272f9fc3a81c34ff6c87cb438986eda30d778d1e9cae2777dbedd2b4f12a6"} unconditional 49.8 loops 7 paths 8 omega 542 cause 
+case x-flag exit 1 judge none inconclusive 29.1 loops 7 paths 8 omega 542 cause proof: contract_arith: open case refine_2.isTrue.isTrue v2✝ : BitVec 64 r0✝ : List (BitVec 8) p0✝ : Nat s✝ : Machine.RiscV.State i✝ : Nat f✝¹⁰ : v2✝.toNat ≤ 40 f✝⁹ : r0✝.length = 130 f✝⁸ : look s✝ 2 %
+case c-fork exit 0 judge accepted {"frame": 0, "conditional": false, "elf_sha256": "eb549d402e1ac10a1bd9d40fc4429a504b19d3cc36be9e8b4a140f9cd8e82c32"} unconditional 7.8 loops 3 paths 6 omega 139 cause 
