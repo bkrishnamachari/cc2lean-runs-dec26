@@ -1,0 +1,13 @@
+{
+ "tool": "cortexm2lean",
+ "commit": "4d80b5cea738343851c6abd364ef48456bdf9c8b",
+ "script": "scratch/run.sh",
+ "args": [
+  "fills40_ok",
+  "fills8_ok",
+  "fills40_corner_bad",
+  "fills40_empty_bad"
+ ],
+ "build": true,
+ "minutes": 45
+}
