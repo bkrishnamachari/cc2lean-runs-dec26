@@ -1,0 +1,36 @@
+{
+ "name": "a64-d45-p2",
+ "tool": "arm2lean",
+ "tool_commit": "abba5db1e13d159710977b9d17853b1d5dfa9b11",
+ "script": "scratch/pair.sh",
+ "stage": "script",
+ "args": [
+  "8fd8150f9a83560f7fb0c2bb20de9fb9376511da",
+  "ce4ebeecd0cb50dd93e70350f2fba071371ac035",
+  "D34",
+  "D47"
+ ],
+ "build": false,
+ "minutes": 45,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 111.9,
+ "lines_total": 11,
+ "output_bytes_total": 488,
+ "memory_limit_mb": 6144,
+ "peak_mb": 499,
+ "cgroup_peak_mb": 1389,
+ "oom_kills": 0,
+ "lines_left_out": 1,
+ "lines_published": 11,
+ "files": [
+  "pair.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53050789186,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53050789186",
+ "runner_result": "success"
+}
