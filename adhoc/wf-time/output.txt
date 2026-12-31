@@ -1,0 +1,13 @@
+compiled
+4 bytes: direct 968 ns, one split 1693 ns, new 1094 ns, old 45666779 ns
+16 bytes: direct 3792 ns, one split 3714 ns, new 3998 ns, old 46079041 ns
+32 bytes: direct 8768 ns, one split 8325 ns, new 8997 ns, old 45947013 ns
+64 bytes: direct 18817 ns, one split 18726 ns, new 19155 ns, old 45966626 ns
+65 bytes: direct 19157 ns, one split 19261 ns, new 45584 ns, old 45827597 ns
+128 bytes: direct 40317 ns, one split 39840 ns, new 73357 ns, old 46386953 ns
+256 bytes: direct 87420 ns, one split 84042 ns, new 135948 ns, old 46126552 ns
+512 bytes: direct 199446 ns, one split 183965 ns, new 265243 ns, old 46176327 ns
+1024 bytes: direct 457519 ns, one split 400308 ns, new 510159 ns, old 46347594 ns
+2048 bytes: direct 1224526 ns, one split 940234 ns, new 1017645 ns, old 47209786 ns
+4096 bytes: direct 3348233 ns, one split 2488257 ns, new 1898953 ns, old 47334383 ns
+16384 bytes: direct 35205961 ns, one split 20980336 ns, new 7539278 ns, old 53245974 ns
