@@ -1,0 +1,43 @@
+{
+ "name": "rw45b-lab-b",
+ "tool": "wasm2lean",
+ "tool_commit": "6acd6e2c2f764138c5a5a61c7c09102d9fd070a7",
+ "script": "scratch/run.sh",
+ "stage": "script",
+ "args": [
+  "lab_drop_2100",
+  "lab_drop_2600",
+  "lab_drop_1900",
+  "lab_bound",
+  "lab_steer",
+  "lab_drop_any"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V74 80-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 15.8,
+ "lines_total": 6,
+ "output_bytes_total": 281,
+ "memory_limit_mb": 6144,
+ "peak_mb": 93,
+ "cgroup_peak_mb": 146,
+ "oom_kills": 0,
+ "lines_left_out": 3,
+ "lines_published": 4,
+ "files": [
+  "lab_bound.txt",
+  "lab_drop_1900.txt",
+  "lab_drop_2100.txt",
+  "lab_drop_2600.txt",
+  "lab_drop_any.txt",
+  "lab_steer.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53001938308,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53001938308",
+ "runner_result": "success"
+}
