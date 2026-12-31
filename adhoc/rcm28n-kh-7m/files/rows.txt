@@ -1,0 +1,39 @@
+k_small armv7m unconditional |  | 1.6 1576 meets ['Classical.choice', 'Quot.sound', 'propext']
+    blocks 0 values 3 loopsum 0
+k_unused armv7m unconditional |  | 1.2 1549 meets ['Classical.choice', 'Quot.sound', 'propext']
+    blocks 0 values 0 loopsum 0
+k_either armv7m unconditional |  | 1.2 1548 meets ['Classical.choice', 'Quot.sound', 'propext']
+    blocks 0 values 1 loopsum 0
+k_loop armv7m unconditional |  | 2.9 1590 meets ['Classical.choice', 'Quot.sound', 'propext']
+    blocks 0 values 21 loopsum 0
+k_prod armv7m unconditional |  | 10.3 1617 meets ['Classical.choice', 'Quot.sound', 'propext']
+    blocks 0 values 2 loopsum 0
+k_turns armv7m unconditional |  | 8.4 1665 meets ['Classical.choice', 'Quot.sound', 'propext']
+    blocks 0 values 49 loopsum 0
+k_4096 armv7m inconclusive | contract goal not solved | 1.5 1549  
+    blocks 0 values 3 loopsum 0
+     path end, table route false: not solved: case refine_3 b : Word E : CortexM.Prove.Env r : Reg → Word f : Flags fS : Nat → Byte hb : (BitVec.toNat b + 8192) % 8 = 0 x0 : BitVec 32 hE : E.Ok image [(b, 8192)] hbd : BitVec.toNat b + 8192 < 2 ^ 32 halign :   ∀ (k 
+     path end, table route true: no goal about a long table
+     end: /tmp/tmp.c8EdAA4L3B/k_4096/Proof/Image_meets.lean:10:68: error: not solved: case refine_3 b : Word E : CortexM.Prove.Env r : Reg → Word f : Flags fS : Nat → Byte hb : (BitVec.toNat b + 8192) % 8 = 0 x0 : BitVec 32 hE : E.Ok image [(b, 8192)] hbd : BitVec.toNat b + 8192 < 2 ^ 32 halign : ∀ (k : Nat), (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧ (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧ (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 
+k_chain armv7m unconditional |  | 1.4 1558 meets ['Classical.choice', 'Quot.sound', 'propext']
+    blocks 0 values 1 loopsum 0
+q_square armv7m unconditional |  | 3.7 1609 meets ['Classical.choice', 'Quot.sound', 'propext']
+    blocks 0 values 1 loopsum 0
+q_small armv7m unconditional |  | 3.7 1611 meets ['Classical.choice', 'Quot.sound', 'propext']
+    blocks 0 values 1 loopsum 0
+q_turns armv7m unconditional |  | 4.0 1625 meets ['Classical.choice', 'Quot.sound', 'propext']
+    blocks 0 values 29 loopsum 0
+q_drop armv7m unconditional |  | 4.3 1601 meets ['Classical.choice', 'Quot.sound', 'propext']
+    blocks 0 values 40 loopsum 0
+r_count armv7m unconditional |  | 7.3 1693 meets ['Classical.choice', 'Quot.sound', 'propext']
+    blocks 0 values 61 loopsum 0
+r_scale armv7m unconditional |  | 4.9 1631 meets ['Classical.choice', 'Quot.sound', 'propext']
+    blocks 0 values 61 loopsum 0
+r_shift armv7m unconditional |  | 5.2 1631 meets ['Classical.choice', 'Quot.sound', 'propext']
+    blocks 0 values 61 loopsum 0
+r_odd armv7m unconditional |  | 4.5 1626 meets ['Classical.choice', 'Quot.sound', 'propext']
+    blocks 0 values 1 loopsum 0
+r_chain armv7m unconditional |  | 4.9 1642 meets ['Classical.choice', 'Quot.sound', 'propext']
+    blocks 0 values 1 loopsum 0
+r_cube armv7m unconditional |  | 1.7 1592 meets ['Classical.choice', 'Quot.sound', 'propext']
+    blocks 0 values 1 loopsum 0
