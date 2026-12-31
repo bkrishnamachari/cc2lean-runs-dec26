@@ -1,0 +1,51 @@
+tt: bits 8, nodes 10, facts 1
+tt: bits 8, nodes 9, facts 1
+tt: bits 8, nodes 14, facts 2
+tt: bits 8, nodes 13, facts 2
+653484 value 0 20 = 20 * (255 - x0.toNat) ∧ 254#8 = x0
+653485 value 0 20 = 20 * (255 - x0.toNat)
+tt: bits 8, nodes 12, facts 2
+653494 value 0 254#8 = x0
+tt: bits 8, nodes 11, facts 2
+tt: bits 8, nodes 14, facts 2
+tt: bits 8, nodes 13, facts 2
+loop 134217732: no summary: stores are not next to each other
+tt: bits 8, nodes 14, facts 2
+tt: bits 8, nodes 13, facts 2
+loop 134217732: a way through: #[¬253#32 = BitVec.setWidth 32 x0], contents [CortexM.Prove.Mm.base fS,
+  CortexM.Prove.Mm.wr 2 Size.b (253#32)
+    (CortexM.Prove.Mm.wr 2 Size.b (254#32) (CortexM.Prove.Mm.base fun j => [head✝², head✝¹, 255#8, head✝].getD j 0))]
+tt: bits 8, nodes 14, facts 2
+tt: bits 8, nodes 13, facts 2
+loop 134217732: a way through: #[¬252#32 = BitVec.setWidth 32 x0], contents [CortexM.Prove.Mm.base fS,
+  CortexM.Prove.Mm.wr 2 Size.b (252#32)
+    (CortexM.Prove.Mm.wr 2 Size.b (253#32)
+      (CortexM.Prove.Mm.wr 2 Size.b (254#32) (CortexM.Prove.Mm.base fun j => [head✝², head✝¹, 255#8, head✝].getD j 0)))]
+loop 134217732: counter in memory, steps #[(some 20), (some 0), (some 0), (some 4294967295), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)], places #[2], bounds #[fun i => i.toNat ≤ (253#32 - BitVec.setWidth 32 x0).toNat]
+with loop summaries, since: a loop with a summary
+tt: bits 8, nodes 10, facts 1
+tt: bits 8, nodes 9, facts 1
+tt: bits 8, nodes 10, facts 1
+tt: bits 8, nodes 9, facts 1
+loop 134217732: no summary: stores are not next to each other
+tt: bits 8, nodes 10, facts 1
+tt: bits 8, nodes 9, facts 1
+tt: bits 8, nodes 10, facts 1
+tt: bits 8, nodes 9, facts 1
+loop 134217732: no summary: stores are not next to each other
+plan 134217732 134217744 48 ms
+tt: bits 8, nodes 10, facts 1
+tt: bits 8, nodes 9, facts 1
+loop 134217732: a way through: #[¬254#32 = BitVec.setWidth 32 x0], contents [CortexM.Prove.Mm.base fS,
+  CortexM.Prove.Mm.wr 2 Size.b (254#32) (CortexM.Prove.Mm.base fun j => [head✝², head✝¹, 255#8, head✝].getD j 0)]
+tt: bits 8, nodes 10, facts 1
+tt: bits 8, nodes 9, facts 1
+loop 134217732: a way through: #[¬253#32 = BitVec.setWidth 32 x0], contents [CortexM.Prove.Mm.base fS,
+  CortexM.Prove.Mm.wr 2 Size.b (253#32)
+    (CortexM.Prove.Mm.wr 2 Size.b (254#32) (CortexM.Prove.Mm.base fun j => [head✝², head✝¹, 255#8, head✝].getD j 0))]
+loop 134217732: counter in memory, steps #[(some 20), (some 0), (some 0), none, (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)], places #[2], bounds #[fun i => i.toNat ≤ (254#32 - BitVec.setWidth 32 x0).toNat]
+654533 value 0 (5100#32 - 20#32 * BitVec.setWidth 32 x0).toNat = 20 * (255 - x0.toNat) ∧   BitVec.extractLsb' 0 8 (BitVec.setWidth 32 (BitVec.setWidth 8 (BitVec.setWidth 32 x0
+654535 value 0 (5100#32 - 20#32 * BitVec.setWidth 32 x0).toNat = 20 * (255 - x0.toNat)
+tt: bits 8, nodes 43, facts 2
+654542 value 0 BitVec.extractLsb' 0 8 (BitVec.setWidth 32 (BitVec.setWidth 8 (BitVec.setWidth 32 x0 + 1#32)) + 4294967295#32) = x0
+tt: bits 8, nodes 46, facts 2
