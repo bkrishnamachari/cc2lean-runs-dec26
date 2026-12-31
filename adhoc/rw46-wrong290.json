@@ -1,0 +1,15 @@
+{
+ "tool": "wasm2lean",
+ "commit": "63951eb5dc26e537e9dda5cabebdf90696d36981",
+ "script": "scratch/run.sh",
+ "args": [
+  "head",
+  "290",
+  "w_kmin",
+  "w_kneg",
+  "w_kedge",
+  "w_kilnu"
+ ],
+ "build": true,
+ "minutes": 30
+}
