@@ -1,0 +1,20 @@
+{
+ "tool": "arm2lean",
+ "commit": "29117113edb20c16764850a1758472d6f5a417d0",
+ "script": "scratch/run.sh",
+ "args": [
+  "hump_ok",
+  "hump_bad",
+  "past_in",
+  "past_all",
+  "past_free",
+  "inside_ok",
+  "outside_free",
+  "near_bad",
+  "writable",
+  "twoword",
+  "bent"
+ ],
+ "build": true,
+ "minutes": 35
+}
