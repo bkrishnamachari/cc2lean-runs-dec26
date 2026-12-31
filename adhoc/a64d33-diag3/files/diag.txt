@@ -1,0 +1,41 @@
+D33 definitions of the contract that call themselves: 2 others: 4
+D33 base: time limit / no output, 285.1 s, 3550 MB
+  steps 1683 last addresses (offset in .text) ['0x28dc', '-0x10000000', '0x2920', '0x2924']
+  path ends 262 splits 21
+   records 268445712: no summary: bound not proved
+   loop 268445712: no summary: several stores to a segment
+   loop 268445964: no summary: load from t
+   loop 268445964: no summary: load from t
+   loop 268445964: no summary: load from t
+   loop 268445964: no summary: load from t
+   loop 268445964: no summary: load from t
+   loop 268445964: no summary: load from t
+   loop 268445964: no summary: load from t
+   loop 268445964: no summary: load from t
+   loop 268445964: no summary: load from t
+   loop 268445964: no summary: load from t
+   loop 268445964: no summary: load from t
+   loop 268445964: no summary: load from t
+   loop 268445964: no summary: load from t
+   loop 268445964: no summary: load from t
+   loop 268445964: no summary: load from t
+   loop 268445964: no summary: load from t
+   loop 268445964: no summary: load from t
+   loop 268445964: no summary: load from t
+   loop 268445964: no summary: load from t
+   loop 268445964: no summary: load from t
+   loop 268445964: no summary: load from t
+   loop 268445964: no summary: load from t
+   loop 268445964: no summary: load from t
+   loop 268445964: no summary: load from t
+   loop 268445964: no summary: load from t
+   loop 268445964: no summary: load from t
+   loop 268445964: no summary: load from t
+   loop 268445964: no summary: load from t
+   loop 268445964: no summary: load from t
+   loop 268445964: no summary: load from t
+  claims started 44 at seconds [2.0, 2.8, 3.5, 4.0, 4.4, 4.4, 4.8, 5.2, 5.6, 9.0, 11.7, 23.4, 23.8, 24.2, 24.6, 25.0, 25.4, 27.0, 28.7, 34.2, 46.5, 53.8, 59.4, 65.6, 66.8, 73.3, 78.5, 84.7, 85.7, 92.1, 97.2, 104.9, 108.4, 116.5, 133.1, 135.9, 167.4, 175.1, 186.8, 194.9, 217.8, 225.9, 237.0, 245.7] | rounds that did not fit 15 [' walk no record fits', ' walk no record fits', ' walk no record fits', ' walk no record fits']
+  contract goals 262 | last at [265.0] | seconds of the log 267.0
+  arrivals at the return address 91
+  first message: other
+  facts at the failed access: precondition still folded in one hypothesis: False | upper bound on the count: False | lower bound on the count: False | length of region 1 known: False | length of region 0 known: False
