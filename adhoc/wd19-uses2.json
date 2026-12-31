@@ -1,0 +1,17 @@
+{
+ "tool": "wasm2lean",
+ "commit": "1ea5db22e5f089cd15349b4a2012feb6097d3f70",
+ "script": "scratch/uses.sh",
+ "args": [
+  "Title",
+  "Apply",
+  "Head",
+  "Overlay",
+  "Frame",
+  "Hook",
+  "Slide",
+  "Trade"
+ ],
+ "build": true,
+ "minutes": 12
+}
