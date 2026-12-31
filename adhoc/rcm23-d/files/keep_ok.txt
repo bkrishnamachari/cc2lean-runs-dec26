@@ -1,0 +1,49 @@
+loops: 1 summaries, 2 trial runs, at most 1 open conditions at one branch of a path
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; Classical.choice, Quot.sound, propext
+callable; no data; Classical.choice, Quot.sound, propext
+
+{"seconds": 2.8, "peak_mb": 1568, "callable": true, "check_seconds": 2.9, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "0ba76cb605f9a03035700511859d5562fc941b5d8d424d09d5fd6c2160eee190", "bytes_checked": 40, "prover_sha256": "fe303d47a61f26d40c04aac4ec8af17611c55bd122fd00265ff8f3de585f4e85", "prover_commit": "016a153b58eb3659d4da69ead4073f865b88c0e5", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/out-keep_ok/Proof/Image_callable.lean

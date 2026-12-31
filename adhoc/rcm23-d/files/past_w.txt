@@ -1,0 +1,49 @@
+/tmp/out-past_w/Proof/Image_meets.lean:10:68: error: r4 is not restored: BitVec.extractLsb' 24 8 r4 ++ BitVec.extractLsb' 16 8 r4 ++ BitVec.extractLsb' 8 8 r4 ++
+  CortexM.Prove.fill 8076 (1 * x0.toNat) (CortexM.Prove.gen 1 fun i => BitVec.setWidth 32 x1)
+    (CortexM.Prove.Mm.wr 8188 Size.w (E.stop + 1#32)
+        (CortexM.Prove.Mm.wr 8184 Size.w r7
+          (CortexM.Prove.Mm.wr 8180 Size.w r6
+            (CortexM.Prove.Mm.wr 8176 Size.w r5 (CortexM.Prove.Mm.wr 8172 Size.w r4 (CortexM.Prove.Mm.base fS)))))).get
+    8172
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+readByte skip
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+/tmp/out-past_w/Proof/Image_fails.lean:10:70: error: no counterexample at the edges of the types
+'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+{"seconds": 2.6, "peak_mb": 1549, "label": "inconclusive", "cause": "saved register not shown restored", "elf_sha256": "7ede5ddb478b69de286a133b0ea58b42b144182f707fdad2ac80b3b61733a9ff", "bytes_checked": 40, "prover_sha256": "fe303d47a61f26d40c04aac4ec8af17611c55bd122fd00265ff8f3de585f4e85", "prover_commit": "016a153b58eb3659d4da69ead4073f865b88c0e5", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/out-past_w/Proof/Image_meets.lean
