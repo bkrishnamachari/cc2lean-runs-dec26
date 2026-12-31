@@ -1,0 +1,78 @@
+⚠ [20/30] Replayed RV2Lean.RoundMatch
+warning: RV2Lean/RoundMatch.lean:54:58: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Build completed successfully (30 jobs).
+{
+ "id": "ctl_coins",
+ "elf_sha256": "2707156dfd6946083ce3938c708030f81d3862b810c3e7aeb2e2e979c772b77e",
+ "label": "inconclusive",
+ "cause": "proof: contract_arith: open case isTrue v0\u271d v1\u271d : BitVec 64 s\u271d : Machine.RiscV.State f\u271d\u2077 : v1\u271d.toNat % 4294967296 \u2264 v0\u271d.toNat % 4294967296 \u2228 v1\u271d.toNat % 4294967296 \u2264 (v0\u271d.toNat + 5) % 4294967296 \u2228 v1\u271d.toNat % 4294967296 \u2264 (v0\u271d.toNat + 5 + 5) % 4294967296 \u2228 v1\u271d.toNat % 4294967296 \u2264 (v0\u271d.toNat + 5 + 5 + 5) % 4294967296 f\u271d\u2076 : look s\u271d 2 % 16 = 0 f\u271d\u2075 : look s\u271d 2 \u2264 s\u271d.memory.length f\u271d\u2074 : s\u271d.memory.length \u2264 429",
+ "probe": {
+  "cut": 0,
+  "frame": 0,
+  "joined": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 3,
+  "loops": 0,
+  "ms": 410,
+  "named": 0,
+  "omega": 47,
+  "omega_ms": 388,
+  "paths": 4,
+  "steps": 13,
+  "tables": 0,
+  "written": []
+ },
+ "run": {
+  "cut": 0,
+  "frame": 0,
+  "joined": 0,
+  "leaf_ms": 735,
+  "loaded": [],
+  "loop_trials": 1,
+  "loops": 0,
+  "ms": 1678,
+  "named": 0,
+  "omega": 40,
+  "omega_ms": 239,
+  "paths": 4,
+  "steps": 13,
+  "tables": 0,
+  "written": []
+ },
+ "seconds": 4.5
+}
+== build/rounds/ctl_coins/out/ctl_coins.probe.log
+note 642568 steps 3 paths 0 omega 2: open branch at 131382, time 1, facts 0
+note 642569 steps 3 paths 0 omega 2: plan for the loop at 131380, asked at 131382
+note 642576 steps 5 paths 0 omega 4: open branch at 131382, time 1, facts 0, trial
+note 642583 steps 7 paths 0 omega 6: open branch at 131382, time 1, facts 0, trial
+note 642639 steps 9 paths 0 omega 11: open branch at 131382, time 1, facts 0, trial
+note 642665 steps 11 paths 0 omega 14: open branch at 131382, time 1, facts 0, trial
+note 642668 steps 3 paths 0 omega 15: plan none
+note 642684 steps 5 paths 0 omega 17: open branch at 131382, time 2, facts 1
+note 642684 steps 5 paths 0 omega 17: plan for the loop at 131380, asked at 131382
+note 642691 steps 7 paths 0 omega 19: open branch at 131382, time 1, facts 0, trial
+note 642698 steps 9 paths 0 omega 21: open branch at 131382, time 1, facts 0, trial
+note 642746 steps 11 paths 0 omega 26: open branch at 131382, time 1, facts 0, trial
+note 642771 steps 13 paths 0 omega 29: open branch at 131382, time 1, facts 0, trial
+note 642774 steps 5 paths 0 omega 30: plan none
+note 642799 steps 7 paths 0 omega 32: open branch at 131382, time 3, facts 2
+note 642799 steps 7 paths 0 omega 32: plan for the loop at 131380, asked at 131382
+note 642807 steps 9 paths 0 omega 34: open branch at 131382, time 1, facts 0, trial
+note 642814 steps 11 paths 0 omega 36: open branch at 131382, time 1, facts 0, trial
+note 642864 steps 13 paths 0 omega 41: open branch at 131382, time 1, facts 0, trial
+note 642889 steps 15 paths 0 omega 44: open branch at 131382, time 1, facts 0, trial
+note 642892 steps 7 paths 0 omega 45: plan none
+note 642965 steps 10 paths 0 omega 47: end of a path at 131386, facts 3, names 0
+note 642966 steps 11 paths 1 omega 47: end of a path at 131386, facts 3, names 0
+note 642966 steps 12 paths 2 omega 47: end of a path at 131386, facts 2, names 0
+note 642966 steps 13 paths 3 omega 47: end of a path at 131386, facts 1, names 0
+contract-run {"cut":0,"frame":0,"joined":0,"leaf_ms":0,"loaded":[],"loop_trials":3,"loops":0,"ms":410,"named":0,"omega":47,"omega_ms":388,"paths":4,"steps":13,"tables":0,"written":[]}
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/build/rounds/ctl_coins/out/Probectl_coins.lean:23:8: warning: declaration uses `sorry`
+== build/rounds/ctl_coins/out/*.rounds.log
