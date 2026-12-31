@@ -1,0 +1,62 @@
+{
+ "id": "veil_b",
+ "sha256": "030525a1ef4a4bb48d25d1b2e36b30835c025fd5b0250f4281297a6d9a3dba12",
+ "label": "unconditional",
+ "cause": "",
+ "seconds": 4.9,
+ "cpu": 5.3,
+ "rss_mb": 1964.31640625,
+ "all_lengths": false,
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "premises": [],
+ "written": []
+}
+proved P_veil_b: 40 cases, 2272 ms before the kernel is done
+assumes the start values of globals [], data segments: false
+steps [(bounds, (41, 4)), (simpTarget, (80, 138)), (facts, (41, 3)), (leaf, (80, 844)), (hyps, (121, 1268)), (kernel case, (40, 11)), (absurdQ, (40, 22)), (finish, (40, 951)), (kernel run, (40, 2)), (simpHyps, (80, 372)), (normalize, (80, 296)), (search, (42, 2))]
+note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 1)
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note time hyps 42 ms
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
