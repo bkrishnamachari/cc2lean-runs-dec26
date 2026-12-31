@@ -1,0 +1,36 @@
+w_ram_cond armv6m inconclusive | memory limit | 17.5 6145  
+    blocks 0 values 6 loopsum 0
+     path end, table route false: not solved: case refine_3 fD : Nat → Nat → Byte b : Word E : CortexM.Prove.Env r : Reg → Word f : Flags fS : Nat → Byte hb : (BitVec.toNat b + 8192) % 8 = 0 x0 : BitVec 32 hE : E.Ok image [(536870912#32, 6000), (b, 8192)] halign : 
+     path end, table route true: no goal about a long table
+     end: /tmp/tmp.NRZraPUq3C/w_ram_cond/Proof/Image_meets_any.lean:10:79: error: not solved: case refine_3 fD : Nat → Nat → Byte b : Word E : CortexM.Prove.Env r : Reg → Word f : Flags fS : Nat → Byte hb : (BitVec.toNat b + 8192) % 8 = 0 x0 : BitVec 32 hE : E.Ok image [(536870912#32, 6000), (b, 8192)] halign : ∀ (k : Nat), (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧ (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧ (k % 4 = 0 → b + BitVec.
+w_store_bad armv6m inconclusive | access that could not be placed | 1.3 1535  
+    blocks 0 values 1 loopsum 0
+     end: /tmp/tmp.NRZraPUq3C/w_store_bad/Proof/Image_meets.lean:10:73: error: at 134217738#32: store outside the segments b : Word E : CortexM.Prove.Env r : Reg → Word f : Flags fS : Nat → Byte hb : (BitVec.toNat b + 8192) % 8 = 0 x0 : BitVec 32 hE : E.Ok image [(b, 8192)] hbd : BitVec.toNat b + 8192 < 2 ^ 32 halign : ∀ (k : Nat), (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧ (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧ (k % 4 = 0 → b +
+w_ramstore_bad armv6m inconclusive | store at an unknown distance | 2.1 1535  
+    blocks 0 values 2 loopsum 0
+     end: /tmp/tmp.NRZraPUq3C/w_ramstore_bad/Proof/Image_meets_any.lean:10:83: error: at 134217742#32: load over a store at an unknown distance (x0 <<< 1).toNat 10 fD : Nat → Nat → Byte b : Word E : CortexM.Prove.Env r : Reg → Word f : Flags fS : Nat → Byte hb : (BitVec.toNat b + 8192) % 8 = 0 x0 : BitVec 32 hE : E.Ok image [(536870912#32, 6000), (b, 8192)] halign : ∀ (k : Nat), (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧ (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 429496728
+t_ok armv6m inconclusive | a proof step failed | 1.7 1540  
+    blocks 0 values 3 loopsum 0
+     path end, table route true: no goal about a long table
+     path end, table route false: not solved: case refine_3 b : Word E : CortexM.Prove.Env r : Reg → Word f : Flags fS : Nat → Byte hb : (BitVec.toNat b + 8192) % 8 = 0 x0 : BitVec 32 hE : E.Ok image [(b, 8192)] hbd : BitVec.toNat b + 8192 < 2 ^ 32 halign :   ∀ (k 
+     end: /tmp/tmp.NRZraPUq3C/t_ok/Proof/Image_meets.lean:10:66: error: no goal about a long table 'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound] /tmp/tmp.NRZraPUq3C/t_ok/Proof/Image_fails.lean:10:68: error: no counterexample at the edges of the types 'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound] {"seconds": 1.7, "peak_mb": 1540, "label": "inconclusive", "cause": "a proof step failed", "elf_sha256": "eda7f38649a98308f9ceedc
+t_point_bad armv6m inconclusive | a proof step failed | 1.7 1541  
+    blocks 0 values 5 loopsum 0
+     path end, table route true: no goal about a long table
+     path end, table route false: not solved: case refine_3.isTrue b : Word E : CortexM.Prove.Env r : Reg → Word f : Flags fS : Nat → Byte hb : (BitVec.toNat b + 8192) % 8 = 0 x0 : BitVec 32 hE : E.Ok image [(b, 8192)] hbd : BitVec.toNat b + 8192 < 2 ^ 32 halign : 
+     end: /tmp/tmp.NRZraPUq3C/t_point_bad/Proof/Image_meets.lean:10:73: error: no goal about a long table 'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound] /tmp/tmp.NRZraPUq3C/t_point_bad/Proof/Image_fails.lean:10:75: error: no counterexample at the edges of the types 'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound] {"seconds": 1.7, "peak_mb": 1541, "label": "inconclusive", "cause": "a proof step failed", "elf_sha256": "41842c508
+t_first_bad armv6m inconclusive | a proof step failed | 1.7 1540  
+    blocks 0 values 3 loopsum 0
+     path end, table route true: no goal about a long table
+     path end, table route false: not solved: case refine_3 b : Word E : CortexM.Prove.Env r : Reg → Word f : Flags fS : Nat → Byte hb : (BitVec.toNat b + 8192) % 8 = 0 x0 : BitVec 32 hE : E.Ok image [(b, 8192)] hbd : BitVec.toNat b + 8192 < 2 ^ 32 halign :   ∀ (k 
+     end: /tmp/tmp.NRZraPUq3C/t_first_bad/Proof/Image_meets.lean:10:73: error: no goal about a long table 'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound] /tmp/tmp.NRZraPUq3C/t_first_bad/Proof/Image_fails.lean:10:75: error: no counterexample at the edges of the types 'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound] {"seconds": 1.7, "peak_mb": 1540, "label": "inconclusive", "cause": "a proof step failed", "elf_sha256": "0975b2368
+t_out_bad armv6m inconclusive | load from a table at an unknown index | 1.6 1535  
+    blocks 0 values 1 loopsum 0
+     end: /tmp/tmp.NRZraPUq3C/t_out_bad/Proof/Image_meets.lean:10:71: error: at 134217750#32: table load from image.rom.read Size.b (x0 >>> 5 + 134218280#32) <<< 6 + x0 <<< 27 >>> 26 + 134217768#32 b : Word E : CortexM.Prove.Env r : Reg → Word f : Flags fS : Nat → Byte hb : (BitVec.toNat b + 8192) % 8 = 0 x0 : BitVec 32 hE : E.Ok image [(b, 8192)] hbd : BitVec.toNat b + 8192 < 2 ^ 32 halign : ∀ (k : Nat), (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧ (k % 8 = 0 → b + BitV
+s_ok armv6m unconditional |  | 10.3 1755 meets ['Classical.choice', 'Quot.sound', 'propext']
+    blocks 4 values 1 loopsum 0
+s_bad armv6m contradicted |  | 2.4 1614 fails ['Classical.choice', 'Quot.sound', 'propext']
+    blocks 4 values 5 loopsum 0
+     path end, table route true: not solved: case refine_3 b : Word E : CortexM.Prove.Env r : Reg → Word f : Flags fS : Nat → Byte hb : (BitVec.toNat b + 8192) % 8 = 0 x0 : BitVec 32 hE : E.Ok image [(b, 8192)] hbd : BitVec.toNat b + 8192 < 2 ^ 32 halign :   ∀ (k :
+     path end, table route false: not solved: case refine_3 b : Word E : CortexM.Prove.Env r : Reg → Word f : Flags fS : Nat → Byte hb : (BitVec.toNat b + 8192) % 8 = 0 x0 : BitVec 32 hE : E.Ok image [(b, 8192)] hbd : BitVec.toNat b + 8192 < 2 ^ 32 halign :   ∀ (k 
+     end: /tmp/tmp.NRZraPUq3C/s_bad/Proof/Image_meets.lean:10:67: error: not solved: case refine_3 b : Word E : CortexM.Prove.Env r : Reg → Word f : Flags fS : Nat → Byte hb : (BitVec.toNat b + 8192) % 8 = 0 x0 : BitVec 32 hE : E.Ok image [(b, 8192)] hbd : BitVec.toNat b + 8192 < 2 ^ 32 halign : ∀ (k : Nat), (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧ (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧ (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3
