@@ -1,0 +1,13 @@
+{
+ "tool": "wasm2lean",
+ "commit": "f4d7adae18b43d62361a2223589089f5431186d3",
+ "script": "scratch/where.sh",
+ "args": [
+  "default",
+  "Clip",
+  "D19",
+  "D22"
+ ],
+ "build": true,
+ "minutes": 15
+}
