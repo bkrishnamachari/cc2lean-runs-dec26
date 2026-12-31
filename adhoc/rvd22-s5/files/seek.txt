@@ -1,0 +1,53 @@
+Build completed successfully (23 jobs).
+accepted {"frame": 0, "conditional": false, "elf_sha256": "716ac2b35fc5602aa51964e4fe00edcf6ad240a11caa03a44528446ae6ea1c92"}
+
+== json
+{
+ "id": "seek",
+ "elf_sha256": "716ac2b35fc5602aa51964e4fe00edcf6ad240a11caa03a44528446ae6ea1c92",
+ "label": "unconditional",
+ "cause": "",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 1,
+  "loops": 1,
+  "ms": 80,
+  "omega": 30,
+  "omega_ms": 70,
+  "paths": 1,
+  "steps": 12,
+  "written": []
+ },
+ "run": {
+  "frame": 0,
+  "leaf_ms": 59,
+  "loaded": [],
+  "loop_trials": 1,
+  "loops": 1,
+  "ms": 151,
+  "omega": 31,
+  "omega_ms": 77,
+  "paths": 1,
+  "steps": 12,
+  "written": []
+ },
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "module_sha256": "903084c9850e94e3ed62b4053fff03f49792bc447f77e23a4dbb725313a34ebf",
+ "seconds": 2.4
+}
+== trace Probe
+contract-run {"frame":0,"leaf_ms":0,"loaded":[],"loop_trials":1,"loops":1,"ms":83,"omega":30,"omega_ms":71,"paths":1,"steps":12,"written":[]}
+[RV2Lean.loop] loop at 131078: a plan
+TProbeseek.lean:24:8: warning: declaration uses `sorry`
+== trace Meets
+contract-run {"frame":0,"leaf_ms":56,"loaded":[],"loop_trials":1,"loops":1,"ms":155,"omega":31,"omega_ms":77,"paths":1,"steps":12,"written":[]}
+[RV2Lean.loop] loop at 131078: a plan
+[RV2Lean.loop] leaf 1: 56 ms
+'RV2Lean.Meetsseek.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RV2Lean.Meetsseek.inhabited' depends on axioms: [propext, Classical.choice, Quot.sound]

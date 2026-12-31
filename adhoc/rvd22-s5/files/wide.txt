@@ -1,0 +1,27 @@
+Build completed successfully (23 jobs).
+wide refused: symbolic run: region 0 may be shorter than 41 bytes at pc 131246
+
+== json
+{
+ "id": "stamp",
+ "elf_sha256": "275f09cee972303b3974476aa3ef8d845f4872dac8f318b1edc3a0c6638db8d3",
+ "label": "inconclusive",
+ "cause": "symbolic run: region 0 may be shorter than 41 bytes at pc 131246",
+ "seconds": 17.2
+}
+== trace Probe
+TProbestamp.lean:29:12: error: region 0 may be shorter than 41 bytes at pc 131246
+[RV2Lean.loop] loop at 131242: no plan: not shown at pc 131246: i + 1 ≤ r0.length
+[RV2Lean.loop] loop at 131242: no plan: not shown at pc 131246: i + 1 ≤ r0.length
+[RV2Lean.loop] loop at 131242: no plan: not shown at pc 131246: i + 1 ≤ r0.length
+[RV2Lean.loop] loop at 131242: no plan: not shown at pc 131246: i + 1 ≤ r0.length
+[RV2Lean.loop] loop at 131242: no plan: not shown at pc 131246: i + 1 ≤ r0.length
+[RV2Lean.loop] the run with summaries first starts
+[RV2Lean.loop] loop at 131226: a plan
+[RV2Lean.loop] loop at 131226: literal count 39, long
+[RV2Lean.loop] loop at 131242: no plan: not shown at pc 131246: i + 1 ≤ r0.length
+[RV2Lean.loop] loop at 131242: no plan: not shown at pc 131246: i + 1 ≤ r0.length
+[RV2Lean.loop] loop at 131242: no plan: not shown at pc 131246: i + 1 ≤ r0.length
+[RV2Lean.loop] loop at 131242: no plan: not shown at pc 131246: i + 1 ≤ r0.length
+[RV2Lean.loop] loop at 131242: no plan: not shown at pc 131246: i + 1 ≤ r0.length
+[RV2Lean.loop] the run with summaries first: region 0 may be shorter than 41 bytes at pc 131246
