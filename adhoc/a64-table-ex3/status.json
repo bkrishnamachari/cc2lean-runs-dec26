@@ -1,0 +1,37 @@
+{
+ "name": "a64-table-ex3",
+ "tool": "arm2lean",
+ "tool_commit": "2379eb2569f1269cbee58d146ef9903b1fc1547d",
+ "script": "scratch/run.sh",
+ "stage": "script",
+ "args": [
+  "grade_of",
+  "tier_of"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 22.2,
+ "lines_total": 4,
+ "output_bytes_total": 197,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2993,
+ "cgroup_peak_mb": 3052,
+ "oom_kills": 0,
+ "lines_left_out": 2,
+ "lines_published": 4,
+ "files": [
+  "grade_of.out",
+  "grade_of.short",
+  "tier_of.out",
+  "tier_of.short"
+ ],
+ "files_skipped": [],
+ "run_id": 52941209016,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/52941209016",
+ "runner_result": "success"
+}
