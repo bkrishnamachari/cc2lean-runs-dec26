@@ -1,0 +1,11 @@
+{
+ "tool": "arm2lean",
+ "commit": "2dd3d2dffdf489f7c2fefc2c1009c96ceafa8887",
+ "script": "scratch/build.sh",
+ "args": [
+  "first_digit",
+  "low_ones"
+ ],
+ "build": false,
+ "minutes": 25
+}
