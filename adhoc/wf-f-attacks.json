@@ -1,0 +1,17 @@
+{
+ "tool": "arm2lean",
+ "commit": "ab1900e9a118ed2780d750f97b52ba895da5c105",
+ "script": "scratch/run.sh",
+ "args": [
+  "90",
+  "w_grow_bad",
+  "w_full_bad",
+  "w_full_one",
+  "m_end_bad",
+  "m_end_ok",
+  "w_other_bad",
+  "w_hit_bad"
+ ],
+ "build": true,
+ "minutes": 30
+}
