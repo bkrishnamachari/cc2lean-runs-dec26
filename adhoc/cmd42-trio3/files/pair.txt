@@ -1,0 +1,19 @@
+model name	: AMD EPYC 9V74 80-Core Processor
+build 1b2fcbcb04a2ea961d8c947bf5dba56c80fda2a3 exit 0
+build 548c4b62283702040d27e2d78381d3ccf9f69fb4 exit 0
+1b2fcbc round 1 armv6m D22 unconditional  120.1 s 4624 MB, check 12.2 s
+   second run (last event before, first after, steps so far) [(37.5, 37.6, 4865)] last event 113.0 steps 6102
+548c4b6 round 1 armv6m D22 unconditional  127.2 s 4567 MB, check 11.5 s
+   second run (last event before, first after, steps so far) [(60.4, 63.6, 8116)] last event 119.1 steps 9353
+1b2fcbc round 1 armv6m D42 inconclusive time limit 285.7 s 2422 MB, check 0 s
+   second run (last event before, first after, steps so far) [] last event 241.8 steps 14013
+548c4b6 round 1 armv6m D42 unconditional  175.1 s 3097 MB, check 44.7 s
+   second run (last event before, first after, steps so far) [] last event 150.5 steps 14013
+1b2fcbc round 1 armv6m D19 unconditional  118.0 s 2880 MB, check 16.7 s
+   second run (last event before, first after, steps so far) [(31.3, 31.5, 2170)] last event 98.0 steps 4288
+548c4b6 round 1 armv6m D19 unconditional  100.7 s 2781 MB, check 16.3 s
+   second run (last event before, first after, steps so far) [(13.4, 13.7, 1645)] last event 81.1 steps 3763
+1b2fcbc round 1 armv7m D42 unconditional  200.6 s 2638 MB, check 38.0 s
+   second run (last event before, first after, steps so far) [] last event 158.0 steps 9090
+548c4b6 round 1 armv7m D42 unconditional  127.9 s 2549 MB, check 33.6 s
+   second run (last event before, first after, steps so far) [] last event 111.8 steps 9090
