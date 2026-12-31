@@ -1,0 +1,123 @@
+second run because: a loop with a summary
+second run because: a loop with a summary
+armv7m D01 steps 3392
+  mark ms 175010 run 1 steps 150 returns 0
+  mark ms 176122 run 1 steps 300 returns 2
+  mark ms 176602 run 1 steps 450 returns 2
+  mark ms 178891 run 1 steps 600 returns 5
+  mark ms 180046 run 1 steps 750 returns 6
+  mark ms 181948 run 1 steps 900 returns 8
+  mark ms 184004 run 2 steps 109 returns 0
+  mark ms 186853 run 2 steps 259 returns 2
+  mark ms 189925 run 2 steps 409 returns 2
+  mark ms 192770 run 2 steps 559 returns 4
+  mark ms 199314 run 2 steps 709 returns 6
+  mark ms 217623 run 2 steps 859 returns 7
+  mark ms 218728 run 2 steps 1009 returns 9
+  mark ms 219214 run 2 steps 1159 returns 9
+  mark ms 220206 run 2 steps 1309 returns 11
+  mark ms 222467 run 2 steps 1459 returns 13
+  mark ms 223733 run 2 steps 1609 returns 14
+  mark ms 226312 run 3 steps 63 returns 0
+  mark ms 229198 run 3 steps 213 returns 2
+  mark ms 229818 run 3 steps 363 returns 2
+  mark ms 234319 run 3 steps 513 returns 4
+  mark ms 238065 run 3 steps 663 returns 5
+  run 1 steps 941 returns 9
+  run 2 steps 1696 returns 16
+  run 3 steps 755 returns 7
+  run 2 kind tt seconds 19.8 times 40
+  run 2 kind step seconds 7.9 times 1658
+  run 3 kind loop+plan seconds 6.4 times 7
+  run 2 kind loop+plan seconds 6.4 times 7
+  run 3 kind step seconds 4.5 times 731
+  run 1 kind step seconds 3.5 times 928
+  run 3 kind tt seconds 1.8 times 16
+  run 1 kind tt seconds 1.8 times 20
+  run 2 kind value seconds 1.6 times 46
+  run 3 kind loop+plan+tt seconds 1.5 times 2
+  run 2 kind loop+tt seconds 1.4 times 4
+  run 2 kind loop+plan+tt seconds 1.3 times 2
+  run 2 kind open+tt seconds 1.2 times 12
+  run 3 kind loop+tt seconds 1.2 times 3
+  loop 1 steps times 6 first at second 3
+  loop 1 a way through times 8 first at second 3
+  loop 1 no summary with a counter in memory: stores differ times 4 first at second 3
+  loop 2 no summary: stores are not next to each other times 4 first at second 7
+  loop 2 a way through times 8 first at second 7
+  loop 2 counter in memory, steps times 4 first at second 7
+  loop 0 second run starts times 2 first at second 50
+  loop 3 a way through times 4 first at second 8
+  loop 3 no summary with a counter in memory: stores differ times 2 first at second 8
+  loop 4 no summary with a counter in memory: no way back times 2 first at second 9
+  loop 5 a way through times 28 first at second 9
+  loop 5 no summary with a counter in memory: stores differ times 14 first at second 9
+  loop 6 no summary: table load from i times 2 first at second 12
+  loop 6 a way through times 4 first at second 12
+  loop 6 no summary with a counter in memory: no store times 2 first at second 12
+  loop 7 a way through times 4 first at second 17
+  loop 7 no summary with a counter in memory: no store times 2 first at second 17
+second run because: a loop with a summary
+second run because: a loop with a summary
+armv6m D01 steps 4286
+  mark ms 262766 run 1 steps 150 returns 0
+  mark ms 263925 run 1 steps 300 returns 2
+  mark ms 264639 run 1 steps 450 returns 4
+  mark ms 266414 run 1 steps 600 returns 6
+  mark ms 267120 run 1 steps 750 returns 7
+  mark ms 268043 run 1 steps 900 returns 10
+  mark ms 269177 run 1 steps 1050 returns 12
+  mark ms 269908 run 1 steps 1200 returns 14
+  mark ms 272739 run 2 steps 137 returns 0
+  mark ms 274260 run 2 steps 287 returns 2
+  mark ms 275940 run 2 steps 437 returns 3
+  mark ms 278408 run 2 steps 587 returns 6
+  mark ms 281466 run 2 steps 737 returns 7
+  mark ms 288293 run 2 steps 887 returns 10
+  mark ms 308602 run 2 steps 1037 returns 11
+  mark ms 309779 run 2 steps 1187 returns 13
+  mark ms 310272 run 2 steps 1337 returns 13
+  mark ms 311329 run 2 steps 1487 returns 16
+  mark ms 312760 run 2 steps 1637 returns 17
+  mark ms 313335 run 2 steps 1787 returns 20
+  mark ms 314387 run 2 steps 1937 returns 22
+  mark ms 315492 run 2 steps 2087 returns 25
+  mark ms 317554 run 3 steps 94 returns 0
+  mark ms 319794 run 3 steps 244 returns 2
+  mark ms 321414 run 3 steps 394 returns 2
+  mark ms 323136 run 3 steps 544 returns 5
+  mark ms 326450 run 3 steps 694 returns 6
+  mark ms 329794 run 3 steps 844 returns 8
+  run 1 steps 1213 returns 15
+  run 2 steps 2143 returns 26
+  run 3 steps 930 returns 11
+  run 2 kind step seconds 28.9 times 2079
+  run 2 kind loop+plan seconds 5.7 times 9
+  run 3 kind loop+plan seconds 5.5 times 9
+  run 3 kind step seconds 5.4 times 896
+  run 1 kind step seconds 4.8 times 1178
+  run 2 kind tt seconds 2.6 times 70
+  run 2 kind loop+tt seconds 1.6 times 4
+  run 2 kind value seconds 1.6 times 85
+  run 1 kind tt seconds 1.1 times 48
+  run 2 kind loop+plan+tt seconds 1.1 times 1
+  run 3 kind loop+tt seconds 1.1 times 3
+  run 3 kind loop+plan+tt seconds 1.1 times 1
+  run 3 kind tt seconds 1.1 times 25
+  run 2 kind open+tt seconds 1.1 times 12
+  loop 1 steps times 6 first at second 3
+  loop 1 a way through times 8 first at second 3
+  loop 1 no summary with a counter in memory: stores differ times 4 first at second 3
+  loop 2 no summary: stores are not next to each other times 4 first at second 8
+  loop 2 a way through times 8 first at second 8
+  loop 2 counter in memory, steps times 4 first at second 8
+  loop 0 second run starts times 2 first at second 53
+  loop 3 a way through times 4 first at second 9
+  loop 3 no summary with a counter in memory: stores differ times 2 first at second 9
+  loop 4 a way through times 44 first at second 10
+  loop 4 no summary with a counter in memory: stores differ times 22 first at second 10
+  loop 5 no summary: table load from i times 2 first at second 12
+  loop 5 a way through times 4 first at second 12
+  loop 5 no summary with a counter in memory: no store times 2 first at second 12
+  loop 6 a way through times 4 first at second 17
+  loop 6 no summary with a counter in memory: no store times 2 first at second 17
