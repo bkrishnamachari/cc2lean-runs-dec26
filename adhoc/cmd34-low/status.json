@@ -1,0 +1,31 @@
+{
+ "name": "cmd34-low",
+ "tool": "cortexm2lean",
+ "tool_commit": "d36d76ece5d164b04c539b8c558bfa8db8e047b6",
+ "script": "scratch/cm-d34/low.sh",
+ "stage": "script",
+ "args": [],
+ "build": true,
+ "minutes": 10,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 0.7,
+ "lines_total": 1,
+ "output_bytes_total": 7,
+ "memory_limit_mb": 6144,
+ "peak_mb": 65,
+ "cgroup_peak_mb": 126,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 1,
+ "files": [
+  "low.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53057014071,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53057014071",
+ "runner_result": "success"
+}

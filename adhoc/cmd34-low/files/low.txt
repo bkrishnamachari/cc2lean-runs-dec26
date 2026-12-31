@@ -1,0 +1,80 @@
+scratch/cm-d34/low.lean:5:88: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  0 ≤ d ≤ 255
+  0 ≤ c ≤ 31
+  c - d ≥ 1
+  0 ≤ b ≤ 4294967295
+  0 ≤ a ≤ 64
+  a - b ≥ 0
+where
+ a := ↑m.toNat
+ b := ↑n.toNat
+ c := ↑(BitVec.setWidth 8 n).toNat
+ d := ↑(BitVec.setWidth 8 (BitVec.setWidth 5 n)).toNat
+scratch/cm-d34/low.lean:6:33: warning: Variable name `h1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+scratch/cm-d34/low.lean:6:53: warning: Variable name `h2` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h2
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+scratch/cm-d34/low.lean:11:88: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  0 ≤ e ≤ 255
+  0 ≤ d ≤ 31
+  d - e ≥ 1
+  0 ≤ b ≤ 4294967295
+  0 ≤ a ≤ 64
+  a - b ≥ 0
+where
+ a := ↑m.toNat
+ b := ↑n.toNat
+ d := ↑(BitVec.setWidth 8 n).toNat
+ e := ↑(BitVec.setWidth 8 (BitVec.setWidth 5 n)).toNat
+scratch/cm-d34/low.lean:14:88: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  0 ≤ e ≤ 255
+  0 ≤ d ≤ 31
+  d - e ≥ 1
+  1 ≤ b ≤ 4294967295
+  0 ≤ a ≤ 64
+  a - b ≥ 0
+where
+ a := ↑m.toNat
+ b := ↑n.toNat
+ d := ↑(BitVec.setWidth 8 n).toNat
+ e := ↑(BitVec.setWidth 8 (BitVec.setWidth 5 n)).toNat
+scratch/cm-d34/low.lean:19:88: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  0 ≤ g ≤ 255
+  0 ≤ f ≤ 31
+  f - g ≥ 1
+  1 ≤ e ≤ 4294967295
+  0 ≤ d ≤ 64
+  d - e ≥ 0
+where
+ d := ↑m.toNat
+ e := ↑n.toNat
+ f := ↑(BitVec.setWidth 8 n).toNat
+ g := ↑(BitVec.setWidth 8 (BitVec.setWidth 5 n)).toNat
+cumulative profiling times:
+	attribute application 0.0998ms
+	congr simp thm 3.04ms
+	elaboration 19.9ms
+	fix level params 0.144ms
+	instantiate metavars 0.194ms
+	interpretation 0.0519ms
+	let-to-have transformation 0.0723ms
+	linting 3.63ms
+	parsing 7.39ms
+	process pre-definitions 1.54ms
+	share common exprs 0.722ms
+	simp 3.02ms
+	tactic execution 21.9ms
+	type checking 25.8ms
+	typeclass inference 23.4ms
