@@ -1,0 +1,15 @@
+D.lean:30:12: error: leaf at end of path 1 open:
+contract_truth: open, 56 input bits
+[RV2Lean.contract] goal tier_bytes.contract.post { scalars := [v0✝], regions := [[b0✝, b1✝, b2✝]] }
+        { ret := 0#64, regions := [[53#8, 80#8, 0#8]] } =
+      true, 4 variables
+[RV2Lean.contract] 534585 inputs: #[(0, 255), (0, 255), (0, 255), (1487826, 4294967295)]
+[RV2Lean.contract] cut: an input outside of numbers
+D.lean:56:124: error: Tactic `decide` proved that the proposition
+  tier_bytes.contract.pre
+      { scalars := [16#64],
+        regions := [[0#8, 0#8, 0#8, 0#8, 0#8, 0#8, 0#8, 0#8, 0#8, 0#8, 0#8, 0#8, 0#8, 0#8, 0#8, 0#8]] } =
+    true
+is false
+'RV2Lean.Meetstier_bytes.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'RV2Lean.Meetstier_bytes.inhabited' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

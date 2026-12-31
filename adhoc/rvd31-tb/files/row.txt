@@ -1,0 +1,24 @@
+{
+ "id": "tier_bytes",
+ "elf_sha256": "0acafbd2d76f467c4225c253b699f0ecac9597b8a608a5a92e65f34d6b0f200a",
+ "label": "inconclusive",
+ "cause": "proof: time limit",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [
+   1
+  ],
+  "loop_trials": 0,
+  "loops": 0,
+  "ms": 389,
+  "omega": 69,
+  "omega_ms": 169,
+  "paths": 2,
+  "steps": 36,
+  "tables": 4,
+  "written": []
+ },
+ "run": null,
+ "seconds": 300.2
+}
