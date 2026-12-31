@@ -1,0 +1,148 @@
+487392 note tree leaves 3 bad [2] fixed 0
+487397 note tree leaves 1 bad [] fixed 1
+487397 note any contents of the data segments: leaves 1, only steer: false
+487397 note data changes the end: the outcome has data in it
+487398 note the case 0 needs the data segments
+487572 note tree leaves 3 bad [2] fixed 0
+487573 note constant tables under conditions of the path: 4 leaves
+487573 note finish
+487586 note table index: at most 19999, table to 19999
+487589 note block rule: 15 bits
+tt: order -2147483648 ≤ ↑(BitVec.setWidth 64 y✝).toNat
+487595 note block rule: 15 bits
+cut: exposed for a read of values [2, 1, 15, 12, 8, 15, 9, 13]
+tt: order -2147483648 ≤ ↑(BitVec.setWidth 64 y✝).toNat
+cut: the values are not equal
+487770 note time one value 178 ms
+487770 note time leaf 184 ms
+487773 note block rule: 15 bits
+tt: order -2147483648 ≤ ↑(BitVec.setWidth 64 y✝).toNat
+487778 note block rule: 15 bits
+cut: exposed for a read of values [2, 1, 15, 12, 8, 15, 9, 13]
+tt: order -2147483648 ≤ ↑(BitVec.setWidth 64 y✝).toNat
+cut: the values are not equal
+487949 note time one value 173 ms
+487949 note time leaf 179 ms
+488482 note tables: leaf open: w_suns.contract.post { scalars := [x0], regions := [] }
+488482 note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 3)
+488494 note tree leaves 1 bad [] fixed 1
+488494 note finish
+488551 note branch: case isTrue
+488694 note time splitGoal 176 ms
+488694 note time leaf 199 ms
+488695 note time finish 201 ms
+488700 note tree leaves 1 bad [] fixed 1
+488700 note finish
+488755 note branch: case isTrue
+488865 note time splitGoal 144 ms
+488866 note time leaf 165 ms
+488867 note time finish 167 ms
+488873 note tree leaves 1 bad [] fixed 1
+488873 note finish
+488927 note branch: case isTrue
+489037 note time splitGoal 144 ms
+489037 note time leaf 163 ms
+489039 note time finish 166 ms
+489045 note tree leaves 1 bad [] fixed 1
+489045 note finish
+489101 note branch: case isTrue
+489211 note time splitGoal 145 ms
+489211 note time leaf 165 ms
+489213 note time finish 168 ms
+489220 note tree leaves 1 bad [] fixed 1
+489220 note finish
+489274 note branch: case isTrue
+489384 note time splitGoal 143 ms
+489384 note time leaf 163 ms
+489385 note time finish 165 ms
+489393 note tree leaves 1 bad [] fixed 1
+489393 note finish
+489448 note branch: case isTrue
+489558 note time splitGoal 144 ms
+489558 note time leaf 164 ms
+489560 note time finish 167 ms
+489568 note tree leaves 1 bad [] fixed 1
+489568 note finish
+489623 note branch: case isTrue
+489735 note time splitGoal 146 ms
+489735 note time leaf 166 ms
+489737 note time finish 169 ms
+489746 note tree leaves 1 bad [] fixed 1
+489746 note finish
+489802 note branch: case isTrue
+489913 note time splitGoal 146 ms
+489913 note time leaf 166 ms
+489915 note time finish 169 ms
+489924 note tree leaves 1 bad [] fixed 1
+489924 note finish
+489981 note branch: case isTrue
+490092 note time splitGoal 147 ms
+490092 note time leaf 167 ms
+490093 note time finish 169 ms
+490103 note tree leaves 1 bad [] fixed 1
+490103 note finish
+490161 note branch: case isTrue
+490273 note time splitGoal 148 ms
+490273 note time leaf 168 ms
+490275 note time finish 172 ms
+490285 note tree leaves 1 bad [] fixed 1
+490285 note finish
+490343 note branch: case isTrue
+490455 note time splitGoal 148 ms
+490455 note time leaf 168 ms
+490457 note time finish 172 ms
+490468 note tree leaves 1 bad [] fixed 1
+490468 note finish
+490525 note branch: case isTrue
+490639 note time splitGoal 148 ms
+490639 note time leaf 169 ms
+490640 note time finish 172 ms
+490652 note tree leaves 1 bad [] fixed 1
+490652 note finish
+490710 note branch: case isTrue
+490826 note time splitGoal 152 ms
+490826 note time leaf 172 ms
+490827 note time finish 175 ms
+490840 note tree leaves 1 bad [] fixed 1
+490840 note finish
+490898 note branch: case isTrue
+491011 note time splitGoal 149 ms
+491011 note time leaf 169 ms
+491012 note time finish 172 ms
+491026 note tree leaves 1 bad [] fixed 1
+491026 note finish
+491084 note branch: case isTrue
+491199 note time splitGoal 152 ms
+491199 note time leaf 172 ms
+491201 note time finish 175 ms
+491215 note tree leaves 1 bad [] fixed 1
+491215 note finish
+491274 note branch: case isTrue
+491392 note time splitGoal 155 ms
+491392 note time leaf 175 ms
+491393 note time finish 178 ms
+491406 note tree leaves 1 bad [] fixed 1
+491406 note finish
+491466 note branch: case isTrue
+491550 note time splitGoal 122 ms
+491550 note time leaf 142 ms
+491551 note time finish 145 ms
+491557 note tree leaves 3 bad [2] fixed 0
+491557 note finish
+491609 note time leaf 51 ms
+491675 note not excluded: x0 : BitVec 64
+491675 note time absurdT 50 ms
+491677 note values at the upper end of x0.toNat
+491680 note tree leaves 1 bad [] fixed 1
+491680 note finish
+491719 note branch: case isFalse
+491727 note open:case isFalse
+491742 note not excluded: ht0 H hgt : True
+491743 note time leaf 61 ms
+491743 note failed: now all lengths at once
+491794 note a return
+491795 note regions done
+492172 note simp done
+492312 note simp 2 done
+492473 note return done
+492494 note no proof with loops: a data segment at a place that is not known

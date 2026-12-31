@@ -1,0 +1,6 @@
+model name	: Intel(R) Xeon(R) 6975P-C
+head  c_s       start-data       34.9 s   2142 MB   | 1
+head  w_smin    inconclusive     53.2 s   4096 MB  Tactic `simp` failed with a nested error: maximum recursion depth has been reached use `se | 0
+head  w_stop    inconclusive     84.9 s   4070 MB  Tactic `simp` failed with a nested error: maximum recursion depth has been reached use `se | 0
+head  w_sneg    inconclusive    122.0 s   4425 MB  Tactic `simp` failed with a nested error: maximum recursion depth has been reached use `se | 0
+head  w_suns    inconclusive      5.9 s   1979 MB  leaf open: w_suns.contract.post { scalars := [4294967295#64], regions := [] } { ret := Bit | 0
