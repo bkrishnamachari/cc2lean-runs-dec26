@@ -1,0 +1,5 @@
+loop 134217728: no summary: stores are not next to each other
+loop 134217728: a way through: #[¬4294967294#32 = x0], contents [CortexM.Prove.Mm.base fS,
+loop 134217728: a way through: #[¬4294967293#32 = x0], contents [CortexM.Prove.Mm.base fS,
+loop 134217728: counter in memory, steps #[(some 0), (some 0), none, (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)], places #[0], bounds #[fun i => i.toNat ≤ (4294967294#32 - x0).toNat]
+t/otickets/Proof/Image_meets.out:loops: 1 summaries, 4 trial runs, at most 1 open conditions at one branch of a path
