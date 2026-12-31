@@ -1,0 +1,35 @@
+{
+ "name": "rc24f-orphan",
+ "tool": "cortexm2lean",
+ "tool_commit": "91bf05f136b0876397f72960ff6d4083bcdee75b",
+ "script": "scratch/orphan.sh",
+ "stage": "script",
+ "args": [
+  "fork1",
+  "fork2",
+  "spare_x"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 331.0,
+ "lines_total": 24,
+ "output_bytes_total": 754,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2328,
+ "cgroup_peak_mb": 2416,
+ "oom_kills": 0,
+ "lines_left_out": 3,
+ "lines_published": 24,
+ "files": [
+  "orphan.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53023089104,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53023089104",
+ "runner_result": "success"
+}

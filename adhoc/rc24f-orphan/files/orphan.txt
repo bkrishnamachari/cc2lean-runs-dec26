@@ -1,0 +1,24 @@
+fork1 exit 0
+383:1155411 the other run starts
+431:call joined: 7 paths, result leading zeros
+545:call joined: 7 paths, result leading zeros
+553:1156916 the other run fails: not solved: case refine_3.isTrue
+666:call joined: 7 paths, result leading zeros
+last time 1256377
+calls joined after the end: 1 end 1156916
+"seconds": 144.2
+"label": "unconditional"
+"seconds": 300
+fork2 exit 0
+394:1334435 the other run starts
+440:call joined: 7 paths, result leading zeros
+553:call joined: 7 paths, result leading zeros
+561:1335765 the other run fails: not solved: case refine_3.isTrue
+last time 1412503
+calls joined after the end: 0 end 1335765
+"seconds": 117.0
+"label": "unconditional"
+"seconds": 300
+spare_x exit 1
+last time 
+calls joined after the end: 0 end 
