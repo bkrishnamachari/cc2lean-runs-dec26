@@ -1,0 +1,199 @@
+  unfinished: goal kernel 295456 sides extractLsb' ite size 102473 uses [toNat_ite, toNat_up', ite_cases]
+  unfinished: goal kernel 297536 sides toNat ite size 51737 uses [xor_narrow, eq, xor, atom, trunc, xor, atom, trunc, sameB, toNat_ite, xor_low, app, app, ite_cases]
+  unfinished: goal kernel 299756 sides toNat ite size 51775 uses [xor_narrow, eq, xor, atom, trunc, xor, atom, trunc, sameB, toNat_ite, xor_low, app, app, ite_cases]
+  unfinished: goal kernel 311749 sides And size 105830 uses [toNat_ite, toNat_up', ite_cases]
+  unfinished: goal kernel 317556 sides toNat ite size 51737 uses [xor_narrow, eq, xor, atom, trunc, xor, atom, trunc, sameB, toNat_ite, xor_low, app, app, ite_cases]
+  unfinished: goal kernel 326542 sides toNat ite size 110227 uses [xor_narrow, eq, xor, atom, trunc, xor, atom, trunc, sameB, toNat_ite, toNat_add_flip, xor_low, app, app]
+  unfinished: goal kernel 348792 sides extractLsb' ite size 102473 uses [toNat_ite, toNat_up', ite_cases]
+  unfinished: goal kernel 350961 sides toNat ite size 51737 uses [xor_narrow, eq, xor, atom, trunc, xor, atom, trunc, sameB, toNat_ite, xor_low, app, app, ite_cases]
+  unfinished: goal kernel 351453 sides And size 145532 uses [xor_narrow, eq, xor, atom, trunc, xor, atom, trunc, sameB, toNat_ite, xor_low, app, app, ite_cases_int]
+  unfinished: goal kernel 353080 sides toNat ite size 51775 uses [xor_narrow, eq, xor, atom, trunc, xor, atom, trunc, sameB, toNat_ite, xor_low, app, app, ite_cases]
+  unfinished: goal kernel 370796 sides toNat ite size 51737 uses [xor_narrow, eq, xor, atom, trunc, xor, atom, trunc, sameB, toNat_ite, xor_low, app, app, ite_cases]
+  unfinished: goal kernel 379581 sides toNat ite size 110227 uses [xor_narrow, eq, xor, atom, trunc, xor, atom, trunc, sameB, toNat_ite, toNat_add_flip, xor_low, app, app]
+['armv7m', 'D01'] tables by input bits [(1, 32), (8, 38), (9, 16)]
+  pause ms 21274 at 326145 : 326145 value 0 | tt: too many input bits | fnf | fnf | goal kernel 326542 sides toNat ite size 110227 uses [xor_narrow, eq, xor, atom, trunc, xor, atom, trunc, sameB, toNat_ite, toNat_add_flip, xor_low, app, app] | 347419 pc steps
+  pause ms 3665 at 321115 : 321115 pc steps | plan | loop | loop | loop | 324780 pc steps
+  pause ms 3648 at 374170 : 374170 pc steps | plan | loop | loop | loop | 377818 pc steps
+  pause ms 3102 at 367122 : 367122 pc steps | plan | loop | loop | loop | 370224 pc steps
+  pause ms 3069 at 313913 : 313913 pc steps | plan | loop | loop | loop | 316982 pc steps
+  pause ms 1408 at 360241 : 360241 value 0 | tt: bits 8, nodes 22, facts 7 | goal kernel 360252 sides ofNat var size 5 uses [] | goal done 1 ms 20 | iso start 360275 | iso instantiated 360276 | iso size 16901 type 767 360295 | iso theorem 360305 | iso kernel 360307 uses #[3] | loop | iso checked 1 | iso after 360411 | tt: bits 8, nodes 13, facts 2 | tt: bits 8, nodes 12, facts 2 | loop | tt: bits 8, nodes 13, facts 2 | tt: bits 8, nodes 12, facts 2 | loop | loop | with loop | 361649 pc steps
+  heavy goal ms 342
+  heavy goal ms 389
+  heavy goal ms 385
+  heavy goal ms 331
+  heavy goal ms 384
+  heavy goal ms 370
+  end: 379189 value 0 | 379197 value 0 | tt: too many input bits | fnf | fnf | goal kernel 379581 sides toNat ite size 110227 uses [xor_narrow, eq, xor, atom, trunc, xor, atom, trunc, sameB, toNat_ite, toNat_add_flip, xor_low, app, app]
+second run because: a loop with a summary
+second run because: a loop with a summary
+armv7m D01 steps 3062
+  mark ms 294757 run 1 steps 150 returns 0
+  mark ms 296556 run 1 steps 300 returns 2
+  mark ms 297139 run 1 steps 450 returns 3
+  mark ms 300913 run 1 steps 600 returns 5
+  mark ms 302754 run 1 steps 750 returns 6
+  mark ms 306788 run 1 steps 900 returns 8
+  mark ms 309351 run 2 steps 109 returns 0
+  mark ms 313273 run 2 steps 259 returns 2
+  mark ms 316986 run 2 steps 409 returns 2
+  mark ms 324813 run 2 steps 559 returns 4
+  mark ms 348021 run 2 steps 709 returns 5
+  mark ms 349913 run 2 steps 859 returns 7
+  mark ms 350463 run 2 steps 1009 returns 7
+  mark ms 352561 run 2 steps 1159 returns 9
+  mark ms 355828 run 2 steps 1309 returns 11
+  mark ms 359810 run 2 steps 1459 returns 13
+  mark ms 362165 run 3 steps 78 returns 0
+  mark ms 366424 run 3 steps 228 returns 2
+  mark ms 366882 run 3 steps 378 returns 2
+  mark ms 373293 run 3 steps 528 returns 4
+  run 1 steps 941 returns 9
+  run 2 steps 1531 returns 14
+  run 3 steps 590 returns 5
+  run 2 kind fnf+tt seconds 21.3 times 1
+  run 2 kind step seconds 8.8 times 1502
+  run 2 kind loop+plan seconds 8.4 times 6
+  run 3 kind loop+plan seconds 8.4 times 6
+  run 2 kind tt seconds 7.7 times 35
+  run 1 kind tt seconds 5.8 times 23
+  run 3 kind step seconds 4.5 times 572
+  run 1 kind step seconds 4.3 times 929
+  run 2 kind loop+tt seconds 2.5 times 4
+  run 3 kind tt seconds 2.5 times 15
+  run 2 kind value seconds 2.1 times 43
+  run 2 kind open+tt seconds 1.9 times 9
+  run 3 kind loop+tt seconds 1.4 times 1
+  run 1 kind value seconds 1.2 times 23
+  loop 1 steps times 6 first at second 5
+  loop 1 a way through times 8 first at second 5
+  loop 1 no summary with a counter in memory: stores differ times 4 first at second 5
+  loop 2 no summary: stores are not next to each other times 2 first at second 12
+  loop 2 a way through times 4 first at second 12
+  loop 2 counter in memory, steps times 2 first at second 12
+  loop 0 second run starts times 2 first at second 66
+  loop 3 a way through times 4 first at second 14
+  loop 3 no summary with a counter in memory: stores differ times 2 first at second 14
+  loop 4 no summary with a counter in memory: no way back times 2 first at second 15
+  loop 5 a way through times 20 first at second 15
+  loop 5 no summary with a counter in memory: stores differ times 10 first at second 15
+  loop 6 no summary: table load from i times 2 first at second 18
+  loop 6 a way through times 4 first at second 18
+  loop 6 no summary with a counter in memory: no store times 2 first at second 18
+  unfinished: goal kernel 403740 sides var size 2277 uses []
+  unfinished: goal kernel 404093 sides var size 2914 uses [xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB]
+  unfinished: goal kernel 404777 sides And size 1850 uses []
+  unfinished: goal kernel 405238 sides var ofNat size 1130 uses []
+  unfinished: goal kernel 405242 sides var size 1613 uses []
+  unfinished: goal kernel 405281 sides And size 3549 uses []
+  unfinished: goal kernel 405288 sides And size 8750 uses [toNat_up']
+  unfinished: goal kernel 405302 sides And size 10412 uses [toNat_up']
+  unfinished: goal kernel 406164 sides toNat ite size 4656 uses [xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB, xor_narrow]
+  unfinished: goal kernel 406707 sides And size 46581 uses [xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB, ite_cases_int, ite_cases, xor_narrow]
+  unfinished: goal kernel 409759 sides toNat ite size 4687 uses [xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB, xor_narrow]
+  unfinished: goal kernel 410175 sides And size 7676 uses [xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB, xor_narrow]
+  unfinished: goal kernel 424930 sides var size 2914 uses [xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB]
+  unfinished: goal kernel 425525 sides var size 873 uses []
+  unfinished: goal kernel 426122 sides And size 2331 uses []
+  unfinished: goal kernel 428903 sides toNat ite size 4656 uses [xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB, xor_narrow]
+  unfinished: goal kernel 429316 sides toNat ite size 42462 uses [xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB, ite_cases_int, ite_cases, xor_narrow]
+  unfinished: goal kernel 429556 sides And size 5286 uses []
+  unfinished: goal kernel 443236 sides var size 75468 uses [toNat_add_flip, xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB, nat_eq_int, nat_le_int]
+  unfinished: goal kernel 466428 sides var size 2277 uses []
+  unfinished: goal kernel 467514 sides And size 1850 uses []
+  unfinished: goal kernel 468013 sides var ofNat size 1130 uses []
+  unfinished: goal kernel 468017 sides var size 1613 uses []
+  unfinished: goal kernel 468043 sides var size 999 uses []
+  unfinished: goal kernel 468046 sides And size 2331 uses []
+  unfinished: goal kernel 468051 sides And size 2969 uses []
+  unfinished: goal kernel 468056 sides And size 3549 uses []
+  unfinished: goal kernel 468063 sides And size 8750 uses [toNat_up']
+  unfinished: goal kernel 468077 sides And size 10412 uses [toNat_up']
+  unfinished: goal kernel 469018 sides toNat ite size 4656 uses [xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB, xor_narrow]
+  unfinished: goal kernel 469647 sides And size 46581 uses [xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB, ite_cases_int, ite_cases, xor_narrow]
+  unfinished: goal kernel 472933 sides toNat ite size 4687 uses [xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB, xor_narrow]
+  unfinished: goal kernel 473373 sides lt size 3166 uses []
+  unfinished: goal kernel 473380 sides And size 7676 uses [xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB, xor_narrow]
+  unfinished: goal kernel 474459 sides And size 8946 uses [xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB, xor_narrow]
+  unfinished: goal kernel 488324 sides var size 2914 uses [xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB]
+  unfinished: goal kernel 489087 sides And size 4880 uses [xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB]
+  unfinished: goal kernel 489485 sides var size 1613 uses []
+  unfinished: goal kernel 489520 sides And size 2969 uses []
+  unfinished: goal kernel 489546 sides And size 10412 uses [toNat_up']
+  unfinished: goal kernel 492246 sides toNat ite size 4656 uses [xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB, xor_narrow]
+  unfinished: goal kernel 492691 sides toNat ite size 42462 uses [xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB, ite_cases_int, ite_cases, xor_narrow]
+  unfinished: goal kernel 492930 sides var size 2278 uses []
+  unfinished: goal kernel 492938 sides And size 5286 uses []
+  unfinished: goal kernel 506840 sides var size 75468 uses [toNat_add_flip, xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB, nat_eq_int, nat_le_int]
+['armv6m', 'D01'] tables by input bits [(0, 8), (1, 48), (8, 34), (9, 16)]
+  pause ms 21751 at 443101 : 443101 value 0 | tt: too many input bits | fnf | fnf | goal kernel 443236 sides var size 75468 uses [toNat_add_flip, xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB, nat_eq_int, nat_le_int] | 464852 pc steps
+  pause ms 1963 at 481567 : 481567 value 0 | tt: too many input bits | goal kernel 481579 sides lt size 3145 uses [] | goal done 1 ms 6 | goal kernel 481587 sides And size 11327 uses [xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB, xor_narrow] | goal done 1 ms 93 | iso start 481684 | iso instantiated 481684 | iso size 18261 type 865 481702 | iso theorem 481715 | iso kernel 481718 uses #[3] | iso checked 1 | iso after 481917 | iso start 481922 | iso instantiated 481922 | iso size 6814 type 845 481930 | iso
+  pause ms 1929 at 418198 : 418198 value 0 | tt: too many input bits | goal kernel 418209 sides lt size 3145 uses [] | goal done 1 ms 7 | goal kernel 418218 sides And size 11327 uses [xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB, xor_narrow] | goal done 1 ms 92 | iso start 418314 | iso instantiated 418315 | iso size 18253 type 857 418334 | iso theorem 418347 | iso kernel 418351 uses #[3] | iso checked 1 | iso after 418532 | iso start 418536 | iso instantiated 418537 | iso size 6808 type 837 418544 | iso
+  pause ms 1746 at 499020 : 499020 pc steps | plan | loop | loop | loop | 500766 pc steps
+  pause ms 1587 at 435510 : 435510 pc steps | plan | loop | loop | loop | 437097 pc steps
+  pause ms 1567 at 440485 : 440485 pc steps | plan | loop | loop | loop | 442052 pc steps
+  heavy goal ms 379
+  heavy goal ms 396
+  heavy goal ms 341
+  heavy goal ms 451
+  heavy goal ms 427
+  heavy goal ms 373
+  end: loop | 506639 value 0 | 506646 value 0 | 506714 value 0 | tt: too many input bits | fnf | fnf | goal kernel 506840 sides var size 75468 uses [toNat_add_flip, xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB, nat_eq_int, nat_le_int]
+second run because: a loop with a summary
+second run because: a loop with a summary
+armv6m D01 steps 3862
+  mark ms 403381 run 1 steps 150 returns 0
+  mark ms 405329 run 1 steps 300 returns 2
+  mark ms 406034 run 1 steps 450 returns 3
+  mark ms 409064 run 1 steps 600 returns 6
+  mark ms 411882 run 1 steps 750 returns 8
+  mark ms 414026 run 1 steps 900 returns 10
+  mark ms 416809 run 1 steps 1050 returns 12
+  mark ms 420445 run 1 steps 1200 returns 14
+  mark ms 424057 run 2 steps 137 returns 0
+  mark ms 426617 run 2 steps 287 returns 2
+  mark ms 428838 run 2 steps 437 returns 3
+  mark ms 434078 run 2 steps 587 returns 6
+  mark ms 465204 run 2 steps 737 returns 8
+  mark ms 466164 run 2 steps 887 returns 9
+  mark ms 468159 run 2 steps 1037 returns 10
+  mark ms 468916 run 2 steps 1187 returns 11
+  mark ms 472558 run 2 steps 1337 returns 14
+  mark ms 475181 run 2 steps 1487 returns 16
+  mark ms 477620 run 2 steps 1637 returns 18
+  mark ms 480230 run 2 steps 1787 returns 20
+  mark ms 485195 run 3 steps 6 returns 0
+  mark ms 487531 run 3 steps 156 returns 0
+  mark ms 490007 run 3 steps 306 returns 2
+  mark ms 492258 run 3 steps 456 returns 3
+  mark ms 497947 run 3 steps 606 returns 6
+  run 1 steps 1213 returns 15
+  run 2 steps 1931 returns 23
+  run 3 steps 718 returns 8
+  run 2 kind fnf+tt seconds 21.8 times 1
+  run 2 kind step seconds 15.1 times 1886
+  run 2 kind tt seconds 10.8 times 56
+  run 3 kind step seconds 7.7 times 695
+  run 1 kind step seconds 7.1 times 1191
+  run 1 kind tt seconds 7.0 times 38
+  run 3 kind loop+plan seconds 6.9 times 8
+  run 2 kind loop+plan seconds 6.7 times 8
+  run 2 kind value seconds 3.5 times 79
+  run 3 kind tt seconds 3.2 times 18
+  run 2 kind open+tt seconds 2.5 times 16
+  run 1 kind value seconds 2.3 times 46
+  run 2 kind loop+tt seconds 1.8 times 4
+  run 3 kind open+tt seconds 1.4 times 9
+  loop 1 steps times 6 first at second 7
+  loop 1 a way through times 8 first at second 7
+  loop 1 no summary with a counter in memory: stores differ times 4 first at second 7
+  loop 2 no summary: stores are not next to each other times 2 first at second 18
+  loop 2 a way through times 4 first at second 18
+  loop 2 counter in memory, steps times 2 first at second 18
+  loop 0 second run starts times 2 first at second 81
+  loop 3 a way through times 4 first at second 19
+  loop 3 no summary with a counter in memory: stores differ times 2 first at second 19
+  loop 4 a way through times 32 first at second 21
+  loop 4 no summary with a counter in memory: stores differ times 16 first at second 21
+  loop 5 no summary: table load from i times 2 first at second 23
+  loop 5 a way through times 4 first at second 23
+  loop 5 no summary with a counter in memory: no store times 2 first at second 23
