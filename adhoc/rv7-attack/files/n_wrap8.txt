@@ -1,0 +1,15 @@
+n_wrap8 exit 1
+dth 64 (B0.getD 0 0#8)) r11 r12 r13 r14 r15 r16
+      r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 E.stop (b + 8192#64) r32)
+    (268435468#64) f [Arm64.Prove.Mm.base fS, Arm64.Prove.Mm.base fun j => B0.getD j 0]
+    (Arm64.Prove.Post image { params := [Param.region false], result := some (4, false), stack := 8192 }
+      n_wrap8.contract [] [B0]
+      (Arm64.Prove.regs a0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25
+        r26 r27 r28 r29 E.stop (b + 8192#64) r32))
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/build/r7/n_wrap8/Proof/Image_fails.lean:10:71: error: no counterexample at the edges of the types
+'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+{"seconds": 2.6, "peak_mb": 1550, "label": "inconclusive", "cause": "memory bound not proved", "elf_sha256": "bb3d45ac9d50ba11dc01cd4b4a56c736235777e72502dbec54dc0d36de297d63", "bytes_checked": 32, "prover_sha256": "75f9b5c37bfb794735fdb35be305e221d72535c649af9323df24ee50a07a31c4", "prover_commit": "b33cd4d0bd641a03af927a7391463286ae5275cc", "runner_sha256": "dcbc8b85146d232d291368c70eb79429cf56a610f79b8d3265543a43501f0be2", "runner_commit": "de2d93da7e9443ad076a342b12ebe3afe103d4e3", "limits": {"seconds": 150, "memory_mb": 6144}} /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/build/r7/n_wrap8/Proof/Image_meets.lean
+
