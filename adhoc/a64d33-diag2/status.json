@@ -1,0 +1,33 @@
+{
+ "name": "a64d33-diag2",
+ "tool": "arm2lean",
+ "tool_commit": "aa27f8238061218c6a73f75e1afe1975bf9bdd3a",
+ "script": "scratch/a64-d33/diag.sh",
+ "stage": "script",
+ "args": [
+  "D33",
+  "285",
+  "base"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 286.2,
+ "lines_total": 16,
+ "output_bytes_total": 1565,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2216,
+ "cgroup_peak_mb": 2548,
+ "oom_kills": 0,
+ "lines_left_out": 14,
+ "lines_published": 3,
+ "files": [],
+ "files_skipped": [],
+ "run_id": 53021753085,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53021753085",
+ "runner_result": "success"
+}
