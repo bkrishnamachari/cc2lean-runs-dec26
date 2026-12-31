@@ -1,0 +1,16 @@
+{
+ "tool": "arm2lean",
+ "commit": "8227e2aa75be01ab022dc237463c0fb70b3a8e51",
+ "script": "scratch/review-a64-8b/run.sh",
+ "args": [
+  "pad_words",
+  "lamp_halves",
+  "lamp_cancel",
+  "lamp_fold",
+  "lamp_after",
+  "note_bytes",
+  "knob_add"
+ ],
+ "build": true,
+ "minutes": 35
+}
