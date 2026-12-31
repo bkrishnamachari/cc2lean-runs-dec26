@@ -1,0 +1,3 @@
+RESULT past {'label': 'inconclusive', 'cause': 'region 0 is too short: [(2, Wasm2Lean.Contract.T.o32 (Wasm2Lean.IBinOp.add) (Wasm2Lean.Contract.T.v 32 2) (Wasm2Lean.Contract.T.c 15))], [15], ranges [(9, (0, 255))], fixed [(5, 16), (1, 15)] steps [(bounds, (6, 43)), (absurdQ, (7, 4)), (kernel case, (2, 0)), (commit, (2, 2)), (splitGoal, (1, 18)), ', 'seconds': 1.4, 'rss_mb': 1941.6953125, 'axioms': None, 'all_lengths': False, 'premises': None}
+    note failed, now all lengths at once
+    note no proof with loops: store outside the memory: P 0 + 1 ≤ sz

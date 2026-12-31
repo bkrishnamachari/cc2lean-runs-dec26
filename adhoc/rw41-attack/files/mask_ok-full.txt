@@ -1,0 +1,14 @@
+RESULT mask_ok {'label': 'unconditional', 'cause': '', 'seconds': 5.2, 'rss_mb': 1970.69140625, 'axioms': ['Classical.choice', 'Quot.sound', 'propext'], 'all_lengths': True, 'premises': []}
+    proved for all lengths at once
+    steps [(bounds, (21, 92)), (absurdQ, (34, 17)), (kernel case, (17, 1)), (commit, (16, 20)), (splitGoal, (16, 568)), (condNorm, (16, 34)), (facts, (37, 1)), (simpTarget, (17, 416)), (exfalso, (16, 21)), (hyps, (84, 291)), (leaf, (17, 1177)), (loops, (1, 505)), (kernel run, (17, 0)), (finish, (17, 1229)), (normalize, (17, 106)), (simpHyps, (17, 2)), (search, (21, 1))]
+    note failed, now all lengths at once
+    note loop: steps [some (-1), some (0), some (1)], at most x0.toNat times, filled from [P 0]
+    note loops: 1 summaries, 1 trial runs, 0 rounds unrolled, 60 steps
+    note time loops 505 ms
+planted: lean rc 0 illed from [P 0]
+note loop: steps [some (-1), some (0), some (1)], at most x0.toNat times, filled from [P 0]
+note loops: 1 summaries, 1 trial runs, 0 rounds unrolled, 60 steps
+note time loops 500 ms
+/home/claude/run/adhoc/out/../cases/c-mask_ok/out/Proof.lean:93:0: warning: declaration uses `sorry`
+
+SORRY JUDGE {'refused': 'Mask.fulfilled uses the axiom sorryAx'} rc 1

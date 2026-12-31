@@ -1,0 +1,4 @@
+RESULT hole {'label': 'inconclusive', 'cause': 'leaf open: Hole.contract.post { scalars := [16#64, 0#64, x2], regions := [ofF w✝ 16 0] } { ret := 0#64, regions := [[w✝ 0, BitVec.ofNat 8 (x2.toNat % 256), BitVec.ofNat 8 (x2.toNat % 256), BitVec.ofNat 8 (x2.toNat % 256), BitVec.ofNat 8 (x2.toNat % 256), BitVec.ofNat 8 (x2.toNat % 256), BitVec.ofNat', 'seconds': 131.4, 'rss_mb': 6129.234375, 'axioms': None, 'all_lengths': False, 'premises': None}
+    note failed, now all lengths at once
+    note no summary: stores differ from path to path
+    note no proof with loops: time limit

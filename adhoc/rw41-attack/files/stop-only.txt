@@ -1,0 +1,4 @@
+RESULT stop {'label': 'inconclusive', 'cause': 'no proof with loops steps [(hyps, (1, 29))] note plan: steps [some (-1), some (1)], bounds [x0.toNat], filled from [P 0] note loop: steps [some (-1), some (1)], at most x0.toNat times, filled from [P 0] note no proof with loops: a byte of the result: BitVec.ofNat 8 (List.getD l0 i 0#8).toNat = 0#8', 'seconds': 1.4, 'rss_mb': 1937.51953125, 'axioms': None, 'all_lengths': False, 'premises': None}
+    /home/claude/run/adhoc/out/../cases/c-stop/out/Proof.lean:90:0: error: no proof with loops
+    note loop: steps [some (-1), some (1)], at most x0.toNat times, filled from [P 0]
+    note no proof with loops: a byte of the result: BitVec.ofNat 8 (List.getD l0 i 0#8).toNat = 0#8

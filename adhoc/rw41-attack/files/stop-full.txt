@@ -1,0 +1,4 @@
+RESULT stop {'label': 'inconclusive', 'cause': 'leaf open: Stop.contract.post { scalars := [16#64], regions := [ofF w✝ 16 0] } { ret := 0#64, regions := [[w✝ 0, w✝ 1, w✝ 2, w✝ 3, w✝ 4, w✝ 5, w✝ 6, w✝ 7, w✝ 8, w✝ 9, w✝ 10, w✝ 11, w✝ 12, w✝ 13, w✝ 14, w✝ 15]] } = true steps [(bounds, (4, 25)), (absurdQ, (3, 1)), (kernel case, (1, 0)), (commit, (1, ', 'seconds': 1.9, 'rss_mb': 1947.921875, 'axioms': None, 'all_lengths': False, 'premises': None}
+    note failed, now all lengths at once
+    note loop: steps [some (-1), some (1)], at most x0.toNat times, filled from [P 0]
+    note no proof with loops: a byte of the result: BitVec.ofNat 8 (List.getD l0 i 0#8).toNat = 0#8
