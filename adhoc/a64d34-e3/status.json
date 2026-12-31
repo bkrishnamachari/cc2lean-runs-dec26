@@ -1,0 +1,35 @@
+{
+ "name": "a64d34-e3",
+ "tool": "arm2lean",
+ "tool_commit": "5f3126b50095f2cdae1c66828c90740f2059e2ea",
+ "script": "scratch/a64-d34/diag.sh",
+ "stage": "script",
+ "args": [
+  "D34",
+  "290",
+  "MeetsContract"
+ ],
+ "build": true,
+ "minutes": 8,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 216.5,
+ "lines_total": 17,
+ "output_bytes_total": 1149,
+ "memory_limit_mb": 6144,
+ "peak_mb": 3868,
+ "cgroup_peak_mb": 5005,
+ "oom_kills": 0,
+ "lines_left_out": 16,
+ "lines_published": 3,
+ "files": [
+  "diag.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52953400939,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/52953400939",
+ "runner_result": "success"
+}
