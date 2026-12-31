@@ -1,0 +1,15 @@
+{
+ "tool": "arm2lean",
+ "commit": "0fec6dcd42c5959b4cc850781c9bea2e8a58a569",
+ "script": "scratch/rv10/run.sh",
+ "args": [
+  "upto_ok",
+  "upto_short",
+  "upto_endless",
+  "uptols_ok",
+  "uptols_short",
+  "uptols_endless"
+ ],
+ "build": true,
+ "minutes": 45
+}
