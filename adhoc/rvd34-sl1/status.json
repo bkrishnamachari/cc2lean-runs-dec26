@@ -1,0 +1,32 @@
+{
+ "name": "rvd34-sl1",
+ "tool": "rv2lean",
+ "tool_commit": "7f63bf02ec0be311eaf3d6b37ffd3674b46dbd8f",
+ "script": "scratch/startlean.sh",
+ "stage": "script",
+ "args": [],
+ "build": false,
+ "minutes": 10,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 15.7,
+ "lines_total": 2,
+ "output_bytes_total": 15,
+ "memory_limit_mb": 6144,
+ "peak_mb": 268,
+ "cgroup_peak_mb": 390,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 2,
+ "files": [
+  "b.txt",
+  "t.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53058362265,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53058362265",
+ "runner_result": "success"
+}
