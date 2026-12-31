@@ -1,0 +1,11 @@
+{
+ "tool": "arm2lean",
+ "commit": "8db103d0f1a1d96c9aeda0f0b446084e8bb6b98b",
+ "script": "scratch/mem.sh",
+ "args": [
+  "D25",
+  "sync"
+ ],
+ "build": true,
+ "minutes": 20
+}
