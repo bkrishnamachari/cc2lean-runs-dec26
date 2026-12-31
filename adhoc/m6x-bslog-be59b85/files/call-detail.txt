@@ -1,0 +1,61 @@
+call: the result is not 16 on the path
+b : Word
+E : CortexM.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 8 = 0
+x0 x1 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+hbd : BitVec.toNat b + 8192 < 2 ^ 32
+halign :
+  ∀ (k : Nat),
+    (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧
+      (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧
+        (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3#32 = 0#32) ∧ b + BitVec.ofNat 32 k &&& 7#32 = BitVec.ofNat 32 (k % 8)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 : Word
+left✝ : x0.toNat < 4294967296
+right✝ : x1.toNat < 4294967296
+y✝ : BitVec 32
+hy✝ : y✝ = x0
+hbnd✝² : 1 ≤ y✝.toNat
+h✝ : y✝ >>> 16 = 0#32
+hbnd✝¹ : 1 ≤ (y✝ <<< 16 >>> 24).toNat
+hbnd✝ : 1 ≤ (y✝ <<< 16 >>> 28).toNat
+hbnd : 1 ≤ (y✝ <<< 16 >>> 30).toNat
+h : (y✝ <<< 16).slt 0#32 = true
+⊢ CortexM.Prove.WP E [(b, 8192)]
+    (CortexM.Prove.regs (BitVec.setWidth 32 (BitVec.ofBool true) <<< 4) (BitVec.setWidth 32 (BitVec.ofBool true) <<< 4)
+      (y✝ <<< 16 >>> 28) (y✝ <<< 16 >>> 30) x1 r5 r6 (b + 8184#32) r8 r9 r10 r11 r12 (b + 8176#32) (134217739#32) r15)
+    (134217738#32) (subFlags (y✝ <<< 16) (0#32) (y✝ <<< 16 - 0#32)) 0
+    [CortexM.Prove.Mm.wr 8172 Size.w (134217739#32)
+        (CortexM.Prove.Mm.wr 8168 Size.w (b + 8184#32)
+          (CortexM.Prove.Mm.wr 8164 Size.w r5
+            (CortexM.Prove.Mm.wr 8160 Size.w x1
+              (CortexM.Prove.Mm.wr 8188 Size.w (E.stop + 1#32)
+                (CortexM.Prove.Mm.wr 8184 Size.w r7
+                  (CortexM.Prove.Mm.wr 8180 Size.w r6
+                    (CortexM.Prove.Mm.wr 8176 Size.w r4 (CortexM.Prove.Mm.base fS))))))))]
+    (CortexM.Prove.Post image
+      { params := [Param.int 4 false, Param.int 4 false], result := some (4, false), stack := 8192 } both_short.contract
+      [BitVec.setWidth 64 x0, BitVec.setWidth 64 x1] []
+      (CortexM.Prove.regs x0 x1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 (b + 8192#32) (E.stop + 1) r15))
+call not joined: call: the result is not the count of leading zeros
+388359 pc 134217734 steps 3
+388423 pc 134217760 steps 4
+388444 pc 134217762 steps 5
+388447 pc 134217764 steps 6
+388449 pc 134217766 steps 7
+388487 pc 134217768 steps 8
+388488 pc 134217824 steps 8
+388490 pc 134217770 steps 9
+388491 pc 134217826 steps 9
+388494 pc 134217828 steps 10
+388517 pc 134217738 steps 11
+388519 pc 134217740 steps 12
+388522 pc 134217742 steps 13
+388524 pc 134217744 steps 14
+388526 pc 134217760 steps 15
+388540 pc 134217774 steps 10
+388543 pc 134217776 steps 11
+388544 pc 134217762 steps 16
