@@ -1,0 +1,43 @@
+{
+ "id": "p_relay",
+ "elf_sha256": "0196baca5dfc314134e14b7430fc868f8333ab36959a7db06db864be78730924",
+ "label": "unconditional",
+ "cause": "",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [
+   1
+  ],
+  "loop_trials": 0,
+  "loops": 0,
+  "ms": 130,
+  "omega": 68,
+  "omega_ms": 82,
+  "paths": 55,
+  "steps": 448,
+  "written": []
+ },
+ "run": {
+  "frame": 0,
+  "leaf_ms": 4845,
+  "loaded": [
+   0
+  ],
+  "loop_trials": 0,
+  "loops": 0,
+  "ms": 5081,
+  "omega": 68,
+  "omega_ms": 93,
+  "paths": 55,
+  "steps": 448,
+  "written": []
+ },
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "module_sha256": "dc1d12d563cc33f05ed41cff153d98915a437b1f93c5eac5ef7357f18e774d90",
+ "seconds": 12.1
+}
