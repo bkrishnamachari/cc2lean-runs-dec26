@@ -1,0 +1,45 @@
+{
+ "id": "p_drop",
+ "elf_sha256": "1d87eb2f1797dd255b69dfdb064ab12ec0951b116658f0c09d5378958e56ec8f",
+ "label": "unconditional",
+ "cause": "",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [
+   1
+  ],
+  "loop_trials": 0,
+  "loops": 0,
+  "ms": 74,
+  "omega": 48,
+  "omega_ms": 56,
+  "paths": 35,
+  "steps": 113,
+  "tables": 0,
+  "written": []
+ },
+ "run": {
+  "frame": 0,
+  "leaf_ms": 699,
+  "loaded": [
+   0
+  ],
+  "loop_trials": 0,
+  "loops": 0,
+  "ms": 841,
+  "omega": 48,
+  "omega_ms": 75,
+  "paths": 35,
+  "steps": 113,
+  "tables": 0,
+  "written": []
+ },
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "module_sha256": "1312cfbc3a085b18bd7ba6d2759487c27fce07a2d523105556335d2ac0f2bde2",
+ "seconds": 2.8
+}

@@ -1,0 +1,45 @@
+{
+ "id": "p_ledger",
+ "elf_sha256": "b5be7b9c27d99928234a891b416642fdb95eb49740dc58230812cf17eae3a77e",
+ "label": "unconditional",
+ "cause": "",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [
+   1
+  ],
+  "loop_trials": 0,
+  "loops": 0,
+  "ms": 434,
+  "omega": 913,
+  "omega_ms": 114,
+  "paths": 900,
+  "steps": 2707,
+  "tables": 0,
+  "written": []
+ },
+ "run": {
+  "frame": 0,
+  "leaf_ms": 11240,
+  "loaded": [
+   0
+  ],
+  "loop_trials": 0,
+  "loops": 0,
+  "ms": 13184,
+  "omega": 913,
+  "omega_ms": 245,
+  "paths": 900,
+  "steps": 2707,
+  "tables": 0,
+  "written": []
+ },
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "module_sha256": "ddccef53a7bb5ca4772c9e528bcf7de20bc94cbf5a7fbbfd7ea52b89767f5185",
+ "seconds": 18.6
+}

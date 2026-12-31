@@ -1,0 +1,39 @@
+{
+ "id": "p_own_loop",
+ "elf_sha256": "404c239a0fca11cc7eb2f6559378bff4099ef819b266096a374008e66724e403",
+ "label": "inconclusive",
+ "cause": "proof: contract_arith: open v0\u271d : BitVec 64 s\u271d : Machine.RiscV.State f\u271d\u2076 : v0\u271d.toNat < 4294967296 f\u271d\u2075 : v0\u271d.toNat < 50 f\u271d\u2074 : look s\u271d 2 % 16 = 0 f\u271d\u00b3 : look s\u271d 2 \u2264 s\u271d.memory.length f\u271d\u00b2 : s\u271d.memory.length \u2264 4294967296 f\u271d\u00b9 : V.shr (V.mul v0\u271d.toNat v0\u271d.toNat) 5 = 0 hpre\u271d : v0\u271d.toNat < 4294967296 \u2227 v0\u271d.toNat < 50 f\u271d : True \u22a2 725 = V.xor (V.xor (V.xor (V.xor 5 ((13 * (v0\u271d.toNat * v0\u271d.toNat / 32) + 1) % 200) * 5",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [
+   1
+  ],
+  "loop_trials": 0,
+  "loops": 0,
+  "ms": 165,
+  "omega": 88,
+  "omega_ms": 85,
+  "paths": 76,
+  "steps": 1910,
+  "tables": 0,
+  "written": []
+ },
+ "run": {
+  "frame": 0,
+  "leaf_ms": 173120,
+  "loaded": [
+   0
+  ],
+  "loop_trials": 1,
+  "loops": 0,
+  "ms": 175362,
+  "omega": 268,
+  "omega_ms": 190,
+  "paths": 76,
+  "steps": 1910,
+  "tables": 0,
+  "written": []
+ },
+ "seconds": 179.4
+}
