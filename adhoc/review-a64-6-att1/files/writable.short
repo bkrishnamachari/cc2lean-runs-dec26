@@ -1,0 +1,50 @@
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+tt: bits 0, nodes 4, facts 0
+812293 tt: nodes done
+tt: too many input bits: BitVec.toNat b
+tt: bits 14, nodes 10, facts 1
+812313 tt: nodes done
+tt: too many input bits: BitVec.toNat b
+tt: bits 14, nodes 10, facts 1
+812317 tt: nodes done
+tt: too many input bits: BitVec.toNat b
+bounds: 6 facts, lower #[16384], upper #[4294967295], of (BitVec.setWidth 64 x0).toNat
+tt: bits 14, nodes 9, facts 1
+812372 tt: nodes done
+tt: bits 14, nodes 8, facts 1
+812374 tt: nodes done
+tt: mod x0.toNat % 199
+tt: mod x0.toNat % 199
+tt: bits 14, nodes 10, facts 1
+812425 tt: nodes done
+tt: too many input bits: BitVec.toNat b
+tt: bits 14, nodes 10, facts 1
+812428 tt: nodes done
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+tt: bits 0, nodes 4, facts 0
+813097 tt: nodes done
+tt: too many input bits: BitVec.toNat b
+tt: bits 14, nodes 10, facts 1
+813118 tt: nodes done
+tt: too many input bits: BitVec.toNat b
+tt: bits 14, nodes 10, facts 1
+813122 tt: nodes done
+tt: too many input bits: BitVec.toNat b
+bounds: 6 facts, lower #[16384], upper #[4294967295], of (BitVec.setWidth 64 x0).toNat
+tt: mod (BitVec.setWidth 64 x0).toNat % 199
+tt: mod (BitVec.setWidth 64 x0).toNat % 199
+tt: bits 14, nodes 9, facts 1
+813248 tt: nodes done
+tt: bits 14, nodes 8, facts 1
+813251 tt: nodes done
+tt: mod x0.toNat % 199
+tt: mod x0.toNat % 199
+tt: bits 14, nodes 10, facts 1
+813406 tt: nodes done
+tt: too many input bits: BitVec.toNat b
+tt: bits 14, nodes 10, facts 1
+813410 tt: nodes done
+tt: too many input bits: BitVec.toNat b

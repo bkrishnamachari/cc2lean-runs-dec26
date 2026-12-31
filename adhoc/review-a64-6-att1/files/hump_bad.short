@@ -1,0 +1,40 @@
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b
+bounds: 6 facts, lower #[8192], upper #[4294967295], of (BitVec.setWidth 64 x0).toNat
+tt: bits 13, nodes 7, facts 0
+803489 tt: nodes done
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b
+tt: mod (BitVec.setWidth 64 x0).toNat * (8191 - (BitVec.setWidth 64 x0).toNat) / 257 % 65521
+tt: mod (BitVec.setWidth 64 x0).toNat * (8191 - (BitVec.setWidth 64 x0).toNat) / 257 % 65521
+tt: bits 13, nodes 9, facts 1
+803553 tt: nodes done
+tt: bits 13, nodes 8, facts 1
+803556 tt: nodes done
+tt: mod x0.toNat * (8191 - x0.toNat) / 257 % 65521
+tt: mod x0.toNat * (8191 - x0.toNat) / 257 % 65521
+tt: bits 13, nodes 20, facts 2
+tt: table index of 14 bits
+tt: bits 13, nodes 20, facts 2
+803736 tt: block: start, table node 7
+803751 tt: block: first entries of 32 blocks
+804110 tt: block: values of 8192 entries
+804170 tt: block: tables
+804171 tt: block: planes checked
+804171 tt: block: blocks checked
+804173 tt: block: done
+tt: block rule, node 10: blocks of 2^8, 32 of them, 8192 entries, 16 planes
+804175 tt: nodes done
+tt: bits 13, nodes 9, facts 1
+804205 tt: nodes done
+tt: bits 13, nodes 9, facts 1
+804207 tt: nodes done
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b
+tt: bits 13, nodes 9, facts 1
+804244 tt: nodes done
+tt: bits 13, nodes 9, facts 1
+804247 tt: nodes done
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b
