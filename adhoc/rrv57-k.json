@@ -1,0 +1,10 @@
+{
+ "tool": "rv2lean",
+ "commit": "2da17f3e51ff6a04a53c361e352381325f5ba131",
+ "script": "tests/loops.sh",
+ "args": [
+  "knit"
+ ],
+ "build": true,
+ "minutes": 20
+}
