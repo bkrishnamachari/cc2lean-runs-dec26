@@ -1,0 +1,37 @@
+{
+ "name": "wl2-t2",
+ "tool": "wasm2lean",
+ "tool_commit": "c3431670a4a63f5b7f2aa2ac343391fac40e9896",
+ "script": "scratch/run.sh",
+ "stage": "script",
+ "args": [
+  "only",
+  "D22",
+  "D19"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 386.7,
+ "lines_total": 2,
+ "output_bytes_total": 106,
+ "memory_limit_mb": 6144,
+ "peak_mb": 971,
+ "cgroup_peak_mb": 1155,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 2,
+ "files": [
+  "D19.txt",
+  "D22.txt",
+  "build.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52939158053,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/52939158053",
+ "runner_result": "success"
+}
