@@ -1,0 +1,23 @@
+{
+ "tool": "rv2lean",
+ "commit": "b6d6b19002064702cb795ca09df5022261621025",
+ "script": "scratch/run.sh",
+ "args": [
+  "s_r_shift",
+  "s_r_count",
+  "s_q_turns",
+  "s_r_scale",
+  "s_own_loop",
+  "p_r_count",
+  "p_q_turns",
+  "p_own_scale",
+  "veil_g",
+  "veil_p",
+  "veil_bg",
+  "veil_b",
+  "guard12",
+  "ledger200"
+ ],
+ "build": true,
+ "minutes": 45
+}
