@@ -1,0 +1,35 @@
+{
+ "name": "rv-d45b-f3",
+ "tool": "rv2lean",
+ "tool_commit": "dfadde24c8bfee93b7c0ca1c91499e14494a66c9",
+ "script": "scratch/rounds.sh",
+ "stage": "script",
+ "args": [
+  "wrong_tile_bound",
+  "wrong_pond_late"
+ ],
+ "build": true,
+ "minutes": 30,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 1,
+ "timed_out": false,
+ "seconds": 481.0,
+ "lines_total": 3,
+ "output_bytes_total": 333,
+ "memory_limit_mb": 6144,
+ "peak_mb": 945,
+ "cgroup_peak_mb": 1485,
+ "oom_kills": 0,
+ "lines_left_out": 3,
+ "lines_published": 1,
+ "files": [
+  "wrong_pond_late.txt",
+  "wrong_tile_bound.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53057003909,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53057003909",
+ "runner_result": "success"
+}
