@@ -1,0 +1,30 @@
+test_rounds_refuse (tests.test_prove.Prove.test_rounds_refuse)
+Wrong contracts, by rounds alone (`prove_contract_rounds`). The first two were given with the examples, as contracts that no tool may prove. ... FAIL
+
+======================================================================
+FAIL: test_rounds_refuse (tests.test_prove.Prove.test_rounds_refuse)
+Wrong contracts, by rounds alone (`prove_contract_rounds`). The first two were given with the examples, as contracts that no tool may prove.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/tests/test_prove.py", line 560, in test_rounds_refuse
+    self.assertTrue(self.by_rounds('dice_reroll', dice)[0])
+AssertionError: False is not true
+
+----------------------------------------------------------------------
+Ran 1 test in 2.127s
+
+FAILED (failures=1)
+test_rounds_give_way (tests.test_prove.Prove.test_rounds_give_way)
+Of this kind, but the time without rounds is too short, and rounds do not prove it: then the proof without rounds runs again, without that ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 9.527s
+
+OK
+test_rounds (tests.test_prove.Prove.test_rounds)
+The run by rounds is for a recursive precondition and a loop, and nothing else, and it comes after the proof without rounds. ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 68.019s
+
+OK
