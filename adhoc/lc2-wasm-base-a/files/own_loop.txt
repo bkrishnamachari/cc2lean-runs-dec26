@@ -1,0 +1,102 @@
+{
+ "id": "own_loop",
+ "sha256": "acab82280307e25a32d02a33d5fcfd7fdd8d1c57952770c5a849fff58319e74f",
+ "label": "inconclusive",
+ "cause": "path not excluded (code 2, Wasm2Lean.Contract.T.o32 (Wasm2Lean.IBinOp.add) (Wasm2Lean.Contract.T.o32 (Wasm2Lean.IBinOp.shrU) (Wasm2Lean.Contract.T.o32 (Wasm2Lean.IBinOp.mul) (Wasm2Lean.Contract.T.v 32 1) (Wasm2Lean.Contract.T.v 32 1)) (Wasm2Lean.Contract.T.c 5)) (Wasm2Lean.Contract.T.c 1024)): x0 : ",
+ "seconds": 1.9,
+ "cpu": 2.0,
+ "rss_mb": 1946.51171875,
+ "all_lengths": false
+}
+/tmp/o-own_loop/Proof.lean:93:0: error: path not excluded (code 2, Wasm2Lean.Contract.T.o32
+  (Wasm2Lean.IBinOp.add)
+  (Wasm2Lean.Contract.T.o32
+    (Wasm2Lean.IBinOp.shrU)
+    (Wasm2Lean.Contract.T.o32 (Wasm2Lean.IBinOp.mul) (Wasm2Lean.Contract.T.v 32 1) (Wasm2Lean.Contract.T.v 32 1))
+    (Wasm2Lean.Contract.T.c 5))
+  (Wasm2Lean.Contract.T.c 1024)): x0 : BitVec 64
+ht0 H : x0.toNat < 4294967296
+hgt : ¬x0.toNat ≤ 16
+hne✝¹⁴ : ¬x0.toNat = 4294967295
+hne✝¹³ : ¬x0.toNat = 4294967294
+hne✝¹² : ¬x0.toNat = 4294967293
+hne✝¹¹ : ¬x0.toNat = 4294967292
+hne✝¹⁰ : ¬x0.toNat = 4294967291
+hne✝⁹ : ¬x0.toNat = 4294967290
+hne✝⁸ : ¬x0.toNat = 4294967289
+hne✝⁷ : ¬x0.toNat = 4294967288
+hne✝⁶ : ¬x0.toNat = 4294967287
+hne✝⁵ : ¬x0.toNat = 4294967286
+hne✝⁴ : ¬x0.toNat = 4294967285
+hne✝³ : ¬x0.toNat = 4294967284
+hne✝² : ¬x0.toNat = 4294967283
+hne✝¹ : ¬x0.toNat = 4294967282
+hne✝ : ¬x0.toNat = 4294967281
+hne : ¬x0.toNat = 4294967280
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66656 ≤ (ps.getD k 0#32).toNat
+hpc : b2n (I32.rel IRelOp.gtU (BitVec.ofNat 32 (x0.toNat % 4294967296)) 49#32) = 0
+⊢ False
+steps [(bounds, (2, 1)), (facts, (2, 0)), (hyps, (2, 19)), (absurdQ, (1, 0)), (search, (3, 0))]
+note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 2)
+note any contents of the data segments: leaves 1, only steer: false
+steps [(bounds, (36, 0)), (kernel case, (33, 8)), (absurdQ, (34, 8)), (address, (2, 2)), (splitGoal, (19, 32)), (allExcluded, (2, 0)), (condNorm, (19, 19)), (facts, (36, 5)), (simpTarget, (35, 113)), (hyps, (75, 277)), (exfalso, (19, 24)), (leaf, (35, 270)), (finish, (33, 265)), (kernel run, (35, 0)), (normalize, (35, 62)), (simpHyps, (35, 10)), (lastAbsurd, (2, 32)), (absurdT, (2, 109)), (search, (39, 1))]
+note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 2)
+note not excluded: x0 : BitVec 64
+ht0 H : x0.toNat < 4294967296
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hgt : 16 < x0.toNat
+hp : True
+hpc : x0.toNat ≤ 49
+⊢ False
+note time absurdT 52 ms
+note values at the upper end of x0.toNat
+note not excluded: x0 : BitVec 64
+ht0 H : x0.toNat < 4294967296
+hne✝¹⁴ : ¬x0.toNat = 4294967295
+hne✝¹³ : ¬x0.toNat = 4294967294
+hne✝¹² : ¬x0.toNat = 4294967293
+hne✝¹¹ : ¬x0.toNat = 4294967292
+hne✝¹⁰ : ¬x0.toNat = 4294967291
+hne✝⁹ : ¬x0.toNat = 4294967290
+hne✝⁸ : ¬x0.toNat = 4294967289
+hne✝⁷ : ¬x0.toNat = 4294967288
+hne✝⁶ : ¬x0.toNat = 4294967287
+hne✝⁵ : ¬x0.toNat = 4294967286
+hne✝⁴ : ¬x0.toNat = 4294967285
+hne✝³ : ¬x0.toNat = 4294967284
+hne✝² : ¬x0.toNat = 4294967283
+hne✝¹ : ¬x0.toNat = 4294967282
+hne✝ : ¬x0.toNat = 4294967281
+hne : ¬x0.toNat = 4294967280
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hgt : 16 < x0.toNat
+hp : True
+hpc : x0.toNat ≤ 49
+⊢ False
+note time absurdT 57 ms
+note failed: now all lengths at once
+note a return
+note regions done
+note simp done
+note simp 2 done
+note return done
+note no summary: a loop of 4 iterations is unrolled
+note no proof with loops: load outside the memory: x0.toNat * x0.toNat % 4294967296 / 32 + 1024 + 1 ≤ sz
+from [BitVec 64,
+ x0.toNat < 4294967296,
+ x0.toNat < 4294967296,
+ List (Nat × Nat),
+ Type,
+ Wasm2Lean.Host σ,
+ Wasm2Lean.World σ,
+ Nat,
+ Nat,
+ host.indirect = none,
+ 66656 ≤ sz,
+ sz ≤ 4294967296,
+ ¬49 < x0.toNat]
+/tmp/o-own_loop/Proof.lean:95:0: error: P_own_loop is not proved

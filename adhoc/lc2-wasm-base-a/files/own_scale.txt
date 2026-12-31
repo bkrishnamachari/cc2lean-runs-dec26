@@ -1,0 +1,116 @@
+{
+ "id": "own_scale",
+ "sha256": "8a62e02ff6fb2314199f76b4609e36911067e0ba8bacf8339d15e472af3a8ecc",
+ "label": "inconclusive",
+ "cause": "path not excluded (code 2, Wasm2Lean.Contract.T.o32 (Wasm2Lean.IBinOp.add) (Wasm2Lean.Contract.T.o32 (Wasm2Lean.IBinOp.shrU) (Wasm2Lean.Contract.T.o32 (Wasm2Lean.IBinOp.mul) (Wasm2Lean.Contract.T.v 32 1) (Wasm2Lean.Contract.T.v 32 1)) (Wasm2Lean.Contract.T.c 5)) (Wasm2Lean.Contract.T.c 1024)): x0 : ",
+ "seconds": 2.1,
+ "cpu": 2.1,
+ "rss_mb": 1945.421875,
+ "all_lengths": false
+}
+/tmp/o-own_scale/Proof.lean:92:0: error: path not excluded (code 2, Wasm2Lean.Contract.T.o32
+  (Wasm2Lean.IBinOp.add)
+  (Wasm2Lean.Contract.T.o32
+    (Wasm2Lean.IBinOp.shrU)
+    (Wasm2Lean.Contract.T.o32 (Wasm2Lean.IBinOp.mul) (Wasm2Lean.Contract.T.v 32 1) (Wasm2Lean.Contract.T.v 32 1))
+    (Wasm2Lean.Contract.T.c 5))
+  (Wasm2Lean.Contract.T.c 1024)): x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+x1 : BitVec 64
+ht1 : x1.toNat < 4294967296
+left✝ : x0.toNat < 4294967296
+right✝ : x1.toNat < 4294967296
+hgt : ¬x0.toNat ≤ 16
+hne✝¹⁴ : ¬x0.toNat = 4294967295
+hne✝¹³ : ¬x0.toNat = 4294967294
+hne✝¹² : ¬x0.toNat = 4294967293
+hne✝¹¹ : ¬x0.toNat = 4294967292
+hne✝¹⁰ : ¬x0.toNat = 4294967291
+hne✝⁹ : ¬x0.toNat = 4294967290
+hne✝⁸ : ¬x0.toNat = 4294967289
+hne✝⁷ : ¬x0.toNat = 4294967288
+hne✝⁶ : ¬x0.toNat = 4294967287
+hne✝⁵ : ¬x0.toNat = 4294967286
+hne✝⁴ : ¬x0.toNat = 4294967285
+hne✝³ : ¬x0.toNat = 4294967284
+hne✝² : ¬x0.toNat = 4294967283
+hne✝¹ : ¬x0.toNat = 4294967282
+hne✝ : ¬x0.toNat = 4294967281
+hne : ¬x0.toNat = 4294967280
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66624 ≤ (ps.getD k 0#32).toNat
+hpc : b2n (I32.rel IRelOp.gtU (BitVec.ofNat 32 (x0.toNat % 4294967296)) 44#32) = 0
+⊢ False
+steps [(bounds, (2, 0)), (facts, (2, 1)), (hyps, (2, 21)), (absurdQ, (1, 0)), (search, (3, 1))]
+note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 2)
+note any contents of the data segments: leaves 1, only steer: false
+steps [(bounds, (36, 5)), (kernel case, (33, 3)), (absurdQ, (34, 7)), (address, (2, 2)), (splitGoal, (35, 43)), (allExcluded, (2, 0)), (condNorm, (35, 37)), (facts, (36, 4)), (simpTarget, (35, 161)), (hyps, (75, 285)), (exfalso, (35, 46)), (leaf, (35, 379)), (finish, (33, 391)), (kernel run, (35, 2)), (normalize, (35, 65)), (simpHyps, (35, 9)), (lastAbsurd, (2, 31)), (absurdT, (2, 117)), (search, (39, 1))]
+note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 2)
+note not excluded: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+x1 : BitVec 64
+ht1 : x1.toNat < 4294967296
+left✝ : x0.toNat < 4294967296
+right✝ : x1.toNat < 4294967296
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hgt : 16 < x0.toNat
+hp : True
+hpc : x0.toNat ≤ 44
+⊢ False
+note time absurdT 55 ms
+note values at the upper end of x0.toNat
+note not excluded: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+x1 : BitVec 64
+ht1 : x1.toNat < 4294967296
+left✝ : x0.toNat < 4294967296
+right✝ : x1.toNat < 4294967296
+hne✝¹⁴ : ¬x0.toNat = 4294967295
+hne✝¹³ : ¬x0.toNat = 4294967294
+hne✝¹² : ¬x0.toNat = 4294967293
+hne✝¹¹ : ¬x0.toNat = 4294967292
+hne✝¹⁰ : ¬x0.toNat = 4294967291
+hne✝⁹ : ¬x0.toNat = 4294967290
+hne✝⁸ : ¬x0.toNat = 4294967289
+hne✝⁷ : ¬x0.toNat = 4294967288
+hne✝⁶ : ¬x0.toNat = 4294967287
+hne✝⁵ : ¬x0.toNat = 4294967286
+hne✝⁴ : ¬x0.toNat = 4294967285
+hne✝³ : ¬x0.toNat = 4294967284
+hne✝² : ¬x0.toNat = 4294967283
+hne✝¹ : ¬x0.toNat = 4294967282
+hne✝ : ¬x0.toNat = 4294967281
+hne : ¬x0.toNat = 4294967280
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hgt : 16 < x0.toNat
+hp : True
+hpc : x0.toNat ≤ 44
+⊢ False
+note time absurdT 62 ms
+note failed: now all lengths at once
+note a return
+note regions done
+note simp done
+note simp 2 done
+note return done
+note no proof with loops: load outside the memory: x0.toNat * x0.toNat % 4294967296 / 32 + 1024 + 1 ≤ sz
+from [BitVec 64,
+ x0.toNat < 4294967296,
+ BitVec 64,
+ x1.toNat < 4294967296,
+ x0.toNat < 4294967296,
+ x1.toNat < 4294967296,
+ List (Nat × Nat),
+ Type,
+ Wasm2Lean.Host σ,
+ Wasm2Lean.World σ,
+ Nat,
+ Nat,
+ host.indirect = none,
+ 66624 ≤ sz,
+ sz ≤ 4294967296,
+ ¬44 < x0.toNat]
+/tmp/o-own_scale/Proof.lean:94:0: error: P_own_scale is not proved

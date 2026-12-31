@@ -1,0 +1,26 @@
+{
+ "id": "dial",
+ "sha256": "70c3a60bf26c287f89a97aa197da4f4af672b58a6377e48e4916999463a091ec",
+ "label": "start-data",
+ "cause": "",
+ "seconds": 3.9,
+ "cpu": 4.2,
+ "rss_mb": 1967.390625,
+ "all_lengths": false,
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "premises": [
+  "the data segments are in memory as in the file, which an earlier call or the host can change"
+ ],
+ "written": []
+}
+proved P_dial: 80 cases, 1718 ms before the kernel is done
+assumes the start values of globals [], data segments: true
+steps [(bounds, (2, 1)), (facts, (2, 0)), (hyps, (2, 21)), (absurdQ, (1, 1)), (search, (3, 0))]
+note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 1)
+note any contents of the data segments: leaves 1, only steer: false
+steps [(bounds, (41, 8)), (kernel case, (40, 0)), (absurdQ, (40, 23)), (splitGoal, (40, 109)), (condNorm, (40, 30)), (facts, (41, 1)), (simpTarget, (40, 182)), (hyps, (81, 626)), (exfalso, (40, 49)), (leaf, (40, 478)), (finish, (40, 573)), (kernel run, (40, 0)), (normalize, (40, 85)), (simpHyps, (40, 2)), (search, (42, 2))]
+note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 1)
