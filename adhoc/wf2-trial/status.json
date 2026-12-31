@@ -1,0 +1,31 @@
+{
+ "name": "wf2-trial",
+ "tool": "wasm2lean",
+ "tool_commit": "556727f4ca210b03b61a645cf78263f2f9af7219",
+ "script": "scratch/trial.sh",
+ "stage": "script",
+ "args": [],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V74 80-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 225.3,
+ "lines_total": 36,
+ "output_bytes_total": 2448,
+ "memory_limit_mb": 6144,
+ "peak_mb": 1094,
+ "cgroup_peak_mb": 1224,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 36,
+ "files": [
+  "trial.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53022363675,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53022363675",
+ "runner_result": "success"
+}
