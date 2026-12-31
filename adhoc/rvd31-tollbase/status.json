@@ -1,0 +1,31 @@
+{
+ "name": "rvd31-tollbase",
+ "tool": "rv2lean",
+ "tool_commit": "cfbf0fbd9364ab1a43aaf91f2b89c2cd09ed735b",
+ "script": "scratch/run.sh",
+ "stage": "script",
+ "args": [
+  "toll"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 1,
+ "timed_out": false,
+ "seconds": 24.8,
+ "lines_total": 41,
+ "output_bytes_total": 1298,
+ "memory_limit_mb": 6144,
+ "peak_mb": 472,
+ "cgroup_peak_mb": 555,
+ "oom_kills": 0,
+ "lines_left_out": 40,
+ "lines_published": 2,
+ "files": [],
+ "files_skipped": [],
+ "run_id": 53029861367,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53029861367",
+ "runner_result": "success"
+}
