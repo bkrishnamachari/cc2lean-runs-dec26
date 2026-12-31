@@ -1,0 +1,56 @@
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+B0 : List Byte
+a0 : Word
+x0 : BitVec 32
+x1 : BitVec 8
+hE : E.Ok image [(b, 8192), (a0, B0.length)]
+hnn : ¬a0 = 0#64
+u1 : BitVec 32
+u2 : BitVec 56
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝¹ : BitVec.toNat b + 8192 < 2 ^ 64
+right✝¹ : BitVec.toNat a0 + B0.length < 2 ^ 64
+left✝ : x0.toNat < 4294967295
+right✝ : B0.length = x0.toNat
+⊢ Arm64.Prove.WP E [(b, 8192), (a0, B0.length)]
+    (Arm64.Prove.regs a0 (u1 ++ x0) (u2 ++ x1) r3 r4 r5 r6 r7 (0#64) r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21
+      r22 r23 r24 r25 r26 r27 r28 r29 E.stop (b + 8192#64) r32)
+    (268435460#64) f [Arm64.Prove.Mm.base fS, Arm64.Prove.Mm.base fun j => B0.getD j 0]
+    (Arm64.Prove.Post image
+      { params := [Param.region true, Param.int 4 false, Param.int 1 false], result := none, stack := 8192 }
+      uptols_short.contract [BitVec.setWidth 64 x0, BitVec.setWidth 64 x1] [B0]
+      (Arm64.Prove.regs a0 (u1 ++ x0) (u2 ++ x1) r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21
+        r22 r23 r24 r25 r26 r27 r28 r29 E.stop (b + 8192#64) r32))
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+/tmp/rv-uptols_short/Proof/Image_fails.lean:10:76: error: no counterexample at the edges of the types
+'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+{"seconds": 2.1, "peak_mb": 1542, "label": "inconclusive", "cause": "memory bound not proved", "elf_sha256": "572fdd044c7741cb7023a98d47339a6529921502fa6a6740cb118ade62708970", "bytes_checked": 24, "prover_sha256": "e1d55b210dd786c99132442d49f6de33ad8e2ae763d4d65fc7ef118391c3f5eb", "prover_commit": "dd76a3dfc663411198966b4cd71886f6eafe6458", "runner_sha256": "dcbc8b85146d232d291368c70eb79429cf56a610f79b8d3265543a43501f0be2", "runner_commit": "de2d93da7e9443ad076a342b12ebe3afe103d4e3", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/rv-uptols_short/Proof/Image_meets.lean
+right✝¹ : BitVec.toNat a0 + B0.length < 2 ^ 64
+left✝ : x0.toNat < 4294967295
+right✝ : B0.length = x0.toNat
+⊢ Arm64.Prove.WP E [(b, 8192), (a0, B0.length)]
+    (Arm64.Prove.regs a0 (u1 ++ x0) (u2 ++ x1) r3 r4 r5 r6 r7 (0#64) r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21
+      r22 r23 r24 r25 r26 r27 r28 r29 E.stop (b + 8192#64) r32)
+    (268435460#64) f [Arm64.Prove.Mm.base fS, Arm64.Prove.Mm.base fun j => B0.getD j 0]
+    (Arm64.Prove.Post image
+      { params := [Param.region true, Param.int 4 false, Param.int 1 false], result := none, stack := 8192 }
+      uptols_short.contract [BitVec.setWidth 64 x0, BitVec.setWidth 64 x1] [B0]
+      (Arm64.Prove.regs a0 (u1 ++ x0) (u2 ++ x1) r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21
+        r22 r23 r24 r25 r26 r27 r28 r29 E.stop (b + 8192#64) r32))
+/tmp/rv-uptols_short/Proof/Image_fails.lean:10:76: error: no counterexample at the edges of the types
+'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+/tmp/rv-uptols_short/Proof/Image_meets.lean:10:74: error: at 268435460#64: bound not proved: 1 ≤ B0.length
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

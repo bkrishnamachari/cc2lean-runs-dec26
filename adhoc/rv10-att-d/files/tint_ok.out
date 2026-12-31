@@ -1,0 +1,24 @@
+loops: 1 summaries, 2 trial runs, at most 1 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; Classical.choice, Quot.sound, propext
+callable; no data; Classical.choice, Quot.sound, propext
+
+{"seconds": 3.9, "peak_mb": 1589, "callable": true, "check_seconds": 4.0, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "efd3b1ab1e1ff54df981a1c032d5d040b880a30bb6923ad04cecb288cfc4a075", "bytes_checked": 28, "prover_sha256": "e1d55b210dd786c99132442d49f6de33ad8e2ae763d4d65fc7ef118391c3f5eb", "prover_commit": "dd76a3dfc663411198966b4cd71886f6eafe6458", "runner_sha256": "dcbc8b85146d232d291368c70eb79429cf56a610f79b8d3265543a43501f0be2", "runner_commit": "de2d93da7e9443ad076a342b12ebe3afe103d4e3", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/rv-tint_ok/Proof/Image_callable.lean
+h : x0 - (x0 + 18446744073709551615#64) = 1#64
+⊢ tint_ok.contract.post { scalars := [x0, BitVec.setWidth 64 x1], regions := [B0] }
+      { ret := 0,
+        regions :=
+          [Arm64.Prove.mout B0.length
+              (Arm64.Prove.Mm.base
+                (Arm64.Prove.fill 0 (1 * x0.toNat)
+                  (Arm64.Prove.gen 1 fun i =>
+                    BitVec.setWidth 64 (B0.getD i.toNat 0#8) ^^^ BitVec.setWidth 64 (BitVec.setWidth 24 u2 ++ x1))
+                  (Arm64.Prove.Mm.base fun j => B0.getD j 0#8).get))] } =
+    true
+170385 value 0 Arm64.Prove.mout B0.length     (Arm64.Prove.Mm.base       (Arm64.Prove.fill 0 x0.toNat         (Arm64.Prove.gen 1 fun i =>           BitVec.setWidth 64 (B0.getD
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+loops: 1 summaries, 2 trial runs, at most 1 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]

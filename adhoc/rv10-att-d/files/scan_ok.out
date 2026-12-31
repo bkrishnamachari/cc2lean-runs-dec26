@@ -1,0 +1,24 @@
+loops: 1 summaries, 2 trial runs, at most 1 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; Classical.choice, Quot.sound, propext
+callable; no data; Classical.choice, Quot.sound, propext
+
+{"seconds": 2.5, "peak_mb": 1562, "callable": true, "check_seconds": 3.8, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "9a77acc2e2cb20c088053b3155acea6e41f6b0044ab040d35ccb85e32fabfd43", "bytes_checked": 32, "prover_sha256": "e1d55b210dd786c99132442d49f6de33ad8e2ae763d4d65fc7ef118391c3f5eb", "prover_commit": "dd76a3dfc663411198966b4cd71886f6eafe6458", "runner_sha256": "dcbc8b85146d232d291368c70eb79429cf56a610f79b8d3265543a43501f0be2", "runner_commit": "de2d93da7e9443ad076a342b12ebe3afe103d4e3", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/rv-scan_ok/Proof/Image_callable.lean
+fl : Flags
+t10 : BitVec 64
+hpre : List.idxOf (B0.getD i.toNat 0#8) B0 < B0.length
+hinv : i.toNat ≤ List.idxOf (B0.getD i.toNat 0#8) B0
+⊢ scan_ok.contract.post { scalars := [BitVec.setWidth 64 (B0.getD i.toNat 0#8)], regions := [B0] }
+      { ret := i + 1#64, regions := [Arm64.Prove.mout B0.length (Arm64.Prove.Mm.base fun j => B0.getD j 0#8)] } =
+    true
+191644 value 0 (i + 1#64).toNat = List.idxOf (B0.getD i.toNat 0#8) B0 + 1 ∧   Arm64.Prove.mout B0.length (Arm64.Prove.Mm.base fun j => B0.getD j 0#8) = B0
+191647 value 0 (i + 1#64).toNat = List.idxOf (B0.getD i.toNat 0#8) B0 + 1
+tt: too many input bits: i.toNat
+tt: too many input bits: i.toNat
+191717 value 0 Arm64.Prove.mout B0.length (Arm64.Prove.Mm.base fun j => B0.getD j 0#8) = B0
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+loops: 1 summaries, 2 trial runs, at most 1 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
