@@ -1,0 +1,25 @@
+model name	: AMD EPYC 9V74 80-Core Processor
+step build exit 0
+step armv6m D42 inconclusive time limit 685.7 s 1994 MB, check 0 s
+Traceback (most recent call last):
+  File "/tmp/tmp.5NRsSkV9Qq/t/scratch/prof2.py", line 3, in <module>
+    L = open(sys.argv[1]).read().split('\n')
+        ^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/tmp.5NRsSkV9Qq/t/events'
+step D42_meets.out
+seq build exit 0
+seq armv6m D42 inconclusive time limit 685.7 s 2136 MB, check 0 s
+Traceback (most recent call last):
+  File "/tmp/tmp.BJgwD5GMSV/t/scratch/prof2.py", line 3, in <module>
+    L = open(sys.argv[1]).read().split('\n')
+        ^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/tmp.BJgwD5GMSV/t/events'
+seq D42_meets.out
+base build exit 0
+base armv6m D42 inconclusive time limit 685.7 s 2092 MB, check 0 s
+Traceback (most recent call last):
+  File "/tmp/tmp.NPMk9VVbEr/t/scratch/prof2.py", line 3, in <module>
+    L = open(sys.argv[1]).read().split('\n')
+        ^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/tmp.NPMk9VVbEr/t/events'
+base D42_meets.out
