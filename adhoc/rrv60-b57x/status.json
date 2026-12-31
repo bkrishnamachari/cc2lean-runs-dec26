@@ -1,0 +1,34 @@
+{
+ "name": "rrv60-b57x",
+ "tool": "rv2lean",
+ "tool_commit": "42c63d8c2a763937725cf79ff5df709e71c5be06",
+ "script": "scratch/loops.sh",
+ "stage": "script",
+ "args": [
+  "pennant",
+  "blind"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,2",
+ "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+ "exit_code": 1,
+ "timed_out": false,
+ "seconds": 144.5,
+ "lines_total": 39,
+ "output_bytes_total": 1449,
+ "memory_limit_mb": 6144,
+ "peak_mb": 4637,
+ "cgroup_peak_mb": 5166,
+ "oom_kills": 0,
+ "lines_left_out": 34,
+ "lines_published": 6,
+ "files": [
+  "loops.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53011324363,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53011324363",
+ "runner_result": "success"
+}
