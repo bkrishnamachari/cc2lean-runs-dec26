@@ -1,0 +1,32 @@
+{
+ "name": "rva649-before-1",
+ "tool": "arm2lean",
+ "tool_commit": "ccb859c4fa1fff8c823e546b977a5483fc545930",
+ "script": "scratch/review-a64-9/before.sh",
+ "stage": "script",
+ "args": [],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "Intel(R) Xeon(R) 6973P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 42.7,
+ "lines_total": 25,
+ "output_bytes_total": 2025,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2337,
+ "cgroup_peak_mb": 2406,
+ "oom_kills": 0,
+ "lines_left_out": 12,
+ "lines_published": 18,
+ "files": [
+  "before.txt",
+  "head.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53005282622,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53005282622",
+ "runner_result": "success"
+}

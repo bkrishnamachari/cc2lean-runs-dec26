@@ -1,0 +1,11 @@
+test_start_data_with_a_given_witness (tests.test_prove.Prove.test_start_data_with_a_given_witness)
+An input that the caller names instead of one that Lean looks for: the witness beside the start data is then a term ... ok
+test_start_data_in_a_row (tests.test_prove.Prove.test_start_data_in_a_row)
+The row driver, bench/prove.py, on a cohort of one function that is written here: `add_pace` adds a global with a start ... ok
+test_start_data_with_a_given_witness_on_it (tests.test_prove.Prove.test_start_data_with_a_given_witness_on_it)
+A given input whose return address lies in start data that the function never reaches: it fits beside the image as ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 21.238s
+
+OK

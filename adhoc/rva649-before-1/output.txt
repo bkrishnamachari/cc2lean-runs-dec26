@@ -1,0 +1,18 @@
+driver before the fix
+exit 1
+driver of the head
+exit 0
+[1 lines with terms left out]
+An input that the caller names instead of one that Lean looks for: the witness beside the start data is then a term ... 
+An input that the caller names instead of one that Lean looks for: the witness beside the start data is then a term ... FAIL
+An input that the caller names instead of one that Lean looks for: the witness beside the start data is then a term ... FAIL
+[3 lines with terms left out]
+A given input whose return address lies in start data that the function never reaches: it fits beside the image as ... ok
+[3 lines with terms left out]
+Ran 3 tests in 21.206s
+[2 lines with terms left out]
+An input that the caller names instead of one that Lean looks for: the witness beside the start data is then a term ... ok
+[3 lines with terms left out]
+A given input whose return address lies in start data that the function never reaches: it fits beside the image as ... ok
+Ran 3 tests in 21.238s
+OK

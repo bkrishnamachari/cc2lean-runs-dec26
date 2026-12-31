@@ -1,0 +1,246 @@
+test_start_data_with_a_given_witness (tests.test_prove.Prove.test_start_data_with_a_given_witness)
+An input that the caller names instead of one that Lean looks for: the witness beside the start data is then a term ... 
+  test_start_data_with_a_given_witness (tests.test_prove.Prove.test_start_data_with_a_given_witness) [globals/once_at_start]
+An input that the caller names instead of one that Lean looks for: the witness beside the start data is then a term ... FAIL
+  test_start_data_with_a_given_witness (tests.test_prove.Prove.test_start_data_with_a_given_witness) [startdata/next_step]
+An input that the caller names instead of one that Lean looks for: the witness beside the start data is then a term ... FAIL
+test_start_data_in_a_row (tests.test_prove.Prove.test_start_data_in_a_row)
+The row driver, bench/prove.py, on a cohort of one function that is written here: `add_pace` adds a global with a start ... FAIL
+test_start_data_with_a_given_witness_on_it (tests.test_prove.Prove.test_start_data_with_a_given_witness_on_it)
+A given input whose return address lies in start data that the function never reaches: it fits beside the image as ... ok
+
+======================================================================
+FAIL: test_start_data_with_a_given_witness (tests.test_prove.Prove.test_start_data_with_a_given_witness) [globals/once_at_start]
+An input that the caller names instead of one that Lean looks for: the witness beside the start data is then a term
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/tests/test_prove.py", line 164, in test_start_data_with_a_given_witness
+    self.assertEqual((row['label'], row['claim'], row['callable']), ('start-data', 'meets start data', True), out)
+AssertionError: Tuples differ: ('conditional', 'meets', True) != ('start-data', 'meets start data', True)
+
+First differing element 0:
+'conditional'
+'start-data'
+
+- ('conditional', 'meets', True)
++ ('start-data', 'meets start data', True) : /tmp/tmpg593bn3o/Proof/Image_meets_any.lean:10:70: error: not solved: case refine_2
+fD : Nat → Nat → Byte
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+hE : E.Ok image [(536870912#64, 4), (b, 8192)]
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝ : (536870912#64).toNat + 4 < 2 ^ 64
+right✝ : BitVec.toNat b + 8192 < 2 ^ 64
+⊢ (fD 0 3 ++ fD 0 2 ++ fD 0 1 ++ fD 0 0).toNat = 5
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+loops: 0 summaries, 0 trial runs, at most 0 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.start' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+/tmp/tmpg593bn3o/Proof/Image_callable.lean:9:19: error: Function expected at
+  CallableStartData
+but this term has type
+  ?m.1
+
+Note: Expected a function because this term is being applied to the argument
+  image
+
+Hint: The identifier `CallableStartData` is unknown, and Lean's `autoImplicit` option causes an unknown identifier to be treated as an implicitly bound variable with an unknown type. However, the unknown type cannot be a function, and a function is what Lean expects here. This is often the result of a typo or a missing `import` or `open` statement.
+'Proof.Image.callable' does not depend on any axioms
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; data; conditional; premise: start values of the ranges that this function reaches, not of every writable section; Classical.choice, Quot.sound, propext
+callable; data; -; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 2.0, "peak_mb": 1543, "callable": true, "check_seconds": 2.5, "label": "conditional", "cause": "start values of globals", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "not_start_data": "premise: start values of the ranges that this function reaches, not of every writable section", "any_data": "contract goal not solved", "start": "no input is shown to fit beside the start data", "elf_sha256": "8e8857a26a38c6a8f10113df991bdb92b3f0836c98219dec442ee8c8cb55ffb4", "bytes_checked": 24, "prover_sha256": "3a2e74dce2a8261d643b47abf5080abb81de64643fa92673a611b9e7202922c6", "prover_commit": "29e17cb5134ff03357cb1a0c4b4af10f5c5eab63", "runner_sha256": "807f132f3297700ddc7a340ddea03d2979b0e0621173e2b445794793ac3b7f8a", "runner_commit": "b46f5ee173a5683806a075502a7dd0d84c4f57ba with local changes", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmpg593bn3o/Proof/Image_callable.lean
+
+
+======================================================================
+FAIL: test_start_data_with_a_given_witness (tests.test_prove.Prove.test_start_data_with_a_given_witness) [startdata/next_step]
+An input that the caller names instead of one that Lean looks for: the witness beside the start data is then a term
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/tests/test_prove.py", line 164, in test_start_data_with_a_given_witness
+    self.assertEqual((row['label'], row['claim'], row['callable']), ('start-data', 'meets start data', True), out)
+AssertionError: Tuples differ: ('conditional', 'meets', True) != ('start-data', 'meets start data', True)
+
+First differing element 0:
+'conditional'
+'start-data'
+
+- ('conditional', 'meets', True)
++ ('start-data', 'meets start data', True) : /tmp/tmp1735sr_h/Proof/Image_meets_any.lean:10:70: error: not solved: case refine_2
+fD : Nat → Nat → Byte
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+hE : E.Ok image [(536870912#64, 4), (536870928#64, 4), (b, 8192)]
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝¹ : (536870912#64).toNat + 4 < 2 ^ 64
+left✝ : (536870928#64).toNat + 4 < 2 ^ 64
+right✝ : BitVec.toNat b + 8192 < 2 ^ 64
+⊢ (fD 0 3 ++ fD 0 2 ++ fD 0 1 ++ fD 0 0 + (fD 1 3 ++ fD 1 2 ++ fD 1 1 ++ fD 1 0)).toNat = 5
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+loops: 0 summaries, 0 trial runs, at most 0 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.start' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+/tmp/tmp1735sr_h/Proof/Image_callable.lean:9:19: error: Function expected at
+  CallableStartData
+but this term has type
+  ?m.1
+
+Note: Expected a function because this term is being applied to the argument
+  image
+
+Hint: The identifier `CallableStartData` is unknown, and Lean's `autoImplicit` option causes an unknown identifier to be treated as an implicitly bound variable with an unknown type. However, the unknown type cannot be a function, and a function is what Lean expects here. This is often the result of a typo or a missing `import` or `open` statement.
+'Proof.Image.callable' does not depend on any axioms
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; data; conditional; premise: start values of the ranges that this function reaches, not of every writable section; Classical.choice, Quot.sound, propext
+callable; data; -; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 2.0, "peak_mb": 1545, "callable": true, "check_seconds": 2.4, "label": "conditional", "cause": "start values of globals", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "not_start_data": "premise: start values of the ranges that this function reaches, not of every writable section", "any_data": "contract goal not solved", "start": "no input is shown to fit beside the start data", "elf_sha256": "bc33d9d63261ee8db14e302108de019549de7cb49df3b768f18eb8823879772e", "bytes_checked": 44, "prover_sha256": "3a2e74dce2a8261d643b47abf5080abb81de64643fa92673a611b9e7202922c6", "prover_commit": "29e17cb5134ff03357cb1a0c4b4af10f5c5eab63", "runner_sha256": "807f132f3297700ddc7a340ddea03d2979b0e0621173e2b445794793ac3b7f8a", "runner_commit": "b46f5ee173a5683806a075502a7dd0d84c4f57ba with local changes", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp1735sr_h/Proof/Image_callable.lean
+
+
+======================================================================
+FAIL: test_start_data_in_a_row (tests.test_prove.Prove.test_start_data_in_a_row)
+The row driver, bench/prove.py, on a cohort of one function that is written here: `add_pace` adds a global with a start
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/tests/test_prove.py", line 228, in test_start_data_in_a_row
+    self.assertEqual((row['label'], row.get('claim'), row.get('callable'), row.get('writable_data'), bool(row.get('any_data'))),
+AssertionError: Tuples differ: ('conditional', 'meets', True, True, True) != ('start-data', 'meets start data', True, True, True)
+
+First differing element 0:
+'conditional'
+'start-data'
+
+- ('conditional', 'meets', True, True, True)
++ ('start-data', 'meets start data', True, True, True) : 1 rows to measure, 0 kept, {'prover_commit': '29e17cb5134ff03357cb1a0c4b4af10f5c5eab63', 'runner_commit': 'b46f5ee173a5683806a075502a7dd0d84c4f57ba with local changes'}
+F01 conditional start values of globals 2.2 s 1569 MB, check 2.4 s
+{"functions": 1, "measured": 1, "measure4_unconditional": 0, "start_data": 0, "contradicted": 0, "labels": {"conditional": 1}, "conditional": 1, "measure6_samples_accepted": 0, "samples": 200, "causes": {"start values of globals": 1}}
+
+--- messages.txt
+/tmp/tmpbt8znvy2/work/proofs/F01/Cohort/A64/F01_meets_any.lean:10:72: error: not solved: case refine_2
+fD : Nat → Nat → Byte
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+x0 : BitVec 32
+hE : E.Ok image [(536870912#64, 4), (b, 8192)]
+u0 : BitVec 32
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝ : (536870912#64).toNat + 4 < 2 ^ 64
+right✝ : BitVec.toNat b + 8192 < 2 ^ 64
+⊢ (x0 + (fD 0 3 ++ fD 0 2 ++ fD 0 1 ++ fD 0 0)).toNat = (x0.toNat + 5) % 4294967296
+'Cohort.A64.F01.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+loops: 0 summaries, 0 trial runs, at most 0 open conditions at one branch of a path
+'Cohort.A64.F01.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Cohort.A64.F01.start' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+/tmp/tmpbt8znvy2/work/proofs/F01/Cohort/A64/F01_callable.lean:9:19: error: Function expected at
+  CallableStartData
+but this term has type
+  ?m.1
+
+Note: Expected a function because this term is being applied to the argument
+  image
+
+Hint: The identifier `CallableStartData` is unknown, and Lean's `autoImplicit` option causes an unknown identifier to be treated as an implicitly bound variable with an unknown type. However, the unknown type cannot be a function, and a function is what Lean expects here. This is often the result of a typo or a missing `import` or `open` statement.
+'Cohort.A64.F01.callable' does not depend on any axioms
+
+'Cohort.A64.F01.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; data; conditional; premise: start values of the ranges that this function reaches, not of every writable section; Classical.choice, Quot.sound, propext
+callable; data; -; -; Classical.choice, Quot.sound, propext
+
+--- F01.out
+
+--- F01_callable.out
+'Cohort.A64.F01.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- F01_meets.out
+loops: 0 summaries, 0 trial runs, at most 0 open conditions at one branch of a path
+'Cohort.A64.F01.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- F01_meets_any.out
+/tmp/tmpbt8znvy2/work/proofs/F01/Cohort/A64/F01_meets_any.lean:10:72: error: not solved: case refine_2
+fD : Nat → Nat → Byte
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+x0 : BitVec 32
+hE : E.Ok image [(536870912#64, 4), (b, 8192)]
+u0 : BitVec 32
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝ : (536870912#64).toNat + 4 < 2 ^ 64
+right✝ : BitVec.toNat b + 8192 < 2 ^ 64
+⊢ (x0 + (fD 0 3 ++ fD 0 2 ++ fD 0 1 ++ fD 0 0)).toNat = (x0.toNat + 5) % 4294967296
+'Cohort.A64.F01.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+--- F01_start.out
+'Cohort.A64.F01.start' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+
+----------------------------------------------------------------------
+Ran 3 tests in 21.206s
+
+FAILED (failures=3)
