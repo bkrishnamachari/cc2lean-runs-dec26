@@ -1,0 +1,26 @@
+{
+ "tool": "cortexm2lean",
+ "commit": "5af05344b7ba022d5fee8651f26986fcf2f10cf7",
+ "script": "scratch/try.sh",
+ "args": [
+  "ex",
+  "cnt_ok",
+  "loop3_ok",
+  "keep1_ok",
+  "high2_ok",
+  "cnt_bad",
+  "cntw_ok",
+  "cntw_bad",
+  "high_bad",
+  "keep1_bad",
+  "keep4_bad",
+  "keep4_ok",
+  "high_ok",
+  "poke_ok",
+  "poke_bad",
+  "loop3_bad",
+  "loopn_bad"
+ ],
+ "build": true,
+ "minutes": 20
+}
