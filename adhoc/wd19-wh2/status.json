@@ -1,0 +1,36 @@
+{
+ "name": "wd19-wh2",
+ "tool": "wasm2lean",
+ "tool_commit": "f4d7adae18b43d62361a2223589089f5431186d3",
+ "script": "scratch/where.sh",
+ "stage": "script",
+ "args": [
+  "default",
+  "Clip",
+  "D19",
+  "D22"
+ ],
+ "build": true,
+ "minutes": 15,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 234.1,
+ "lines_total": 2359,
+ "output_bytes_total": 112554,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2381,
+ "cgroup_peak_mb": 2491,
+ "oom_kills": 0,
+ "lines_left_out": 2356,
+ "lines_published": 7,
+ "files": [
+  "where.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52949937198,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/52949937198",
+ "runner_result": "success"
+}
