@@ -1,0 +1,29 @@
+CortexM/Prove/SoftDivB.lean:40:13: error: Tactic `rcases` failed: `x✝ : ∀ (hD : BitVec.toNat D = ?m.634) (hd : 0 < ?m.634),
+  ∃ f',
+    srun udivCode 7
+        (192#32,
+          { r0 := R0, r1 := ?m.644 hD hd, r2 := N, r3 := S, r4 := m, r5 := one, r6 := x, s0 := s0, s1 := s1, s2 := s2,
+            f := subFlags m (0#32) (m - 0#32) }) =
+      some
+        (206#32,
+          { r0 := 1#32 <<< ((31#32 &&& S - 1#32).toNat % 256), r1 := ?m.644 hD hd, r2 := 31#32 &&& S - 1#32,
+            r3 := S - 1#32, r4 := m >>> 1, r5 := one, r6 := x, s0 := S - 1#32, s1 := s1, s2 := s2,
+            f := f' })` is not an inductive datatype
+cumulative profiling times:
+	attribute application 0.0158ms
+	congr simp thm 2.43ms
+	elaboration 13.8ms
+	fix level params 0.0722ms
+	import 326ms
+	initialization 27.4ms
+	instantiate metavars 0.229ms
+	interpretation 14.7ms
+	let-to-have transformation 0.0161ms
+	linting 6.38ms
+	parsing 4.64ms
+	process pre-definitions 1.11ms
+	share common exprs 0.562ms
+	simp 2.49ms
+	tactic execution 246ms
+	type checking 279ms
+	typeclass inference 31.4ms

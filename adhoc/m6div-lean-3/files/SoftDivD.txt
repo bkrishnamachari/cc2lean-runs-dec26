@@ -1,0 +1,450 @@
+CortexM/Prove/SoftDivD.lean:58:9: error: don't know how to synthesize implicit argument `C'`
+  @same E G (regs n d a2 a3 a4 a5 a6 (g.at o + 24#32) a8 a9 a10 a11 a12 (g.at o) lr a15) (t + 6#32) f 0 (C.set j c')
+    (C.set j
+      ({ r0 := n, r1 := d, r2 := a2, r3 := a3, r4 := a4, r5 := a5, r6 := a6, s0 := Mm.load Size.w ?m.816 c',
+            s1 := Mm.load Size.w (?m.816 + 4) c', s2 := Mm.load Size.w (?m.816 + 8) c', f := f }.mem
+        ?m.816 c'))
+    Q
+    (same_set
+      (slots_same
+        { r0 := n, r1 := d, r2 := a2, r3 := a3, r4 := a4, r5 := a5, r6 := a6, s0 := Mm.load Size.w ?m.816 c',
+          s1 := Mm.load Size.w (?m.816 + 4) c', s2 := Mm.load Size.w (?m.816 + 8) c', f := f }
+        rfl rfl rfl))
+    ?m.826
+context:
+E : Env
+img : Image
+G : List Seg
+C : List Mm
+Q : (Reg → Word) → List Mm → Prop
+hE : E.Ok img G
+t : Word
+hc : HasCode img t udivCode
+j o : Nat
+g : Seg
+n d a2 a3 a4 a5 a6 a7 a8 a9 a10 a11 a12 sp lr a15 ret : Word
+f : Flags
+hd : d ≠ 0#32
+hG : G[j]? = some g
+hsp : sp = g.at (o + 32)
+room : o + 32 ≤ g.snd
+align : (BitVec.toNat g.fst + o) % 4 = 0
+hlr : BitVec.getLsbD lr 0 = true
+hret : lr &&& 4294967294#32 = ret
+hj : j < C.length
+hC : C[j]? = some C[j]
+h :
+  ∀ (r2 r3 w0 w1 w2 : Word) (f : Flags),
+    WP E G (regs (n / d) (n % d) r2 r3 a4 a5 a6 a7 a8 a9 a10 a11 a12 sp lr a15) ret f 0
+      (C.set j
+        (Mm.wr (o + 8) Size.w w2
+          (Mm.wr (o + 4) Size.w w1
+            (Mm.wr o Size.w w0
+              (Mm.wr (o + 28) Size.w lr
+                (Mm.wr (o + 24) Size.w a7
+                  (Mm.wr (o + 20) Size.w a6 (Mm.wr (o + 16) Size.w a5 (Mm.wr (o + 12) Size.w a4 C[j])))))))))
+CortexM/Prove/SoftDivD.lean:58:18: error: don't know how to synthesize implicit argument `b`
+  @same_set C j c'
+    ({ r0 := n, r1 := d, r2 := a2, r3 := a3, r4 := a4, r5 := a5, r6 := a6, s0 := Mm.load Size.w ?m.816 c',
+          s1 := Mm.load Size.w (?m.816 + 4) c', s2 := Mm.load Size.w (?m.816 + 8) c', f := f }.mem
+      ?m.816 c')
+    (slots_same
+      { r0 := n, r1 := d, r2 := a2, r3 := a3, r4 := a4, r5 := a5, r6 := a6, s0 := Mm.load Size.w ?m.816 c',
+        s1 := Mm.load Size.w (?m.816 + 4) c', s2 := Mm.load Size.w (?m.816 + 8) c', f := f }
+      rfl rfl rfl)
+context:
+E : Env
+img : Image
+G : List Seg
+C : List Mm
+Q : (Reg → Word) → List Mm → Prop
+hE : E.Ok img G
+t : Word
+hc : HasCode img t udivCode
+j o : Nat
+g : Seg
+n d a2 a3 a4 a5 a6 a7 a8 a9 a10 a11 a12 sp lr a15 ret : Word
+f : Flags
+hd : d ≠ 0#32
+hG : G[j]? = some g
+hsp : sp = g.at (o + 32)
+room : o + 32 ≤ g.snd
+align : (BitVec.toNat g.fst + o) % 4 = 0
+hlr : BitVec.getLsbD lr 0 = true
+hret : lr &&& 4294967294#32 = ret
+hj : j < C.length
+hC : C[j]? = some C[j]
+h :
+  ∀ (r2 r3 w0 w1 w2 : Word) (f : Flags),
+    WP E G (regs (n / d) (n % d) r2 r3 a4 a5 a6 a7 a8 a9 a10 a11 a12 sp lr a15) ret f 0
+      (C.set j
+        (Mm.wr (o + 8) Size.w w2
+          (Mm.wr (o + 4) Size.w w1
+            (Mm.wr o Size.w w0
+              (Mm.wr (o + 28) Size.w lr
+                (Mm.wr (o + 24) Size.w a7
+                  (Mm.wr (o + 20) Size.w a6 (Mm.wr (o + 16) Size.w a5 (Mm.wr (o + 12) Size.w a4 C[j])))))))))
+      Q
+at0 : ∀ (k : Nat) (i : Instr), udivCode[k]? = some (some i) → instr img (t + BitVec.ofNat 32 (2 * k)) = some (i, 2)
+hdp : 0 < BitVec.toNat d
+step :
+CortexM/Prove/SoftDivD.lean:58:28: error: don't know how to synthesize implicit argument `o`
+  @slots_same c' ?m.816
+    { r0 := n, r1 := d, r2 := a2, r3 := a3, r4 := a4, r5 := a5, r6 := a6, s0 := Mm.load Size.w ?m.816 c',
+      s1 := Mm.load Size.w (?m.816 + 4) c', s2 := Mm.load Size.w (?m.816 + 8) c', f := f }
+    rfl rfl rfl
+context:
+E : Env
+img : Image
+G : List Seg
+C : List Mm
+Q : (Reg → Word) → List Mm → Prop
+hE : E.Ok img G
+t : Word
+hc : HasCode img t udivCode
+j o : Nat
+g : Seg
+n d a2 a3 a4 a5 a6 a7 a8 a9 a10 a11 a12 sp lr a15 ret : Word
+f : Flags
+hd : d ≠ 0#32
+hG : G[j]? = some g
+hsp : sp = g.at (o + 32)
+room : o + 32 ≤ g.snd
+align : (BitVec.toNat g.fst + o) % 4 = 0
+hlr : BitVec.getLsbD lr 0 = true
+hret : lr &&& 4294967294#32 = ret
+hj : j < C.length
+hC : C[j]? = some C[j]
+h :
+  ∀ (r2 r3 w0 w1 w2 : Word) (f : Flags),
+    WP E G (regs (n / d) (n % d) r2 r3 a4 a5 a6 a7 a8 a9 a10 a11 a12 sp lr a15) ret f 0
+      (C.set j
+        (Mm.wr (o + 8) Size.w w2
+          (Mm.wr (o + 4) Size.w w1
+            (Mm.wr o Size.w w0
+              (Mm.wr (o + 28) Size.w lr
+                (Mm.wr (o + 24) Size.w a7
+                  (Mm.wr (o + 20) Size.w a6 (Mm.wr (o + 16) Size.w a5 (Mm.wr (o + 12) Size.w a4 C[j])))))))))
+      Q
+at0 : ∀ (k : Nat) (i : Instr), udivCode[k]? = some (some i) → instr img (t + BitVec.ofNat 32 (2 * k)) = some (i, 2)
+hdp : 0 < BitVec.toNat d
+step :
+  ∀ (k : Nat) (i : Instr),
+    udivCode[k]? = some (some i) → ∀ (p : BitVec 32), p = BitVec.ofNat 32 (2 * k) → instr img (t + p) = some (i, 2)
+next : ∀ (p : Word), t + p + 2 = t + (p + 2)
+off : ∀ (x : Nat) (y : Word), g.at (o + x) + y = g.at o + (BitVec.ofNat 32 x + y)
+CortexM/Prove/SoftDivD.lean:58:86: error: don't know how to synthesize implicit argument `a`
+  @rfl Word
+    { r0 := n, r1 := d, r2 := a2, r3 := a3, r4 := a4, r5 := a5, r6 := a6, s0 := Mm.load Size.w ?m.816 c',
+        s1 := Mm.load Size.w (?m.816 + 4) c', s2 := Mm.load Size.w (?m.816 + 8) c', f := f }.s2
+context:
+E : Env
+img : Image
+G : List Seg
+C : List Mm
+Q : (Reg → Word) → List Mm → Prop
+hE : E.Ok img G
+t : Word
+hc : HasCode img t udivCode
+j o : Nat
+g : Seg
+n d a2 a3 a4 a5 a6 a7 a8 a9 a10 a11 a12 sp lr a15 ret : Word
+f : Flags
+hd : d ≠ 0#32
+hG : G[j]? = some g
+hsp : sp = g.at (o + 32)
+room : o + 32 ≤ g.snd
+align : (BitVec.toNat g.fst + o) % 4 = 0
+hlr : BitVec.getLsbD lr 0 = true
+hret : lr &&& 4294967294#32 = ret
+hj : j < C.length
+hC : C[j]? = some C[j]
+h :
+  ∀ (r2 r3 w0 w1 w2 : Word) (f : Flags),
+    WP E G (regs (n / d) (n % d) r2 r3 a4 a5 a6 a7 a8 a9 a10 a11 a12 sp lr a15) ret f 0
+      (C.set j
+        (Mm.wr (o + 8) Size.w w2
+          (Mm.wr (o + 4) Size.w w1
+            (Mm.wr o Size.w w0
+              (Mm.wr (o + 28) Size.w lr
+                (Mm.wr (o + 24) Size.w a7
+                  (Mm.wr (o + 20) Size.w a6 (Mm.wr (o + 16) Size.w a5 (Mm.wr (o + 12) Size.w a4 C[j])))))))))
+      Q
+at0 : ∀ (k : Nat) (i : Instr), udivCode[k]? = some (some i) → instr img (t + BitVec.ofNat 32 (2 * k)) = some (i, 2)
+hdp : 0 < BitVec.toNat d
+step :
+  ∀ (k : Nat) (i : Instr),
+    udivCode[k]? = some (some i) → ∀ (p : BitVec 32), p = BitVec.ofNat 32 (2 * k) → instr img (t + p) = some (i, 2)
+next : ∀ (p : Word), t + p + 2 = t + (p + 2)
+off : ∀ (x : Nat) (y : Word), g.at (o + x) + y = g.at o + (BitVec.ofNat 32 x + y)
+hCj : ∀ (m : Mm), (C.set j m)[j]? = some m
+CortexM/Prove/SoftDivD.lean:58:82: error: don't know how to synthesize implicit argument `a`
+  @rfl Word
+    { r0 := n, r1 := d, r2 := a2, r3 := a3, r4 := a4, r5 := a5, r6 := a6, s0 := Mm.load Size.w ?m.816 c',
+        s1 := Mm.load Size.w (?m.816 + 4) c', s2 := Mm.load Size.w (?m.816 + 8) c', f := f }.s1
+context:
+E : Env
+img : Image
+G : List Seg
+C : List Mm
+Q : (Reg → Word) → List Mm → Prop
+hE : E.Ok img G
+t : Word
+hc : HasCode img t udivCode
+j o : Nat
+g : Seg
+n d a2 a3 a4 a5 a6 a7 a8 a9 a10 a11 a12 sp lr a15 ret : Word
+f : Flags
+hd : d ≠ 0#32
+hG : G[j]? = some g
+hsp : sp = g.at (o + 32)
+room : o + 32 ≤ g.snd
+align : (BitVec.toNat g.fst + o) % 4 = 0
+hlr : BitVec.getLsbD lr 0 = true
+hret : lr &&& 4294967294#32 = ret
+hj : j < C.length
+hC : C[j]? = some C[j]
+h :
+  ∀ (r2 r3 w0 w1 w2 : Word) (f : Flags),
+    WP E G (regs (n / d) (n % d) r2 r3 a4 a5 a6 a7 a8 a9 a10 a11 a12 sp lr a15) ret f 0
+      (C.set j
+        (Mm.wr (o + 8) Size.w w2
+          (Mm.wr (o + 4) Size.w w1
+            (Mm.wr o Size.w w0
+              (Mm.wr (o + 28) Size.w lr
+                (Mm.wr (o + 24) Size.w a7
+                  (Mm.wr (o + 20) Size.w a6 (Mm.wr (o + 16) Size.w a5 (Mm.wr (o + 12) Size.w a4 C[j])))))))))
+      Q
+at0 : ∀ (k : Nat) (i : Instr), udivCode[k]? = some (some i) → instr img (t + BitVec.ofNat 32 (2 * k)) = some (i, 2)
+hdp : 0 < BitVec.toNat d
+step :
+  ∀ (k : Nat) (i : Instr),
+    udivCode[k]? = some (some i) → ∀ (p : BitVec 32), p = BitVec.ofNat 32 (2 * k) → instr img (t + p) = some (i, 2)
+next : ∀ (p : Word), t + p + 2 = t + (p + 2)
+off : ∀ (x : Nat) (y : Word), g.at (o + x) + y = g.at o + (BitVec.ofNat 32 x + y)
+hCj : ∀ (m : Mm), (C.set j m)[j]? = some m
+CortexM/Prove/SoftDivD.lean:58:78: error: don't know how to synthesize implicit argument `a`
+  @rfl Word
+    { r0 := n, r1 := d, r2 := a2, r3 := a3, r4 := a4, r5 := a5, r6 := a6, s0 := Mm.load Size.w ?m.816 c',
+        s1 := Mm.load Size.w (?m.816 + 4) c', s2 := Mm.load Size.w (?m.816 + 8) c', f := f }.s0
+context:
+E : Env
+img : Image
+G : List Seg
+C : List Mm
+Q : (Reg → Word) → List Mm → Prop
+hE : E.Ok img G
+t : Word
+hc : HasCode img t udivCode
+j o : Nat
+g : Seg
+n d a2 a3 a4 a5 a6 a7 a8 a9 a10 a11 a12 sp lr a15 ret : Word
+f : Flags
+hd : d ≠ 0#32
+hG : G[j]? = some g
+hsp : sp = g.at (o + 32)
+room : o + 32 ≤ g.snd
+align : (BitVec.toNat g.fst + o) % 4 = 0
+hlr : BitVec.getLsbD lr 0 = true
+hret : lr &&& 4294967294#32 = ret
+hj : j < C.length
+hC : C[j]? = some C[j]
+h :
+  ∀ (r2 r3 w0 w1 w2 : Word) (f : Flags),
+    WP E G (regs (n / d) (n % d) r2 r3 a4 a5 a6 a7 a8 a9 a10 a11 a12 sp lr a15) ret f 0
+      (C.set j
+        (Mm.wr (o + 8) Size.w w2
+          (Mm.wr (o + 4) Size.w w1
+            (Mm.wr o Size.w w0
+              (Mm.wr (o + 28) Size.w lr
+                (Mm.wr (o + 24) Size.w a7
+                  (Mm.wr (o + 20) Size.w a6 (Mm.wr (o + 16) Size.w a5 (Mm.wr (o + 12) Size.w a4 C[j])))))))))
+      Q
+at0 : ∀ (k : Nat) (i : Instr), udivCode[k]? = some (some i) → instr img (t + BitVec.ofNat 32 (2 * k)) = some (i, 2)
+hdp : 0 < BitVec.toNat d
+step :
+  ∀ (k : Nat) (i : Instr),
+    udivCode[k]? = some (some i) → ∀ (p : BitVec 32), p = BitVec.ofNat 32 (2 * k) → instr img (t + p) = some (i, 2)
+next : ∀ (p : Word), t + p + 2 = t + (p + 2)
+off : ∀ (x : Nat) (y : Word), g.at (o + x) + y = g.at o + (BitVec.ofNat 32 x + y)
+hCj : ∀ (m : Mm), (C.set j m)[j]? = some m
+CortexM/Prove/SoftDivD.lean:58:72: error: don't know how to synthesize placeholder for argument `s2`
+context:
+E : Env
+img : Image
+G : List Seg
+C : List Mm
+Q : (Reg → Word) → List Mm → Prop
+hE : E.Ok img G
+t : Word
+hc : HasCode img t udivCode
+j o : Nat
+g : Seg
+n d a2 a3 a4 a5 a6 a7 a8 a9 a10 a11 a12 sp lr a15 ret : Word
+f : Flags
+hd : d ≠ 0#32
+hG : G[j]? = some g
+hsp : sp = g.at (o + 32)
+room : o + 32 ≤ g.snd
+align : (BitVec.toNat g.fst + o) % 4 = 0
+hlr : BitVec.getLsbD lr 0 = true
+hret : lr &&& 4294967294#32 = ret
+hj : j < C.length
+hC : C[j]? = some C[j]
+h :
+  ∀ (r2 r3 w0 w1 w2 : Word) (f : Flags),
+    WP E G (regs (n / d) (n % d) r2 r3 a4 a5 a6 a7 a8 a9 a10 a11 a12 sp lr a15) ret f 0
+      (C.set j
+        (Mm.wr (o + 8) Size.w w2
+          (Mm.wr (o + 4) Size.w w1
+            (Mm.wr o Size.w w0
+              (Mm.wr (o + 28) Size.w lr
+                (Mm.wr (o + 24) Size.w a7
+                  (Mm.wr (o + 20) Size.w a6 (Mm.wr (o + 16) Size.w a5 (Mm.wr (o + 12) Size.w a4 C[j])))))))))
+      Q
+at0 : ∀ (k : Nat) (i : Instr), udivCode[k]? = some (some i) → instr img (t + BitVec.ofNat 32 (2 * k)) = some (i, 2)
+hdp : 0 < BitVec.toNat d
+step :
+  ∀ (k : Nat) (i : Instr),
+    udivCode[k]? = some (some i) → ∀ (p : BitVec 32), p = BitVec.ofNat 32 (2 * k) → instr img (t + p) = some (i, 2)
+next : ∀ (p : Word), t + p + 2 = t + (p + 2)
+off : ∀ (x : Nat) (y : Word), g.at (o + x) + y = g.at o + (BitVec.ofNat 32 x + y)
+hCj : ∀ (m : Mm), (C.set j m)[j]? = some m
+c' : Mm
+hc' : wrl C[j] (o + 12) [a4, a5, a6, a7, lr] = c'
+p : BitVec 32
+CortexM/Prove/SoftDivD.lean:58:69: error: don't know how to synthesize placeholder for argument `s1`
+context:
+E : Env
+img : Image
+G : List Seg
+C : List Mm
+Q : (Reg → Word) → List Mm → Prop
+hE : E.Ok img G
+t : Word
+hc : HasCode img t udivCode
+j o : Nat
+g : Seg
+n d a2 a3 a4 a5 a6 a7 a8 a9 a10 a11 a12 sp lr a15 ret : Word
+f : Flags
+hd : d ≠ 0#32
+hG : G[j]? = some g
+hsp : sp = g.at (o + 32)
+room : o + 32 ≤ g.snd
+align : (BitVec.toNat g.fst + o) % 4 = 0
+hlr : BitVec.getLsbD lr 0 = true
+hret : lr &&& 4294967294#32 = ret
+hj : j < C.length
+hC : C[j]? = some C[j]
+h :
+  ∀ (r2 r3 w0 w1 w2 : Word) (f : Flags),
+    WP E G (regs (n / d) (n % d) r2 r3 a4 a5 a6 a7 a8 a9 a10 a11 a12 sp lr a15) ret f 0
+      (C.set j
+        (Mm.wr (o + 8) Size.w w2
+          (Mm.wr (o + 4) Size.w w1
+            (Mm.wr o Size.w w0
+              (Mm.wr (o + 28) Size.w lr
+                (Mm.wr (o + 24) Size.w a7
+                  (Mm.wr (o + 20) Size.w a6 (Mm.wr (o + 16) Size.w a5 (Mm.wr (o + 12) Size.w a4 C[j])))))))))
+      Q
+at0 : ∀ (k : Nat) (i : Instr), udivCode[k]? = some (some i) → instr img (t + BitVec.ofNat 32 (2 * k)) = some (i, 2)
+hdp : 0 < BitVec.toNat d
+step :
+  ∀ (k : Nat) (i : Instr),
+    udivCode[k]? = some (some i) → ∀ (p : BitVec 32), p = BitVec.ofNat 32 (2 * k) → instr img (t + p) = some (i, 2)
+next : ∀ (p : Word), t + p + 2 = t + (p + 2)
+off : ∀ (x : Nat) (y : Word), g.at (o + x) + y = g.at o + (BitVec.ofNat 32 x + y)
+hCj : ∀ (m : Mm), (C.set j m)[j]? = some m
+c' : Mm
+hc' : wrl C[j] (o + 12) [a4, a5, a6, a7, lr] = c'
+p : BitVec 32
+CortexM/Prove/SoftDivD.lean:58:66: error: don't know how to synthesize placeholder for argument `s0`
+context:
+E : Env
+img : Image
+G : List Seg
+C : List Mm
+Q : (Reg → Word) → List Mm → Prop
+hE : E.Ok img G
+t : Word
+hc : HasCode img t udivCode
+j o : Nat
+g : Seg
+n d a2 a3 a4 a5 a6 a7 a8 a9 a10 a11 a12 sp lr a15 ret : Word
+f : Flags
+hd : d ≠ 0#32
+hG : G[j]? = some g
+hsp : sp = g.at (o + 32)
+room : o + 32 ≤ g.snd
+align : (BitVec.toNat g.fst + o) % 4 = 0
+hlr : BitVec.getLsbD lr 0 = true
+hret : lr &&& 4294967294#32 = ret
+hj : j < C.length
+hC : C[j]? = some C[j]
+h :
+  ∀ (r2 r3 w0 w1 w2 : Word) (f : Flags),
+    WP E G (regs (n / d) (n % d) r2 r3 a4 a5 a6 a7 a8 a9 a10 a11 a12 sp lr a15) ret f 0
+      (C.set j
+        (Mm.wr (o + 8) Size.w w2
+          (Mm.wr (o + 4) Size.w w1
+            (Mm.wr o Size.w w0
+              (Mm.wr (o + 28) Size.w lr
+                (Mm.wr (o + 24) Size.w a7
+                  (Mm.wr (o + 20) Size.w a6 (Mm.wr (o + 16) Size.w a5 (Mm.wr (o + 12) Size.w a4 C[j])))))))))
+      Q
+at0 : ∀ (k : Nat) (i : Instr), udivCode[k]? = some (some i) → instr img (t + BitVec.ofNat 32 (2 * k)) = some (i, 2)
+hdp : 0 < BitVec.toNat d
+step :
+  ∀ (k : Nat) (i : Instr),
+    udivCode[k]? = some (some i) → ∀ (p : BitVec 32), p = BitVec.ofNat 32 (2 * k) → instr img (t + p) = some (i, 2)
+next : ∀ (p : Word), t + p + 2 = t + (p + 2)
+off : ∀ (x : Nat) (y : Word), g.at (o + x) + y = g.at o + (BitVec.ofNat 32 x + y)
+hCj : ∀ (m : Mm), (C.set j m)[j]? = some m
+c' : Mm
+hc' : wrl C[j] (o + 12) [a4, a5, a6, a7, lr] = c'
+p : BitVec 32
+CortexM/Prove/SoftDivD.lean:19:81: error: unsolved goals
+E : Env
+img : Image
+G : List Seg
+C : List Mm
+Q : (Reg → Word) → List Mm → Prop
+hE : E.Ok img G
+t : Word
+hc : HasCode img t udivCode
+j o : Nat
+g : Seg
+n d a2 a3 a4 a5 a6 a7 a8 a9 a10 a11 a12 sp lr a15 ret : Word
+f : Flags
+hd : d ≠ 0#32
+hG : G[j]? = some g
+hsp : sp = g.at (o + 32)
+room : o + 32 ≤ g.snd
+align : (BitVec.toNat g.fst + o) % 4 = 0
+hlr : BitVec.getLsbD lr 0 = true
+hret : lr &&& 4294967294#32 = ret
+hj : j < C.length
+hC : C[j]? = some C[j]
+h :
+  ∀ (r2 r3 w0 w1 w2 : Word) (f : Flags),
+    WP E G (regs (n / d) (n % d) r2 r3 a4 a5 a6 a7 a8 a9 a10 a11 a12 sp lr a15) ret f 0
+      (C.set j
+        (Mm.wr (o + 8) Size.w w2
+          (Mm.wr (o + 4) Size.w w1
+            (Mm.wr o Size.w w0
+              (Mm.wr (o + 28) Size.w lr
+                (Mm.wr (o + 24) Size.w a7
+                  (Mm.wr (o + 20) Size.w a6 (Mm.wr (o + 16) Size.w a5 (Mm.wr (o + 12) Size.w a4 C[j])))))))))
+      Q
+at0 : ∀ (k : Nat) (i : Instr), udivCode[k]? = some (some i) → instr img (t + BitVec.ofNat 32 (2 * k)) = some (i, 2)
+hdp : 0 < BitVec.toNat d
+step :
+  ∀ (k : Nat) (i : Instr),
+    udivCode[k]? = some (some i) → ∀ (p : BitVec 32), p = BitVec.ofNat 32 (2 * k) → instr img (t + p) = some (i, 2)
+next : ∀ (p : Word), t + p + 2 = t + (p + 2)
+off : ∀ (x : Nat) (y : Word), g.at (o + x) + y = g.at o + (BitVec.ofNat 32 x + y)
+hCj : ∀ (m : Mm), (C.set j m)[j]? = some m
+c' : Mm
+hc' : wrl C[j] (o + 12) [a4, a5, a6, a7, lr] = c'
+p : BitVec 32
+s' : Small
