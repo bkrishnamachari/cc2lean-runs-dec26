@@ -1,0 +1,33 @@
+{
+ "name": "wd45-diag1",
+ "tool": "wasm2lean",
+ "tool_commit": "b66cc5964aaca9a031c06fa6be0d4ecfec4f8bab",
+ "script": "scratch/diag.sh",
+ "stage": "script",
+ "args": [
+  "D45"
+ ],
+ "build": true,
+ "minutes": 10,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 290.2,
+ "lines_total": 5,
+ "output_bytes_total": 169,
+ "memory_limit_mb": 6144,
+ "peak_mb": 108,
+ "cgroup_peak_mb": 163,
+ "oom_kills": 0,
+ "lines_left_out": 1,
+ "lines_published": 5,
+ "files": [
+  "notes.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53042487535,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53042487535",
+ "runner_result": "success"
+}
