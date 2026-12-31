@@ -1,0 +1,139 @@
+['armv7m', 'D01'] tables by input bits [(1, 32), (8, 56), (9, 16)]
+  pause ms 14757 at 246743 : 246743 value 0 | tt: bits 8, nodes 40, facts 7 | 261500 pc steps 0
+  pause ms 3059 at 229656 : 229656 pc steps 318 | plan | loop | loop | loop | 232715 pc steps 308
+  pause ms 3025 at 277273 : 277273 pc steps 318 | plan | loop | loop | loop | 280298 pc steps 308
+  pause ms 2040 at 244422 : 244422 pc steps 492 | plan | loop | loop | loop | 246462 pc steps 493
+  pause ms 1978 at 292058 : 292058 pc steps 492 | plan | loop | loop | loop | 294036 pc steps 493
+  pause ms 1554 at 289848 : 289848 pc steps 468 | tt: bits 8, nodes 9, facts 1 | tt: bits 8, nodes 8, facts 1 | tt: bits 8, nodes 9, facts 1 | tt: bits 8, nodes 8, facts 1 | loop | plan | tt: bits 8, nodes 9, facts 1 | tt: bits 8, nodes 8, facts 1 | loop | tt: bits 8, nodes 9, facts 1 | tt: bits 8, nodes 8, facts 1 | loop | loop | 291402 pc steps 469
+  end: 53 pc steps 499 | 294056 pc steps 500 | 294058 pc steps 501 | 294059 pc steps 502 | 294061 pc steps 503 | 294065 pc steps 504 | 294068 pc steps 505 | 294070 pc steps 506 | 294071 pc steps 507 | 294073 pc steps 508 | 294077 pc steps 509 | 294080 pc steps 510 | 294082 pc steps 511 | 294083 pc steps 512 | 294085 pc steps 513 | 294089 pc steps 514 | 294092 pc steps 515 | 294094 pc steps 516 | 294095 pc steps 517 | 294097 pc steps 518 | 294100 pc steps 519 | 294104 pc steps 520 | 294106 pc steps 521 | 294107 pc steps 522 | 294109 pc steps 523 | 294114 pc steps 524 | 294119 pc steps 525 | 294121 pc steps 526 | 294123 pc steps 527 | 294125 pc steps 528 | 294128 pc steps 529 | 294132 pc steps 530 | 294134 pc steps 531 | 294135 pc steps 532 | 294137 pc steps 533 | 294140 pc steps 534 | 294142 pc steps 535 | 294159 pc steps 536 | 294177 pc steps 537 | 294308 value 0 | tt: bits 8, nodes 40, facts 7
+second run because: a loop with a summary
+second run because: a loop with a summary
+armv7m D01 steps 3392
+  mark ms 214738 run 1 steps 150 returns 0
+  mark ms 216081 run 1 steps 300 returns 2
+  mark ms 216660 run 1 steps 450 returns 2
+  mark ms 219523 run 1 steps 600 returns 5
+  mark ms 220890 run 1 steps 750 returns 6
+  mark ms 223116 run 1 steps 900 returns 8
+  mark ms 225633 run 2 steps 109 returns 0
+  mark ms 229027 run 2 steps 259 returns 2
+  mark ms 232719 run 2 steps 409 returns 2
+  mark ms 236137 run 2 steps 559 returns 4
+  mark ms 244420 run 2 steps 709 returns 6
+  mark ms 262040 run 2 steps 859 returns 7
+  mark ms 263422 run 2 steps 1009 returns 9
+  mark ms 263982 run 2 steps 1159 returns 9
+  mark ms 265236 run 2 steps 1309 returns 11
+  mark ms 268240 run 2 steps 1459 returns 13
+  mark ms 269741 run 2 steps 1609 returns 14
+  mark ms 272766 run 3 steps 63 returns 0
+  mark ms 276250 run 3 steps 213 returns 2
+  mark ms 276981 run 3 steps 363 returns 2
+  mark ms 282415 run 3 steps 513 returns 4
+  mark ms 287143 run 3 steps 663 returns 5
+  run 1 steps 941 returns 9
+  run 2 steps 1696 returns 16
+  run 3 steps 755 returns 7
+  run 2 kind tt seconds 19.0 times 39
+  run 2 kind step seconds 9.6 times 1657
+  run 2 kind loop+plan seconds 8.0 times 7
+  run 3 kind loop+plan seconds 7.9 times 7
+  run 3 kind step seconds 5.5 times 730
+  run 1 kind step seconds 4.1 times 925
+  run 1 kind tt seconds 2.1 times 21
+  run 3 kind tt seconds 2.1 times 19
+  run 2 kind value seconds 2.0 times 49
+  run 2 kind loop+tt seconds 2.0 times 3
+  run 3 kind loop+plan+tt seconds 1.9 times 3
+  run 2 kind loop+plan+tt seconds 1.8 times 3
+  run 2 kind open+tt seconds 1.5 times 12
+  run 3 kind loop+tt seconds 1.3 times 1
+  loop 1 steps times 6 first at second 3
+  loop 1 a way through times 8 first at second 3
+  loop 1 no summary with a counter in memory: stores differ times 4 first at second 3
+  loop 2 no summary: stores are not next to each other times 4 first at second 9
+  loop 2 a way through times 8 first at second 9
+  loop 2 counter in memory, steps times 4 first at second 9
+  loop 0 second run starts times 2 first at second 56
+  loop 3 a way through times 4 first at second 10
+  loop 3 no summary with a counter in memory: stores differ times 2 first at second 10
+  loop 4 no summary with a counter in memory: no way back times 2 first at second 11
+  loop 5 a way through times 28 first at second 11
+  loop 5 no summary with a counter in memory: stores differ times 14 first at second 11
+  loop 6 no summary: table load from i times 2 first at second 14
+  loop 6 a way through times 4 first at second 14
+  loop 6 no summary with a counter in memory: no store times 2 first at second 14
+  loop 7 a way through times 4 first at second 21
+  loop 7 no summary with a counter in memory: no store times 2 first at second 21
+['armv6m', 'D01'] tables by input bits [(0, 8), (1, 48), (8, 46), (9, 16)]
+  pause ms 18598 at 343789 : 343789 pc steps 567 | 362387 pc steps 0
+  pause ms 1345 at 391924 : 391924 pc steps 559 | tt: bits 8, nodes 10, facts 1 | tt: bits 8, nodes 9, facts 1 | loop | plan | tt: bits 8, nodes 10, facts 1 | tt: bits 8, nodes 9, facts 1 | loop | tt: bits 8, nodes 10, facts 1 | tt: bits 8, nodes 9, facts 1 | loop | loop | 393269 pc steps 560
+  pause ms 1339 at 340697 : 340697 pc steps 559 | tt: bits 8, nodes 10, facts 1 | tt: bits 8, nodes 9, facts 1 | loop | plan | tt: bits 8, nodes 10, facts 1 | tt: bits 8, nodes 9, facts 1 | loop | tt: bits 8, nodes 10, facts 1 | tt: bits 8, nodes 9, facts 1 | loop | loop | 342036 pc steps 560
+  pause ms 1269 at 388246 : 388246 pc steps 509 | plan | plan | loop | loop | loop | 389515 pc steps 510
+  pause ms 1230 at 320859 : 320859 value 0 | tt: bits 8, nodes 22, facts 7 | loop | tt: bits 8, nodes 14, facts 2 | tt: bits 8, nodes 13, facts 2 | loop | tt: bits 8, nodes 14, facts 2 | tt: bits 8, nodes 13, facts 2 | loop | loop | with loop | 322089 pc steps 0
+  pause ms 1214 at 378204 : 378204 pc steps 304 | plan | loop | plan | loop | loop | 379418 pc steps 295
+  end:  394714 pc steps 584 | 394716 pc steps 585 | 394717 pc steps 586 | 394718 pc steps 587 | 394722 pc steps 588 | 394725 pc steps 589 | 394727 pc steps 590 | 394728 pc steps 591 | 394730 pc steps 592 | 394733 pc steps 593 | 394737 pc steps 594 | 394739 pc steps 595 | 394740 pc steps 596 | 394742 pc steps 597 | 394746 pc steps 598 | 394749 pc steps 599 | 394751 pc steps 600 | 394752 pc steps 601 | 394754 pc steps 602 | 394758 pc steps 603 | 394761 pc steps 604 | 394763 pc steps 605 | 394764 pc steps 606 | 394766 pc steps 607 | 394770 pc steps 608 | 394773 pc steps 609 | 394775 pc steps 610 | 394776 pc steps 611 | 394778 pc steps 612 | 394782 pc steps 613 | 394785 pc steps 614 | 394787 pc steps 615 | 394788 pc steps 616 | 394790 pc steps 617 | 394794 pc steps 618 | 394808 pc steps 619 | 394810 pc steps 620 | 394828 pc steps 621 | 394985 pc steps 565 | 395020 pc steps 566 | 395023 pc steps 567
+second run because: a loop with a summary
+second run because: a loop with a summary
+armv6m D01 steps 4286
+  mark ms 311954 run 1 steps 150 returns 0
+  mark ms 313374 run 1 steps 300 returns 2
+  mark ms 314246 run 1 steps 450 returns 4
+  mark ms 316506 run 1 steps 600 returns 6
+  mark ms 317381 run 1 steps 750 returns 7
+  mark ms 318506 run 1 steps 900 returns 10
+  mark ms 319837 run 1 steps 1050 returns 12
+  mark ms 320689 run 1 steps 1200 returns 14
+  mark ms 324292 run 2 steps 137 returns 0
+  mark ms 326196 run 2 steps 287 returns 2
+  mark ms 328321 run 2 steps 437 returns 3
+  mark ms 331401 run 2 steps 587 returns 6
+  mark ms 335246 run 2 steps 737 returns 7
+  mark ms 343475 run 2 steps 887 returns 10
+  mark ms 363375 run 2 steps 1037 returns 11
+  mark ms 364829 run 2 steps 1187 returns 13
+  mark ms 365432 run 2 steps 1337 returns 13
+  mark ms 366757 run 2 steps 1487 returns 16
+  mark ms 368715 run 2 steps 1637 returns 17
+  mark ms 369398 run 2 steps 1787 returns 20
+  mark ms 370643 run 2 steps 1937 returns 21
+  mark ms 372045 run 2 steps 2087 returns 25
+  mark ms 374609 run 3 steps 94 returns 0
+  mark ms 377467 run 3 steps 244 returns 2
+  mark ms 379444 run 3 steps 394 returns 2
+  mark ms 381707 run 3 steps 544 returns 5
+  mark ms 385804 run 3 steps 694 returns 6
+  mark ms 389785 run 3 steps 844 returns 8
+  run 1 steps 1213 returns 15
+  run 2 steps 2143 returns 26
+  run 3 steps 930 returns 11
+  run 2 kind step seconds 30.3 times 2074
+  run 2 kind loop+plan seconds 7.1 times 10
+  run 3 kind loop+plan seconds 7.0 times 9
+  run 3 kind step seconds 6.7 times 890
+  run 1 kind step seconds 5.6 times 1183
+  run 2 kind tt seconds 2.8 times 72
+  run 2 kind loop+tt seconds 2.4 times 4
+  run 2 kind value seconds 2.2 times 87
+  run 3 kind tt seconds 1.9 times 29
+  run 1 kind tt seconds 1.7 times 47
+  run 3 kind loop+plan+tt seconds 1.7 times 2
+  run 2 kind open+tt seconds 1.6 times 12
+  run 3 kind value seconds 1.4 times 41
+  run 2 kind loop+plan+tt seconds 1.3 times 1
+  loop 1 steps times 6 first at second 3
+  loop 1 a way through times 8 first at second 4
+  loop 1 no summary with a counter in memory: stores differ times 4 first at second 4
+  loop 2 no summary: stores are not next to each other times 4 first at second 9
+  loop 2 a way through times 8 first at second 9
+  loop 2 counter in memory, steps times 4 first at second 9
+  loop 0 second run starts times 2 first at second 61
+  loop 3 a way through times 4 first at second 11
+  loop 3 no summary with a counter in memory: stores differ times 2 first at second 11
+  loop 4 a way through times 44 first at second 12
+  loop 4 no summary with a counter in memory: stores differ times 22 first at second 12
+  loop 5 no summary: table load from i times 2 first at second 14
+  loop 5 a way through times 4 first at second 14
+  loop 5 no summary with a counter in memory: no store times 2 first at second 14
+  loop 6 a way through times 4 first at second 22
+  loop 6 no summary with a counter in memory: no store times 2 first at second 22
