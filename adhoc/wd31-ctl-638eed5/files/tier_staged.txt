@@ -1,0 +1,62 @@
+776784 note time hyps 42 ms
+798209 note tree leaves 2 bad [2] fixed 0
+798210 note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 2)
+808966 note tree leaves 1 bad [] fixed 1
+819692 note any contents of the data segments: leaves 1, only steer: false
+830407 note data changes the end: stops 2 at Wasm2Lean.Contract.T.o32
+863097 note tree leaves 2 bad [2] fixed 0
+863097 note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 2)
+873769 note tree leaves 1 bad [] fixed 1
+873769 note finish
+873840 note time condNorm 60 ms
+874738 note time splitGoal 898 ms
+874738 note time leaf 966 ms
+874744 note time finish 975 ms
+885430 note tree leaves 1 bad [] fixed 1
+885430 note finish
+885498 note time condNorm 61 ms
+886383 note time splitGoal 885 ms
+886384 note time leaf 952 ms
+886391 note time finish 961 ms
+897122 note tree leaves 1 bad [] fixed 1
+897122 note finish
+897189 note time condNorm 60 ms
+898086 note time splitGoal 897 ms
+898087 note time leaf 963 ms
+898094 note time finish 972 ms
+908849 note tree leaves 1 bad [] fixed 1
+908849 note finish
+908917 note time condNorm 60 ms
+909813 note time splitGoal 895 ms
+909813 note time leaf 962 ms
+909822 note time finish 973 ms
+920557 note tree leaves 1 bad [] fixed 1
+920557 note finish
+920625 note time condNorm 61 ms
+921541 note time splitGoal 916 ms
+921542 note time leaf 983 ms
+921550 note time finish 993 ms
+932261 note tree leaves 1 bad [] fixed 1
+932261 note finish
+932332 note time condNorm 63 ms
+933255 note time splitGoal 923 ms
+933256 note time leaf 993 ms
+933268 note time finish 1007 ms
+944009 note tree leaves 1 bad [] fixed 1
+944009 note finish
+944077 note time condNorm 61 ms
+944977 note time splitGoal 900 ms
+944977 note time leaf 966 ms
+944985 note time finish 976 ms
+955720 note tree leaves 1 bad [] fixed 1
+955720 note finish
+955788 note time condNorm 60 ms
+956694 note time splitGoal 906 ms
+956695 note time leaf 973 ms
+956704 note time finish 984 ms
+956713 note slow cases: now all lengths at once
+967474 note a return
+967475 note regions done
+978675 note simp done
+984097 note simp 2 done
+1050451 note no proof with loops: time limit
