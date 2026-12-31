@@ -1,0 +1,12 @@
+{
+ "tool": "wasm2lean",
+ "commit": "e240854f3d1d101f17f975b0916cfa05b94364c9",
+ "script": "scratch/run.sh",
+ "args": [
+  "tr_bit",
+  "tr_bit_bad",
+  "tr_bit_any"
+ ],
+ "build": true,
+ "minutes": 20
+}
