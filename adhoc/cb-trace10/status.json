@@ -1,0 +1,35 @@
+{
+ "name": "cb-trace10",
+ "tool": "cortexm2lean",
+ "tool_commit": "2bb9630fec3d6e38c3f3268f2892dd35419045f0",
+ "script": "scratch/trace.sh",
+ "stage": "script",
+ "args": [
+  "D01"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 204.7,
+ "lines_total": 2,
+ "output_bytes_total": 127,
+ "memory_limit_mb": 6144,
+ "peak_mb": 4651,
+ "cgroup_peak_mb": 4808,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 2,
+ "files": [
+  "mem-armv6m.txt",
+  "mem-armv7m.txt",
+  "summary.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52949514332,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/52949514332",
+ "runner_result": "success"
+}
