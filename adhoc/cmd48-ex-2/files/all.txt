@@ -1,0 +1,132 @@
+cnt_ok armv6m exit 0 seconds 7
+196949 path 1 ends
+198060 path 16 ends
+198060 path 16 ends
+loops: 0 summaries, 0 trial runs, at most 2 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; Classical.choice, Quot.sound, propext
+callable; no data; Classical.choice, Quot.sound, propext
+
+{"seconds": 2.7, "peak_mb": 1580, "callable": true, "check_seconds": 2.7, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "2331013500de6244915eb6cc3ffb47ec3594c24f8250c644f1e8bf93bb6d9b6c", "bytes_checked": 60, "prover_sha256": "c5b22fc4d62333ca391263fd4d0284230403852c20a85ee19c3e1cfd6898f191", "prover_commit": "f6775629bfd8f1cb51daf6b0aa2e29f8077987eb", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.zxiZkSUiUn/Proof/Image_callable.lean
+
+----
+cnt_ok armv7m exit 0 seconds 6
+203176 path 1 ends
+204268 path 16 ends
+204268 path 16 ends
+loops: 0 summaries, 0 trial runs, at most 2 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; Classical.choice, Quot.sound, propext
+callable; no data; Classical.choice, Quot.sound, propext
+
+{"seconds": 2.7, "peak_mb": 1571, "callable": true, "check_seconds": 2.7, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "41bf9fc220c7506db9ba97f39865ce8e48917ccebe02c226aff3507ba3308b0b", "bytes_checked": 56, "prover_sha256": "c5b22fc4d62333ca391263fd4d0284230403852c20a85ee19c3e1cfd6898f191", "prover_commit": "f6775629bfd8f1cb51daf6b0aa2e29f8077987eb", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.qBvMcM9DAA/Proof/Image_callable.lean
+
+----
+loop3_ok armv6m exit 0 seconds 11
+209336 path 1 ends
+210030 path 16 ends
+210173 path 17 ends
+210821 the other run starts
+call joined: 4 paths, result leading zeros
+call joined: 4 paths, result leading zeros
+call joined: 4 paths, result leading zeros
+211651 the other run fails: not solved: case refine_3.left
+212104 path 32 ends
+213844 path 64 ends
+213844 path 64 ends
+loops: 0 summaries, 0 trial runs, at most 3 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; Classical.choice, Quot.sound, propext
+callable; no data; Classical.choice, Quot.sound, propext
+
+{"seconds": 6.6, "peak_mb": 1615, "callable": true, "check_seconds": 3.6, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "a420c01ec8b9520008680c7e24e4d6ed86cffa63153a6819ad956a2294a792a0", "bytes_checked": 64, "prover_sha256": "c5b22fc4d62333ca391263fd4d0284230403852c20a85ee19c3e1cfd6898f191", "prover_commit": "f6775629bfd8f1cb51daf6b0aa2e29f8077987eb", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.EI5oe7NVf4/Proof/Image_callable.lean
+
+----
+loop3_ok armv7m exit 0 seconds 11
+220289 path 1 ends
+220978 path 16 ends
+221127 path 17 ends
+221778 the other run starts
+call joined: 4 paths, result leading zeros
+call joined: 4 paths, result leading zeros
+call joined: 4 paths, result leading zeros
+222620 the other run fails: not solved: case refine_3.left
+223073 path 32 ends
+224791 path 64 ends
+224791 path 64 ends
+loops: 0 summaries, 0 trial runs, at most 3 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; Classical.choice, Quot.sound, propext
+callable; no data; Classical.choice, Quot.sound, propext
+
+{"seconds": 6.7, "peak_mb": 1615, "callable": true, "check_seconds": 3.6, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "570218f1f447110abe3c808d99e1d67cff7cc66f2ce4a45ddaebaaf6ec5d5c54", "bytes_checked": 68, "prover_sha256": "c5b22fc4d62333ca391263fd4d0284230403852c20a85ee19c3e1cfd6898f191", "prover_commit": "f6775629bfd8f1cb51daf6b0aa2e29f8077987eb", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.RlUhI1lqFz/Proof/Image_callable.lean
+
+----
+keep1_ok armv6m exit 0 seconds 4
+231181 path 1 ends
+231183 path 2 ends
+loops: 0 summaries, 0 trial runs, at most 1 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; Classical.choice, Quot.sound, propext
+callable; no data; Classical.choice, Quot.sound, propext
+
+{"seconds": 1.2, "peak_mb": 1546, "callable": true, "check_seconds": 2.3, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "686555dba0689c7073aa04edf2d034c46e272a472775a914012cef74e522f985", "bytes_checked": 26, "prover_sha256": "c5b22fc4d62333ca391263fd4d0284230403852c20a85ee19c3e1cfd6898f191", "prover_commit": "f6775629bfd8f1cb51daf6b0aa2e29f8077987eb", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.jUHz8cYQ6i/Proof/Image_callable.lean
+
+----
+keep1_ok armv7m exit 0 seconds 4
+235357 path 1 ends
+235359 path 2 ends
+loops: 0 summaries, 0 trial runs, at most 1 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; Classical.choice, Quot.sound, propext
+callable; no data; Classical.choice, Quot.sound, propext
+
+{"seconds": 1.2, "peak_mb": 1546, "callable": true, "check_seconds": 2.3, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "64785f2ff0885ef3a300a918de8a38894d5243335dfa6f81e56a17e19b7c2f51", "bytes_checked": 26, "prover_sha256": "c5b22fc4d62333ca391263fd4d0284230403852c20a85ee19c3e1cfd6898f191", "prover_commit": "f6775629bfd8f1cb51daf6b0aa2e29f8077987eb", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.2ZYDHIkclx/Proof/Image_callable.lean
+
+----
+high2_ok armv6m exit 0 seconds 4
+239584 path 1 ends
+239586 path 2 ends
+loops: 0 summaries, 0 trial runs, at most 1 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; Classical.choice, Quot.sound, propext
+callable; no data; Classical.choice, Quot.sound, propext
+
+{"seconds": 1.2, "peak_mb": 1551, "callable": true, "check_seconds": 2.3, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "a2c0eb03654fc92798eb3fa2c7f7f5eb07f16f770df5754b016645a84812935e", "bytes_checked": 26, "prover_sha256": "c5b22fc4d62333ca391263fd4d0284230403852c20a85ee19c3e1cfd6898f191", "prover_commit": "f6775629bfd8f1cb51daf6b0aa2e29f8077987eb", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.89lL8EgEaa/Proof/Image_callable.lean
+
+----
+high2_ok armv7m exit 0 seconds 5
+243899 path 1 ends
+243899 path 1 ends
+loops: 0 summaries, 0 trial runs, at most 0 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; Classical.choice, Quot.sound, propext
+callable; no data; Classical.choice, Quot.sound, propext
+
+{"seconds": 1.2, "peak_mb": 1552, "callable": true, "check_seconds": 2.3, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "40e4b6a3cb428411b527b31efd04e6c71708920abf582e3d55e9dd1305d01a5e", "bytes_checked": 26, "prover_sha256": "c5b22fc4d62333ca391263fd4d0284230403852c20a85ee19c3e1cfd6898f191", "prover_commit": "f6775629bfd8f1cb51daf6b0aa2e29f8077987eb", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.D4W0AcvInR/Proof/Image_callable.lean
+
+----

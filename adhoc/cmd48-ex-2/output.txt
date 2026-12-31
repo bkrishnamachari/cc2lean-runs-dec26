@@ -1,0 +1,9 @@
+build exit 0
+cnt_ok armv6m exit 0 seconds 7 paths 16
+cnt_ok armv7m exit 0 seconds 6 paths 16
+loop3_ok armv6m exit 0 seconds 11 paths 64
+loop3_ok armv7m exit 0 seconds 11 paths 64
+keep1_ok armv6m exit 0 seconds 4 paths 2
+keep1_ok armv7m exit 0 seconds 4 paths 2
+high2_ok armv6m exit 0 seconds 4 paths 2
+high2_ok armv7m exit 0 seconds 5 paths 1

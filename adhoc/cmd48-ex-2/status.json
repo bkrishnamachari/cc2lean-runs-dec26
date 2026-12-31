@@ -1,0 +1,38 @@
+{
+ "name": "cmd48-ex-2",
+ "tool": "cortexm2lean",
+ "tool_commit": "cc391f719c950fe708df1e2980de2716352e290f",
+ "script": "scratch/try.sh",
+ "stage": "script",
+ "args": [
+  "ex",
+  "cnt_ok",
+  "loop3_ok",
+  "keep1_ok",
+  "high2_ok"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 51.5,
+ "lines_total": 9,
+ "output_bytes_total": 343,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2297,
+ "cgroup_peak_mb": 2372,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 9,
+ "files": [
+  "all.txt",
+  "build.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53006980622,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53006980622",
+ "runner_result": "success"
+}
