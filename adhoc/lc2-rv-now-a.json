@@ -1,0 +1,14 @@
+{
+ "tool": "rv2lean",
+ "commit": "aed178410a33ad30577ffdc9f525ed2a5c4a1b4f",
+ "script": "scratch/run.sh",
+ "args": [
+  "r_shift",
+  "own_scale",
+  "r_scale",
+  "own_loop",
+  "dial"
+ ],
+ "build": true,
+ "minutes": 45
+}
