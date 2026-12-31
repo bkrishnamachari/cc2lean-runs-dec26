@@ -1,0 +1,298 @@
+✔ [9/145] Built Arm64.CC2Lean:c.o (87ms)
+✔ [16/145] Built Arm64.CC2Lean:dynlib (59ms)
+✔ [17/145] Built Arm64.Prove.Attr:c.o (133ms)
+✔ [18/145] Built Arm64.Prove.Attr:dynlib (40ms)
+✔ [19/145] Built Arm64.Machine.State:c.o (331ms)
+✔ [20/145] Built Arm64.Machine.State:dynlib (33ms)
+✔ [21/145] Built Arm64.Machine.Image (271ms)
+✔ [23/145] Built Arm64.Machine.Image:c.o (159ms)
+✔ [24/145] Built Arm64.Machine.Image:dynlib (37ms)
+✔ [25/145] Built Arm64.Machine.Decode (1.2s)
+✔ [27/145] Built Arm64.Machine.Decode:c.o (1.2s)
+✔ [28/145] Built Arm64.Machine.Decode:dynlib (35ms)
+✔ [29/145] Built Arm64.Machine.Exec (407ms)
+✔ [31/145] Built Arm64.Machine.Exec:c.o (636ms)
+✔ [32/145] Built Arm64.Machine.Exec:dynlib (34ms)
+✔ [33/145] Built Arm64.Machine.Aapcs (790ms)
+✔ [35/145] Built Arm64.Machine.Lemmas (1.0s)
+✔ [37/145] Built Arm64.Machine.Aapcs:c.o (426ms)
+✔ [38/145] Built Arm64.Machine.Aapcs:dynlib (34ms)
+✔ [39/145] Built Arm64.Machine.Lemmas:c.o (192ms)
+✔ [40/145] Built Arm64.Machine.Lemmas:dynlib (36ms)
+✔ [41/145] Built Arm64.Machine.AnyData (192ms)
+✔ [43/145] Built Arm64.Machine.AnyData:c.o (107ms)
+✔ [44/145] Built Arm64.Machine.AnyData:dynlib (82ms)
+✔ [45/145] Built Arm64.Machine.Entry (896ms)
+✔ [47/145] Built Arm64.Machine.Entry:c.o (71ms)
+✔ [48/145] Built Arm64.Machine.Entry:dynlib (33ms)
+✔ [49/145] Built Arm64.Machine.StartData (791ms)
+✔ [51/145] Built Arm64.Machine.StartData:c.o (186ms)
+✔ [52/145] Built Arm64.Machine.StartData:dynlib (38ms)
+✔ [53/145] Built Arm64.Machine (350ms)
+✔ [55/145] Built Arm64.Machine:c.o (75ms)
+✔ [56/145] Built Arm64.Machine:dynlib (121ms)
+✔ [57/145] Built Arm64 (397ms)
+✔ [59/145] Built Arm64:c.o (103ms)
+✔ [60/145] Built Arm64:shared (129ms)
+✔ [61/145] Built CC2Lean (377ms)
+✔ [64/145] Built Arm64.Prove.Refute (2.6s)
+✔ [66/145] Built Arm64.Prove.Refute:c.o (957ms)
+✔ [67/145] Built Arm64.Prove.Refute:dynlib (37ms)
+✔ [68/145] Built Arm64.Prove.Basic (5.1s)
+✔ [70/145] Built Arm64.Prove.Basic:c.o (186ms)
+✔ [71/145] Built Arm64.Prove.Basic:dynlib (34ms)
+✔ [72/145] Built Arm64.Prove.Linear (836ms)
+✔ [74/145] Built Arm64.Prove.Linear:c.o (430ms)
+✔ [75/145] Built Arm64.Prove.Linear:dynlib (43ms)
+✔ [76/145] Built Arm64.Prove.Rules (1.8s)
+✔ [78/145] Built Arm64.Prove.Rules:c.o (2.4s)
+✔ [79/145] Built Arm64.Prove.Rules:dynlib (34ms)
+✔ [80/145] Built Arm64.Prove.Loop (1.1s)
+✔ [82/145] Built Arm64.Prove.Loop:c.o (259ms)
+✔ [83/145] Built Arm64.Prove.Loop:dynlib (149ms)
+⚠ [84/145] Built Arm64.Prove.Start (3.0s)
+warning: Arm64/Prove/Start.lean:182:87: Variable name `h8` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h8
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [86/145] Built Arm64.Prove.Start:c.o (326ms)
+✔ [87/145] Built Arm64.Prove.Start:dynlib (75ms)
+⚠ [88/145] Built Arm64.Prove.Values (5.1s)
+warning: Arm64/Prove/Values.lean:75:51: This simp argument is unused:
+  BitVec.getLsbD_rotateRight
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Arm64/Prove/Values.lean:198:8: This simp argument is unused:
+  BitVec.getLsbD_extractLsb'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hi, show s + i < n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Arm64/Prove/Values.lean:205:8: This simp argument is unused:
+  BitVec.getLsbD_extractLsb'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hi, show s' + i < l by omega, Nat.add_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Arm64/Prove/Values.lean:208:8: This simp argument is unused:
+  BitVec.getLsbD_extractLsb'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hi, show i < l by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Arm64/Prove/Values.lean:233:12: This simp argument is unused:
+  show i < 64 by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hi, show i - k < 32 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Arm64/Prove/Values.lean:233:34: This simp argument is unused:
+  show i - k < 32 by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hi, show i < 64 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Arm64/Prove/Values.lean:241:55: This simp argument is unused:
+  BitVec.getLsbD_signExtend
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Arm64/Prove/Values.lean:280:8: This simp argument is unused:
+  BitVec.getLsbD_extractLsb'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hi, Nat.add_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Arm64/Prove/Values.lean:282:51: This simp argument is unused:
+  BitVec.getLsbD_extractLsb'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [BitVec.getLsbD_setWidth, hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Arm64/Prove/Values.lean:282:79: This simp argument is unused:
+  BitVec.getLsbD_setWidth
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [BitVec.getLsbD_extractLsb', hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Arm64/Prove/Values.lean:313:98: Variable name `hk` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hk
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [90/145] Built Arm64.Prove.Values:c.o (2.9s)
+✔ [91/145] Built Arm64.Prove.Values:dynlib (35ms)
+⚠ [92/145] Built Arm64.Prove.Lists (1.3s)
+warning: Arm64/Prove/Lists.lean:84:60: This simp argument is unused:
+  List.getElem?_range
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.getD_eq_getElem?_getD, List.getElem?_map]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Arm64/Prove/Lists.lean:91:13: This simp argument is unused:
+  List.getElem?_eq_none (Nat.not_lt.1 h)
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [94/145] Built Arm64.Prove.Lists:c.o (82ms)
+✔ [95/145] Built Arm64.Prove.Lists:dynlib (36ms)
+⚠ [96/145] Built Arm64.Prove.Wire (3.6s)
+warning: Arm64/Prove/Wire.lean:472:21: This simp argument is unused:
+  wireAnd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [wireOr, wireExt, wireSet, wireShl, wireApp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Arm64/Prove/Wire.lean:472:39: This simp argument is unused:
+  wireSet
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [wireOr, wireAnd, wireExt, wireShl, wireApp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Arm64/Prove/Wire.lean:472:48: This simp argument is unused:
+  wireShl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [wireOr, wireAnd, wireExt, wireSet, wireApp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Arm64/Prove/Wire.lean:472:57: This simp argument is unused:
+  wireApp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [wireOr, wireAnd, wireExt, wireSet, wireShl]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Arm64/Prove/Wire.lean:474:13: This simp argument is unused:
+  wireOr
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [wireAnd, wireExt, wireSet, wireShl, wireShr, wireApp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Arm64/Prove/Wire.lean:474:30: This simp argument is unused:
+  wireExt
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [wireOr, wireAnd, wireSet, wireShl, wireShr, wireApp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Arm64/Prove/Wire.lean:474:39: This simp argument is unused:
+  wireSet
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [wireOr, wireAnd, wireExt, wireShl, wireShr, wireApp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Arm64/Prove/Wire.lean:474:48: This simp argument is unused:
+  wireShl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [wireOr, wireAnd, wireExt, wireSet, wireShr, wireApp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Arm64/Prove/Wire.lean:474:66: This simp argument is unused:
+  wireApp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [wireOr, wireAnd, wireExt, wireSet, wireShl, wireShr]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [98/145] Built Arm64.Prove.Truth (5.1s)
+warning: Arm64/Prove/Truth.lean:102:42: This simp argument is unused:
+  Nat.testBit_and
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.testBit_zero, Nat.add_mod]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Arm64/Prove/Truth.lean:110:42: This simp argument is unused:
+  Nat.testBit_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.testBit_zero, Nat.add_mod]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Arm64/Prove/Truth.lean:118:42: This simp argument is unused:
+  Nat.testBit_xor
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.testBit_zero, Nat.add_mod]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Arm64/Prove/Truth.lean:472:20: This simp argument is unused:
+  Nat.mod_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [BitVec.of_length_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [100/145] Built Arm64.Prove.Wire:c.o (3.5s)
+✔ [101/145] Built Arm64.Prove.Truth:c.o (536ms)
+✔ [102/145] Built Arm64.Prove.Truth:dynlib (49ms)
+✔ [103/145] Built Arm64.Prove.Wire:dynlib (45ms)
+✔ [104/145] Built Arm64.Prove.Floor (6.2s)
+✔ [106/145] Built Arm64.Prove.Exec (3.1s)
+✔ [108/145] Built Arm64.Prove.Blocks (3.2s)
+✔ [110/145] Built Arm64.Prove.Blocks:c.o (398ms)
+✔ [111/145] Built Arm64.Prove.Blocks:dynlib (73ms)
+✔ [112/145] Built Arm64.Prove.Exec:c.o (3.4s)
+✔ [113/145] Built Arm64.Prove.Exec:dynlib (38ms)
+✔ [114/145] Built Arm64.Prove.Chunks (5.8s)
+✔ [116/145] Built Arm64.Prove.Floor:c.o (11s)
+✔ [117/145] Built Arm64.Prove.Floor:dynlib (90ms)
+⚠ [118/145] Built Arm64.Prove.TruthTac (9.9s)
+warning: Arm64/Prove/TruthTac.lean:932:44: `Lean.levelOne` has been deprecated: Use `Lean.Level.one` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.levelOne` to `Level.one x`).
+
+Hint: Replace the deprecated name:
+  l̵e̵v̵e̵l̵O̵n̵e̵L̲e̲v̲e̲l̲.̲o̲n̲e̲
+✔ [120/145] Built Arm64.Prove.Chunks:c.o (2.3s)
+✔ [121/145] Built Arm64.Prove.Chunks:dynlib (40ms)
+✔ [122/145] Built Arm64.Prove.TruthTac:c.o (10s)
+✔ [123/145] Built Arm64.Prove.TruthTac:dynlib (40ms)
+⚠ [124/145] Built Arm64.Prove.Drive (7.8s)
+warning: Arm64/Prove/Drive.lean:324:4: Variable name `k` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _k
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [126/145] Built Arm64.Prove.Drive:c.o (15s)
+✔ [127/145] Built Arm64.Prove.Drive:dynlib (41ms)
+✔ [128/145] Built Arm64.Prove.Elems (978ms)
+✔ [130/145] Built Arm64.Prove.Elems:c.o (697ms)
+✔ [131/145] Built Arm64.Prove.Elems:dynlib (37ms)
+✔ [132/145] Built Arm64.Prove.LoopTac (3.4s)
+✔ [134/145] Built Arm64.Prove.LoopTac:c.o (3.8s)
+✔ [135/145] Built Arm64.Prove.LoopTac:dynlib (39ms)
+✔ [136/145] Built Arm64.Prove.LoopLater (658ms)
+✔ [138/145] Built Arm64.Prove.LoopLater:c.o (138ms)
+✔ [139/145] Built Arm64.Prove.LoopLater:dynlib (35ms)
+✔ [140/145] Built Arm64.Prove.Main (14s)
+✔ [142/145] Built Arm64.Prove.Main:c.o (16s)
+✔ [143/145] Built Arm64.Prove.Main:dynlib (43ms)
+✔ [144/145] Built Arm64.Prove (498ms)
+Build completed successfully (145 jobs).
