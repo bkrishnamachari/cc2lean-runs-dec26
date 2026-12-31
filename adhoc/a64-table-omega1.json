@@ -1,0 +1,11 @@
+{
+ "tool": "arm2lean",
+ "commit": "a233f2e399842e66f408cd7d639e9ca821dd4d3d",
+ "script": "scratch/run.sh",
+ "args": [
+  "lean",
+  "scratch/Omega.lean"
+ ],
+ "build": true,
+ "minutes": 20
+}
