@@ -1,0 +1,13 @@
+{
+ "tool": "wasm2lean",
+ "commit": "a949c36f5de502a6d2494b35ac30515421e68016",
+ "script": "scratch/own.sh",
+ "args": [
+  "bench/contracts/example-runs",
+  "runs",
+  "ctl_small",
+  "ctl_mask"
+ ],
+ "build": true,
+ "minutes": 20
+}
