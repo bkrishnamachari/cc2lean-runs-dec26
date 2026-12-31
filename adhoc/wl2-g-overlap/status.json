@@ -1,0 +1,34 @@
+{
+ "name": "wl2-g-overlap",
+ "tool": "wasm2lean",
+ "tool_commit": "4787696c5c07efa3f5e38e58b1d77b680501b271",
+ "script": "scratch/blocks_trace.sh",
+ "stage": "script",
+ "args": [
+  "default",
+  "overlap"
+ ],
+ "build": true,
+ "minutes": 12,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 146.2,
+ "lines_total": 1,
+ "output_bytes_total": 244,
+ "memory_limit_mb": 6144,
+ "peak_mb": 3955,
+ "cgroup_peak_mb": 4052,
+ "oom_kills": 0,
+ "lines_left_out": 1,
+ "lines_published": 1,
+ "files": [
+  "overlap.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52951809116,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/52951809116",
+ "runner_result": "success"
+}
