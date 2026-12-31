@@ -1,0 +1,45 @@
+{
+ "id": "veil_p",
+ "elf_sha256": "60d220ef7d2ce964ed1d8c7ad4dc2fdd71218cc392f0fb5cd718cbd57e7ea1d4",
+ "label": "unconditional",
+ "cause": "",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [
+   1
+  ],
+  "loop_trials": 0,
+  "loops": 0,
+  "ms": 58,
+  "omega": 35,
+  "omega_ms": 42,
+  "paths": 24,
+  "steps": 78,
+  "tables": 0,
+  "written": []
+ },
+ "run": {
+  "frame": 0,
+  "leaf_ms": 501,
+  "loaded": [
+   0
+  ],
+  "loop_trials": 0,
+  "loops": 0,
+  "ms": 586,
+  "omega": 35,
+  "omega_ms": 45,
+  "paths": 24,
+  "steps": 78,
+  "tables": 0,
+  "written": []
+ },
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "module_sha256": "91a5ee1e070c56468f2b1aca0dd4c28db2daffa88134eee07e5b764f23cbbf34",
+ "seconds": 2.6
+}

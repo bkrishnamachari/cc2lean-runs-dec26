@@ -1,0 +1,7 @@
+{
+ "id": "guard12",
+ "elf_sha256": "475495ce6837d0196dc79e34d598bd51ed3be3c7f60cb3079ea7b0efa16ff303",
+ "label": "inconclusive",
+ "cause": "symbolic run: no small range for V.shr (V.mul v0.toNat v0.toNat) 2 at pc 131094",
+ "seconds": 0.8
+}
