@@ -1,0 +1,24 @@
+push_up_bad armv7m inconclusive a proof step failed 2.0 1544 
+regrow_bad armv7m inconclusive memory bound not proved 1.7 1543 
+regrow_ok armv7m unconditional  3.4 1585 ['Classical.choice', 'Quot.sound', 'propext'] loops: 1 summaries
+until_zero_noend armv7m inconclusive memory bound not proved 1.3 1529 
+until_zero_bad armv7m inconclusive contract goal not solved 2.9 1552 
+until_zero_short armv7m inconclusive memory bound not proved 2.0 1544 
+eats_itself_bad armv7m inconclusive contract goal not solved 1.9 1549 
+stuck_bad armv7m inconclusive time limit 105.6 3902 
+first_zero_ok armv7m unconditional  2.2 1552 ['Classical.choice', 'Quot.sound', 'propext'] loops: 1 summaries
+first_zero_bad armv7m inconclusive contract goal not solved 2.4 1546 
+forty_bad armv7m inconclusive time limit 105.6 1708 
+until_zero_ok armv7m unconditional  3.9 1575 ['Classical.choice', 'Quot.sound', 'propext'] loops: 1 summaries
+push_up_bad armv6m inconclusive a proof step failed 1.9 1543 
+regrow_bad armv6m inconclusive memory bound not proved 1.6 1544 
+regrow_ok armv6m unconditional  3.4 1585 ['Classical.choice', 'Quot.sound', 'propext'] loops: 1 summaries
+until_zero_noend armv6m inconclusive memory bound not proved 1.3 1530 
+until_zero_bad armv6m inconclusive contract goal not solved 3.0 1552 
+until_zero_short armv6m inconclusive memory bound not proved 2.0 1544 
+eats_itself_bad armv6m inconclusive contract goal not solved 1.9 1551 
+stuck_bad armv6m inconclusive time limit 105.6 3910 
+first_zero_ok armv6m unconditional  2.2 1556 ['Classical.choice', 'Quot.sound', 'propext'] loops: 1 summaries
+first_zero_bad armv6m inconclusive contract goal not solved 2.3 1549 
+forty_bad armv6m inconclusive time limit 105.6 1710 
+until_zero_ok armv6m unconditional  4.0 1576 ['Classical.choice', 'Quot.sound', 'propext'] loops: 1 summaries
