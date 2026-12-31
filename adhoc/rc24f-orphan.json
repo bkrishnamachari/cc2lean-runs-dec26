@@ -1,0 +1,12 @@
+{
+ "tool": "cortexm2lean",
+ "commit": "91bf05f136b0876397f72960ff6d4083bcdee75b",
+ "script": "scratch/orphan.sh",
+ "args": [
+  "fork1",
+  "fork2",
+  "spare_x"
+ ],
+ "build": true,
+ "minutes": 20
+}
