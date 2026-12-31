@@ -1,0 +1,39 @@
+{
+ "name": "rv-d45b-f1",
+ "tool": "rv2lean",
+ "tool_commit": "dfadde24c8bfee93b7c0ca1c91499e14494a66c9",
+ "script": "scratch/rounds.sh",
+ "stage": "script",
+ "args": [
+  "dice_reroll",
+  "tile_square",
+  "scarf_rows",
+  "pond_days"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 1,
+ "timed_out": false,
+ "seconds": 927.7,
+ "lines_total": 5,
+ "output_bytes_total": 547,
+ "memory_limit_mb": 6144,
+ "peak_mb": 4640,
+ "cgroup_peak_mb": 5229,
+ "oom_kills": 0,
+ "lines_left_out": 5,
+ "lines_published": 1,
+ "files": [
+  "dice_reroll.txt",
+  "pond_days.txt",
+  "scarf_rows.txt",
+  "tile_square.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53056992109,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53056992109",
+ "runner_result": "success"
+}

@@ -1,0 +1,53 @@
+⚠ [20/30] Replayed RV2Lean.RoundMatch
+warning: RV2Lean/RoundMatch.lean:54:58: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Build completed successfully (30 jobs).
+{
+ "id": "pond_days",
+ "elf_sha256": "c2ab3fdfa76285076cd811afd3ffe0a75fecbdb23df70834879a4785b6605343",
+ "label": "inconclusive",
+ "cause": "symbolic run: time limit",
+ "rounds": "time limit",
+ "seconds": 240.3
+}
+== build/rounds/pond_days/out/pond_days.probe.log
+note 1320863 steps 2 paths 0 omega 2: open branch at 131220, time 1, facts 0
+note 1320872 steps 6 paths 0 omega 4: open branch at 131244, time 1, facts 1
+note 1320873 steps 7 paths 0 omega 4: end of a path at 131230, facts 2, names 0
+note 1320931 steps 23 paths 1 omega 8: open branch at 131300, time 1, facts 2
+note 1320931 steps 23 paths 1 omega 8: plan for the loop at 131258, asked at 131300
+note 1320973 steps 35 paths 1 omega 10: open branch at 131300, time 1, facts 2, trial
+note 1321046 steps 38 paths 1 omega 12: open branch at 131320, time 1, facts 3, trial
+note 1321136 steps 55 paths 1 omega 15: open branch at 131300, time 1, facts 2, trial
+note 1321255 steps 58 paths 1 omega 17: open branch at 131320, time 1, facts 3, trial
+note 1321293 steps 63 paths 1 omega 19: open branch at 131320, time 1, facts 3, trial
+note 1321347 steps 23 paths 1 omega 20: plan none
+note 1321420 steps 26 paths 1 omega 23: open branch at 131320, time 1, facts 4
+note 1321420 steps 26 paths 1 omega 23: plan for the loop at 131258, asked at 131320
+note 1321464 steps 38 paths 1 omega 25: open branch at 131300, time 1, facts 2, trial
+note 1321535 steps 41 paths 1 omega 27: open branch at 131320, time 1, facts 3, trial
+note 1321622 steps 58 paths 1 omega 30: open branch at 131300, time 1, facts 2, trial
+note 1321735 steps 61 paths 1 omega 32: open branch at 131320, time 1, facts 3, trial
+note 1321773 steps 66 paths 1 omega 34: open branch at 131320, time 1, facts 3, trial
+note 1321821 steps 26 paths 1 omega 35: plan none
+note 1322632 steps 38 paths 1 omega 37: open branch at 131300, time 1, facts 5
+note 1322632 steps 38 paths 1 omega 37: plan for the loop at 131258, asked at 131300
+note 1322677 steps 50 paths 1 omega 39: open branch at 131300, time 1, facts 2, trial
+note 1322749 steps 53 paths 1 omega 41: open branch at 131320, time 1, facts 3, trial
+note 1322836 steps 70 paths 1 omega 44: open branch at 131300, time 1, facts 2, trial
+note 1322949 steps 73 paths 1 omega 46: open branch at 131320, time 1, facts 3, trial
+note 1322986 steps 78 paths 1 omega 48: open branch at 131320, time 1, facts 3, trial
+note 1323034 steps 38 paths 1 omega 49: plan none
+note 1343692 steps 41 paths 1 omega 52: plan for the loop at 131258, asked at 131320
+note 1343692 steps 41 paths 1 omega 52: open branch at 131320, time 1, facts 6
+note 1343736 steps 53 paths 1 omega 54: open branch at 131300, time 1, facts 2, trial
+note 1343809 steps 56 paths 1 omega 56: open branch at 131320, time 1, facts 3, trial
+note 1343899 steps 73 paths 1 omega 59: open branch at 131300, time 1, facts 2, trial
+note 1344024 steps 76 paths 1 omega 61: open branch at 131320, time 1, facts 3, trial
+note 1344064 steps 81 paths 1 omega 63: open branch at 131320, time 1, facts 3, trial
+note 1344112 steps 41 paths 1 omega 64: plan none
+== build/rounds/pond_days/out/*.rounds.log
