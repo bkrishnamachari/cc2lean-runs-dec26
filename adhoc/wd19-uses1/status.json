@@ -1,0 +1,35 @@
+{
+ "name": "wd19-uses1",
+ "tool": "wasm2lean",
+ "tool_commit": "1ea5db22e5f089cd15349b4a2012feb6097d3f70",
+ "script": "scratch/uses.sh",
+ "stage": "script",
+ "args": [
+  "Clip",
+  "D19",
+  "D04"
+ ],
+ "build": true,
+ "minutes": 12,
+ "cores": "0,2",
+ "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 140.5,
+ "lines_total": 6,
+ "output_bytes_total": 197,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2268,
+ "cgroup_peak_mb": 2370,
+ "oom_kills": 0,
+ "lines_left_out": 3,
+ "lines_published": 6,
+ "files": [
+  "uses.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52954715363,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/52954715363",
+ "runner_result": "success"
+}
