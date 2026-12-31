@@ -1,0 +1,32 @@
+{
+ "name": "rvd31-ctlbase",
+ "tool": "rv2lean",
+ "tool_commit": "cfbf0fbd9364ab1a43aaf91f2b89c2cd09ed735b",
+ "script": "scratch/run.sh",
+ "stage": "script",
+ "args": [
+  "ctl_small",
+  "ctl_mask"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 18.8,
+ "lines_total": 7,
+ "output_bytes_total": 390,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2079,
+ "cgroup_peak_mb": 2197,
+ "oom_kills": 0,
+ "lines_left_out": 6,
+ "lines_published": 2,
+ "files": [],
+ "files_skipped": [],
+ "run_id": 53029832647,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53029832647",
+ "runner_result": "success"
+}
