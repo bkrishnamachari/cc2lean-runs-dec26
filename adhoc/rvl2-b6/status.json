@@ -1,0 +1,36 @@
+{
+ "name": "rvl2-b6",
+ "tool": "rv2lean",
+ "tool_commit": "417d2a8f1bbfad4b1e77a013938bf9157519df1c",
+ "script": "scratch/build.sh",
+ "stage": "script",
+ "args": [
+  "slots",
+  "ask"
+ ],
+ "build": false,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 88.7,
+ "lines_total": 3,
+ "output_bytes_total": 32,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2104,
+ "cgroup_peak_mb": 2539,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 3,
+ "files": [
+  "ask.txt",
+  "build.txt",
+  "slots.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52953558368,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/52953558368",
+ "runner_result": "success"
+}

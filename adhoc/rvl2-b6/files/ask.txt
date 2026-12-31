@@ -1,0 +1,68 @@
+Build completed successfully (22 jobs).
+accepted {"frame": 0, "conditional": false, "elf_sha256": "fee66317c48e3f9509d31648a0f6cb5b7745e09aed95363666d676ecb5c12add"}
+{
+ "id": "ask",
+ "elf_sha256": "fee66317c48e3f9509d31648a0f6cb5b7745e09aed95363666d676ecb5c12add",
+ "label": "unconditional",
+ "cause": "",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 2,
+  "loops": 2,
+  "ms": 677,
+  "omega": 168,
+  "omega_ms": 594,
+  "paths": 5,
+  "steps": 65,
+  "written": [
+   1
+  ]
+ },
+ "run": {
+  "frame": 0,
+  "leaf_ms": 1826,
+  "loaded": [],
+  "loop_trials": 2,
+  "loops": 2,
+  "ms": 2894,
+  "omega": 182,
+  "omega_ms": 746,
+  "paths": 5,
+  "steps": 65,
+  "written": [
+   0
+  ]
+ },
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "module_sha256": "a69e29bd83d1a0a9b5856e685128a98af6016bd3baca6c646ce836646ebd8f60",
+ "seconds": 12.4
+}
+-- build/loops/ask/out/ask.contract.log
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/build/loops/ask/out/Contractask.lean:5:5: warning: Variable name `w` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _w
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/build/loops/ask/out/Contractask.lean:8:8: warning: Variable name `n` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _n
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+-- build/loops/ask/out/ask.log
+contract-run {"frame":0,"leaf_ms":1826,"loaded":[],"loop_trials":2,"loops":2,"ms":2894,"omega":182,"omega_ms":746,"paths":5,"steps":65,"written":[0]}
+'RV2Lean.Meetsask.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RV2Lean.Meetsask.inhabited' depends on axioms: [propext, Classical.choice, Quot.sound]
+-- build/loops/ask/out/ask.probe.log
+contract-run {"frame":0,"leaf_ms":0,"loaded":[],"loop_trials":2,"loops":2,"ms":677,"omega":168,"omega_ms":594,"paths":5,"steps":65,"written":[1]}
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/build/loops/ask/out/Probeask.lean:23:8: warning: declaration uses `sorry`
+-- build/loops/ask/out/expected.log
+-- build/loops/ask/out/judge.log
+accepted
