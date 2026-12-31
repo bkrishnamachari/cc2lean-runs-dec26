@@ -1,0 +1,49 @@
+{
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "bytes_checked": 632,
+ "callable": true,
+ "check_seconds": 5.3,
+ "claim": "meets",
+ "contract_sha256": "de849d737b867fc4f8285272fbe06f885751fe6f0fd8f140a588d112dd3296ab",
+ "elf_sha256": "012b3b09b68c090df1900388104cf95112836e0e5ef01933c846fdce6f594384",
+ "label": "unconditional",
+ "limits": {
+  "memory_mb": 6144,
+  "seconds": 300
+ },
+ "peak_mb": 1695,
+ "prover_commit": "9dbd35b2a6a9c6b77ee0b1913d1191f72fa911ae",
+ "prover_sha256": "0c9db4bf1fe801a68758ff6450f071e7e6a0c44edc491a2e154108cd52a44ef9",
+ "runner_commit": "de2d93da7e9443ad076a342b12ebe3afe103d4e3",
+ "runner_sha256": "dcbc8b85146d232d291368c70eb79429cf56a610f79b8d3265543a43501f0be2",
+ "seconds": 8.8,
+ "signature_sha256": "fc98dd4f94aec793463ca896831940369b10811f1c1986431eb2542fb830679a",
+ "writable_data": false,
+ "hosted": {
+  "id": "D48",
+  "tool": "arm2lean",
+  "profile": "a64",
+  "tool_commit": "9dbd35b2a6a9c6b77ee0b1913d1191f72fa911ae",
+  "label": "unconditional",
+  "judge": "accepted",
+  "seconds": 8.8,
+  "judge_seconds": 5.3,
+  "peak_mb": 1695,
+  "image_sha256": "012b3b09b68c090df1900388104cf95112836e0e5ef01933c846fdce6f594384",
+  "wall_seconds": 15.4,
+  "cpu": "AMD EPYC 7763 64-Core Processor",
+  "cores": "0,2",
+  "log_tail": [
+   "-- messages.txt",
+   "loops: 0 summaries, 8 trial runs, at most 7 open conditions at one branch of a path",
+   "'Cohort.A64.D48.meets' depends on axioms: [propext, Classical.choice, Quot.sound]",
+   "'Cohort.A64.D48.callable' depends on axioms: [propext, Classical.choice, Quot.sound]",
+   "meets; no data; Classical.choice, Quot.sound, propext",
+   "callable; no data; Classical.choice, Quot.sound, propext"
+  ]
+ }
+}
