@@ -1,0 +1,35 @@
+{
+ "name": "cmd45-e5-D45-armv7m",
+ "tool": "cortexm2lean",
+ "tool_commit": "281e8a9e6d48851e7f650d30f74a72ce526d17a2",
+ "script": "scratch/many.sh",
+ "stage": "script",
+ "args": [
+  "60",
+  "D45:armv7m"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 19.0,
+ "lines_total": 77,
+ "output_bytes_total": 2454,
+ "memory_limit_mb": 6144,
+ "peak_mb": 371,
+ "cgroup_peak_mb": 436,
+ "oom_kills": 0,
+ "lines_left_out": 1,
+ "lines_published": 77,
+ "files": [
+  "armv7m-D45.txt",
+  "build.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53052131635,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53052131635",
+ "runner_result": "success"
+}
