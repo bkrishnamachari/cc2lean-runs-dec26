@@ -1,0 +1,12 @@
+{
+ "tool": "wasm2lean",
+ "commit": "3ead617789cc9479a0990b905f292d1298667b74",
+ "script": "scratch/run.sh",
+ "args": [
+  "store_const",
+  "store_index",
+  "lab_drop_any"
+ ],
+ "build": true,
+ "minutes": 45
+}
