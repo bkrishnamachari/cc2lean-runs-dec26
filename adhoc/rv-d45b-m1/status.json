@@ -1,0 +1,33 @@
+{
+ "name": "rv-d45b-m1",
+ "tool": "rv2lean",
+ "tool_commit": "d856f3cc17f3460ab38fabe3cd5dbe7f77fb2af0",
+ "script": "scratch/marks.sh",
+ "stage": "script",
+ "args": [
+  "D45"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 30.4,
+ "lines_total": 2,
+ "output_bytes_total": 17,
+ "memory_limit_mb": 6144,
+ "peak_mb": 595,
+ "cgroup_peak_mb": 896,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 2,
+ "files": [
+  "D45.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53024359604,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53024359604",
+ "runner_result": "success"
+}
