@@ -1,0 +1,9 @@
+seat_price armv6m NOT PROVED {'seconds': 1.3, 'peak_mb': 1540, 'label': 'inconclusive', 'cause': 'load from a table at an unknown index', 'elf_sha256': 'def53eb38596255c780605d3849c9b1b14e47e02b870a00
+seat_price armv7m NOT PROVED {'seconds': 1.3, 'peak_mb': 1540, 'label': 'inconclusive', 'cause': 'load from a table at an unknown index', 'elf_sha256': 'b3d28414cdbc6d0c72602e07419708f41d7680deb130cc6
+gauge_volume armv6m NOT PROVED {'seconds': 1.5, 'peak_mb': 1540, 'label': 'inconclusive', 'cause': 'load from a table at an unknown index', 'elf_sha256': '11eb33859a042867739641c72775cc867773ddd167901
+gauge_volume armv7m NOT PROVED {'seconds': 1.5, 'peak_mb': 1547, 'label': 'inconclusive', 'cause': 'load from a table at an unknown index', 'elf_sha256': 'e23e3cb893b19bb2f3afd028041efe35fde0a81428b6d
+latch_of armv6m proved {'seconds': 1.4, 'peak_mb': 1560, 'callable': True, 'check_seconds': 2.4, 'label': 'unconditional', 'claim': 'meets', 'axioms': ['Classical.choice', 'Quot.sound', 'propext'], 'e
+latch_of armv7m proved {'seconds': 1.5, 'peak_mb': 1571, 'callable': True, 'check_seconds': 2.5, 'label': 'unconditional', 'claim': 'meets', 'axioms': ['Classical.choice', 'Quot.sound', 'propext'], 'e
+frost_level armv6m proved {'seconds': 1.5, 'peak_mb': 1551, 'callable': True, 'check_seconds': 2.4, 'label': 'unconditional', 'claim': 'meets', 'axioms': ['Classical.choice', 'Quot.sound', 'propext'],
+frost_level armv7m proved {'seconds': 1.5, 'peak_mb': 1560, 'callable': True, 'check_seconds': 2.4, 'label': 'unconditional', 'claim': 'meets', 'axioms': ['Classical.choice', 'Quot.sound', 'propext'],
+4 of 8 proved

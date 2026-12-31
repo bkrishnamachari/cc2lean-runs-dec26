@@ -1,0 +1,36 @@
+{
+ "name": "cmtab-ex4-base",
+ "tool": "cortexm2lean",
+ "tool_commit": "f01529155835d9e0eb595ba32ad4b73bb5f33025",
+ "script": "scratch/run.sh",
+ "stage": "script",
+ "args": [
+  "seat_price",
+  "gauge_volume",
+  "latch_of",
+  "frost_level"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "Intel(R) Xeon(R) 6973P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 13.4,
+ "lines_total": 9,
+ "output_bytes_total": 1622,
+ "memory_limit_mb": 6144,
+ "peak_mb": 4220,
+ "cgroup_peak_mb": 4710,
+ "oom_kills": 0,
+ "lines_left_out": 8,
+ "lines_published": 2,
+ "files": [
+  "examples.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53022087060,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53022087060",
+ "runner_result": "success"
+}
