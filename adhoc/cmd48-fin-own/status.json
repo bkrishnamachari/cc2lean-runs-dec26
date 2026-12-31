@@ -1,0 +1,40 @@
+{
+ "name": "cmd48-fin-own",
+ "tool": "cortexm2lean",
+ "tool_commit": "29c5649250e67e67b6bb9e417ab014193242362b",
+ "script": "scratch/try.sh",
+ "stage": "script",
+ "args": [
+  "own",
+  "spare_pair",
+  "spare_lanes",
+  "two_gears",
+  "two_prices",
+  "all_short",
+  "dim_lamp"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 111.9,
+ "lines_total": 12,
+ "output_bytes_total": 492,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2423,
+ "cgroup_peak_mb": 2526,
+ "oom_kills": 0,
+ "lines_left_out": 11,
+ "lines_published": 2,
+ "files": [
+  "all.txt",
+  "build.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53018917797,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53018917797",
+ "runner_result": "success"
+}
