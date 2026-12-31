@@ -1,0 +1,39 @@
+{
+ "id": "spill",
+ "elf_sha256": "3fe63ad8894553d751a088f5255e711a4717bcbc56a64c28d48d104be7b819e8",
+ "label": "unconditional",
+ "cause": "",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 1,
+  "loops": 1,
+  "ms": 773,
+  "omega": 39,
+  "omega_ms": 747,
+  "paths": 2,
+  "steps": 11,
+  "written": []
+ },
+ "run": {
+  "frame": 0,
+  "leaf_ms": 96,
+  "loaded": [],
+  "loop_trials": 1,
+  "loops": 1,
+  "ms": 957,
+  "omega": 44,
+  "omega_ms": 815,
+  "paths": 2,
+  "steps": 11,
+  "written": []
+ },
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "module_sha256": "2326c8c7debafbdd01d16c0aba3c6a383cac231939b5d73c15310cddc0a93d35",
+ "seconds": 4.8
+}
