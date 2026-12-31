@@ -1,0 +1,39 @@
+{
+ "id": "p_r_count",
+ "elf_sha256": "ee2a5ea4574a289fd94f8e568863d7c42012973f5a8be0a2349ec2d0b163cefa",
+ "label": "inconclusive",
+ "cause": "proof: contract_arith: open v0\u271d : BitVec 64 s\u271d : Machine.RiscV.State f\u271d\u2076 : v0\u271d.toNat < 4294967296 f\u271d\u2075 : v0\u271d.toNat < 64 f\u271d\u2074 : look s\u271d 2 % 16 = 0 f\u271d\u00b3 : look s\u271d 2 \u2264 s\u271d.memory.length f\u271d\u00b2 : s\u271d.memory.length \u2264 4294967296 f\u271d\u00b9 : V.shr (V.mul v0\u271d.toNat v0\u271d.toNat) 6 = 0 hpre\u271d : v0\u271d.toNat < 4294967296 \u2227 v0\u271d.toNat < 64 f\u271d : True \u22a2 1 = List.foldl (fun r i => V.xor (r * 3) i) 1 (List.range (v0\u271d.toNat * v0\u271d.toNat / 64 ",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [
+   1
+  ],
+  "loop_trials": 0,
+  "loops": 0,
+  "ms": 218,
+  "omega": 75,
+  "omega_ms": 102,
+  "paths": 63,
+  "steps": 2664,
+  "tables": 0,
+  "written": []
+ },
+ "run": {
+  "frame": 0,
+  "leaf_ms": 4155,
+  "loaded": [
+   0
+  ],
+  "loop_trials": 0,
+  "loops": 0,
+  "ms": 4713,
+  "omega": 211,
+  "omega_ms": 141,
+  "paths": 63,
+  "steps": 2664,
+  "tables": 0,
+  "written": []
+ },
+ "seconds": 7.5
+}
