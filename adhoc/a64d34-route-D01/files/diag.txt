@@ -1,0 +1,10 @@
+D01 MeetsContractAnyData: proved (not judged), 139.6 s, 5401 MB, loops message: 0 summaries, 7 trial runs, 254 open conditions
+  error lines 0, general cause of the first: none
+  MeetsContractAnyData: steps logged 18163, path ends (contract goals) 525, splits logged 7
+  path ends at seconds: first 0.5, last 67.8; by 30 s: 255 219 51 0 0 0 0 0 0 0
+  loop 1: no summary: a loop reads what it stores: 4 times
+  loop 2: plan with 1 bounds: 2 times
+  open goals logged: 7, kinds: 3
+    4 x (first at 0.8 s): order | size 0+ | words toNat:1 | index hypothesis no | loop index left no
+    2 x (first at 1.0 s): equation | size 0+ | words  | index hypothesis no | loop index left no
+    1 x (first at 0.7 s): not equation | size 0+ | words  | index hypothesis no | loop index left no
