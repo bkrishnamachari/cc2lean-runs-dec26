@@ -1,0 +1,18 @@
+{
+ "tool": "arm2lean",
+ "commit": "822e09a066eefb59c42204e957ab54037a617a25",
+ "script": "scratch/rv10/run.sh",
+ "args": [
+  "tint_ok",
+  "tint_last",
+  "tint_few",
+  "scan_ok",
+  "scan_less",
+  "scan_weak",
+  "uptols_ok",
+  "uptols_short",
+  "uptols_endless"
+ ],
+ "build": true,
+ "minutes": 45
+}
