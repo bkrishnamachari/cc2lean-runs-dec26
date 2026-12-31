@@ -1,0 +1,40 @@
+{
+ "name": "rrv60-d",
+ "tool": "rv2lean",
+ "tool_commit": "093d77a386ef0bd6ef45e87b2c2f28b73bf771fe",
+ "script": "scratch/own.sh",
+ "stage": "script",
+ "args": [
+  "d-",
+  "y-"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 327.3,
+ "lines_total": 6,
+ "output_bytes_total": 1220,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2124,
+ "cgroup_peak_mb": 2207,
+ "oom_kills": 0,
+ "lines_left_out": 5,
+ "lines_published": 3,
+ "files": [
+  "d-cut.json",
+  "d-door.json",
+  "d-edge2.json",
+  "d-four.json",
+  "d-rung.json",
+  "summary.txt",
+  "y-cut.json"
+ ],
+ "files_skipped": [],
+ "run_id": 53010033595,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53010033595",
+ "runner_result": "success"
+}
