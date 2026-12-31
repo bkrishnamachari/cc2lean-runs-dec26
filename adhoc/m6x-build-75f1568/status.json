@@ -1,0 +1,31 @@
+{
+ "name": "m6x-build-75f1568",
+ "tool": "cortexm2lean",
+ "tool_commit": "75f1568f274684cd81003544fc3be38df4949fd5",
+ "script": "scratch/build.sh",
+ "stage": "script",
+ "args": [],
+ "build": false,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 59.9,
+ "lines_total": 2,
+ "output_bytes_total": 22,
+ "memory_limit_mb": 6144,
+ "peak_mb": 435,
+ "cgroup_peak_mb": 800,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 2,
+ "files": [
+  "build.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52963962341,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/52963962341",
+ "runner_result": "success"
+}
