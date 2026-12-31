@@ -1,0 +1,42 @@
+{
+ "name": "wd31-ctrl4-head",
+ "tool": "wasm2lean",
+ "tool_commit": "6fff00a84f42596791a5b636cf63a50a5aecf5ea",
+ "script": "scratch/own.sh",
+ "stage": "script",
+ "args": [
+  "bench/contracts/example-runs",
+  "runs",
+  "seat_zone",
+  "west_class",
+  "ctl_small",
+  "ctl_mask"
+ ],
+ "build": true,
+ "minutes": 25,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 38.3,
+ "lines_total": 4,
+ "output_bytes_total": 1004,
+ "memory_limit_mb": 6144,
+ "peak_mb": 1292,
+ "cgroup_peak_mb": 1389,
+ "oom_kills": 0,
+ "lines_left_out": 4,
+ "lines_published": 1,
+ "files": [
+  "ctl_mask.txt",
+  "ctl_small.txt",
+  "rows.txt",
+  "seat_zone.txt",
+  "west_class.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53040084431,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53040084431",
+ "runner_result": "success"
+}
