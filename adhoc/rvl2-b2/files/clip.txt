@@ -1,0 +1,195 @@
+Build completed successfully (22 jobs).
+{
+ "id": "clip",
+ "elf_sha256": "ca03308b8c05b22e0603609163371c24915dfa0f05ed1f5909d53a6e9263a70d",
+ "label": "inconclusive",
+ "cause": "proof: contract_arith: open case refine_1 v0\u271d v1\u271d : BitVec 64 r0\u271d r1\u271d : List (BitVec 8) p0\u271d p1\u271d : Nat s\u271d : Machine.RiscV.State i\u271d : Nat f\u271d\u00b9\u2078 : v0\u271d.toNat \u2264 60 f\u271d\u00b9\u2077 : v1\u271d.toNat \u2264 60 f\u271d\u00b9\u2076 : r0\u271d.length = v0\u271d.toNat f\u271d\u00b9\u2075 : r1\u271d.length = 62 f\u271d\u00b9\u2074 : look s\u271d 2 % 16 = 0 f\u271d\u00b9\u00b3 : look s\u271d 2 \u2264 s\u271d.memory.length f\u271d\u00b9\u00b2 : s\u271d.memory.length \u2264 4294967296 f\u271d\u00b9\u00b9 : p0\u271d + r0\u271d.length < 4294967296 f\u271d\u00b9\u2070 : p1\u271d + r1\u271d.length < 4294967296 f",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 2,
+  "loops": 2,
+  "ms": 5725,
+  "omega": 174,
+  "omega_ms": 970,
+  "paths": 4,
+  "steps": 38,
+  "written": []
+ },
+ "run": {
+  "frame": 0,
+  "leaf_ms": 527,
+  "loaded": [],
+  "loop_trials": 2,
+  "loops": 2,
+  "ms": 16499,
+  "omega": 185,
+  "omega_ms": 1119,
+  "paths": 4,
+  "steps": 38,
+  "written": []
+ },
+ "seconds": 24.6
+}
+{
+ "id": "clip",
+ "elf_sha256": "ca03308b8c05b22e0603609163371c24915dfa0f05ed1f5909d53a6e9263a70d",
+ "label": "inconclusive",
+ "cause": "proof: contract_arith: open case refine_1 v0\u271d v1\u271d : BitVec 64 r0\u271d r1\u271d : List (BitVec 8) p0\u271d p1\u271d : Nat s\u271d : Machine.RiscV.State i\u271d : Nat f\u271d\u00b9\u2078 : v0\u271d.toNat \u2264 60 f\u271d\u00b9\u2077 : v1\u271d.toNat \u2264 60 f\u271d\u00b9\u2076 : r0\u271d.length = v0\u271d.toNat f\u271d\u00b9\u2075 : r1\u271d.length = 62 f\u271d\u00b9\u2074 : look s\u271d 2 % 16 = 0 f\u271d\u00b9\u00b3 : look s\u271d 2 \u2264 s\u271d.memory.length f\u271d\u00b9\u00b2 : s\u271d.memory.length \u2264 4294967296 f\u271d\u00b9\u00b9 : p0\u271d + r0\u271d.length < 4294967296 f\u271d\u00b9\u2070 : p1\u271d + r1\u271d.length < 4294967296 f",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 2,
+  "loops": 2,
+  "ms": 5725,
+  "omega": 174,
+  "omega_ms": 970,
+  "paths": 4,
+  "steps": 38,
+  "written": []
+ },
+ "run": {
+  "frame": 0,
+  "leaf_ms": 527,
+  "loaded": [],
+  "loop_trials": 2,
+  "loops": 2,
+  "ms": 16499,
+  "omega": 185,
+  "omega_ms": 1119,
+  "paths": 4,
+  "steps": 38,
+  "written": []
+ },
+ "seconds": 24.6
+}
+-- build/loops/clip/out/clip.contract.log
+-- build/loops/clip/out/clip.log
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/build/loops/clip/out/Meetsclip.lean:28:33: error: contract_arith: open
+case refine_1
+v0✝ v1✝ : BitVec 64
+r0✝ r1✝ : List (BitVec 8)
+p0✝ p1✝ : Nat
+s✝ : Machine.RiscV.State
+i✝ : Nat
+f✝¹⁸ : v0✝.toNat ≤ 60
+f✝¹⁷ : v1✝.toNat ≤ 60
+f✝¹⁶ : r0✝.length = v0✝.toNat
+f✝¹⁵ : r1✝.length = 62
+f✝¹⁴ : look s✝ 2 % 16 = 0
+f✝¹³ : look s✝ 2 ≤ s✝.memory.length
+f✝¹² : s✝.memory.length ≤ 4294967296
+f✝¹¹ : p0✝ + r0✝.length < 4294967296
+f✝¹⁰ : p1✝ + r1✝.length < 4294967296
+f✝⁹ : 0 < p0✝
+f✝⁸ : 0 < p1✝
+f✝⁷ : i✝ < 4294967296
+f✝⁶ : i✝ ≤ V.add v1✝.toNat 4294967295
+f✝⁵ : V.ltu v1✝.toNat v0✝.toNat
+f✝⁴ : ¬v1✝.toNat = 0
+f✝³ : V.add (V.add p0✝ i✝) 1 = V.add p0✝ v1✝.toNat
+f✝² : True
+f✝¹ : r0✝ = [] ∨ p0✝ + r0✝.length ≤ s✝.memory.length
+f✝ : r1✝ = [] ∨ p1✝ + r1✝.length ≤ s✝.memory.length
+hpre✝ : ((v0✝.toNat ≤ 60 ∧ v1✝.toNat ≤ 60) ∧ r0✝.length = v0✝.toNat) ∧ r1✝.length = 62
+⊢ r1✝.length =
+    (1#8 :: BitVec.ofNat 8 v1✝.toNat :: (List.take v1✝.toNat r0✝ ++ List.drop (v1✝.toNat + 1 + 1) r1✝)).length
+omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  j ≥ 63
+  0 ≤ i ≤ 59
+  0 ≤ h ≤ 4294967295
+  h - i ≤ 0
+  0 ≤ g ≤ 4294967295
+  4294967296*f + g ≥ 1
+  e ≥ 1
+  0 ≤ d ≤ 268435455
+  0 ≤ c ≤ 60
+  c - i ≥ 2
+  c + e ≤ 4294967295
+  0 ≤ b ≤ 4294967296
+  b - 16*d ≥ 0
+  1 ≤ a ≤ 4294967233
+where
+ a := ↑x3
+ b := ↑x7
+ c := ↑x15
+ d := ↑x10 / 16
+ e := ↑x14
+ f := ↑(x28 + 1) / 4294967296
+ g := ↑x29
+ h := ↑x34
+ i := ↑x37
+ j := ↑x1
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/build/loops/clip/out/Meetsclip.lean:28:33: error: contract_arith: open
+case refine_1
+v0✝ v1✝ : BitVec 64
+r0✝ r1✝ : List (BitVec 8)
+p0✝ p1✝ : Nat
+s✝ : Machine.RiscV.State
+i✝ : Nat
+f✝¹⁸ : v0✝.toNat ≤ 60
+f✝¹⁷ : v1✝.toNat ≤ 60
+f✝¹⁶ : r0✝.length = v0✝.toNat
+f✝¹⁵ : r1✝.length = 62
+f✝¹⁴ : look s✝ 2 % 16 = 0
+f✝¹³ : look s✝ 2 ≤ s✝.memory.length
+f✝¹² : s✝.memory.length ≤ 4294967296
+f✝¹¹ : p0✝ + r0✝.length < 4294967296
+f✝¹⁰ : p1✝ + r1✝.length < 4294967296
+f✝⁹ : 0 < p0✝
+f✝⁸ : 0 < p1✝
+f✝⁷ : i✝ < 4294967296
+f✝⁶ : i✝ ≤ V.add v0✝.toNat 4294967295
+f✝⁵ : ¬V.ltu v1✝.toNat v0✝.toNat
+f✝⁴ : ¬v0✝.toNat = 0
+f✝³ : V.add (V.add p0✝ i✝) 1 = V.add p0✝ v0✝.toNat
+f✝² : True
+f✝¹ : r0✝ = [] ∨ p0✝ + r0✝.length ≤ s✝.memory.length
+f✝ : r1✝ = [] ∨ p1✝ + r1✝.length ≤ s✝.memory.length
+hpre✝ : ((v0✝.toNat ≤ 60 ∧ v1✝.toNat ≤ 60) ∧ r0✝.length = v0✝.toNat) ∧ r1✝.length = 62
+⊢ r1✝.length =
+    (1#8 :: BitVec.ofNat 8 v0✝.toNat :: (List.take v1✝.toNat r0✝ ++ List.drop (r0✝.length + 1 + 1) r1✝)).length
+omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  j ≥ 63
+  0 ≤ i ≤ 4294967295
+  4294967296*h + i ≥ 1
+  0 ≤ g ≤ 60
+  0 ≤ f ≤ 59
+  f - g ≤ -1
+  0 ≤ e ≤ 4294967295
+  e - f ≤ 0
+  d ≥ 1
+  d + f ≤ 4294967294
+  0 ≤ c ≤ 268435455
+  0 ≤ b ≤ 4294967296
+  b - 16*c ≥ 0
+  1 ≤ a ≤ 4294967233
+where
+ a := ↑x3
+ b := ↑x7
+ c := ↑x10 / 16
+ d := ↑x14
+ e := ↑x24
+ f := ↑x26
+ g := ↑x30
+ h := ↑(x34 + 1) / 4294967296
+ i := ↑x35
+ j := ↑x1
+contract-run {"frame":0,"leaf_ms":527,"loaded":[],"loop_trials":2,"loops":2,"ms":16499,"omega":185,"omega_ms":1119,"paths":4,"steps":38,"written":[]}
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/build/loops/clip/out/Meetsclip.lean:57:223: error: Tactic `decide` proved that the proposition
+  clip.contract.pre
+      { scalars := [16#64, 16#64],
+        regions :=
+          [[0#8, 0#8, 0#8, 0#8, 0#8, 0#8, 0#8, 0#8, 0#8, 0#8, 0#8, 0#8, 0#8, 0#8, 0#8, 0#8],
+            [0#8, 0#8, 0#8, 0#8, 0#8, 0#8, 0#8, 0#8, 0#8, 0#8, 0#8, 0#8, 0#8, 0#8, 0#8, 0#8]] } =
+    true
+is false
+'RV2Lean.Meetsclip.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'RV2Lean.Meetsclip.inhabited' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+-- build/loops/clip/out/clip.probe.log
+contract-run {"frame":0,"leaf_ms":0,"loaded":[],"loop_trials":2,"loops":2,"ms":5725,"omega":174,"omega_ms":970,"paths":4,"steps":38,"written":[]}
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/build/loops/clip/out/Probeclip.lean:23:8: warning: declaration uses `sorry`

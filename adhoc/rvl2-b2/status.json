@@ -1,0 +1,36 @@
+{
+ "name": "rvl2-b2",
+ "tool": "rv2lean",
+ "tool_commit": "eaf3e3c24aa71198d71d38d454506bd2007a15d6",
+ "script": "scratch/build.sh",
+ "stage": "script",
+ "args": [
+  "join",
+  "clip"
+ ],
+ "build": false,
+ "minutes": 20,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 80.1,
+ "lines_total": 3,
+ "output_bytes_total": 32,
+ "memory_limit_mb": 6144,
+ "peak_mb": 526,
+ "cgroup_peak_mb": 1003,
+ "oom_kills": 0,
+ "lines_left_out": 1,
+ "lines_published": 3,
+ "files": [
+  "build.txt",
+  "clip.txt",
+  "join.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52949293700,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/52949293700",
+ "runner_result": "success"
+}
