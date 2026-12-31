@@ -1,0 +1,18 @@
+{
+ "tool": "arm2lean",
+ "commit": "db4a3dfb177baa4e3a64a8b8806a29900220885b",
+ "script": "scratch/run.sh",
+ "args": [
+  "r_shift",
+  "r_count",
+  "q_turns",
+  "r_scale",
+  "own_scale",
+  "own_loop",
+  "v_mask",
+  "v_chain",
+  "v_spin"
+ ],
+ "build": true,
+ "minutes": 40
+}
