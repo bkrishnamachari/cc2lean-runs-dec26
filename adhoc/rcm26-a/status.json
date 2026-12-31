@@ -1,0 +1,36 @@
+{
+ "name": "rcm26-a",
+ "tool": "cortexm2lean",
+ "tool_commit": "4d80b5cea738343851c6abd364ef48456bdf9c8b",
+ "script": "scratch/run.sh",
+ "stage": "script",
+ "args": [
+  "fills40_ok",
+  "fills8_ok",
+  "fills40_corner_bad",
+  "fills40_empty_bad"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 1177.0,
+ "lines_total": 1,
+ "output_bytes_total": 38,
+ "memory_limit_mb": 6144,
+ "peak_mb": 4412,
+ "cgroup_peak_mb": 4905,
+ "oom_kills": 0,
+ "lines_left_out": 1,
+ "lines_published": 1,
+ "files": [
+  "rows.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52967541955,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/52967541955",
+ "runner_result": "success"
+}
