@@ -1,0 +1,51 @@
+model name	: AMD EPYC 7763 64-Core Processor
+seq build exit 0
+seq armv6m D42 unconditional  281.2 s 2563 MB, check 44.9 s
+seq steps splits omegas 13980 32 3949
+seq seconds from first to last event 268.1 threads 1
+seq path  omegaProve     own    49.4 s  with inner    59.5 s  times 4045
+seq path  next           own    40.4 s  with inner    40.5 s  times 14224
+seq leaf  solveMout      own    30.8 s  with inner    94.0 s  times 66
+seq path  run            own    26.0 s  with inner   268.1 s  times 1
+seq leaf  omegaProve     own    24.4 s  with inner    33.2 s  times 1218
+seq leaf  truthProve     own    17.5 s  with inner    17.5 s  times 2916
+seq path  step           own    13.6 s  with inner   124.6 s  times 14013
+seq leaf  solveValue     own    11.8 s  with inner    94.1 s  times 3265
+seq path  iso theorem    own    10.2 s  with inner    10.2 s  times 64
+seq path  natFacts       own    10.1 s  with inner    10.1 s  times 6431
+seq leaf  natFacts       own     8.8 s  with inner     8.8 s  times 2402
+seq path  truthProve     own     8.2 s  with inner     8.2 s  times 1390
+seq path  resolve        own     6.5 s  with inner     6.5 s  times 3959
+seq leaf  cm_post        own     5.9 s  with inner     6.8 s  times 33
+seq path  decideP        own     1.5 s  with inner    12.0 s  times 2255
+seq leaf  prepare        own     0.7 s  with inner     4.6 s  times 3167
+seq leaf  decideP        own     0.6 s  with inner    12.6 s  times 1022
+seq leaf  leaf           own     0.5 s  with inner   101.5 s  times 33
+seq leaf  truth          own     0.5 s  with inner     8.6 s  times 1056
+seq path  renorm         own     0.4 s  with inner     0.4 s  times 65
+seq path  evC            own     0.2 s  with inner     0.2 s  times 14224
+seq leaf  cm_solve       own     0.0 s  with inner    94.1 s  times 33
+seq path  symLoad        own     0.0 s  with inner     0.3 s  times 118
+seq path  absorb         own     0.0 s  with inner     0.4 s  times 96
+seq leaf  exponents      own     0.0 s  with inner     0.0 s  times 33
+seq path  splitFor       own     0.0 s  with inner     0.5 s  times 2
+seq path  iso share      own     0.0 s  with inner     0.0 s  times 64
+seq leaf  outList        own     0.0 s  with inner     0.0 s  times 66
+seq leaves 33 seconds largest [6.6, 6.0, 6.0, 5.6, 5.3, 5.2, 5.0, 4.7, 4.6, 4.3, 4.1, 4.0] median 3.08
+seq D42_meets.out
+	.olean serialization 9.75s
+	attribute application 0.0199ms
+	congr simp thm 909ms
+	elaboration 1.95s
+	fix level params 2.66ms
+	import 432ms
+	initialization 32.9ms
+	instantiate metavars 13.1ms
+	interpretation 135s
+	linting 2.22ms
+	parsing 0.716ms
+	share common exprs 49.5ms
+	simp 60.4s
+	tactic execution 55.9s
+	type checking 46.3s
+	typeclass inference 16.2s
