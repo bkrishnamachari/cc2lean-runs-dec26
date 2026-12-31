@@ -1,0 +1,34 @@
+{
+ "name": "review-a64-14-add-base",
+ "tool": "arm2lean",
+ "tool_commit": "fd9d94080311944d3e212cd0f06a40c92c7700c2",
+ "script": "scratch/run.sh",
+ "stage": "script",
+ "args": [
+  "v_add"
+ ],
+ "build": true,
+ "minutes": 40,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 12.3,
+ "lines_total": 1,
+ "output_bytes_total": 72,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2320,
+ "cgroup_peak_mb": 2384,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 1,
+ "files": [
+  "rows.txt",
+  "v_add.out"
+ ],
+ "files_skipped": [],
+ "run_id": 53038154230,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53038154230",
+ "runner_result": "success"
+}
