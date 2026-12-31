@@ -1,0 +1,155 @@
+{
+ "id": "r_shift",
+ "sha256": "64212b59c15eed86ff418a17dfd5d72d8cdd94004e72862e1181d7b6e7825ab2",
+ "label": "inconclusive",
+ "cause": "leaf open: r_shift.contract.post { scalars := [x0, x1], regions := [] } { ret := BitVec.ofNat 64 ((bin32 IBinOp.shl (BitVec.ofNat 32 (x1.toNat % 4294967296)) (BitVec.ofNat 32 (Nat.shiftRight 3917234162235342948269756178015404740358150971096151088318507377753429685039857449668308205793738571209831664",
+ "seconds": 1.5,
+ "cpu": 1.6,
+ "rss_mb": 1950.08984375,
+ "all_lengths": false
+}
+/tmp/o-r_shift/Proof.lean:92:0: error: leaf open: r_shift.contract.post { scalars := [x0, x1], regions := [] }
+    {
+      ret :=
+        BitVec.ofNat 64
+          ((bin32 IBinOp.shl (BitVec.ofNat 32 (x1.toNat % 4294967296))
+                (BitVec.ofNat 32
+                  (Nat.shiftRight
+                      391723416223534294826975617801540474035815097109615108831850737775342968503985744966830820579373857120983166431935612614118796519619051279871038519582922521832092246253203742987325873199156203346225937011842348109708826775236991008071353600
+                      (8 *
+                        (bin32 IBinOp.shrU
+                            (BitVec.ofNat 32
+                              (bin32 IBinOp.mul (BitVec.ofNat 32 (x0.toNat % 4294967296))
+                                  (BitVec.ofNat 32 (x0.toNat % 4294967296))).toNat)
+                            6#32).toNat) %
+                    256))).toNat %
+            4294967296),
+      regions := [] } =
+  true
+steps [(bounds, (3, 1)), (facts, (3, 0)), (hyps, (2, 15)), (absurdQ, (1, 1)), (search, (6, 0))]
+note tables: the cases first (few values: true)
+note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 2)
+note any contents of the data segments: leaves 1, only steer: false
+steps [(bounds, (37, 4)), (kernel case, (33, 2)), (absurdQ, (34, 14)), (address, (2, 0)), (splitGoal, (19, 20)), (allExcluded, (2, 0)), (condNorm, (19, 9)), (table bound, (1, 2)), (facts, (37, 0)), (simpTarget, (35, 75)), (bounds of the input, (1, 5)), (hyps, (75, 173)), (exfalso, (19, 23)), (leaf, (38, 203)), (finish, (33, 207)), (kernel run, (36, 1)), (block rule, (2, 7)), (normalize, (35, 53)), (simpHyps, (35, 7)), (lastAbsurd, (2, 21)), (absurdT, (2, 74)), (search, (42, 2))]
+note tables: the cases first (few values: true)
+note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 2)
+note not excluded: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+x1 : BitVec 64
+ht1 : x1.toNat < 4294967296
+left✝ : x0.toNat < 4294967296
+right✝ : x1.toNat < 4294967296
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hgt : 16 < x0.toNat
+hp : True
+hpc : x0.toNat ≤ 59
+⊢ False
+note values at the upper end of x0.toNat
+note not excluded: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+x1 : BitVec 64
+ht1 : x1.toNat < 4294967296
+left✝ : x0.toNat < 4294967296
+right✝ : x1.toNat < 4294967296
+hne✝¹⁴ : ¬x0.toNat = 4294967295
+hne✝¹³ : ¬x0.toNat = 4294967294
+hne✝¹² : ¬x0.toNat = 4294967293
+hne✝¹¹ : ¬x0.toNat = 4294967292
+hne✝¹⁰ : ¬x0.toNat = 4294967291
+hne✝⁹ : ¬x0.toNat = 4294967290
+hne✝⁸ : ¬x0.toNat = 4294967289
+hne✝⁷ : ¬x0.toNat = 4294967288
+hne✝⁶ : ¬x0.toNat = 4294967287
+hne✝⁵ : ¬x0.toNat = 4294967286
+hne✝⁴ : ¬x0.toNat = 4294967285
+hne✝³ : ¬x0.toNat = 4294967284
+hne✝² : ¬x0.toNat = 4294967283
+hne✝¹ : ¬x0.toNat = 4294967282
+hne✝ : ¬x0.toNat = 4294967281
+hne : ¬x0.toNat = 4294967280
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hgt : 16 < x0.toNat
+hp : True
+hpc : x0.toNat ≤ 59
+⊢ False
+note tables: no proof by cases: path not excluded (code 2, Wasm2Lean.Contract.T.o32
+  (Wasm2Lean.IBinOp.add)
+  (Wasm2Lean.Contract.T.o32
+    (Wasm2Lean.IBinOp.shrU)
+    (Wasm2Lean.Contract.T.o32 (Wasm2Lean.IBinOp.mul) (Wasm2Lean.Contract.T.v 32 1) (Wasm2Lean.Contract.T.v 32 1))
+    (Wasm2Lean.Contract.T.c 6))
+  (Wasm2Lean.Contract.T.c 1024)): x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+x1 : BitVec 64
+ht1 : x1.toNat < 4294967296
+left✝ : x0.toNat < 4294967296
+right✝ : x1.toNat < 4294967296
+hgt : ¬x0.toNat ≤ 16
+hne✝¹⁴ : ¬x0.toNat = 4294967295
+hne✝¹³ : ¬x0.toNat = 4294967294
+hne✝¹² : ¬x0.toNat = 4294967293
+hne✝¹¹ : ¬x0.toNat = 4294967292
+hne✝¹⁰ : ¬x0.toNat = 4294967291
+hne✝⁹ : ¬x0.toNat = 4294967290
+hne✝⁸ : ¬x0.toNat = 4294967289
+hne✝⁷ : ¬x0.toNat = 4294967288
+hne✝⁶ : ¬x0.toNat = 4294967287
+hne✝⁵ : ¬x0.toNat = 4294967286
+hne✝⁴ : ¬x0.toNat = 4294967285
+hne✝³ : ¬x0.toNat = 4294967284
+hne✝² : ¬x0.toNat = 4294967283
+hne✝¹ : ¬x0.toNat = 4294967282
+hne✝ : ¬x0.toNat = 4294967281
+hne : ¬x0.toNat = 4294967280
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66672 ≤ (ps.getD k 0#32).toNat
+hpc :
+  Wasm2Lean.Contract.b2n (Wasm2Lean.I32.rel Wasm2Lean.IRelOp.gtU (BitVec.ofNat 32 (x0.toNat % 4294967296)) 59#32) = 0
+⊢ False
+note constant tables under conditions of the path: 3 leaves
+note table index: at most 54, table to 99
+note tables: leaf open: r_shift.contract.post { scalars := [x0, x1], regions := [] }
+    {
+      ret :=
+        BitVec.ofNat 64
+          ((Wasm2Lean.Contract.bin32 Wasm2Lean.IBinOp.shl (BitVec.ofNat 32 (x1.toNat % 4294967296))
+                (BitVec.ofNat 32
+                  (Nat.shiftRight
+                      391723416223534294826975617801540474035815097109615108831850737775342968503985744966830820579373857120983166431935612614118796519619051279871038519582922521832092246253203742987325873199156203346225937011842348109708826775236991008071353600
+                      (8 *
+                        (Wasm2Lean.Contract.bin32 Wasm2Lean.IBinOp.shrU
+                            (BitVec.ofNat 32
+                              (Wasm2Lean.Contract.bin32 Wasm2Lean.IBinOp.mul (BitVec.ofNat 32 (x0.toNat % 4294967296))
+                                  (BitVec.ofNat 32 (x0.toNat % 4294967296))).toNat)
+                            6#32).toNat) %
+                    256))).toNat %
+            4294967296),
+      regions := [] } =
+  true
+note failed: now all lengths at once
+note a return
+note regions done
+note simp done
+note simp 2 done
+note return done
+note no proof with loops: load outside the memory: x0.toNat * x0.toNat % 4294967296 / 64 + 1024 + 1 ≤ sz
+from [BitVec 64,
+ x0.toNat < 4294967296,
+ BitVec 64,
+ x1.toNat < 4294967296,
+ x0.toNat < 4294967296,
+ x1.toNat < 4294967296,
+ List (Nat × Nat),
+ Type,
+ Wasm2Lean.Host σ,
+ Wasm2Lean.World σ,
+ Nat,
+ Nat,
+ host.indirect = none,
+ 66672 ≤ sz,
+ sz ≤ 4294967296,
+ ¬59 < x0.toNat]
+/tmp/o-r_shift/Proof.lean:94:0: error: P_r_shift is not proved

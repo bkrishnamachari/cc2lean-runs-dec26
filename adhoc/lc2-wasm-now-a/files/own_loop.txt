@@ -1,0 +1,240 @@
+{
+ "id": "own_loop",
+ "sha256": "acab82280307e25a32d02a33d5fcfd7fdd8d1c57952770c5a849fff58319e74f",
+ "label": "inconclusive",
+ "cause": "leaf open: own_loop.contract.post { scalars := [x0], regions := [] } { ret := BitVec.ofNat 64 ((bin32 IBinOp.xor (BitVec.ofNat 32 (bin32 IBinOp.mul (BitVec.ofNat 32 (bin32 IBinOp.xor (BitVec.ofNat 32 (bin32 IBinOp.mul (BitVec.ofNat 32 (bin32 IBinOp.xor (BitVec.ofNat 32 (bin32 IBinOp.mul (BitVec.ofNa",
+ "seconds": 1.5,
+ "cpu": 1.6,
+ "rss_mb": 1950.85546875,
+ "all_lengths": false
+}
+/tmp/o-own_loop/Proof.lean:93:0: error: leaf open: own_loop.contract.post { scalars := [x0], regions := [] }
+    {
+      ret :=
+        BitVec.ofNat 64
+          ((bin32 IBinOp.xor
+                (BitVec.ofNat 32
+                  (bin32 IBinOp.mul
+                      (BitVec.ofNat 32
+                        (bin32 IBinOp.xor
+                            (BitVec.ofNat 32
+                              (bin32 IBinOp.mul
+                                  (BitVec.ofNat 32
+                                    (bin32 IBinOp.xor
+                                        (BitVec.ofNat 32
+                                          (bin32 IBinOp.mul
+                                              (BitVec.ofNat 32
+                                                (bin32 IBinOp.xor (5#32)
+                                                    (BitVec.ofNat 32
+                                                      (Nat.shiftRight
+                                                          3416438695900941829002644921348847120660921232096917382005272088153896299220882703531123257605322651322444919588977509087786123456991095453228566673818916541409594600767688817809668087263763899054409883674334828629505
+                                                          (8 *
+                                                            (bin32 IBinOp.shrU
+                                                                (BitVec.ofNat 32
+                                                                  (bin32 IBinOp.mul
+                                                                      (BitVec.ofNat 32 (x0.toNat % 4294967296))
+                                                                      (BitVec.ofNat 32 (x0.toNat % 4294967296))).toNat)
+                                                                5#32).toNat) %
+                                                        256))).toNat)
+                                              5#32).toNat)
+                                        (BitVec.ofNat 32
+                                          (Nat.shiftRight
+                                              13345463655863054019541581724018934065081723562878583523458094094351157418831573060668450225020791606728300467144443394874164544753871466614174088569605142739881228909248784444569015965874077730681288608102870424334
+                                              (8 *
+                                                (bin32 IBinOp.shrU
+                                                    (BitVec.ofNat 32
+                                                      (bin32 IBinOp.mul (BitVec.ofNat 32 (x0.toNat % 4294967296))
+                                                          (BitVec.ofNat 32 (x0.toNat % 4294967296))).toNat)
+                                                    5#32).toNat) %
+                                            256))).toNat)
+                                  5#32).toNat)
+                            (BitVec.ofNat 32
+                              (Nat.shiftRight
+                                  52130717405715054763834303609448961191725482667494466888508180056059208667310832268236133691487467213782423699782982011227205252944810416461617533475020088827661050426753064236597718616695616135473783625401837595
+                                  (8 *
+                                    (bin32 IBinOp.shrU
+                                        (BitVec.ofNat 32
+                                          (bin32 IBinOp.mul (BitVec.ofNat 32 (x0.toNat % 4294967296))
+                                              (BitVec.ofNat 32 (x0.toNat % 4294967296))).toNat)
+                                        5#32).toNat) %
+                                256))).toNat)
+                      5#32).toNat)
+                (BitVec.ofNat 32
+                  (Nat.shiftRight
+                      203635614866074432671227748474410004655177666669900261283235078343981283856682938547797397232372918803837592577277273481356270519315665689303193490136797221983050978229504157174209838346467250529194467286725928
+                      (8 *
+                        (bin32 IBinOp.shrU
+                            (BitVec.ofNat 32
+                              (bin32 IBinOp.mul (BitVec.ofNat 32 (x0.toNat % 4294967296))
+                                  (BitVec.ofNat 32 (x0.toNat % 4294967296))).toNat)
+                            5#32).toNat) %
+                    256))).toNat %
+            4294967296),
+      regions := [] } =
+  true
+steps [(bounds, (3, 1)), (facts, (3, 0)), (hyps, (2, 14)), (absurdQ, (1, 0)), (search, (6, 0))]
+note tables: the cases first (few values: true)
+note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 2)
+note any contents of the data segments: leaves 1, only steer: false
+steps [(bounds, (37, 2)), (kernel case, (33, 2)), (absurdQ, (34, 8)), (address, (2, 1)), (splitGoal, (19, 26)), (allExcluded, (2, 0)), (condNorm, (19, 12)), (table bound, (4, 4)), (facts, (37, 0)), (simpTarget, (35, 75)), (bounds of the input, (1, 6)), (hyps, (75, 186)), (exfalso, (19, 19)), (leaf, (38, 215)), (finish, (33, 201)), (kernel run, (36, 2)), (block rule, (2, 11)), (normalize, (35, 47)), (simpHyps, (35, 7)), (lastAbsurd, (2, 22)), (absurdT, (2, 77)), (search, (42, 1))]
+note tables: the cases first (few values: true)
+note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 2)
+note not excluded: x0 : BitVec 64
+ht0 H : x0.toNat < 4294967296
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hgt : 16 < x0.toNat
+hp : True
+hpc : x0.toNat ≤ 49
+⊢ False
+note values at the upper end of x0.toNat
+note not excluded: x0 : BitVec 64
+ht0 H : x0.toNat < 4294967296
+hne✝¹⁴ : ¬x0.toNat = 4294967295
+hne✝¹³ : ¬x0.toNat = 4294967294
+hne✝¹² : ¬x0.toNat = 4294967293
+hne✝¹¹ : ¬x0.toNat = 4294967292
+hne✝¹⁰ : ¬x0.toNat = 4294967291
+hne✝⁹ : ¬x0.toNat = 4294967290
+hne✝⁸ : ¬x0.toNat = 4294967289
+hne✝⁷ : ¬x0.toNat = 4294967288
+hne✝⁶ : ¬x0.toNat = 4294967287
+hne✝⁵ : ¬x0.toNat = 4294967286
+hne✝⁴ : ¬x0.toNat = 4294967285
+hne✝³ : ¬x0.toNat = 4294967284
+hne✝² : ¬x0.toNat = 4294967283
+hne✝¹ : ¬x0.toNat = 4294967282
+hne✝ : ¬x0.toNat = 4294967281
+hne : ¬x0.toNat = 4294967280
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hgt : 16 < x0.toNat
+hp : True
+hpc : x0.toNat ≤ 49
+⊢ False
+note tables: no proof by cases: path not excluded (code 2, Wasm2Lean.Contract.T.o32
+  (Wasm2Lean.IBinOp.add)
+  (Wasm2Lean.Contract.T.o32
+    (Wasm2Lean.IBinOp.shrU)
+    (Wasm2Lean.Contract.T.o32 (Wasm2Lean.IBinOp.mul) (Wasm2Lean.Contract.T.v 32 1) (Wasm2Lean.Contract.T.v 32 1))
+    (Wasm2Lean.Contract.T.c 5))
+  (Wasm2Lean.Contract.T.c 1024)): x0 : BitVec 64
+ht0 H : x0.toNat < 4294967296
+hgt : ¬x0.toNat ≤ 16
+hne✝¹⁴ : ¬x0.toNat = 4294967295
+hne✝¹³ : ¬x0.toNat = 4294967294
+hne✝¹² : ¬x0.toNat = 4294967293
+hne✝¹¹ : ¬x0.toNat = 4294967292
+hne✝¹⁰ : ¬x0.toNat = 4294967291
+hne✝⁹ : ¬x0.toNat = 4294967290
+hne✝⁸ : ¬x0.toNat = 4294967289
+hne✝⁷ : ¬x0.toNat = 4294967288
+hne✝⁶ : ¬x0.toNat = 4294967287
+hne✝⁵ : ¬x0.toNat = 4294967286
+hne✝⁴ : ¬x0.toNat = 4294967285
+hne✝³ : ¬x0.toNat = 4294967284
+hne✝² : ¬x0.toNat = 4294967283
+hne✝¹ : ¬x0.toNat = 4294967282
+hne✝ : ¬x0.toNat = 4294967281
+hne : ¬x0.toNat = 4294967280
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66656 ≤ (ps.getD k 0#32).toNat
+hpc :
+  Wasm2Lean.Contract.b2n (Wasm2Lean.I32.rel Wasm2Lean.IRelOp.gtU (BitVec.ofNat 32 (x0.toNat % 4294967296)) 49#32) = 0
+⊢ False
+note constant tables under conditions of the path: 6 leaves
+note table index: at most 75, table to 89
+note table index: at most 75, table to 88
+note table index: at most 75, table to 87
+note table index: at most 75, table to 86
+note block rule: 6 bits
+note block rule: 6 bits
+note tables: leaf open: own_loop.contract.post { scalars := [x0], regions := [] }
+    {
+      ret :=
+        BitVec.ofNat 64
+          ((Wasm2Lean.Contract.bin32 Wasm2Lean.IBinOp.xor
+                (BitVec.ofNat 32
+                  (Wasm2Lean.Contract.bin32 Wasm2Lean.IBinOp.mul
+                      (BitVec.ofNat 32
+                        (Wasm2Lean.Contract.bin32 Wasm2Lean.IBinOp.xor
+                            (BitVec.ofNat 32
+                              (Wasm2Lean.Contract.bin32 Wasm2Lean.IBinOp.mul
+                                  (BitVec.ofNat 32
+                                    (Wasm2Lean.Contract.bin32 Wasm2Lean.IBinOp.xor
+                                        (BitVec.ofNat 32
+                                          (Wasm2Lean.Contract.bin32 Wasm2Lean.IBinOp.mul
+                                              (BitVec.ofNat 32
+                                                (Wasm2Lean.Contract.bin32 Wasm2Lean.IBinOp.xor (5#32)
+                                                    (BitVec.ofNat 32
+                                                      (Nat.shiftRight
+                                                          3416438695900941829002644921348847120660921232096917382005272088153896299220882703531123257605322651322444919588977509087786123456991095453228566673818916541409594600767688817809668087263763899054409883674334828629505
+                                                          (8 *
+                                                            (Wasm2Lean.Contract.bin32 Wasm2Lean.IBinOp.shrU
+                                                                (BitVec.ofNat 32
+                                                                  (Wasm2Lean.Contract.bin32 Wasm2Lean.IBinOp.mul
+                                                                      (BitVec.ofNat 32 (x0.toNat % 4294967296))
+                                                                      (BitVec.ofNat 32 (x0.toNat % 4294967296))).toNat)
+                                                                5#32).toNat) %
+                                                        256))).toNat)
+                                              5#32).toNat)
+                                        (BitVec.ofNat 32
+                                          (Nat.shiftRight
+                                              13345463655863054019541581724018934065081723562878583523458094094351157418831573060668450225020791606728300467144443394874164544753871466614174088569605142739881228909248784444569015965874077730681288608102870424334
+                                              (8 *
+                                                (Wasm2Lean.Contract.bin32 Wasm2Lean.IBinOp.shrU
+                                                    (BitVec.ofNat 32
+                                                      (Wasm2Lean.Contract.bin32 Wasm2Lean.IBinOp.mul
+                                                          (BitVec.ofNat 32 (x0.toNat % 4294967296))
+                                                          (BitVec.ofNat 32 (x0.toNat % 4294967296))).toNat)
+                                                    5#32).toNat) %
+                                            256))).toNat)
+                                  5#32).toNat)
+                            (BitVec.ofNat 32
+                              (Nat.shiftRight
+                                  52130717405715054763834303609448961191725482667494466888508180056059208667310832268236133691487467213782423699782982011227205252944810416461617533475020088827661050426753064236597718616695616135473783625401837595
+                                  (8 *
+                                    (Wasm2Lean.Contract.bin32 Wasm2Lean.IBinOp.shrU
+                                        (BitVec.ofNat 32
+                                          (Wasm2Lean.Contract.bin32 Wasm2Lean.IBinOp.mul
+                                              (BitVec.ofNat 32 (x0.toNat % 4294967296))
+                                              (BitVec.ofNat 32 (x0.toNat % 4294967296))).toNat)
+                                        5#32).toNat) %
+                                256))).toNat)
+                      5#32).toNat)
+                (BitVec.ofNat 32
+                  (Nat.shiftRight
+                      203635614866074432671227748474410004655177666669900261283235078343981283856682938547797397232372918803837592577277273481356270519315665689303193490136797221983050978229504157174209838346467250529194467286725928
+                      (8 *
+                        (Wasm2Lean.Contract.bin32 Wasm2Lean.IBinOp.shrU
+                            (BitVec.ofNat 32
+                              (Wasm2Lean.Contract.bin32 Wasm2Lean.IBinOp.mul (BitVec.ofNat 32 (x0.toNat % 4294967296))
+                                  (BitVec.ofNat 32 (x0.toNat % 4294967296))).toNat)
+                            5#32).toNat) %
+                    256))).toNat %
+            4294967296),
+      regions := [] } =
+  true
+note failed: now all lengths at once
+note a return
+note regions done
+note simp done
+note simp 2 done
+note return done
+note no summary: a loop of 4 iterations is unrolled
+note no proof with loops: load outside the memory: x0.toNat * x0.toNat % 4294967296 / 32 + 1024 + 1 ≤ sz
+from [BitVec 64,
+ x0.toNat < 4294967296,
+ x0.toNat < 4294967296,
+ List (Nat × Nat),
+ Type,
+ Wasm2Lean.Host σ,
+ Wasm2Lean.World σ,
+ Nat,
+ Nat,
+ host.indirect = none,
+ 66656 ≤ sz,
+ sz ≤ 4294967296,
+ ¬49 < x0.toNat]
+/tmp/o-own_loop/Proof.lean:95:0: error: P_own_loop is not proved

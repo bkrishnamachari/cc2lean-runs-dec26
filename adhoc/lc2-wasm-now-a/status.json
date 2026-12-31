@@ -1,0 +1,41 @@
+{
+ "name": "lc2-wasm-now-a",
+ "tool": "wasm2lean",
+ "tool_commit": "ae760a10485c8230fb4ddb76b06195df7dbe184c",
+ "script": "scratch/run.sh",
+ "stage": "script",
+ "args": [
+  "r_shift",
+  "own_scale",
+  "r_scale",
+  "own_loop",
+  "dial"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 11.2,
+ "lines_total": 5,
+ "output_bytes_total": 302,
+ "memory_limit_mb": 6144,
+ "peak_mb": 690,
+ "cgroup_peak_mb": 755,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 5,
+ "files": [
+  "dial.txt",
+  "own_loop.txt",
+  "own_scale.txt",
+  "r_scale.txt",
+  "r_shift.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53028663604,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53028663604",
+ "runner_result": "success"
+}
