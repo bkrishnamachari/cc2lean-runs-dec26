@@ -1,0 +1,33 @@
+{
+ "name": "rv-d45-piece5",
+ "tool": "rv2lean",
+ "tool_commit": "2dba903b37fcc7c01565cd86cfc63e650880d2e3",
+ "script": "scratch/rounds.sh",
+ "stage": "script",
+ "args": [
+  "piece"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "Intel(R) Xeon(R) 6973P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 23.1,
+ "lines_total": 2,
+ "output_bytes_total": 229,
+ "memory_limit_mb": 6144,
+ "peak_mb": 4654,
+ "cgroup_peak_mb": 4742,
+ "oom_kills": 0,
+ "lines_left_out": 1,
+ "lines_published": 2,
+ "files": [
+  "piece.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52962807412,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/52962807412",
+ "runner_result": "success"
+}
