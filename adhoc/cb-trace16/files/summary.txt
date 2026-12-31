@@ -1,0 +1,621 @@
+  unfinished: goal kernel 150885 sides var size 2301 uses []
+  unfinished: goal kernel 151303 sides var size 929 uses []
+  unfinished: goal kernel 151992 sides And size 105830 uses [toNat_ite, toNat_up', ite_cases]
+  unfinished: goal kernel 152315 sides And size 107504 uses [toNat_ite, toNat_up', ite_cases]
+  unfinished: goal kernel 154301 sides toNat ite size 141488 uses [xor_narrow, eq, xor, atom, trunc, xor, atom, trunc, sameB, toNat_ite, xor_low, app, app, ite_cases_int]
+  unfinished: goal kernel 155935 sides var size 2257 uses []
+  unfinished: goal kernel 155974 sides And size 145569 uses [xor_narrow, eq, xor, atom, trunc, xor, atom, trunc, sameB, toNat_ite, xor_low, app, app, ite_cases_int]
+  unfinished: goal kernel 156111 sides toNat ite size 58929 uses [toNat_app, toNat_ite, xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB, ite_cases]
+  unfinished: goal kernel 156280 sides And size 61568 uses [toNat_app, toNat_ite, xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB, ite_cases]
+  unfinished: goal kernel 165864 sides extractLsb' ite size 102473 uses [toNat_ite, toNat_up', ite_cases]
+  unfinished: goal kernel 166532 sides var size 2914 uses [xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB]
+  unfinished: goal kernel 166681 sides Not size 838 uses []
+  unfinished: goal kernel 166748 sides And size 105830 uses [toNat_ite, toNat_up', ite_cases]
+  unfinished: goal kernel 166822 sides var size 929 uses []
+  unfinished: goal kernel 167075 sides And size 107504 uses [toNat_ite, toNat_up', ite_cases]
+  unfinished: goal kernel 167135 sides And size 1850 uses []
+  unfinished: goal kernel 167138 sides And size 2274 uses []
+  unfinished: goal kernel 167142 sides And size 4880 uses [xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB]
+  unfinished: goal kernel 171155 sides toNat ite size 51737 uses [xor_narrow, eq, xor, atom, trunc, xor, atom, trunc, sameB, toNat_ite, xor_low, app, app, ite_cases]
+  unfinished: goal kernel 171660 sides toNat ite size 141451 uses [xor_narrow, eq, xor, atom, trunc, xor, atom, trunc, sameB, toNat_ite, xor_low, app, app, ite_cases_int]
+  unfinished: goal kernel 173329 sides And size 145532 uses [xor_narrow, eq, xor, atom, trunc, xor, atom, trunc, sameB, toNat_ite, xor_low, app, app, ite_cases_int]
+  unfinished: goal kernel 181227 sides toNat ite size 110227 uses [xor_narrow, eq, xor, atom, trunc, xor, atom, trunc, sameB, toNat_ite, toNat_add_flip, xor_low, app, app]
+  unfinished: goal kernel 202392 sides var size 2301 uses []
+  unfinished: goal kernel 202839 sides var size 929 uses []
+  unfinished: goal kernel 203505 sides And size 2975 uses []
+  unfinished: goal kernel 203510 sides And size 3715 uses []
+  unfinished: goal kernel 203537 sides And size 105830 uses [toNat_ite, toNat_up', ite_cases]
+  unfinished: goal kernel 203861 sides And size 107504 uses [toNat_ite, toNat_up', ite_cases]
+  unfinished: goal kernel 205856 sides toNat ite size 141488 uses [xor_narrow, eq, xor, atom, trunc, xor, atom, trunc, sameB, toNat_ite, xor_low, app, app, ite_cases_int]
+  unfinished: goal kernel 207540 sides And size 145569 uses [xor_narrow, eq, xor, atom, trunc, xor, atom, trunc, sameB, toNat_ite, xor_low, app, app, ite_cases_int]
+  unfinished: goal kernel 207643 sides toNat ite size 58929 uses [toNat_app, toNat_ite, xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB, ite_cases]
+  unfinished: goal kernel 207805 sides lt size 3191 uses []
+  unfinished: goal kernel 207820 sides And size 61568 uses [toNat_app, toNat_ite, xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB, ite_cases]
+  unfinished: goal kernel 218066 sides extractLsb' ite size 102473 uses [toNat_ite, toNat_up', ite_cases]
+  unfinished: goal kernel 218734 sides var size 2914 uses [xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB]
+  unfinished: goal kernel 218963 sides And size 105830 uses [toNat_ite, toNat_up', ite_cases]
+  unfinished: goal kernel 219027 sides var size 929 uses []
+  unfinished: goal kernel 219170 sides lt size 923 uses []
+  unfinished: goal kernel 219294 sides And size 107504 uses [toNat_ite, toNat_up', ite_cases]
+  unfinished: goal kernel 219343 sides And size 4880 uses [xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB]
+  unfinished: goal kernel 223508 sides toNat ite size 51737 uses [xor_narrow, eq, xor, atom, trunc, xor, atom, trunc, sameB, toNat_ite, xor_low, app, app, ite_cases]
+  unfinished: goal kernel 224108 sides toNat ite size 141451 uses [xor_narrow, eq, xor, atom, trunc, xor, atom, trunc, sameB, toNat_ite, xor_low, app, app, ite_cases_int]
+  unfinished: goal kernel 225681 sides And size 145532 uses [xor_narrow, eq, xor, atom, trunc, xor, atom, trunc, sameB, toNat_ite, xor_low, app, app, ite_cases_int]
+  unfinished: goal kernel 233914 sides toNat ite size 110227 uses [xor_narrow, eq, xor, atom, trunc, xor, atom, trunc, sameB, toNat_ite, toNat_add_flip, xor_low, app, app]
+['armv7m', 'D01'] tables by input bits [(1, 32), (8, 38), (9, 16)]
+  pause ms 20647 at 180936 : 180936 value 0 | tt: too many input bits | fnf | fnf | goal kernel 181227 sides toNat ite size 110227 uses [xor_narrow, eq, xor, atom, trunc, xor, atom, trunc, sameB, toNat_ite, toNat_add_flip, xor_low, app, app] | 201583 pc steps
+  pause ms 3031 at 229362 : 229362 pc steps | plan | loop | loop | loop | 232393 pc steps
+  pause ms 2858 at 177025 : 177025 pc steps | plan | loop | loop | loop | 179883 pc steps
+  pause ms 2409 at 220650 : 220650 pc steps | plan | loop | loop | loop | 223059 pc steps
+  pause ms 2372 at 168335 : 168335 pc steps | plan | loop | loop | loop | 170707 pc steps
+  pause ms 2184 at 173273 : 173273 value 0 | tt: too many input bits | goal kernel 173285 sides var size 2257 uses [] | goal done 1 ms 6 | goal kernel 173292 sides And size 5265 uses [] | goal done 1 ms 10 | goal kernel 173329 sides And size 145532 uses [xor_narrow, eq, xor, atom, trunc, xor, atom, trunc, sameB, toNat_ite, xor_low, app, app, ite_cases_int] | goal done 1 ms 1545 | iso start 174885 | iso instantiated 174885 | iso size 26315 type 764 174938 | iso theorem 174964 | iso kernel 174970 uses #[3] | iso checked 1 | 
+  PIECE piece 79 CortexM.Prove.toNat_ite args [OfNat.ofNat, Or, instDecidableOr, BitVec.ofNat, BitVec.ofNat] | open: case refine_3.right.right.left
+  PIECE piece 760 Eq.trans args [Int, HSub.hSub, HSub.hSub, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.sub_congr, Eq.symm] | tt: too many input bits: x0.toNat
+  PIECE piece 798 Eq.trans args [Int, HSub.hSub, HSub.hSub, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.sub_congr, Eq.symm] | tt: too many input bits: x0.toNat
+  PIECE piece 869 Lean.Omega.Constraint.combine_sat' args [Lean.Omega.Constraint.mk, Lean.Omega.Constraint.mk, List.cons, Lean.Omega.Coeffs.ofList, Lean.Omega.Constraint.addInequality_sat, Lean.Omega.tidy_sat] | tt: too many input bits: x4.toNat
+  PIECE piece 946 Lean.Omega.Constraint.addInequality_sat args [OfNat.ofNat, List.cons, Lean.Omega.Coeffs.ofList, le_of_le_of_eq] | tt: bits 8, nodes 15, facts 4
+  PIECE piece 1063 Eq.trans args [Int, HSub.hSub, HSub.hSub, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.sub_congr, Eq.symm] | goal kernel 151303 sides var size 929 us
+  PIECE piece 1083 Lean.Omega.Int.sub_congr args [HAdd.hAdd, Lean.Omega.LinearCombo.eval, HAdd.hAdd, Lean.Omega.LinearCombo.eval, Eq.trans, Eq.trans] | goal done 1 ms 3
+  PIECE piece 1091 Lean.Omega.Constraint.combine_sat' args [Lean.Omega.Constraint.mk, Lean.Omega.Constraint.mk, List.cons, Lean.Omega.Coeffs.ofList, Lean.Omega.Constraint.addInequality_sat, Lean.Omega.Constraint.combine_sat'] | 151306 value 0 x0 = 0#32 → x5.toNat < 21
+  PIECE piece 1495 Lean.Omega.Constraint.addInequality_sat args [OfNat.ofNat, List.cons, Lean.Omega.Coeffs.ofList, le_of_le_of_eq] | open: case refine_3.right.right.right.le
+  PIECE piece 48 id args [Eq, Eq.refl] | 152046 pc 134218434 steps 222
+  PIECE piece 69 id args [LT.lt, of_decide_eq_true] | 152048 pc 134218420 steps 224
+  PIECE piece 79 id args [Eq, Eq.refl] | 152050 pc 134218422 steps 225
+  PIECE piece 88 Lean.Omega.LinearCombo.add_eval args [Lean.Omega.LinearCombo.mk, Lean.Omega.LinearCombo.mk, Lean.Omega.Coeffs.ofList] | 152051 pc 134218424 steps 226
+  PIECE piece 102 Lean.Omega.Int.sub_congr args [Nat.cast, Lean.Omega.LinearCombo.eval, Nat.cast, Lean.Omega.LinearCombo.eval, Eq.symm, id] | 152052 pc 134218426 steps 227
+  PIECE piece 120 Lean.Omega.Int.sub_congr args [Nat.cast, Lean.Omega.LinearCombo.eval, Nat.cast, Lean.Omega.LinearCombo.eval, Eq.symm, id] | 152054 pc 134218430 steps 228
+  PIECE piece 135 Lean.Omega.Int.sub_congr args [Nat.cast, Lean.Omega.LinearCombo.eval, Nat.cast, Lean.Omega.LinearCombo.eval, Eq.symm, id] | 152056 pc 134218432 steps 229
+  PIECE piece 140 Lean.Omega.Int.sub_congr args [Nat.cast, Lean.Omega.LinearCombo.eval, Nat.cast, Lean.Omega.LinearCombo.eval, Eq.symm, id] | 152057 pc 134218434 steps 230
+  PIECE piece 148 Eq.trans args [Nat, BitVec.toNat, HMod.hMod, OfNat.ofNat, BitVec.toNat_ofNat, Nat.mod_eq_of_lt] | 152057 pc 134218436 steps 231
+  PIECE piece 162 Lean.Omega.Constraint.addInequality_sat args [OfNat.ofNat, List.cons, Lean.Omega.Coeffs.ofList, le_of_le_of_eq] | 152061 pc 134218422 steps 233
+  PIECE piece 172 le_of_le_of_eq args [Int, OfNat.ofNat, Nat.cast, Lean.Omega.LinearCombo.eval, Int.instLEInt, Int.natCast_nonneg, Eq.symm] | 152062 pc 134218424 steps 234
+  PIECE piece 193 congrFun' args [Nat, var, Eq, Eq, congrArg, BitVec.toNat] | 152065 pc 134218430 steps 236
+  PIECE piece 200 Eq.symm args [Int, Lean.Omega.LinearCombo.eval, HSub.hSub, Lean.Omega.LinearCombo.sub_eval] | 152067 pc 134218432 steps 237
+  PIECE piece 210 congrArg args [var, var, Not, Not, And, congrArg] | 152068 pc 134218434 steps 238
+  PIECE piece 219 id args [Eq, Eq.refl] | 152069 pc 134218436 steps 239
+  PIECE piece 221 Lean.Omega.Int.sub_congr args [Nat.cast, Lean.Omega.LinearCombo.eval, Nat.cast, Lean.Omega.LinearCombo.eval, Eq.symm, id] | 152070 pc 134218420 steps 240
+  PIECE piece 225 Lean.Omega.Int.sub_congr args [Nat.cast, Lean.Omega.LinearCombo.eval, HAdd.hAdd, Lean.Omega.LinearCombo.eval, Eq.symm, id] | 152072 pc 134218422 steps 241
+  PIECE piece 229 congrArg args [var, var, Eq, Eq, Or, Eq.trans] | 152073 pc 134218424 steps 242
+  PIECE piece 241 Eq.trans args [Int, HAdd.hAdd, HAdd.hAdd, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.add_congr, Eq.symm] | 152074 pc 134218426 steps 243
+  PIECE piece 267 Eq.trans args [Int, HSub.hSub, HSub.hSub, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.sub_congr, Eq.symm] | 152076 pc 134218430 steps 244
+  PIECE piece 272 Eq.trans args [Int, HSub.hSub, HSub.hSub, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.sub_congr, Eq.symm] | 152077 pc 134218432 steps 245
+  PIECE piece 277 Lean.Omega.Int.sub_congr args [Nat.cast, Lean.Omega.LinearCombo.eval, Nat.cast, Lean.Omega.LinearCombo.eval, Eq.symm, id] | 152078 pc 134218434 steps 246
+  PIECE piece 284 Lean.Omega.Int.mul_congr args [OfNat.ofNat, Lean.Omega.LinearCombo.eval, HDiv.hDiv, Lean.Omega.LinearCombo.eval, id, Eq.symm] | 152079 pc 134218436 steps 247
+  PIECE piece 304 Eq.trans args [Int, HSub.hSub, HSub.hSub, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.sub_congr, Eq.symm] | 152081 pc 134218420 steps 248
+  PIECE piece 310 Eq.trans args [Int, HSub.hSub, HSub.hSub, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.sub_congr, Eq.symm] | 152082 pc 134218422 steps 249
+  PIECE piece 316 Lean.Omega.Int.sub_congr args [Nat.cast, Lean.Omega.LinearCombo.eval, HAdd.hAdd, Lean.Omega.LinearCombo.eval, id, Eq.trans] | 152083 pc 134218424 steps 250
+  PIECE piece 317 Eq.trans args [Int, HSub.hSub, HSub.hSub, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.sub_congr, Eq.symm] | 152085 pc 134218426 steps 251
+  PIECE piece 326 Eq.trans args [Int, HSub.hSub, HSub.hSub, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.sub_congr, Eq.symm] | 152086 pc 134218430 steps 252
+  PIECE piece 329 Eq.trans args [Int, HSub.hSub, HSub.hSub, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.sub_congr, Eq.symm] | 152089 pc 134218434 steps 254
+  PIECE piece 334 Eq.symm args [Int, HSub.hSub, Lean.Omega.LinearCombo.eval, Eq.trans] | 152090 pc 134218436 steps 255
+  PIECE piece 342 Lean.Omega.Int.sub_congr args [Nat.cast, Lean.Omega.LinearCombo.eval, HAdd.hAdd, Lean.Omega.LinearCombo.eval, id, Eq.trans] | 152091 pc 134218420 steps 256
+  PIECE piece 358 Eq.symm args [Int, HSub.hSub, Lean.Omega.LinearCombo.eval, Eq.trans] | 152093 pc 134218422 steps 257
+  PIECE piece 360 Lean.Omega.Constraint.addInequality_sat args [Neg.neg, List.cons, Lean.Omega.Coeffs.ofList, le_of_le_of_eq] | 152094 pc 134218424 steps 258
+  PIECE piece 365 le_of_le_of_eq args [Int, OfNat.ofNat, HSub.hSub, Lean.Omega.LinearCombo.eval, Int.instLEInt, Int.sub_nonneg_of_le, Eq.trans] | 152096 pc 134218426 steps 259
+  PIECE piece 386 Lean.Omega.Int.sub_congr args [Nat.cast, Lean.Omega.LinearCombo.eval, HAdd.hAdd, Lean.Omega.LinearCombo.eval, id, Eq.trans] | 152099 pc 134218432 steps 261
+  PIECE piece 393 Eq.symm args [Int, HSub.hSub, Lean.Omega.LinearCombo.eval, Eq.trans] | 152100 pc 134218434 steps 262
+  PIECE piece 397 Eq.trans args [Int, HSub.hSub, HSub.hSub, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.sub_congr, Eq.symm] | 152101 pc 134218436 steps 263
+  PIECE piece 421 Lean.Omega.Constraint.addInequality_sat args [Neg.neg, List.cons, Lean.Omega.Coeffs.ofList, le_of_le_of_eq] | 152104 pc 134218438 steps 264
+  PIECE piece 439 Eq.symm args [Int, HSub.hSub, Lean.Omega.LinearCombo.eval, Eq.trans] | 152109 pc 134218442 steps 265
+  PIECE piece 450 Eq.trans args [Int, HAdd.hAdd, HAdd.hAdd, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.add_congr, Eq.symm] | 152111 pc 134218444 steps 266
+  PIECE piece 483 ite_congr args [BitVec, Or, Or, BitVec.ofNat, BitVec.ofNat, BitVec.ofNat, BitVec.ofNat, instDecidableOr, instDecidableOr, congr, fun, fun] | 152113 pc 134218448 steps 267
+  PIECE piece 492 Lean.Omega.tidy_sat args [Lean.Omega.Constraint.mk, List.cons, Lean.Omega.Coeffs.ofList, Lean.Omega.Constraint.addInequality_sat] | 152116 pc 134218450 steps 268
+  PIECE piece 499 Eq.trans args [Int, HSub.hSub, HSub.hSub, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.sub_congr, Eq.symm] | 152119 pc 134218452 steps 269
+  PIECE piece 581 Lean.Omega.tidy_sat args [Lean.Omega.Constraint.mk, List.cons, Lean.Omega.Coeffs.ofList, Lean.Omega.Constraint.addInequality_sat] | 152127 pc 134217874 steps 271
+  PIECE piece 596 Lean.Omega.Constraint.addInequality_sat args [OfNat.ofNat, List.cons, Lean.Omega.Coeffs.ofList, le_of_le_of_eq] | 152130 pc 134217878 steps 272
+  PIECE piece 609 le_of_le_of_eq args [Int, OfNat.ofNat, HSub.hSub, Lean.Omega.LinearCombo.eval, Int.instLEInt, Int.sub_nonneg_of_le, Eq.trans] | 152132 pc 134217882 steps 273
+  PIECE piece 658 Eq.trans args [Nat, BitVec.toNat, ite, ite, Eq.trans, ite_congr] | 152137 pc 134217884 steps 274
+  PIECE piece 673 Eq.trans args [Int, HAdd.hAdd, HAdd.hAdd, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.add_congr, Eq.symm] | 152140 pc 134217886 steps 275
+  PIECE piece 1228 Lean.Omega.Constraint.combine_sat' args [Lean.Omega.Constraint.mk, Lean.Omega.Constraint.mk, List.cons, Lean.Omega.Coeffs.ofList, Lean.Omega.Constraint.addInequality_sat, Lean.Omega.Constraint.combine_sat'] | 152181 pc 134217972 steps 276
+  PIECE piece 1264 Lean.Omega.Int.sub_congr args [Nat.cast, Lean.Omega.LinearCombo.eval, HAdd.hAdd, Lean.Omega.LinearCombo.eval, Eq.trans, Eq.trans] | 152186 pc 134217974 steps 277
+  PIECE piece 1273 Lean.Omega.Constraint.addInequality_sat args [OfNat.ofNat, List.cons, Lean.Omega.Coeffs.ofList, le_of_le_of_eq] | 152189 pc 134217978 steps 278
+  PIECE piece 1278 Eq.trans args [Int, HSub.hSub, HSub.hSub, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.sub_congr, Eq.symm] | 152192 pc 134217980 steps 279
+  PIECE piece 1398 le_of_le_of_eq args [Int, OfNat.ofNat, HSub.hSub, Lean.Omega.LinearCombo.eval, Int.instLEInt, Int.sub_nonneg_of_le, Eq.trans] | 152196 pc 134217982 steps 280
+  PIECE piece 1424 Eq.trans args [Int, HSub.hSub, HSub.hSub, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.sub_congr, Eq.symm] | 152198 pc 134217986 steps 281
+  PIECE piece 1495 Lean.Omega.Constraint.addInequality_sat args [OfNat.ofNat, List.cons, Lean.Omega.Coeffs.ofList, le_of_le_of_eq] | 152201 pc 134217990 steps 282
+  PIECE piece 101692 Decidable.byContradiction args [Eq, instDecidableEqNat, fun] | 152204 pc 134217994 steps 283
+  PIECE piece 102473 BitVec.eq_of_toNat_eq args [OfNat.ofNat, BitVec.extractLsb', ite, Eq.mpr] | 152236 pc 134218016 steps 292
+  PIECE piece 149 Lean.Omega.Int.add_congr args [Nat.cast, Lean.Omega.LinearCombo.eval, OfNat.ofNat, Lean.Omega.LinearCombo.eval, Eq.symm, id] | 152386 pc 134218024 steps 296
+  PIECE piece 159 Lean.Omega.LinearCombo.add_eval args [Lean.Omega.LinearCombo.mk, Lean.Omega.LinearCombo.mk, Lean.Omega.Coeffs.ofList] | 152388 pc 134218028 steps 297
+  PIECE piece 192 Eq.trans args [Int, HSub.hSub, HSub.hSub, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.sub_congr, Eq.symm] | 152393 pc 134218030 steps 298
+  PIECE piece 202 Lean.Omega.Int.add_congr args [Nat.cast, Lean.Omega.LinearCombo.eval, OfNat.ofNat, Lean.Omega.LinearCombo.eval, Eq.symm, id] | 152395 pc 134218032 steps 299
+  PIECE piece 223 id args [Eq, Eq.refl] | 152401 pc 134218036 steps 300
+  PIECE piece 320 Eq.trans args [Int, HAdd.hAdd, HAdd.hAdd, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.add_congr, Eq.symm] | 152417 pc 134218218 steps 301
+  PIECE piece 329 Eq.trans args [Int, HSub.hSub, HSub.hSub, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.sub_congr, Eq.symm] | 152421 pc 134218220 steps 302
+  PIECE piece 335 Eq.trans args [Int, HSub.hSub, HSub.hSub, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.sub_congr, Eq.symm] | 152422 pc 134218222 steps 303
+  PIECE piece 336 Eq.trans args [Int, HSub.hSub, HSub.hSub, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.sub_congr, Eq.symm] | 152423 pc 134218224 steps 304
+  PIECE piece 351 Lean.Omega.Int.sub_congr args [Nat.cast, Lean.Omega.LinearCombo.eval, HAdd.hAdd, Lean.Omega.LinearCombo.eval, id, Eq.trans] | 152425 pc 134218226 steps 305
+  PIECE piece 363 Lean.Omega.Int.sub_congr args [Nat.cast, Lean.Omega.LinearCombo.eval, HAdd.hAdd, Lean.Omega.LinearCombo.eval, id, Eq.trans] | 152428 pc 134218228 steps 306
+  PIECE piece 371 congr args [var, var, Or, Or, Eq, Eq, congrArg, Eq.trans] | 152429 pc 134218230 steps 307
+  PIECE piece 374 le_of_le_of_eq args [Int, OfNat.ofNat, HSub.hSub, Lean.Omega.LinearCombo.eval, Int.instLEInt, Int.sub_nonneg_of_le, Eq.trans] | 152429 pc 134218232 steps 308
+  PIECE piece 393 Eq.symm args [Int, HSub.hSub, Lean.Omega.LinearCombo.eval, Eq.trans] | 152433 pc 134218234 steps 309
+  PIECE piece 408 Lean.Omega.Int.sub_congr args [Nat.cast, Lean.Omega.LinearCombo.eval, HAdd.hAdd, Lean.Omega.LinearCombo.eval, id, Eq.trans] | 152435 pc 134218238 steps 310
+  PIECE piece 421 Lean.Omega.Constraint.addInequality_sat args [Neg.neg, List.cons, Lean.Omega.Coeffs.ofList, le_of_le_of_eq] | 152438 pc 134218240 steps 311
+  PIECE piece 426 Lean.Omega.Constraint.addInequality_sat args [Neg.neg, List.cons, Lean.Omega.Coeffs.ofList, le_of_le_of_eq] | 152439 pc 134218242 steps 312
+  PIECE piece 430 Lean.Omega.Constraint.addInequality_sat args [OfNat.ofNat, List.cons, Lean.Omega.Coeffs.ofList, le_of_le_of_eq] | 152440 pc 134218232 steps 313
+  PIECE piece 440 Eq.trans args [Int, HSub.hSub, HSub.hSub, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.sub_congr, Eq.symm] | 152443 pc 134218234 steps 314
+  PIECE piece 475 Eq.trans args [Int, HSub.hSub, HSub.hSub, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.sub_congr, Eq.symm] | 152446 pc 134218238 steps 315
+  PIECE piece 484 Lean.Omega.tidy_sat args [Lean.Omega.Constraint.mk, List.cons, Lean.Omega.Coeffs.ofList, Lean.Omega.Constraint.addInequality_sat] | 152448 pc 134218240 steps 316
+  PIECE piece 486 Eq.trans args [Int, HMul.hMul, HMul.hMul, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.mul_congr, Eq.symm] | 152449 pc 134218242 steps 317
+  PIECE piece 490 Lean.Omega.tidy_sat args [Lean.Omega.Constraint.mk, List.cons, Lean.Omega.Coeffs.ofList, Lean.Omega.Constraint.addInequality_sat] | 152450 pc 134218232 steps 318
+  PIECE piece 499 Eq.trans args [Int, HSub.hSub, HSub.hSub, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.sub_congr, Eq.symm] | 152454 pc 134218234 steps 319
+  PIECE piece 533 Lean.Omega.Int.add_congr args [HMul.hMul, Lean.Omega.LinearCombo.eval, OfNat.ofNat, Lean.Omega.LinearCombo.eval, Eq.trans, id] | 152456 pc 134218238 steps 320
+  PIECE piece 537 Lean.Omega.Constraint.addInequality_sat args [OfNat.ofNat, List.cons, Lean.Omega.Coeffs.ofList, le_of_le_of_eq] | 152458 pc 134218240 steps 321
+  PIECE piece 542 Lean.Omega.Constraint.addInequality_sat args [OfNat.ofNat, List.cons, Lean.Omega.Coeffs.ofList, le_of_le_of_eq] | 152459 pc 134218242 steps 322
+  PIECE piece 552 Eq.trans args [Int, HSub.hSub, HSub.hSub, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.sub_congr, Eq.symm] | 152461 pc 134218232 steps 323
+  PIECE piece 584 Lean.Omega.Constraint.combine_sat' args [Lean.Omega.Constraint.mk, Lean.Omega.Constraint.mk, List.cons, Lean.Omega.Coeffs.ofList, Lean.Omega.Constraint.addInequality_sat, Lean.Omega.tidy_sat] | 152464 pc 134218234 steps 324
+  PIECE piece 596 Lean.Omega.Constraint.addInequality_sat args [OfNat.ofNat, List.cons, Lean.Omega.Coeffs.ofList, le_of_le_of_eq] | 152467 pc 134218238 steps 325
+  PIECE piece 602 Lean.Omega.Int.sub_congr args [Nat.cast, Lean.Omega.LinearCombo.eval, HMul.hMul, Lean.Omega.LinearCombo.eval, Eq.trans, Eq.trans] | 152468 pc 134218240 steps 326
+  PIECE piece 609 le_of_le_of_eq args [Int, OfNat.ofNat, HSub.hSub, Lean.Omega.LinearCombo.eval, Int.instLEInt, Int.sub_nonneg_of_le, Eq.trans] | 152469 pc 134218242 steps 327
+  PIECE piece 617 Lean.Omega.Constraint.combine_sat' args [Lean.Omega.Constraint.mk, Lean.Omega.Constraint.mk, List.cons, Lean.Omega.Coeffs.ofList, Lean.Omega.Constraint.addInequality_sat, Lean.Omega.tidy_sat] | 152471 pc 134218232 steps 328
+  PIECE piece 658 Eq.trans args [Nat, BitVec.toNat, ite, ite, Eq.trans, ite_congr] | 152474 pc 134218234 steps 329
+  PIECE piece 673 Eq.trans args [Int, HAdd.hAdd, HAdd.hAdd, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.add_congr, Eq.symm] | 152476 pc 134218238 steps 330
+  PIECE piece 675 Lean.Omega.Constraint.combine_sat' args [Lean.Omega.Constraint.mk, Lean.Omega.Constraint.mk, List.cons, Lean.Omega.Coeffs.ofList, Lean.Omega.Constraint.addInequality_sat, Lean.Omega.tidy_sat] | 152478 pc 134218240 steps 331
+  PIECE piece 700 Lean.Omega.Constraint.combine_sat' args [Lean.Omega.Constraint.mk, Lean.Omega.Constraint.mk, List.cons, Lean.Omega.Coeffs.ofList, Lean.Omega.Constraint.addInequality_sat, Lean.Omega.tidy_sat] | 152481 pc 134218232 steps 333
+  PIECE piece 774 Eq.trans args [Int, HAdd.hAdd, HAdd.hAdd, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.add_congr, Eq.symm] | 152484 pc 134218234 steps 334
+  PIECE piece 798 Eq.trans args [Int, HSub.hSub, HSub.hSub, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.sub_congr, Eq.symm] | 152487 pc 134218238 steps 335
+  PIECE piece 803 Lean.Omega.Constraint.combine_sat' args [Lean.Omega.Constraint.mk, Lean.Omega.Constraint.mk, List.cons, Lean.Omega.Coeffs.ofList, Lean.Omega.Constraint.addInequality_sat, Lean.Omega.tidy_sat] | 152488 pc 134218240 steps 336
+  PIECE piece 809 Lean.Omega.Constraint.combine_sat' args [Lean.Omega.Constraint.mk, Lean.Omega.Constraint.mk, List.cons, Lean.Omega.Coeffs.ofList, Lean.Omega.Constraint.addInequality_sat, Lean.Omega.Constraint.combine_sat'] | 152489 pc 134218242 steps 337
+  PIECE piece 869 Lean.Omega.Constraint.combine_sat' args [Lean.Omega.Constraint.mk, Lean.Omega.Constraint.mk, List.cons, Lean.Omega.Coeffs.ofList, Lean.Omega.Constraint.addInequality_sat, Lean.Omega.tidy_sat] | 152494 pc 134218234 steps 339
+  PIECE piece 889 Eq.trans args [Int, HMod.hMod, HSub.hSub, Lean.Omega.LinearCombo.eval, Int.emod_def, Eq.trans] | 152496 pc 134218238 steps 340
+  PIECE piece 897 le_of_le_of_eq args [Int, OfNat.ofNat, HSub.hSub, Lean.Omega.LinearCombo.eval, Int.instLEInt, Int.sub_nonneg_of_le, Eq.trans] | 152499 pc 134218242 steps 342
+  PIECE piece 940 Eq.trans args [Int, Nat.cast, HMod.hMod, Lean.Omega.LinearCombo.eval, Int.natCast_emod, Eq.trans] | 152500 pc 134218232 steps 343
+  PIECE piece 946 Lean.Omega.Constraint.addInequality_sat args [OfNat.ofNat, List.cons, Lean.Omega.Coeffs.ofList, le_of_le_of_eq] | 152504 pc 134218234 steps 344
+  PIECE piece 1024 Lean.Omega.Int.add_congr args [Nat.cast, Lean.Omega.LinearCombo.eval, OfNat.ofNat, Lean.Omega.LinearCombo.eval, Eq.trans, id] | 152506 pc 134218238 steps 345
+  PIECE piece 1034 congr args [Nat, var, Eq, Eq, BitVec.toNat, ite, congrArg, Eq.trans] | 152508 pc 134218240 steps 346
+  PIECE piece 1043 id args [Eq, congr] | 152509 pc 134218242 steps 347
+  PIECE piece 1063 Eq.trans args [Int, HSub.hSub, HSub.hSub, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.sub_congr, Eq.symm] | 152510 pc 134218244 steps 348
+  PIECE piece 1091 Lean.Omega.Constraint.combine_sat' args [Lean.Omega.Constraint.mk, Lean.Omega.Constraint.mk, List.cons, Lean.Omega.Coeffs.ofList, Lean.Omega.Constraint.addInequality_sat, Lean.Omega.Constraint.combine_sat'] | 152514 pc 134218248 steps 349
+  PIECE piece 1175 Eq.trans args [Int, HAdd.hAdd, HAdd.hAdd, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.add_congr, Eq.symm] | 152516 pc 134218250 steps 350
+  PIECE piece 1278 Eq.trans args [Int, HSub.hSub, HSub.hSub, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.sub_congr, Eq.symm] | 152531 pc 134218254 steps 351
+  PIECE piece 101692 Decidable.byContradiction args [Eq, instDecidableEqNat, fun] | 152547 pc 0 steps 352
+  PIECE piece 747 Eq.trans args [Int, HAdd.hAdd, HAdd.hAdd, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.add_congr, Eq.symm] | loop 134217924: steps #[(some 0), (some 
+  PIECE piece 862 ite_congr args [CortexM.Machine.Word, LE.le, LE.le, BitVec.ofNat, HXor.hXor, BitVec.ofNat, HXor.hXor, instDecidableLeBitVec, Nat.decLe, Eq.trans, fun, fun] | loop 134217924: a way through: #[¬x6 = 3
+  PIECE piece 1049 Lean.Omega.tidy_sat args [Lean.Omega.Constraint.mk, List.cons, Lean.Omega.Coeffs.ofList, Lean.Omega.Constraint.addInequality_sat] | loop 134217924: a way through: #[¬x6 = 4
+  PIECE piece 1049 Lean.Omega.tidy_sat args [Lean.Omega.Constraint.mk, List.cons, Lean.Omega.Coeffs.ofList, Lean.Omega.Constraint.addInequality_sat] | loop 134217924: no summary with a counte
+  PIECE piece 1055 Lean.Omega.tidy_sat args [Lean.Omega.Constraint.mk, List.cons, Lean.Omega.Coeffs.ofList, Lean.Omega.Constraint.addInequality_sat] | 155256 pc 134217926 steps 377
+  PIECE piece 1085 Lean.Omega.Int.sub_congr args [Nat.cast, Lean.Omega.LinearCombo.eval, HMul.hMul, Lean.Omega.LinearCombo.eval, Eq.trans, Eq.trans] | 155259 pc 134217928 steps 378
+  PIECE piece 1118 Lean.Omega.tidy_sat args [Lean.Omega.Constraint.mk, List.cons, Lean.Omega.Coeffs.ofList, Lean.Omega.Constraint.addInequality_sat] | 155261 pc 134217930 steps 379
+  PIECE piece 1127 Lean.Omega.Int.sub_congr args [Nat.cast, Lean.Omega.LinearCombo.eval, HMul.hMul, Lean.Omega.LinearCombo.eval, Eq.trans, Eq.trans] | 155262 pc 134217932 steps 380
+  PIECE piece 2291 id args [Eq, congr] | 155477 pc 134217932 steps 381
+  PIECE piece 2599 Eq.trans args [Int, Lean.Omega.LinearCombo.eval, HSub.hSub, OfNat.ofNat, Eq.symm, Int.sub_eq_zero_of_eq] | 155515 pc 134217932 steps 386
+  PIECE piece 2655 Eq.trans args [Int, Lean.Omega.LinearCombo.eval, HSub.hSub, OfNat.ofNat, Eq.symm, Int.sub_eq_zero_of_eq] | 155540 pc 134217948 steps 393
+  PIECE piece 2691 Lean.Omega.Constraint.addEquality_sat args [OfNat.ofNat, List.cons, Lean.Omega.Coeffs.ofList, Eq.trans] | 155561 pc 134217962 steps 399
+  PIECE piece 2749 Lean.Omega.Constraint.addEquality_sat args [OfNat.ofNat, List.cons, Lean.Omega.Coeffs.ofList, Eq.trans] | 155583 pc 134217958 steps 408
+  PIECE piece 3554 Lean.Omega.tidy_sat args [Lean.Omega.Constraint.mk, List.cons, Lean.Omega.Coeffs.ofList, Lean.Omega.combo_sat'] | 155661 pc 134218024 steps 419
+  PIECE piece 4964 Lean.Omega.Constraint.combine_sat' args [Lean.Omega.Constraint.mk, Lean.Omega.Constraint.mk, List.cons, Lean.Omega.Coeffs.ofList, Lean.Omega.combo_sat', Lean.Omega.tidy_sat] | 155690 pc 134218218 steps 424
+  PIECE piece 139539 Decidable.byContradiction args [Eq, instDecidableEqNat, fun] | 155711 pc 134218242 steps 435
+  PIECE piece 157 id args [Eq, Eq.refl] | goal kernel 156111 sides toNat ite size 
+  PIECE piece 586 id args [Eq, CortexM.Prove.xor_narrow] | goal done 1 ms 143
+  PIECE piece 594 id args [Eq, CortexM.Prove.xor_narrow] | goal kernel 156280 sides And size 61568 
+  PIECE piece 616 congrArg args [Nat, var, BitVec.toNat, BitVec.toNat, LE.le, id] | piece 10 Nat.le_refl args [OfNat.ofNat]
+  PIECE piece 89 CortexM.Prove.Wd.atom args [List.cons, OfNat.ofNat, var, OfNat.ofNat, id] | piece 617 Lean.Omega.LinearCombo.sub_eva
+  PIECE piece 648 Eq.symm args [Int, Lean.Omega.LinearCombo.eval, HSub.hSub, Lean.Omega.LinearCombo.sub_eval] | piece 425 le_of_le_of_eq args [Int, OfNa
+  PIECE piece 735 Eq.trans args [Int, HAdd.hAdd, HAdd.hAdd, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.add_congr, Eq.symm] | piece 839 congrArg args [CortexM.Machine
+  PIECE piece 875 Eq.trans args [Int, HSub.hSub, HSub.hSub, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.sub_congr, Eq.symm] | piece 749 Eq.symm args [Int, HSub.hSub, 
+  PIECE piece 3492 Lean.Omega.combo_sat' args [Lean.Omega.Constraint.mk, Lean.Omega.Constraint.mk, OfNat.ofNat, List.cons, OfNat.ofNat, List.cons, Lean.Omega.Coeffs.ofList, Lean.Omega.Constraint.addEquality_sat, Lean.Omega.Constraint.addInequality_sat] | goal done 1 ms 892
+  PIECE piece 3554 Lean.Omega.tidy_sat args [Lean.Omega.Constraint.mk, List.cons, Lean.Omega.Coeffs.ofList, Lean.Omega.combo_sat'] | iso size 27656 type 797 157206
+  PIECE piece 4964 Lean.Omega.Constraint.combine_sat' args [Lean.Omega.Constraint.mk, Lean.Omega.Constraint.mk, List.cons, Lean.Omega.Coeffs.ofList, Lean.Omega.combo_sat', Lean.Omega.tidy_sat] | iso theorem 157228
+  PIECE piece 139539 Decidable.byContradiction args [Eq, instDecidableEqNat, fun] | iso kernel 157234 uses #[3]
+  PIECE piece 490 Lean.Omega.tidy_sat args [Lean.Omega.Constraint.mk, List.cons, Lean.Omega.Coeffs.ofList, Lean.Omega.Constraint.addInequality_sat] | plan 134218232 134218242 1304 ms
+  PIECE piece 940 Eq.trans args [Int, Nat.cast, HMod.hMod, Lean.Omega.LinearCombo.eval, Int.natCast_emod, Eq.trans] | loop 134218232: a way through: #[], cont
+  PIECE piece 1495 Lean.Omega.Constraint.addInequality_sat args [OfNat.ofNat, List.cons, Lean.Omega.Coeffs.ofList, le_of_le_of_eq] | loop 134218232: a way through: #[], cont
+  PIECE piece 101692 Decidable.byContradiction args [Eq, instDecidableEqNat, fun] | loop 134218232: no summary with a counte
+  PIECE piece 102473 BitVec.eq_of_toNat_eq args [OfNat.ofNat, BitVec.extractLsb', ite, Eq.mpr] | 166100 pc 134218234 steps 121
+  PIECE piece 41 Int.sub_nonneg_of_le args [Nat.cast, Nat.cast, Lean.Omega.Int.ofNat_le_of_le] | tt: too many input bits: x4.toNat
+  PIECE piece 124 Lean.Omega.LinearCombo.coordinate_eval_2 args [Nat.cast, Nat.cast, Nat.cast, List.cons] | tt: bits 8, nodes 15, facts 4
+  PIECE piece 175 Lean.Omega.LinearCombo.add_eval args [Lean.Omega.LinearCombo.mk, Lean.Omega.LinearCombo.mk, Lean.Omega.Coeffs.ofList] | goal kernel 166822 sides var size 929 us
+  PIECE piece 193 congrFun' args [Nat, var, Eq, Eq, congrArg, BitVec.toNat] | goal done 1 ms 3
+  PIECE piece 200 Eq.symm args [Int, Lean.Omega.LinearCombo.eval, HSub.hSub, Lean.Omega.LinearCombo.sub_eval] | 166827 value 0 x5.toNat < 2147483648
+  PIECE piece 209 Eq.symm args [Int, Lean.Omega.LinearCombo.eval, HSub.hSub, Lean.Omega.LinearCombo.sub_eval] | tt: too many input bits: x5.toNat
+  PIECE piece 1278 Eq.trans args [Int, HSub.hSub, HSub.hSub, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.sub_congr, Eq.symm] | tt: too many input bits: x0.toNat
+  PIECE piece 1390 Eq.trans args [Int, HSub.hSub, HSub.hSub, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.sub_congr, Eq.symm] | tt: too many input bits: x4.toNat
+  PIECE piece 101692 Decidable.byContradiction args [Eq, instDecidableEqNat, fun] | tt: bits 8, nodes 15, facts 4
+  PIECE piece 102473 BitVec.eq_of_toNat_eq args [OfNat.ofNat, BitVec.extractLsb', ite, Eq.mpr] | open: case refine_3.right.right.right.ri
+  PIECE piece 51 of_decide_eq_true args [LT.lt, Int.decLt, id] | goal done 1 ms 3
+  PIECE piece 56 of_decide_eq_true args [LT.lt, Nat.decLt, id] | goal kernel 167138 sides And size 2274 u
+  PIECE piece 69 of_decide_eq_true args [Eq, instDecidableEqBool, id] | goal done 1 ms 3
+  PIECE piece 75 id args [Eq, Eq.refl] | goal kernel 167142 sides And size 4880 u
+  PIECE piece 326 Lean.Omega.Constraint.addInequality_sat args [Neg.neg, List.cons, Lean.Omega.Coeffs.ofList, le_of_le_of_eq] | goal done 1 ms 44
+  PIECE piece 327 Eq.trans args [Int, HAdd.hAdd, HAdd.hAdd, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.add_congr, Eq.symm] | iso start 167186
+  PIECE piece 328 Eq.trans args [Int, HSub.hSub, HSub.hSub, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.sub_congr, Eq.symm] | iso instantiated 167187
+  PIECE piece 412 Eq.trans args [Int, HSub.hSub, HSub.hSub, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.sub_congr, Eq.symm] | iso size 17368 type 751 167203
+  PIECE piece 492 Lean.Omega.tidy_sat args [Lean.Omega.Constraint.mk, List.cons, Lean.Omega.Coeffs.ofList, Lean.Omega.Constraint.addInequality_sat] | iso theorem 167218
+  PIECE piece 504 congr args [var, var, Or, Or, And, And, congrArg, congr] | iso kernel 167221 uses #[3]
+  PIECE piece 10 Nat.le_refl args [OfNat.ofNat] | iso checked 1
+  PIECE piece 582 id args [Eq, Eq.refl] | 201583 pc 134218038 steps 0
+  PIECE piece 79 id args [Eq, Eq.refl] | open: case refine_3.right.right.left
+  PIECE piece 882 Lean.Omega.Int.sub_congr args [HAdd.hAdd, Lean.Omega.LinearCombo.eval, HAdd.hAdd, Lean.Omega.LinearCombo.eval, Eq.trans, Eq.trans] | tt: too many input bits: x0.toNat
+  PIECE piece 889 Eq.trans args [Int, HMod.hMod, HSub.hSub, Lean.Omega.LinearCombo.eval, Int.emod_def, Eq.trans] | tt: too many input bits: x0.toNat
+  PIECE piece 897 le_of_le_of_eq args [Int, OfNat.ofNat, HSub.hSub, Lean.Omega.LinearCombo.eval, Int.instLEInt, Int.sub_nonneg_of_le, Eq.trans] | tt: too many input bits: x4.toNat
+  PIECE piece 1043 id args [Eq, congr] | tt: bits 8, nodes 15, facts 4
+  PIECE piece 1175 Eq.trans args [Int, HAdd.hAdd, HAdd.hAdd, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.add_congr, Eq.symm] | goal kernel 202839 sides var size 929 us
+  PIECE piece 1183 le_of_le_of_eq args [Int, OfNat.ofNat, HSub.hSub, Lean.Omega.LinearCombo.eval, Int.instLEInt, Int.sub_nonneg_of_le, Eq.trans] | goal done 1 ms 3
+  PIECE piece 1228 Lean.Omega.Constraint.combine_sat' args [Lean.Omega.Constraint.mk, Lean.Omega.Constraint.mk, List.cons, Lean.Omega.Coeffs.ofList, Lean.Omega.Constraint.addInequality_sat, Lean.Omega.Constraint.combine_sat'] | 202843 value 0 x5.toNat < 2147483648
+  PIECE piece 101692 Decidable.byContradiction args [Eq, instDecidableEqNat, fun] | open: case refine_3.right.right.right.le
+  PIECE piece 43 id args [Eq, Eq.refl] | 203595 pc 134218430 steps 212
+  PIECE piece 59 id args [Eq, Eq.refl] | 203597 pc 134218432 steps 213
+  PIECE piece 73 id args [Eq, Eq.refl] | 203599 pc 134218436 steps 215
+  PIECE piece 81 of_decide_eq_true args [Eq, instDecidableEqBool, id] | 203601 pc 134218420 steps 216
+  PIECE piece 104 le_of_le_of_eq args [Int, OfNat.ofNat, Nat.cast, Lean.Omega.LinearCombo.eval, Int.instLEInt, Int.natCast_nonneg, Eq.symm] | 203602 pc 134218422 steps 217
+  PIECE piece 115 Eq.symm args [Int, Lean.Omega.LinearCombo.eval, HSub.hSub, Lean.Omega.LinearCombo.sub_eval] | 203603 pc 134218424 steps 218
+  PIECE piece 123 of_decide_eq_true args [Or, instDecidableOr, id] | 203605 pc 134218426 steps 219
+  PIECE piece 145 Lean.Omega.Constraint.addInequality_sat args [OfNat.ofNat, List.cons, Lean.Omega.Coeffs.ofList, le_of_le_of_eq] | 203607 pc 134218430 steps 220
+  PIECE piece 150 Lean.Omega.Int.add_congr args [Nat.cast, Lean.Omega.LinearCombo.eval, OfNat.ofNat, Lean.Omega.LinearCombo.eval, Eq.symm, id] | 203608 pc 134218432 steps 221
+  PIECE piece 155 id args [Eq, Eq.refl] | 203609 pc 134218434 steps 222
+  PIECE piece 175 Lean.Omega.LinearCombo.sub_eval args [Lean.Omega.LinearCombo.mk, Lean.Omega.LinearCombo.mk, Lean.Omega.Coeffs.ofList] | 203612 pc 134218420 steps 224
+  PIECE piece 189 Lean.Omega.Int.sub_congr args [Nat.cast, Lean.Omega.LinearCombo.eval, Nat.cast, Lean.Omega.LinearCombo.eval, Eq.symm, id] | 203614 pc 134218422 steps 225
+  PIECE piece 193 congrFun' args [Nat, var, Eq, Eq, congrArg, BitVec.toNat] | 203615 pc 134218424 steps 226
+  PIECE piece 219 id args [Eq, Eq.refl] | 203618 pc 134218430 steps 228
+  PIECE piece 223 id args [Eq, Eq.refl] | 203620 pc 134218432 steps 229
+  PIECE piece 224 Eq.symm args [Int, Lean.Omega.LinearCombo.eval, HDiv.hDiv, Lean.Omega.LinearCombo.coordinate_eval_6] | 203621 pc 134218434 steps 230
+  PIECE piece 228 congrArg args [var, var, Eq, Eq, Not, Eq.trans] | 203622 pc 134218436 steps 231
+  PIECE piece 239 Lean.Omega.LinearCombo.sub_eval args [Lean.Omega.LinearCombo.mk, Lean.Omega.LinearCombo.mk, Lean.Omega.Coeffs.ofList] | 203623 pc 134218420 steps 232
+  PIECE piece 267 Eq.trans args [Int, HSub.hSub, HSub.hSub, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.sub_congr, Eq.symm] | 203625 pc 134218422 steps 233
+  PIECE piece 272 Lean.Omega.Constraint.addInequality_sat args [Neg.neg, List.cons, Lean.Omega.Coeffs.ofList, le_of_le_of_eq] | 203626 pc 134218424 steps 234
+  PIECE piece 274 le_of_le_of_eq args [Int, OfNat.ofNat, HSub.hSub, Lean.Omega.LinearCombo.eval, Int.instLEInt, Int.sub_nonneg_of_le, Eq.trans] | 203627 pc 134218426 steps 235
+  PIECE piece 287 Eq.trans args [Int, Nat.cast, HDiv.hDiv, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.ofNat_shiftRight_eq_div_pow, Eq.symm] | 203629 pc 134218430 steps 236
+  PIECE piece 306 Lean.Omega.Int.sub_congr args [Nat.cast, Lean.Omega.LinearCombo.eval, Nat.cast, Lean.Omega.LinearCombo.eval, Eq.symm, id] | 203631 pc 134218432 steps 237
+  PIECE piece 309 Eq.symm args [Int, HSub.hSub, Lean.Omega.LinearCombo.eval, Eq.trans] | 203632 pc 134218434 steps 238
+  PIECE piece 315 Eq.symm args [Int, Lean.Omega.LinearCombo.eval, HSub.hSub, Lean.Omega.LinearCombo.sub_eval] | 203632 pc 134218436 steps 239
+  PIECE piece 317 Eq.trans args [Int, HAdd.hAdd, HAdd.hAdd, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.add_congr, Eq.symm] | 203634 pc 134218420 steps 240
+  PIECE piece 326 Eq.trans args [Int, HSub.hSub, HSub.hSub, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.sub_congr, Eq.symm] | 203636 pc 134218422 steps 241
+  PIECE piece 327 Eq.trans args [Int, HSub.hSub, HSub.hSub, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.sub_congr, Eq.symm] | 203637 pc 134218424 steps 242
+  PIECE piece 329 Eq.trans args [Int, HSub.hSub, HSub.hSub, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.sub_congr, Eq.symm] | 203638 pc 134218426 steps 243
+  PIECE piece 338 congrFun' args [Nat, Nat, HShiftRight.hShiftRight, HShiftRight.hShiftRight, congrArg, OfNat.ofNat] | 203640 pc 134218430 steps 244
+  PIECE piece 351 Lean.Omega.Int.sub_congr args [Nat.cast, Lean.Omega.LinearCombo.eval, HAdd.hAdd, Lean.Omega.LinearCombo.eval, id, Eq.trans] | 203641 pc 134218432 steps 245
+  PIECE piece 357 Eq.symm args [Int, Lean.Omega.LinearCombo.eval, HSub.hSub, Lean.Omega.LinearCombo.sub_eval] | 203642 pc 134218434 steps 246
+  PIECE piece 360 Eq.symm args [Int, Lean.Omega.LinearCombo.eval, HMul.hMul, Lean.Omega.LinearCombo.mul_eval] | 203643 pc 134218436 steps 247
+  PIECE piece 365 le_of_le_of_eq args [Int, OfNat.ofNat, HSub.hSub, Lean.Omega.LinearCombo.eval, Int.instLEInt, Int.sub_nonneg_of_le, Eq.trans] | 203645 pc 134218420 steps 248
+  PIECE piece 376 congrFun' args [Nat, Nat, HMod.hMod, HMod.hMod, congrArg, OfNat.ofNat] | 203646 pc 134218422 steps 249
+  PIECE piece 380 congrArg args [var, var, Or, Or, Or, congr] | 203647 pc 134218424 steps 250
+  PIECE piece 388 Eq.trans args [Int, HSub.hSub, HSub.hSub, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.sub_congr, Eq.symm] | 203649 pc 134218426 steps 251
+  PIECE piece 402 congr args [var, var, Or, Or, Not, Not, congrArg, congrArg] | 203650 pc 134218430 steps 252
+  PIECE piece 412 Eq.trans args [Int, HSub.hSub, HSub.hSub, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.sub_congr, Eq.symm] | 203652 pc 134218432 steps 253
+  PIECE piece 421 Lean.Omega.Constraint.addInequality_sat args [Neg.neg, List.cons, Lean.Omega.Coeffs.ofList, le_of_le_of_eq] | 203653 pc 134218434 steps 254
+  PIECE piece 426 Lean.Omega.Constraint.addInequality_sat args [Neg.neg, List.cons, Lean.Omega.Coeffs.ofList, le_of_le_of_eq] | 203654 pc 134218436 steps 255
+  PIECE piece 430 Lean.Omega.Constraint.addInequality_sat args [OfNat.ofNat, List.cons, Lean.Omega.Coeffs.ofList, le_of_le_of_eq] | 203655 pc 134218420 steps 256
+  PIECE piece 439 Eq.symm args [Int, HSub.hSub, Lean.Omega.LinearCombo.eval, Eq.trans] | 203657 pc 134218422 steps 257
+  PIECE piece 444 Eq.trans args [Int, HSub.hSub, HSub.hSub, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.sub_congr, Eq.symm] | 203658 pc 134218424 steps 258
+  PIECE piece 456 Eq.trans args [Int, HAdd.hAdd, HAdd.hAdd, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.add_congr, Eq.symm] | 203659 pc 134218426 steps 259
+  PIECE piece 483 ite_congr args [BitVec, Or, Or, BitVec.ofNat, BitVec.ofNat, BitVec.ofNat, BitVec.ofNat, instDecidableOr, instDecidableOr, congr, fun, fun] | 203661 pc 134218430 steps 260
+  PIECE piece 490 Eq.trans args [Int, HMul.hMul, HMul.hMul, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.mul_congr, Eq.symm] | 203663 pc 134218432 steps 261
+  PIECE piece 490 Lean.Omega.tidy_sat args [Lean.Omega.Constraint.mk, List.cons, Lean.Omega.Coeffs.ofList, Lean.Omega.Constraint.addInequality_sat] | 203664 pc 134218434 steps 262
+  PIECE piece 492 Lean.Omega.tidy_sat args [Lean.Omega.Constraint.mk, List.cons, Lean.Omega.Coeffs.ofList, Lean.Omega.Constraint.addInequality_sat] | 203665 pc 134218436 steps 263
+  PIECE piece 519 Eq.trans args [Int, HAdd.hAdd, HAdd.hAdd, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.add_congr, Eq.symm] | 203668 pc 134218438 steps 264
+  PIECE piece 542 Lean.Omega.Constraint.addInequality_sat args [OfNat.ofNat, List.cons, Lean.Omega.Coeffs.ofList, le_of_le_of_eq] | 203672 pc 134218442 steps 265
+  PIECE piece 578 Lean.Omega.Int.sub_congr args [Nat.cast, Lean.Omega.LinearCombo.eval, HMul.hMul, Lean.Omega.LinearCombo.eval, Eq.symm, Eq.trans] | 203675 pc 134218444 steps 266
+  PIECE piece 593 Lean.Omega.tidy_sat args [Lean.Omega.Constraint.mk, List.cons, Lean.Omega.Coeffs.ofList, Lean.Omega.Constraint.addInequality_sat] | 203677 pc 134218448 steps 267
+  PIECE piece 602 Lean.Omega.Int.sub_congr args [Nat.cast, Lean.Omega.LinearCombo.eval, HMul.hMul, Lean.Omega.LinearCombo.eval, Eq.trans, Eq.trans] | 203680 pc 134218450 steps 268
+  PIECE piece 623 Lean.Omega.Constraint.combine_sat' args [Lean.Omega.Constraint.mk, Lean.Omega.Constraint.mk, List.cons, Lean.Omega.Coeffs.ofList, Lean.Omega.Constraint.addInequality_sat, Lean.Omega.tidy_sat] | 203683 pc 134218452 steps 269
+  PIECE piece 663 Lean.Omega.tidy_sat args [Lean.Omega.Constraint.mk, List.cons, Lean.Omega.Coeffs.ofList, Lean.Omega.Constraint.addInequality_sat] | 203686 pc 134217866 steps 270
+  PIECE piece 700 Lean.Omega.Constraint.combine_sat' args [Lean.Omega.Constraint.mk, Lean.Omega.Constraint.mk, List.cons, Lean.Omega.Coeffs.ofList, Lean.Omega.Constraint.addInequality_sat, Lean.Omega.tidy_sat] | 203692 pc 134217874 steps 271
+  PIECE piece 760 Eq.trans args [Int, HSub.hSub, HSub.hSub, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.sub_congr, Eq.symm] | 203694 pc 134217878 steps 272
+  PIECE piece 774 Eq.trans args [Int, HAdd.hAdd, HAdd.hAdd, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.add_congr, Eq.symm] | 203697 pc 134217882 steps 273
+  PIECE piece 856 le_of_le_of_eq args [Int, OfNat.ofNat, HSub.hSub, Lean.Omega.LinearCombo.eval, Int.instLEInt, Int.sub_nonneg_of_le, Eq.trans] | 203701 pc 134217884 steps 274
+  PIECE piece 882 Lean.Omega.Int.sub_congr args [HAdd.hAdd, Lean.Omega.LinearCombo.eval, HAdd.hAdd, Lean.Omega.LinearCombo.eval, Eq.trans, Eq.trans] | 203705 pc 134217886 steps 275
+  PIECE piece 1424 Eq.trans args [Int, HSub.hSub, HSub.hSub, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.sub_congr, Eq.symm] | 203746 pc 134217972 steps 276
+  PIECE piece 101692 Decidable.byContradiction args [Eq, instDecidableEqNat, fun] | 203751 pc 134217974 steps 277
+  PIECE piece 102473 BitVec.eq_of_toNat_eq args [OfNat.ofNat, BitVec.extractLsb', ite, Eq.mpr] | 203781 pc 134218000 steps 286
+  PIECE piece 223 Lean.Omega.Int.add_congr args [Nat.cast, Lean.Omega.LinearCombo.eval, OfNat.ofNat, Lean.Omega.LinearCombo.eval, Eq.symm, id] | 203947 pc 134218024 steps 296
+  PIECE piece 225 id args [Eq, Eq.refl] | 203948 pc 134218028 steps 297
+  PIECE piece 253 Lean.Omega.LinearCombo.sub_eval args [Lean.Omega.LinearCombo.mk, Lean.Omega.LinearCombo.mk, Lean.Omega.Coeffs.ofList] | 203953 pc 134218030 steps 298
+  PIECE piece 274 Lean.Omega.LinearCombo.add_eval args [Lean.Omega.LinearCombo.mk, Lean.Omega.LinearCombo.mk, Lean.Omega.Coeffs.ofList] | 203955 pc 134218032 steps 299
+  PIECE piece 309 Eq.symm args [Int, HSub.hSub, Lean.Omega.LinearCombo.eval, Eq.trans] | 203961 pc 134218036 steps 300
+  PIECE piece 377 Lean.Omega.Int.add_congr args [Nat.cast, Lean.Omega.LinearCombo.eval, OfNat.ofNat, Lean.Omega.LinearCombo.eval, Eq.trans, id] | 203976 pc 134218218 steps 301
+  PIECE piece 397 Eq.trans args [Int, HSub.hSub, HSub.hSub, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.sub_congr, Eq.symm] | 203980 pc 134218220 steps 302
+  PIECE piece 412 Eq.trans args [Int, HSub.hSub, HSub.hSub, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.sub_congr, Eq.symm] | 203981 pc 134218222 steps 303
+  PIECE piece 412 Eq.trans args [Int, HSub.hSub, HSub.hSub, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.sub_congr, Eq.symm] | 203982 pc 134218224 steps 304
+  PIECE piece 426 Lean.Omega.Constraint.addInequality_sat args [Neg.neg, List.cons, Lean.Omega.Coeffs.ofList, le_of_le_of_eq] | 203984 pc 134218226 steps 305
+  PIECE piece 437 Lean.Omega.Constraint.addInequality_sat args [OfNat.ofNat, List.cons, Lean.Omega.Coeffs.ofList, le_of_le_of_eq] | 203986 pc 134218228 steps 306
+  PIECE piece 438 Eq.trans args [Int, HSub.hSub, HSub.hSub, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.sub_congr, Eq.symm] | 203987 pc 134218230 steps 307
+  PIECE piece 439 Eq.symm args [Int, HSub.hSub, Lean.Omega.LinearCombo.eval, Eq.trans] | 203988 pc 134218232 steps 308
+  PIECE piece 456 Eq.symm args [Int, HSub.hSub, Lean.Omega.LinearCombo.eval, Eq.trans] | 203991 pc 134218234 steps 309
+  PIECE piece 484 Lean.Omega.tidy_sat args [Lean.Omega.Constraint.mk, List.cons, Lean.Omega.Coeffs.ofList, Lean.Omega.Constraint.addInequality_sat] | 203994 pc 134218238 steps 310
+  PIECE piece 490 Lean.Omega.tidy_sat args [Lean.Omega.Constraint.mk, List.cons, Lean.Omega.Coeffs.ofList, Lean.Omega.Constraint.addInequality_sat] | 203995 pc 134218240 steps 311
+  PIECE piece 492 Lean.Omega.tidy_sat args [Lean.Omega.Constraint.mk, List.cons, Lean.Omega.Coeffs.ofList, Lean.Omega.Constraint.addInequality_sat] | 203996 pc 134218242 steps 312
+  PIECE piece 497 le_of_le_of_eq args [Int, OfNat.ofNat, HSub.hSub, Lean.Omega.LinearCombo.eval, Int.instLEInt, Int.sub_nonneg_of_le, Eq.trans] | 203998 pc 134218232 steps 313
+  PIECE piece 520 Eq.trans args [Int, HSub.hSub, HSub.hSub, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.sub_congr, Eq.symm] | 204001 pc 134218234 steps 314
+  PIECE piece 537 Lean.Omega.Constraint.addInequality_sat args [OfNat.ofNat, List.cons, Lean.Omega.Coeffs.ofList, le_of_le_of_eq] | 204004 pc 134218238 steps 315
+  PIECE piece 551 Eq.trans args [Int, HSub.hSub, HSub.hSub, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.sub_congr, Eq.symm] | 204005 pc 134218240 steps 316
+  PIECE piece 552 Eq.trans args [Int, HSub.hSub, HSub.hSub, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.sub_congr, Eq.symm] | 204006 pc 134218242 steps 317
+  PIECE piece 581 Lean.Omega.tidy_sat args [Lean.Omega.Constraint.mk, List.cons, Lean.Omega.Coeffs.ofList, Lean.Omega.Constraint.addInequality_sat] | 204008 pc 134218232 steps 318
+  PIECE piece 593 Lean.Omega.tidy_sat args [Lean.Omega.Constraint.mk, List.cons, Lean.Omega.Coeffs.ofList, Lean.Omega.Constraint.addInequality_sat] | 204011 pc 134218234 steps 319
+  PIECE piece 609 le_of_le_of_eq args [Int, OfNat.ofNat, HSub.hSub, Lean.Omega.LinearCombo.eval, Int.instLEInt, Int.sub_nonneg_of_le, Eq.trans] | 204014 pc 134218238 steps 320
+  PIECE piece 617 Lean.Omega.Constraint.combine_sat' args [Lean.Omega.Constraint.mk, Lean.Omega.Constraint.mk, List.cons, Lean.Omega.Coeffs.ofList, Lean.Omega.Constraint.addInequality_sat, Lean.Omega.tidy_sat] | 204016 pc 134218240 steps 321
+  PIECE piece 623 Lean.Omega.Constraint.combine_sat' args [Lean.Omega.Constraint.mk, Lean.Omega.Constraint.mk, List.cons, Lean.Omega.Coeffs.ofList, Lean.Omega.Constraint.addInequality_sat, Lean.Omega.tidy_sat] | 204017 pc 134218242 steps 322
+  PIECE piece 627 Lean.Omega.Int.add_congr args [HMul.hMul, Lean.Omega.LinearCombo.eval, OfNat.ofNat, Lean.Omega.LinearCombo.eval, Eq.trans, id] | 204018 pc 134218232 steps 323
+  PIECE piece 673 Eq.trans args [Int, HAdd.hAdd, HAdd.hAdd, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.add_congr, Eq.symm] | 204022 pc 134218234 steps 324
+  PIECE piece 675 Lean.Omega.Constraint.combine_sat' args [Lean.Omega.Constraint.mk, Lean.Omega.Constraint.mk, List.cons, Lean.Omega.Coeffs.ofList, Lean.Omega.Constraint.addInequality_sat, Lean.Omega.tidy_sat] | 204024 pc 134218238 steps 325
+  PIECE piece 700 Lean.Omega.Constraint.combine_sat' args [Lean.Omega.Constraint.mk, Lean.Omega.Constraint.mk, List.cons, Lean.Omega.Coeffs.ofList, Lean.Omega.Constraint.addInequality_sat, Lean.Omega.tidy_sat] | 204026 pc 134218240 steps 326
+  PIECE piece 735 Lean.Omega.tidy_sat args [Lean.Omega.Constraint.mk, List.cons, Lean.Omega.Coeffs.ofList, Lean.Omega.Constraint.addInequality_sat] | 204027 pc 134218242 steps 327
+  PIECE piece 760 Eq.trans args [Int, HSub.hSub, HSub.hSub, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.sub_congr, Eq.symm] | 204029 pc 134218232 steps 328
+  PIECE piece 798 Eq.trans args [Int, HSub.hSub, HSub.hSub, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.sub_congr, Eq.symm] | 204032 pc 134218234 steps 329
+  PIECE piece 809 Lean.Omega.Constraint.combine_sat' args [Lean.Omega.Constraint.mk, Lean.Omega.Constraint.mk, List.cons, Lean.Omega.Coeffs.ofList, Lean.Omega.Constraint.addInequality_sat, Lean.Omega.Constraint.combine_sat'] | 204034 pc 134218238 steps 330
+  PIECE piece 856 le_of_le_of_eq args [Int, OfNat.ofNat, HSub.hSub, Lean.Omega.LinearCombo.eval, Int.instLEInt, Int.sub_nonneg_of_le, Eq.trans] | 204037 pc 134218242 steps 332
+  PIECE piece 869 Lean.Omega.Constraint.combine_sat' args [Lean.Omega.Constraint.mk, Lean.Omega.Constraint.mk, List.cons, Lean.Omega.Coeffs.ofList, Lean.Omega.Constraint.addInequality_sat, Lean.Omega.tidy_sat] | 204038 pc 134218232 steps 333
+  PIECE piece 889 Eq.trans args [Int, HMod.hMod, HSub.hSub, Lean.Omega.LinearCombo.eval, Int.emod_def, Eq.trans] | 204042 pc 134218234 steps 334
+  PIECE piece 897 le_of_le_of_eq args [Int, OfNat.ofNat, HSub.hSub, Lean.Omega.LinearCombo.eval, Int.instLEInt, Int.sub_nonneg_of_le, Eq.trans] | 204044 pc 134218238 steps 335
+  PIECE piece 940 Eq.trans args [Int, Nat.cast, HMod.hMod, Lean.Omega.LinearCombo.eval, Int.natCast_emod, Eq.trans] | 204046 pc 134218240 steps 336
+  PIECE piece 946 Lean.Omega.Constraint.addInequality_sat args [OfNat.ofNat, List.cons, Lean.Omega.Coeffs.ofList, le_of_le_of_eq] | 204047 pc 134218242 steps 337
+  PIECE piece 994 Lean.Omega.Constraint.addInequality_sat args [OfNat.ofNat, List.cons, Lean.Omega.Coeffs.ofList, le_of_le_of_eq] | 204049 pc 134218232 steps 338
+  PIECE piece 1024 Lean.Omega.Int.add_congr args [Nat.cast, Lean.Omega.LinearCombo.eval, OfNat.ofNat, Lean.Omega.LinearCombo.eval, Eq.trans, id] | 204052 pc 134218234 steps 339
+  PIECE piece 1063 Eq.trans args [Int, HSub.hSub, HSub.hSub, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.sub_congr, Eq.symm] | 204055 pc 134218238 steps 340
+  PIECE piece 1083 Lean.Omega.Int.sub_congr args [HAdd.hAdd, Lean.Omega.LinearCombo.eval, HAdd.hAdd, Lean.Omega.LinearCombo.eval, Eq.trans, Eq.trans] | 204057 pc 134218242 steps 342
+  PIECE piece 1091 Lean.Omega.Constraint.combine_sat' args [Lean.Omega.Constraint.mk, Lean.Omega.Constraint.mk, List.cons, Lean.Omega.Coeffs.ofList, Lean.Omega.Constraint.addInequality_sat, Lean.Omega.Constraint.combine_sat'] | 204059 pc 134218232 steps 343
+  PIECE piece 1175 Eq.trans args [Int, HAdd.hAdd, HAdd.hAdd, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.add_congr, Eq.symm] | 204062 pc 134218234 steps 344
+  PIECE piece 1183 le_of_le_of_eq args [Int, OfNat.ofNat, HSub.hSub, Lean.Omega.LinearCombo.eval, Int.instLEInt, Int.sub_nonneg_of_le, Eq.trans] | 204064 pc 134218238 steps 345
+  PIECE piece 1228 Lean.Omega.Constraint.combine_sat' args [Lean.Omega.Constraint.mk, Lean.Omega.Constraint.mk, List.cons, Lean.Omega.Coeffs.ofList, Lean.Omega.Constraint.addInequality_sat, Lean.Omega.Constraint.combine_sat'] | 204066 pc 134218240 steps 346
+  PIECE piece 1232 Lean.Omega.Int.sub_congr args [Nat.cast, Lean.Omega.LinearCombo.eval, HAdd.hAdd, Lean.Omega.LinearCombo.eval, Eq.symm, Eq.trans] | 204068 pc 134218244 steps 348
+  PIECE piece 1273 Lean.Omega.Constraint.addInequality_sat args [OfNat.ofNat, List.cons, Lean.Omega.Coeffs.ofList, le_of_le_of_eq] | 204072 pc 134218248 steps 349
+  PIECE piece 101692 Decidable.byContradiction args [Eq, instDecidableEqNat, fun] | 204088 pc 134218254 steps 351
+  PIECE piece 10 Nat.le_refl args [OfNat.ofNat] | piece done 1 ms 207
+  PIECE piece 713 Int.sub_eq_zero_of_eq args [Nat.cast, Nat.cast, Lean.Omega.Int.ofNat_congr] | loop 134217924: steps #[(some 0), (some 
+  PIECE piece 828 Eq.trans args [Int, HMul.hMul, HMul.hMul, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.mul_congr, Eq.symm] | loop 134217924: a way through: #[¬x6 = 3
+  PIECE piece 980 congrArg args [Nat, var, BitVec.toNat, ite, Eq, Eq.trans] | loop 134217924: a way through: #[¬x6 = 4
+  PIECE piece 2282 congr args [Nat, var, Eq, Eq, ite, ite, congrArg, ite_congr] | 207020 pc 134217932 steps 381
+  PIECE piece 2291 id args [Eq, congr] | 207061 pc 134217938 steps 389
+  PIECE piece 2599 Eq.trans args [Int, Lean.Omega.LinearCombo.eval, HSub.hSub, OfNat.ofNat, Eq.symm, Int.sub_eq_zero_of_eq] | 207104 pc 134217962 steps 404
+  PIECE piece 2655 Eq.trans args [Int, Lean.Omega.LinearCombo.eval, HSub.hSub, OfNat.ofNat, Eq.symm, Int.sub_eq_zero_of_eq] | 207129 pc 134217964 steps 415
+  PIECE piece 2749 Lean.Omega.Constraint.addEquality_sat args [OfNat.ofNat, List.cons, Lean.Omega.Coeffs.ofList, Eq.trans] | 207188 pc 134218024 steps 419
+  PIECE piece 3143 Lean.Omega.combo_sat' args [Lean.Omega.Constraint.mk, Lean.Omega.Constraint.mk, Neg.neg, List.cons, OfNat.ofNat, List.cons, Lean.Omega.Coeffs.ofList, Lean.Omega.Constraint.addEquality_sat, Lean.Omega.Constraint.addInequality_sat] | 207193 pc 134218030 steps 421
+  PIECE piece 3492 Lean.Omega.combo_sat' args [Lean.Omega.Constraint.mk, Lean.Omega.Constraint.mk, OfNat.ofNat, List.cons, OfNat.ofNat, List.cons, Lean.Omega.Coeffs.ofList, Lean.Omega.Constraint.addEquality_sat, Lean.Omega.Constraint.addInequality_sat] | 207218 pc 134218218 steps 424
+  PIECE piece 3554 Lean.Omega.tidy_sat args [Lean.Omega.Constraint.mk, List.cons, Lean.Omega.Coeffs.ofList, Lean.Omega.combo_sat'] | 207246 pc 134218234 steps 437
+  PIECE piece 4964 Lean.Omega.Constraint.combine_sat' args [Lean.Omega.Constraint.mk, Lean.Omega.Constraint.mk, List.cons, Lean.Omega.Coeffs.ofList, Lean.Omega.combo_sat', Lean.Omega.tidy_sat] | 207270 pc 134218238 steps 448
+  PIECE piece 139539 Decidable.byContradiction args [Eq, instDecidableEqNat, fun] | 207298 pc 134218234 steps 462
+  PIECE piece 157 id args [Eq, Eq.refl] | goal kernel 207643 sides toNat ite size 
+  PIECE piece 586 id args [Eq, CortexM.Prove.xor_narrow] | goal done 1 ms 153
+  PIECE piece 588 Eq.symm args [Int, Lean.Omega.LinearCombo.eval, HSub.hSub, Lean.Omega.LinearCombo.sub_eval] | goal done 1 ms 4
+  PIECE piece 594 id args [Eq, CortexM.Prove.xor_narrow] | goal kernel 207820 sides And size 61568 
+  PIECE piece 616 congrArg args [Nat, var, BitVec.toNat, BitVec.toNat, LE.le, id] | piece 10 Nat.le_refl args [OfNat.ofNat]
+  PIECE piece 619 Lean.Omega.Int.sub_congr args [Nat.cast, Lean.Omega.LinearCombo.eval, HAdd.hAdd, Lean.Omega.LinearCombo.eval, Eq.trans, id] | piece 66 BitVec.le_def._simp_1 args [OfN
+  PIECE piece 78 id args [Eq, Eq.refl] | piece 621 Lean.Omega.LinearCombo.mul_eva
+  PIECE piece 80 id args [LT.lt, of_decide_eq_true] | piece 623 Lean.Omega.LinearCombo.mul_eva
+  PIECE piece 497 Lean.Omega.tidy_sat args [Lean.Omega.Constraint.mk, List.cons, Lean.Omega.Coeffs.ofList, Lean.Omega.Constraint.addInequality_sat] | piece 655 Lean.Omega.LinearCombo.mul_eva
+  PIECE piece 498 Lean.Omega.LinearCombo.sub_eval args [Lean.Omega.LinearCombo.mk, Lean.Omega.LinearCombo.mk, Lean.Omega.Coeffs.ofList] | piece 670 CortexM.Prove.Wd.eq args [List
+  PIECE piece 631 Lean.Omega.LinearCombo.add_eval args [Lean.Omega.LinearCombo.mk, Lean.Omega.LinearCombo.mk, Lean.Omega.Coeffs.ofList] | piece 680 congrFun' args [Nat, var, Eq, 
+  PIECE piece 139539 Decidable.byContradiction args [Eq, instDecidableEqNat, fun] | goal done 1 ms 940
+  PIECE piece 333 Lean.Omega.LinearCombo.mul_eval args [Lean.Omega.LinearCombo.mk, Lean.Omega.LinearCombo.mk, Lean.Omega.Coeffs.ofList, of_decide_eq_true] | plan 134218232 134218242 1339 ms
+  PIECE piece 670 Lean.Omega.Constraint.addInequality_sat args [OfNat.ofNat, List.cons, Lean.Omega.Coeffs.ofList, le_of_le_of_eq] | loop 134218232: a way through: #[], cont
+  PIECE piece 1183 le_of_le_of_eq args [Int, OfNat.ofNat, HSub.hSub, Lean.Omega.LinearCombo.eval, Int.instLEInt, Int.sub_nonneg_of_le, Eq.trans] | loop 134218232: a way through: #[], cont
+  PIECE piece 1232 Lean.Omega.Int.sub_congr args [Nat.cast, Lean.Omega.LinearCombo.eval, HAdd.hAdd, Lean.Omega.LinearCombo.eval, Eq.symm, Eq.trans] | loop 134218232: no summary with a counte
+  PIECE piece 1264 Lean.Omega.Int.sub_congr args [Nat.cast, Lean.Omega.LinearCombo.eval, HAdd.hAdd, Lean.Omega.LinearCombo.eval, Eq.trans, Eq.trans] | 218262 pc 134218232 steps 110
+  PIECE piece 1278 Eq.trans args [Int, HSub.hSub, HSub.hSub, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.sub_congr, Eq.symm] | 218267 pc 134218234 steps 111
+  PIECE piece 1398 le_of_le_of_eq args [Int, OfNat.ofNat, HSub.hSub, Lean.Omega.LinearCombo.eval, Int.instLEInt, Int.sub_nonneg_of_le, Eq.trans] | 218272 pc 134218238 steps 112
+  PIECE piece 1424 Eq.trans args [Int, HSub.hSub, HSub.hSub, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.sub_congr, Eq.symm] | 218276 pc 134218240 steps 113
+  PIECE piece 1495 Lean.Omega.Constraint.addInequality_sat args [OfNat.ofNat, List.cons, Lean.Omega.Coeffs.ofList, le_of_le_of_eq] | 218278 pc 134218242 steps 114
+  PIECE piece 101692 Decidable.byContradiction args [Eq, instDecidableEqNat, fun] | 218279 pc 134218232 steps 115
+  PIECE piece 102473 BitVec.eq_of_toNat_eq args [OfNat.ofNat, BitVec.extractLsb', ite, Eq.mpr] | 218310 pc 134218232 steps 130
+  PIECE piece 10 Nat.le_refl args [OfNat.ofNat] | tt: bits 8, nodes 15, facts 4
+  PIECE piece 82 id args [Eq, Eq.refl] | goal kernel 219027 sides var size 929 us
+  PIECE piece 122 Lean.Omega.Int.sub_congr args [Nat.cast, Lean.Omega.LinearCombo.eval, Nat.cast, Lean.Omega.LinearCombo.eval, Eq.symm, id] | 219030 value 0 x0 = 0#32 → x5.toNat < 21
+  PIECE piece 125 Eq.symm args [Int, Lean.Omega.LinearCombo.eval, HSub.hSub, Lean.Omega.LinearCombo.sub_eval] | 219032 value 0 x5.toNat < 2147483648
+  PIECE piece 308 Eq.symm args [Int, Lean.Omega.LinearCombo.eval, HAdd.hAdd, Lean.Omega.LinearCombo.add_eval] | open: case refine_3.right.right.right.le
+  PIECE piece 1063 Eq.trans args [Int, HSub.hSub, HSub.hSub, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.sub_congr, Eq.symm] | tt: too many input bits: x0.toNat
+  PIECE piece 1091 Lean.Omega.Constraint.combine_sat' args [Lean.Omega.Constraint.mk, Lean.Omega.Constraint.mk, List.cons, Lean.Omega.Coeffs.ofList, Lean.Omega.Constraint.addInequality_sat, Lean.Omega.Constraint.combine_sat'] | tt: too many input bits: x4.toNat
+  PIECE piece 1232 Lean.Omega.Int.sub_congr args [Nat.cast, Lean.Omega.LinearCombo.eval, HAdd.hAdd, Lean.Omega.LinearCombo.eval, Eq.symm, Eq.trans] | tt: bits 8, nodes 15, facts 4
+  PIECE piece 1278 Eq.trans args [Int, HSub.hSub, HSub.hSub, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.sub_congr, Eq.symm] | goal kernel 219170 sides lt size 923 use
+  PIECE piece 1390 Eq.trans args [Int, HSub.hSub, HSub.hSub, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.sub_congr, Eq.symm] | goal done 1 ms 3
+  PIECE piece 1398 le_of_le_of_eq args [Int, OfNat.ofNat, HSub.hSub, Lean.Omega.LinearCombo.eval, Int.instLEInt, Int.sub_nonneg_of_le, Eq.trans] | 219173 value 0 x6 = 4#32
+  PIECE piece 101692 Decidable.byContradiction args [Eq, instDecidableEqNat, fun] | open: case refine_3.right.right.right.ri
+  PIECE piece 219 Lean.Omega.Int.sub_congr args [Nat.cast, Lean.Omega.LinearCombo.eval, HAdd.hAdd, Lean.Omega.LinearCombo.eval, Eq.symm, id] | goal done 1 ms 53
+  PIECE piece 219 id args [Eq, Eq.refl] | iso start 219397
+  PIECE piece 317 Eq.trans args [Int, HSub.hSub, HSub.hSub, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.sub_congr, Eq.symm] | iso size 17376 type 759 219414
+  PIECE piece 393 Eq.symm args [Int, HSub.hSub, Lean.Omega.LinearCombo.eval, Eq.trans] | iso theorem 219430
+  PIECE piece 412 Eq.trans args [Int, HSub.hSub, HSub.hSub, Lean.Omega.LinearCombo.eval, Lean.Omega.Int.sub_congr, Eq.symm] | iso kernel 219433 uses #[3]
+  PIECE piece 582 id args [Eq, Eq.refl] | 
+  heavy goal ms 307
+  heavy goal ms 322
+  heavy goal ms 1609
+  heavy goal ms 892
+  heavy goal ms 1448
+  heavy goal ms 301
+  heavy goal ms 310
+  heavy goal ms 334
+  heavy goal ms 352
+  heavy goal ms 1597
+  heavy goal ms 1545
+  heavy goal ms 302
+  heavy goal ms 308
+  heavy goal ms 317
+  heavy goal ms 1624
+  heavy goal ms 940
+  heavy goal ms 1382
+  heavy goal ms 305
+  heavy goal ms 313
+  heavy goal ms 348
+  heavy goal ms 341
+  heavy goal ms 1508
+  heavy goal ms 1525
+  end: 
+second run because: a loop with a summary
+second run because: a loop with a summary
+armv7m D01 steps 3062
+  mark ms 150620 run 1 steps 150 returns 0
+  mark ms 152074 run 1 steps 300 returns 2
+  mark ms 153613 run 1 steps 450 returns 3
+  mark ms 155767 run 1 steps 600 returns 4
+  mark ms 159473 run 1 steps 750 returns 6
+  mark ms 162566 run 1 steps 900 returns 8
+  mark ms 164617 run 2 steps 109 returns 0
+  mark ms 167839 run 2 steps 259 returns 2
+  mark ms 170711 run 2 steps 409 returns 2
+  mark ms 179914 run 2 steps 559 returns 4
+  mark ms 202070 run 2 steps 709 returns 5
+  mark ms 203595 run 2 steps 859 returns 7
+  mark ms 205117 run 2 steps 1009 returns 8
+  mark ms 207230 run 2 steps 1159 returns 9
+  mark ms 210684 run 2 steps 1309 returns 11
+  mark ms 214413 run 2 steps 1459 returns 13
+  mark ms 216416 run 3 steps 78 returns 0
+  mark ms 220023 run 3 steps 228 returns 2
+  mark ms 220427 run 3 steps 378 returns 2
+  mark ms 228612 run 3 steps 528 returns 4
+  run 1 steps 941 returns 9
+  run 2 steps 1531 returns 14
+  run 3 steps 590 returns 5
+  run 2 kind fnf+tt seconds 20.6 times 1
+  run 2 kind tt seconds 11.2 times 32
+  run 2 kind step seconds 7.3 times 1502
+  run 3 kind loop+plan seconds 6.8 times 6
+  run 2 kind loop+plan seconds 6.6 times 6
+  run 1 kind tt seconds 6.3 times 24
+  run 3 kind tt seconds 4.6 times 10
+  run 3 kind step seconds 3.9 times 576
+  run 1 kind step seconds 3.6 times 925
+  run 2 kind open+tt seconds 1.9 times 12
+  run 2 kind loop+tt seconds 1.5 times 2
+  run 2 kind value seconds 1.4 times 44
+  run 3 kind loop+tt seconds 1.2 times 1
+  run 3 kind open+tt seconds 1.1 times 7
+  loop 1 steps times 6 first at second 3
+  loop 1 a way through times 8 first at second 3
+  loop 1 no summary with a counter in memory: stores differ times 4 first at second 3
+  loop 2 no summary: stores are not next to each other times 2 first at second 12
+  loop 2 a way through times 4 first at second 12
+  loop 2 counter in memory, steps times 2 first at second 12
+  loop 0 second run starts times 2 first at second 64
+  loop 3 a way through times 4 first at second 13
+  loop 3 no summary with a counter in memory: stores differ times 2 first at second 13
+  loop 4 no summary with a counter in memory: no way back times 2 first at second 14
+  loop 5 a way through times 20 first at second 14
+  loop 5 no summary with a counter in memory: stores differ times 10 first at second 14
+  loop 6 no summary: table load from i times 2 first at second 17
+  loop 6 a way through times 4 first at second 17
+  loop 6 no summary with a counter in memory: no store times 2 first at second 17
+  unfinished: goal kernel 257291 sides var size 2277 uses []
+  unfinished: goal kernel 257566 sides var size 2914 uses [xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB]
+  unfinished: goal kernel 258091 sides And size 4880 uses [xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB]
+  unfinished: goal kernel 258473 sides var ofNat size 1130 uses []
+  unfinished: goal kernel 258497 sides var size 999 uses []
+  unfinished: goal kernel 258500 sides And size 2331 uses []
+  unfinished: goal kernel 258508 sides And size 3549 uses []
+  unfinished: goal kernel 258514 sides And size 8750 uses [toNat_up']
+  unfinished: goal kernel 258524 sides And size 10412 uses [toNat_up']
+  unfinished: goal kernel 259188 sides toNat ite size 4656 uses [xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB, xor_narrow]
+  unfinished: goal kernel 259625 sides And size 46581 uses [xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB, ite_cases_int, ite_cases, xor_narrow]
+  unfinished: goal kernel 260638 sides var size 79329 uses [xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB, ite_cases, ite_cases_int, xor_narrow]
+  unfinished: goal kernel 262013 sides And size 83418 uses [xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB, ite_cases, ite_cases_int, xor_narrow]
+  unfinished: goal kernel 264547 sides toNat ite size 4687 uses [xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB, xor_narrow]
+  unfinished: goal kernel 265668 sides var size 5962 uses [xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB, xor_narrow]
+  unfinished: goal kernel 265751 sides And size 8946 uses [xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB, xor_narrow]
+  unfinished: goal kernel 276586 sides var size 2914 uses [xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB]
+  unfinished: goal kernel 277061 sides var size 873 uses []
+  unfinished: goal kernel 277191 sides And size 2274 uses []
+  unfinished: goal kernel 277194 sides And size 4880 uses [xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB]
+  unfinished: goal kernel 279610 sides toNat ite size 4656 uses [xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB, xor_narrow]
+  unfinished: goal kernel 280146 sides And size 46581 uses [xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB, ite_cases_int, ite_cases, xor_narrow]
+  unfinished: goal kernel 282427 sides var size 79329 uses [xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB, ite_cases, ite_cases_int, xor_narrow]
+  unfinished: goal kernel 283947 sides And size 83418 uses [xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB, ite_cases, ite_cases_int, xor_narrow]
+  unfinished: goal kernel 290009 sides And size 63824 uses [toNat_add_flip, xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB, nat_eq_int, ite_cast]
+  unfinished: goal kernel 295612 sides var size 75468 uses [toNat_add_flip, xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB, nat_eq_int, nat_le_int]
+  unfinished: goal kernel 317927 sides var size 2277 uses []
+  unfinished: goal kernel 318770 sides And size 2274 uses []
+  unfinished: goal kernel 319152 sides var size 999 uses []
+  unfinished: goal kernel 319156 sides And size 2331 uses []
+  unfinished: goal kernel 319161 sides And size 2969 uses []
+  unfinished: goal kernel 319164 sides And size 3549 uses []
+  unfinished: goal kernel 319170 sides And size 8750 uses [toNat_up']
+  unfinished: goal kernel 319180 sides And size 10412 uses [toNat_up']
+  unfinished: goal kernel 319891 sides toNat ite size 4656 uses [xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB, xor_narrow]
+  unfinished: goal kernel 320343 sides And size 46581 uses [xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB, ite_cases_int, ite_cases, xor_narrow]
+  unfinished: goal kernel 321510 sides var size 79329 uses [xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB, ite_cases, ite_cases_int, xor_narrow]
+  unfinished: goal kernel 323076 sides And size 83418 uses [xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB, ite_cases, ite_cases_int, xor_narrow]
+  unfinished: goal kernel 325891 sides toNat ite size 4687 uses [xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB, xor_narrow]
+  unfinished: goal kernel 327291 sides lt size 3145 uses []
+  unfinished: goal kernel 327298 sides And size 8946 uses [xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB, xor_narrow]
+  unfinished: goal kernel 336002 sides ofNat var size 5 uses []
+  unfinished: goal kernel 339007 sides var size 2277 uses []
+  unfinished: goal kernel 339459 sides var size 2914 uses [xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB]
+  unfinished: goal kernel 340092 sides And size 4880 uses [xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB]
+  unfinished: goal kernel 342564 sides toNat ite size 4656 uses [xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB, xor_narrow]
+  unfinished: goal kernel 343113 sides var size 2278 uses []
+  unfinished: goal kernel 343134 sides And size 46581 uses [xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB, ite_cases_int, ite_cases, xor_narrow]
+  unfinished: goal kernel 345375 sides var size 79329 uses [xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB, ite_cases, ite_cases_int, xor_narrow]
+  unfinished: goal kernel 346779 sides And size 83418 uses [xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB, ite_cases, ite_cases_int, xor_narrow]
+  unfinished: goal kernel 352526 sides And size 63824 uses [toNat_add_flip, xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB, nat_eq_int, ite_cast]
+  unfinished: goal kernel 358257 sides var size 75468 uses [toNat_add_flip, xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB, nat_eq_int, nat_le_int]
+['armv6m', 'D01'] tables by input bits [(0, 8), (1, 48), (8, 34), (9, 16)]
+  pause ms 21215 at 295502 : 295502 value 0 | tt: too many input bits | fnf | fnf | goal kernel 295612 sides var size 75468 uses [toNat_add_flip, xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB, nat_eq_int, nat_le_int] | 316717 pc steps
+  pause ms 2988 at 352487 : 352487 value 0 | tt: too many input bits | goal kernel 352502 sides var size 3864 uses [toNat_add_flip] | goal done 1 ms 5 | goal kernel 352508 sides And size 6812 uses [toNat_add_flip] | goal done 1 ms 9 | goal kernel 352526 sides And size 63824 uses [toNat_add_flip, xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB, nat_eq_int, ite_cast] | goal done 1 ms 1912 | iso start 354448 | iso instantiated 354449 | iso size 34042 type 883 354588 | iso theorem 354636 | iso kernel 354642 us
+  pause ms 2948 at 289971 : 289971 value 0 | tt: too many input bits | goal kernel 289985 sides var size 3864 uses [toNat_add_flip] | goal done 1 ms 6 | goal kernel 289992 sides And size 6812 uses [toNat_add_flip] | goal done 1 ms 8 | goal kernel 290009 sides And size 63824 uses [toNat_add_flip, xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB, nat_eq_int, ite_cast] | goal done 1 ms 1932 | iso start 291952 | iso instantiated 291953 | iso size 34034 type 875 292094 | iso theorem 292139 | iso kernel 292145 us
+  pause ms 2183 at 333403 : 333403 value 0 | tt: too many input bits | goal kernel 333414 sides lt size 3145 uses [] | goal done 1 ms 6 | goal kernel 333422 sides And size 11327 uses [xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB, xor_narrow] | goal done 1 ms 98 | iso start 333523 | iso instantiated 333524 | iso size 18261 type 865 333544 | iso theorem 333557 | iso kernel 333560 uses #[3] | iso checked 1 | iso after 333749 | iso start 333755 | iso instantiated 333755 | iso size 6814 type 845 333764 | iso
+  pause ms 2174 at 323034 : 323034 value 0 | tt: too many input bits | goal kernel 323044 sides var size 2304 uses [] | goal done 1 ms 6 | goal kernel 323051 sides And size 5329 uses [] | goal done 1 ms 10 | goal kernel 323076 sides And size 83418 uses [xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB, ite_cases, ite_cases_int, xor_narrow] | goal done 1 ms 1536 | iso start 324614 | iso instantiated 324617 | iso size 20623 type 846 324650 | iso theorem 324666 | iso kernel 324669 uses #[3] | iso checked 1 | i
+  pause ms 2144 at 283908 : 283908 value 0 | tt: too many input bits | goal kernel 283918 sides var size 2304 uses [] | goal done 1 ms 6 | goal kernel 283924 sides And size 5329 uses [] | goal done 1 ms 9 | goal kernel 283947 sides And size 83418 uses [xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB, ite_cases, ite_cases_int, xor_narrow] | goal done 1 ms 1486 | iso start 285439 | iso instantiated 285442 | iso size 20615 type 838 285475 | iso theorem 285490 | iso kernel 285493 uses #[3] | iso checked 1 | is
+  PIECE piece 677 id args [Eq, Eq.refl] | 316717 pc 134218004 steps 0
+  PIECE piece 677 id args [Eq, Eq.refl] | 
+  heavy goal ms 311
+  heavy goal ms 1325
+  heavy goal ms 1338
+  heavy goal ms 336
+  heavy goal ms 315
+  heavy goal ms 1465
+  heavy goal ms 1486
+  heavy goal ms 1932
+  heavy goal ms 308
+  heavy goal ms 1509
+  heavy goal ms 1536
+  heavy goal ms 397
+  heavy goal ms 1352
+  heavy goal ms 1422
+  heavy goal ms 1912
+  end: 
+second run because: a loop with a summary
+second run because: a loop with a summary
+armv6m D01 steps 3862
+  mark ms 257024 run 1 steps 150 returns 0
+  mark ms 258572 run 1 steps 300 returns 2
+  mark ms 259086 run 1 steps 450 returns 3
+  mark ms 264039 run 1 steps 600 returns 6
+  mark ms 266101 run 1 steps 750 returns 8
+  mark ms 267852 run 1 steps 900 returns 10
+  mark ms 270047 run 1 steps 1050 returns 12
+  mark ms 273205 run 1 steps 1200 returns 14
+  mark ms 275921 run 2 steps 137 returns 0
+  mark ms 277910 run 2 steps 287 returns 2
+  mark ms 279561 run 2 steps 437 returns 3
+  mark ms 286530 run 2 steps 587 returns 6
+  mark ms 316980 run 2 steps 737 returns 8
+  mark ms 317736 run 2 steps 887 returns 9
+  mark ms 319275 run 2 steps 1037 returns 10
+  mark ms 319806 run 2 steps 1187 returns 11
+  mark ms 325605 run 2 steps 1337 returns 14
+  mark ms 327665 run 2 steps 1487 returns 16
+  mark ms 329817 run 2 steps 1637 returns 18
+  mark ms 332146 run 2 steps 1787 returns 20
+  mark ms 336899 run 3 steps 6 returns 0
+  mark ms 338742 run 3 steps 156 returns 0
+  mark ms 340891 run 3 steps 306 returns 2
+  mark ms 342570 run 3 steps 456 returns 3
+  mark ms 349562 run 3 steps 606 returns 6
+  run 1 steps 1213 returns 15
+  run 2 steps 1931 returns 23
+  run 3 steps 718 returns 8
+  run 2 kind fnf+tt seconds 21.2 times 1
+  run 2 kind tt seconds 18.0 times 56
+  run 2 kind step seconds 11.4 times 1885
+  run 1 kind tt seconds 8.6 times 36
+  run 3 kind tt seconds 7.5 times 20
+  run 3 kind step seconds 6.1 times 696
+  run 1 kind step seconds 5.5 times 1190
+  run 2 kind loop+plan seconds 5.1 times 8
+  run 3 kind loop+plan seconds 5.1 times 9
+  run 2 kind value seconds 2.8 times 81
+  run 2 kind open+tt seconds 1.9 times 16
+  run 1 kind value seconds 1.7 times 48
+  run 2 kind loop+tt seconds 1.4 times 4
+  run 3 kind value seconds 0.9 times 32
+  loop 1 steps times 6 first at second 8
+  loop 1 a way through times 8 first at second 8
+  loop 1 no summary with a counter in memory: stores differ times 4 first at second 8
+  loop 2 no summary: stores are not next to each other times 2 first at second 17
+  loop 2 a way through times 4 first at second 17
+  loop 2 counter in memory, steps times 2 first at second 17
+  loop 0 second run starts times 2 first at second 79
+  loop 3 a way through times 4 first at second 18
+  loop 3 no summary with a counter in memory: stores differ times 2 first at second 18
+  loop 4 a way through times 32 first at second 19
+  loop 4 no summary with a counter in memory: stores differ times 16 first at second 19
+  loop 5 no summary: table load from i times 2 first at second 21
+  loop 5 a way through times 4 first at second 21
+  loop 5 no summary with a counter in memory: no store times 2 first at second 21
