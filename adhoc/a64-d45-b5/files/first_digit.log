@@ -1,0 +1,3154 @@
+107005 pc 268435456 steps 0
+107018 pc 268435460 steps 1
+107019 pc 268435464 steps 2
+107022 pc 268435468 steps 3
+107029 pc 268435472 steps 4
+107032 pc 268435476 steps 5
+107039 pc 268435480 steps 6
+107044 pc 268435484 steps 7
+107054 pc 268435488 steps 8
+107381 pc 268435492 steps 9
+fnf of: ¬((if
+            ¬18446744073709551616 ≤
+                (10 *
+                          (256 *
+                              (256 *
+                                  (256 *
+                                      (256 *
+                                          (256 *
+                                              (256 * (256 * BitVec.toNat B0b7 + BitVec.toNat B0b6) +
+                                                BitVec.toNat B0b5) +
+                                            BitVec.toNat B0b4) +
+                                        BitVec.toNat B0b3) +
+                                    BitVec.toNat B0b2) +
+                                BitVec.toNat B0b1) +
+                            BitVec.toNat B0b0)) >>>
+                        64 %
+                      18446744073709551616 +
+                    (((256 *
+                                  (256 *
+                                      (256 *
+                                          (256 *
+                                              (256 *
+                                                  (256 * (256 * (BitVec.toNat B0b15 % 64) + BitVec.toNat B0b14) +
+                                                    BitVec.toNat B0b13) +
+                                                BitVec.toNat B0b12) +
+                                            BitVec.toNat B0b11) +
+                                        BitVec.toNat B0b10) +
+                                    BitVec.toNat B0b9) +
+                                BitVec.toNat B0b8) <<<
+                              2 +
+                            (256 *
+                                (256 *
+                                    (256 *
+                                        (256 *
+                                            (256 *
+                                                (256 * (256 * BitVec.toNat B0b15 + BitVec.toNat B0b14) +
+                                                  BitVec.toNat B0b13) +
+                                              BitVec.toNat B0b12) +
+                                          BitVec.toNat B0b11) +
+                                      BitVec.toNat B0b10) +
+                                  BitVec.toNat B0b9) +
+                              BitVec.toNat B0b8)) %
+                          18446744073709551616) <<<
+                        1 %
+                      18446744073709551616 +
+                  0 then
+          0
+        else 1) +
+        (10 *
+              (256 *
+                  (256 *
+                      (256 *
+                          (256 *
+                              (256 * (256 * (256 * BitVec.toNat B0b15 + BitVec.toNat B0b14) + BitVec.toNat B0b13) +
+                                BitVec.toNat B0b12) +
+                            BitVec.toNat B0b11) +
+                        BitVec.toNat B0b10) +
+                    BitVec.toNat B0b9) +
+                BitVec.toNat B0b8)) >>>
+            64 %
+          18446744073709551616) %
+      18446744073709551616 =
+    0
+fnf: range of 5 *
+  ↑(CC2Lean.le
+      (List.take 8
+        [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14, B0b15]))
+fnf goal: ¬(360287970189639680 * ↑(BitVec.toNat B0b7) + 1407374883553280 * ↑(BitVec.toNat B0b6) +
+                                    5497558138880 * ↑(BitVec.toNat B0b5) +
+                                  21474836480 * ↑(BitVec.toNat B0b4) +
+                                83886080 * ↑(BitVec.toNat B0b3) +
+                              327680 * ↑(BitVec.toNat B0b2) +
+                            1280 * ↑(BitVec.toNat B0b1) +
+                          5 * ↑(BitVec.toNat B0b0)) /
+                        9223372036854775808 +
+                      ↑(BitVec.toNat B0b15) +
+                    ↑(BitVec.toNat B0b14) +
+                  ↑(BitVec.toNat B0b13) +
+                ↑(BitVec.toNat B0b12) +
+              ↑(BitVec.toNat B0b11) +
+            ↑(BitVec.toNat B0b10) +
+          ↑(BitVec.toNat B0b9) +
+        ↑(BitVec.toNat B0b8) +
+      -1 *
+        ((18446744073709551615 +
+                            18446744073709551615 *
+                              ((360287970189639680 * ↑(BitVec.toNat B0b7) + 1407374883553280 * ↑(BitVec.toNat B0b6) +
+                                            5497558138880 * ↑(BitVec.toNat B0b5) +
+                                          21474836480 * ↑(BitVec.toNat B0b4) +
+                                        83886080 * ↑(BitVec.toNat B0b3) +
+                                      327680 * ↑(BitVec.toNat B0b2) +
+                                    1280 * ↑(BitVec.toNat B0b1) +
+                                  5 * ↑(BitVec.toNat B0b0)) /
+                                9223372036854775808) +
+                          17726168133330272256 * ↑(BitVec.toNat B0b15) +
+                        18443929323942445056 * ↑(BitVec.toNat B0b14) +
+                      18446733078593273856 * ↑(BitVec.toNat B0b13) +
+                    18446744030759878656 * ↑(BitVec.toNat B0b12) +
+                  18446744073541779456 * ↑(BitVec.toNat B0b11) +
+                18446744073708896256 * ↑(BitVec.toNat B0b10) +
+              18446744073709549056 * ↑(BitVec.toNat B0b9) +
+            18446744073709551606 * ↑(BitVec.toNat B0b8)) /
+          18446744073709551616) =
+    0
+omega 3715 ms ¬(BitVec.extractLsb' 64 64
+        (10#128 * BitVec.setWidth 128 (B0b15 ++ B0b14 ++ B0b13 ++ B0b12 ++ B0b11 ++ B0b10 ++ B0b9 ++ B0b8)) +
+      if
+          ¬18446744073709551616 ≤
+              (BitVec.extractLsb' 64 64
+                      (10#128 *
+                        BitVec.setWidth 128 (B0b7 ++ B0b6 ++ B0b5 ++ B0b4 ++ B0b3 ++ B0b2 ++ B0b1 ++ B0b0))).toNat +
+                  ((B0b15 ++ B0b14 ++ B0b13 ++ B0b12 ++ B0b11 ++ B0b10 ++ B0b9 ++ B0b8 +
+                        BitVec.setWidth 64
+                            (BitVec.setWidth 6 B0b15 ++ B0b14 ++ B0b13 ++ B0b12 ++ B0b11 ++ B0b10 ++ B0b9 ++ B0b8) <<<
+                          2) <<<
+                      1).toNat +
+                false.toNat then
+        0#64
+      else 1#64) =
+    0#64
+fnf of: ((if
+          ¬18446744073709551616 ≤
+              (10 *
+                        (256 *
+                            (256 *
+                                (256 *
+                                    (256 *
+                                        (256 *
+                                            (256 * (256 * BitVec.toNat B0b7 + BitVec.toNat B0b6) + BitVec.toNat B0b5) +
+                                          BitVec.toNat B0b4) +
+                                      BitVec.toNat B0b3) +
+                                  BitVec.toNat B0b2) +
+                              BitVec.toNat B0b1) +
+                          BitVec.toNat B0b0)) >>>
+                      64 %
+                    18446744073709551616 +
+                  (((256 *
+                                (256 *
+                                    (256 *
+                                        (256 *
+                                            (256 *
+                                                (256 * (256 * (BitVec.toNat B0b15 % 64) + BitVec.toNat B0b14) +
+                                                  BitVec.toNat B0b13) +
+                                              BitVec.toNat B0b12) +
+                                          BitVec.toNat B0b11) +
+                                      BitVec.toNat B0b10) +
+                                  BitVec.toNat B0b9) +
+                              BitVec.toNat B0b8) <<<
+                            2 +
+                          (256 *
+                              (256 *
+                                  (256 *
+                                      (256 *
+                                          (256 *
+                                              (256 * (256 * BitVec.toNat B0b15 + BitVec.toNat B0b14) +
+                                                BitVec.toNat B0b13) +
+                                            BitVec.toNat B0b12) +
+                                        BitVec.toNat B0b11) +
+                                    BitVec.toNat B0b10) +
+                                BitVec.toNat B0b9) +
+                            BitVec.toNat B0b8)) %
+                        18446744073709551616) <<<
+                      1 %
+                    18446744073709551616 +
+                0 then
+        0
+      else 1) +
+      (10 *
+            (256 *
+                (256 *
+                    (256 *
+                        (256 *
+                            (256 * (256 * (256 * BitVec.toNat B0b15 + BitVec.toNat B0b14) + BitVec.toNat B0b13) +
+                              BitVec.toNat B0b12) +
+                          BitVec.toNat B0b11) +
+                      BitVec.toNat B0b10) +
+                  BitVec.toNat B0b9) +
+              BitVec.toNat B0b8)) >>>
+          64 %
+        18446744073709551616) %
+    18446744073709551616 =
+  0
+fnf: range of 5 *
+  ↑(CC2Lean.le
+      (List.take 8
+        [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14, B0b15]))
+fnf goal: (360287970189639680 * ↑(BitVec.toNat B0b7) + 1407374883553280 * ↑(BitVec.toNat B0b6) +
+                                  5497558138880 * ↑(BitVec.toNat B0b5) +
+                                21474836480 * ↑(BitVec.toNat B0b4) +
+                              83886080 * ↑(BitVec.toNat B0b3) +
+                            327680 * ↑(BitVec.toNat B0b2) +
+                          1280 * ↑(BitVec.toNat B0b1) +
+                        5 * ↑(BitVec.toNat B0b0)) /
+                      9223372036854775808 +
+                    ↑(BitVec.toNat B0b15) +
+                  ↑(BitVec.toNat B0b14) +
+                ↑(BitVec.toNat B0b13) +
+              ↑(BitVec.toNat B0b12) +
+            ↑(BitVec.toNat B0b11) +
+          ↑(BitVec.toNat B0b10) +
+        ↑(BitVec.toNat B0b9) +
+      ↑(BitVec.toNat B0b8) +
+    -1 *
+      ((18446744073709551615 +
+                          18446744073709551615 *
+                            ((360287970189639680 * ↑(BitVec.toNat B0b7) + 1407374883553280 * ↑(BitVec.toNat B0b6) +
+                                          5497558138880 * ↑(BitVec.toNat B0b5) +
+                                        21474836480 * ↑(BitVec.toNat B0b4) +
+                                      83886080 * ↑(BitVec.toNat B0b3) +
+                                    327680 * ↑(BitVec.toNat B0b2) +
+                                  1280 * ↑(BitVec.toNat B0b1) +
+                                5 * ↑(BitVec.toNat B0b0)) /
+                              9223372036854775808) +
+                        17726168133330272256 * ↑(BitVec.toNat B0b15) +
+                      18443929323942445056 * ↑(BitVec.toNat B0b14) +
+                    18446733078593273856 * ↑(BitVec.toNat B0b13) +
+                  18446744030759878656 * ↑(BitVec.toNat B0b12) +
+                18446744073541779456 * ↑(BitVec.toNat B0b11) +
+              18446744073708896256 * ↑(BitVec.toNat B0b10) +
+            18446744073709549056 * ↑(BitVec.toNat B0b9) +
+          18446744073709551606 * ↑(BitVec.toNat B0b8)) /
+        18446744073709551616) =
+  0
+omega 3971 ms (BitVec.extractLsb' 64 64
+      (10#128 * BitVec.setWidth 128 (B0b15 ++ B0b14 ++ B0b13 ++ B0b12 ++ B0b11 ++ B0b10 ++ B0b9 ++ B0b8)) +
+    if
+        ¬18446744073709551616 ≤
+            (BitVec.extractLsb' 64 64
+                    (10#128 *
+                      BitVec.setWidth 128 (B0b7 ++ B0b6 ++ B0b5 ++ B0b4 ++ B0b3 ++ B0b2 ++ B0b1 ++ B0b0))).toNat +
+                ((B0b15 ++ B0b14 ++ B0b13 ++ B0b12 ++ B0b11 ++ B0b10 ++ B0b9 ++ B0b8 +
+                      BitVec.setWidth 64
+                          (BitVec.setWidth 6 B0b15 ++ B0b14 ++ B0b13 ++ B0b12 ++ B0b11 ++ B0b10 ++ B0b9 ++ B0b8) <<<
+                        2) <<<
+                    1).toNat +
+              false.toNat then
+      0#64
+    else 1#64) =
+  0#64
+115827 pc 268435496 steps 10
+115844 pc 268435500 steps 11
+115849 pc 268435504 steps 12
+115854 pc 268435508 steps 13
+115899 pc 268435508 steps 14
+fnf of: BitVec.toNat B0b15 < 40
+fnf: range of 5 *
+  ↑(CC2Lean.le
+      (List.take 8
+        [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14, B0b15]))
+fnf of: ¬¬18446744073709551616 ≤
+      (10 *
+                (((256 *
+                              (256 *
+                                  (256 *
+                                      (256 *
+                                          (256 *
+                                              (256 * (256 * (BitVec.toNat B0b7 % 64) + BitVec.toNat B0b6) +
+                                                BitVec.toNat B0b5) +
+                                            BitVec.toNat B0b4) +
+                                        BitVec.toNat B0b3) +
+                                    BitVec.toNat B0b2) +
+                                BitVec.toNat B0b1) +
+                            BitVec.toNat B0b0) <<<
+                          2 +
+                        (256 *
+                            (256 *
+                                (256 *
+                                    (256 *
+                                        (256 *
+                                            (256 * (256 * BitVec.toNat B0b7 + BitVec.toNat B0b6) + BitVec.toNat B0b5) +
+                                          BitVec.toNat B0b4) +
+                                      BitVec.toNat B0b3) +
+                                  BitVec.toNat B0b2) +
+                              BitVec.toNat B0b1) +
+                          BitVec.toNat B0b0)) %
+                      18446744073709551616 %
+                    9223372036854775808) <<<
+                  1) >>>
+              64 %
+            18446744073709551616 +
+          ((10 *
+                      (256 *
+                            (256 *
+                                (256 *
+                                    (256 *
+                                        (256 *
+                                            (256 * (256 * (BitVec.toNat B0b15 % 64) + BitVec.toNat B0b14) +
+                                              BitVec.toNat B0b13) +
+                                          BitVec.toNat B0b12) +
+                                      BitVec.toNat B0b11) +
+                                  BitVec.toNat B0b10) +
+                              BitVec.toNat B0b9) +
+                          BitVec.toNat B0b8) <<<
+                        2 %
+                    18446744073709551616 +
+                  (10 *
+                          (256 *
+                              (256 *
+                                  (256 *
+                                      (256 *
+                                          (256 *
+                                              (256 * (256 * BitVec.toNat B0b15 + BitVec.toNat B0b14) +
+                                                BitVec.toNat B0b13) +
+                                            BitVec.toNat B0b12) +
+                                        BitVec.toNat B0b11) +
+                                    BitVec.toNat B0b10) +
+                                BitVec.toNat B0b9) +
+                            BitVec.toNat B0b8) %
+                        18446744073709551616 +
+                      5 *
+                          ((10 *
+                                (256 *
+                                    (256 *
+                                        (256 *
+                                            (256 *
+                                                (256 *
+                                                    (256 * (256 * BitVec.toNat B0b7 + BitVec.toNat B0b6) +
+                                                      BitVec.toNat B0b5) +
+                                                  BitVec.toNat B0b4) +
+                                              BitVec.toNat B0b3) +
+                                          BitVec.toNat B0b2) +
+                                      BitVec.toNat B0b1) +
+                                  BitVec.toNat B0b0)) >>>
+                              64 %
+                            18446744073709551616) %
+                        18446744073709551616) %
+                    18446744073709551616) %
+                18446744073709551616) <<<
+              1 %
+            18446744073709551616 +
+        0
+fnf goal: ↑(BitVec.toNat B0b15) < 40
+omega 4470 ms BitVec.toNat B0b15 < 40
+fnf of: BitVec.toNat B0b14 < 40
+fnf: range of 5 *
+  ↑(CC2Lean.le
+      (List.take 8
+        [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14, B0b15]))
+120935 rounds: the way without them ended: time
+121055 pc 268435456 steps 0
+121066 pc 268435460 steps 1
+121066 rounds: arrival 0, 2 names
+121198 rounds: premise of size 137 now 749
+121199 pc 268435464 steps 2
+121201 pc 268435468 steps 3
+121203 pc 268435472 steps 4
+121205 pc 268435476 steps 5
+121206 pc 268435480 steps 6
+121208 pc 268435484 steps 7
+121210 pc 268435488 steps 8
+121224 pc 268435492 steps 9
+121260 pc 268435496 steps 10
+121263 pc 268435500 steps 11
+121264 pc 268435504 steps 12
+121265 pc 268435508 steps 13
+split on #[n]: b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+a0 : Word
+hnn : ¬a0 = 0#64
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 64
+B0b0 B0b1 B0b2 B0b3 B0b4 B0b5 B0b6 B0b7 B0b8 B0b9 B0b10 B0b11 B0b12 B0b13 B0b14 B0b15 : Byte
+hE : E.Ok image [(b, 8192), (a0, 16)]
+right✝ : BitVec.toNat a0 + 16 < 2 ^ 64
+n✝⁶ : BitVec 64
+hn✝⁶ : Arm64.Prove.Held (n✝⁶ = B0b15 ++ B0b14 ++ B0b13 ++ B0b12 ++ B0b11 ++ B0b10 ++ B0b9 ++ B0b8)
+n✝⁵ : BitVec 64
+hn✝⁵ : Arm64.Prove.Held (n✝⁵ = B0b7 ++ B0b6 ++ B0b5 ++ B0b4 ++ B0b3 ++ B0b2 ++ B0b1 ++ B0b0)
+hrounds :
+  Arm64.Prove.Held
+    ((if
+            first_digit.tens
+                  (first_digit.read
+                    [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14,
+                      B0b15]) /
+                2 ^ 64 =
+              0 then
+          first_digit.lead 5
+            (first_digit.rest
+              (first_digit.read
+                [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14, B0b15]))
+        else
+          some
+            (first_digit.tens
+                  (first_digit.read
+                    [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14,
+                      B0b15]) /
+                2 ^ 64,
+              first_digit.rest
+                (first_digit.read
+                  [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14,
+                    B0b15]))).isSome =
+      true)
+n✝⁴ : BitVec 64
+hn✝⁴ : Arm64.Prove.Held (n✝⁴ = BitVec.extractLsb' 64 64 (10#128 * BitVec.setWidth 128 n✝⁶))
+x✝¹ : n✝⁴.toNat ≤ 9
+n✝³ : BitVec 64
+hn✝³ : Arm64.Prove.Held (n✝³ = BitVec.extractLsb' 64 64 (10#128 * BitVec.setWidth 128 n✝⁵))
+x✝ : n✝³.toNat ≤ 9
+n✝² : BitVec 64
+hn✝² : Arm64.Prove.Held (n✝² = 10#64 * n✝⁶ + n✝³)
+n✝¹ : BitVec 64
+hn✝¹ : Arm64.Prove.Held (n✝¹ = (5#64 * n✝⁵) <<< 1)
+n✝ : BitVec 64
+hn✝ : Arm64.Prove.Held (n✝ = (5#64 * n✝⁶) <<< 1)
+n : BitVec 64
+hn : Arm64.Prove.Held (n = n✝⁴ + if ¬18446744073709551616 ≤ n✝³.toNat + n✝.toNat + false.toNat then 0#64 else 1#64)
+hbnd : 1 ≤ n.toNat
+⊢ Arm64.Prove.WP E [(b, 8192), (a0, 16)]
+    (Arm64.Prove.regs a0 r1 r2 r3 r4 r5 r6 r7 (268435516#64) (10#64) n✝¹ n n✝⁴ r13 r14 r15 r16 r17 r18 r19 r20 r21 r22
+      r23 r24 r25 r26 r27 r28 r29 E.stop (b + 8192#64) r32)
+    (268435508#64) (addFlags n✝³ n✝ false (n✝³ + n✝))
+    [Arm64.Prove.Mm.base fS,
+      Arm64.Prove.Mm.wr 8 Size.x n✝²
+        (Arm64.Prove.Mm.wr 0 Size.x n✝¹
+          (Arm64.Prove.Mm.base fun j =>
+            [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14, B0b15].getD
+              j 0))]
+    (Arm64.Prove.Post image { params := [Param.region true], result := some (4, false), stack := 8192 }
+      first_digit.contract []
+      [[B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14, B0b15]]
+      (Arm64.Prove.regs a0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25
+        r26 r27 r28 r29 E.stop (b + 8192#64) r32))
+tt: too many input bits: n.toNat
+tt: bits 8, nodes 6, facts 1
+121328 tt: nodes done
+tt: bits 8, nodes 6, facts 1
+121331 tt: nodes done
+tt: too many input bits: BitVec.toNat a0
+split on #[]: b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+a0 : Word
+hnn : ¬a0 = 0#64
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 64
+B0b0 B0b1 B0b2 B0b3 B0b4 B0b5 B0b6 B0b7 B0b8 B0b9 B0b10 B0b11 B0b12 B0b13 B0b14 B0b15 : Byte
+hE : E.Ok image [(b, 8192), (a0, 16)]
+right✝ : BitVec.toNat a0 + 16 < 2 ^ 64
+n✝⁶ : BitVec 64
+hn✝⁶ : Arm64.Prove.Held (n✝⁶ = B0b15 ++ B0b14 ++ B0b13 ++ B0b12 ++ B0b11 ++ B0b10 ++ B0b9 ++ B0b8)
+n✝⁵ : BitVec 64
+hn✝⁵ : Arm64.Prove.Held (n✝⁵ = B0b7 ++ B0b6 ++ B0b5 ++ B0b4 ++ B0b3 ++ B0b2 ++ B0b1 ++ B0b0)
+hrounds :
+  Arm64.Prove.Held
+    ((if
+            first_digit.tens
+                  (first_digit.read
+                    [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14,
+                      B0b15]) /
+                2 ^ 64 =
+              0 then
+          first_digit.lead 5
+            (first_digit.rest
+              (first_digit.read
+                [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14, B0b15]))
+        else
+          some
+            (first_digit.tens
+                  (first_digit.read
+                    [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14,
+                      B0b15]) /
+                2 ^ 64,
+              first_digit.rest
+                (first_digit.read
+                  [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14,
+                    B0b15]))).isSome =
+      true)
+n✝⁴ : BitVec 64
+hn✝⁴ : Arm64.Prove.Held (n✝⁴ = BitVec.extractLsb' 64 64 (10#128 * BitVec.setWidth 128 n✝⁶))
+x✝¹ : n✝⁴.toNat ≤ 9
+n✝³ : BitVec 64
+hn✝³ : Arm64.Prove.Held (n✝³ = BitVec.extractLsb' 64 64 (10#128 * BitVec.setWidth 128 n✝⁵))
+x✝ : n✝³.toNat ≤ 9
+n✝² : BitVec 64
+hn✝² : Arm64.Prove.Held (n✝² = 10#64 * n✝⁶ + n✝³)
+n✝¹ : BitVec 64
+hn✝¹ : Arm64.Prove.Held (n✝¹ = (5#64 * n✝⁵) <<< 1)
+n✝ : BitVec 64
+hn✝ : Arm64.Prove.Held (n✝ = (5#64 * n✝⁶) <<< 1)
+n : BitVec 64
+hn : Arm64.Prove.Held (n = n✝⁴ + if ¬18446744073709551616 ≤ n✝³.toNat + n✝.toNat + false.toNat then 0#64 else 1#64)
+hbnd : 1 ≤ n.toNat
+⊢ Arm64.Prove.WP E [(b, 8192), (a0, 16)]
+    (Arm64.Prove.regs a0 r1 r2 r3 r4 r5 r6 r7 (268435516#64) (10#64) n✝¹ n n✝⁴ r13 r14 r15 r16 r17 r18 r19 r20 r21 r22
+      r23 r24 r25 r26 r27 r28 r29 E.stop (b + 8192#64) r32)
+    (268435508#64) (addFlags n✝³ n✝ false (n✝³ + n✝))
+    [Arm64.Prove.Mm.base fS,
+      Arm64.Prove.Mm.wr 8 Size.x n✝²
+        (Arm64.Prove.Mm.wr 0 Size.x n✝¹
+          (Arm64.Prove.Mm.base fun j =>
+            [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14, B0b15].getD
+              j 0))]
+    (Arm64.Prove.Post image { params := [Param.region true], result := some (4, false), stack := 8192 }
+      first_digit.contract []
+      [[B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14, B0b15]]
+      (Arm64.Prove.regs a0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25
+        r26 r27 r28 r29 E.stop (b + 8192#64) r32))
+121635 pc 268435508 steps 14
+121857 rounds: failed: at 268435508#64: table load from n + 268435516#64
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+a0 : Word
+hnn : ¬a0 = 0#64
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 64
+B0b0 B0b1 B0b2 B0b3 B0b4 B0b5 B0b6 B0b7 B0b8 B0b9 B0b10 B0b11 B0b12 B0b13 B0b14 B0b15 : Byte
+hE : E.Ok image [(b, 8192), (a0, 16)]
+right✝ : BitVec.toNat a0 + 16 < 2 ^ 64
+n✝⁶ : BitVec 64
+hn✝⁶ : Arm64.Prove.Held (n✝⁶ = B0b15 ++ B0b14 ++ B0b13 ++ B0b12 ++ B0b11 ++ B0b10 ++ B0b9 ++ B0b8)
+n✝⁵ : BitVec 64
+hn✝⁵ : Arm64.Prove.Held (n✝⁵ = B0b7 ++ B0b6 ++ B0b5 ++ B0b4 ++ B0b3 ++ B0b2 ++ B0b1 ++ B0b0)
+hrounds :
+  Arm64.Prove.Held
+    ((if
+            first_digit.tens
+                  (first_digit.read
+                    [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14,
+                      B0b15]) /
+                2 ^ 64 =
+              0 then
+          first_digit.lead 5
+            (first_digit.rest
+              (first_digit.read
+                [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14, B0b15]))
+        else
+          some
+            (first_digit.tens
+                  (first_digit.read
+                    [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14,
+                      B0b15]) /
+                2 ^ 64,
+              first_digit.rest
+                (first_digit.read
+                  [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14,
+                    B0b15]))).isSome =
+      true)
+n✝⁴ : BitVec 64
+hn✝⁴ : Arm64.Prove.Held (n✝⁴ = BitVec.extractLsb' 64 64 (10#128 * BitVec.setWidth 128 n✝⁶))
+x✝¹ : n✝⁴.toNat ≤ 9
+n✝³ : BitVec 64
+hn✝³ : Arm64.Prove.Held (n✝³ = BitVec.extractLsb' 64 64 (10#128 * BitVec.setWidth 128 n✝⁵))
+x✝ : n✝³.toNat ≤ 9
+n✝² : BitVec 64
+hn✝² : Arm64.Prove.Held (n✝² = 10#64 * n✝⁶ + n✝³)
+n✝¹ : BitVec 64
+hn✝¹ : Arm64.Prove.Held (n✝¹ = (5#64 * n✝⁵) <<< 1)
+n✝ : BitVec 64
+hn✝ : Arm64.Prove.Held (n✝ = (5#64 * n✝⁶) <<< 1)
+n : BitVec 64
+hn : Arm64.Prove.Held (n = n✝⁴ + if ¬18446744073709551616 ≤ n✝³.toNat + n✝.toNat + false.toNat then 0#64 else 1#64)
+hbnd : 1 ≤ n.toNat
+⊢ Arm64.Prove.WP E [(b, 8192), (a0, 16)]
+    (Arm64.Prove.regs a0 r1 r2 r3 r4 r5 r6 r7 (268435516#64) (10#64) n✝¹ n n✝⁴ r13 r14 r15 r16 r17 r18 r19 r20 r21 r22
+      r23 r24 r25 r26 r27 r28 r29 E.stop (b + 8192#64) r32)
+    (268435508#64) (addFlags n✝³ n✝ false (n✝³ + n✝))
+    [Arm64.Prove.Mm.base fS,
+      Arm64.Prove.Mm.wr 8 Size.x n✝²
+        (Arm64.Prove.Mm.wr 0 Size.x n✝¹
+          (Arm64.Prove.Mm.base fun j =>
+            [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14, B0b15].getD
+              j 0))]
+    (Arm64.Prove.Post image { params := [Param.region true], result := some (4, false), stack := 8192 }
+      first_digit.contract []
+      [[B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14, B0b15]]
+      (Arm64.Prove.regs a0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25
+        r26 r27 r28 r29 E.stop (b + 8192#64) r32))
+121983 pc 268435456 steps 0
+121990 pc 268435460 steps 1
+121990 pc 268435464 steps 2
+121994 pc 268435468 steps 3
+122001 pc 268435472 steps 4
+122004 pc 268435476 steps 5
+122045 pc 268435480 steps 6
+122051 pc 268435484 steps 7
+122062 pc 268435488 steps 8
+fnf of: ¬((if
+            ¬18446744073709551616 ≤
+                (10 * n✝¹.toNat) >>> 64 % 18446744073709551616 +
+                    (5 * n✝².toNat % 18446744073709551616) <<< 1 % 18446744073709551616 +
+                  0 then
+          0
+        else 1) +
+        (10 * n✝².toNat) >>> 64 % 18446744073709551616) %
+      18446744073709551616 =
+    0
+122494 pc 268435492 steps 9
+fnf goal: ¬5 * ↑n✝¹.toNat / 9223372036854775808 + ↑n✝².toNat +
+      -1 *
+        ((18446744073709551615 + 18446744073709551615 * (5 * ↑n✝¹.toNat / 9223372036854775808) +
+            18446744073709551606 * ↑n✝².toNat) /
+          18446744073709551616) =
+    0
+fnf of: ((if
+          ¬18446744073709551616 ≤
+              (10 * n✝¹.toNat) >>> 64 % 18446744073709551616 +
+                  (5 * n✝².toNat % 18446744073709551616) <<< 1 % 18446744073709551616 +
+                0 then
+        0
+      else 1) +
+      (10 * n✝².toNat) >>> 64 % 18446744073709551616) %
+    18446744073709551616 =
+  0
+fnf of: ¬((if
+            ¬18446744073709551616 ≤
+                (10 *
+                          (256 *
+                              (256 *
+                                  (256 *
+                                      (256 *
+                                          (256 *
+                                              (256 * (256 * BitVec.toNat B0b7 + BitVec.toNat B0b6) +
+                                                BitVec.toNat B0b5) +
+                                            BitVec.toNat B0b4) +
+                                        BitVec.toNat B0b3) +
+                                    BitVec.toNat B0b2) +
+                                BitVec.toNat B0b1) +
+                            BitVec.toNat B0b0)) >>>
+                        64 %
+                      18446744073709551616 +
+                    (((256 *
+                                  (256 *
+                                      (256 *
+                                          (256 *
+                                              (256 *
+                                                  (256 * (256 * (BitVec.toNat B0b15 % 64) + BitVec.toNat B0b14) +
+                                                    BitVec.toNat B0b13) +
+                                                BitVec.toNat B0b12) +
+                                            BitVec.toNat B0b11) +
+                                        BitVec.toNat B0b10) +
+                                    BitVec.toNat B0b9) +
+                                BitVec.toNat B0b8) <<<
+                              2 +
+                            (256 *
+                                (256 *
+                                    (256 *
+                                        (256 *
+                                            (256 *
+                                                (256 * (256 * BitVec.toNat B0b15 + BitVec.toNat B0b14) +
+                                                  BitVec.toNat B0b13) +
+                                              BitVec.toNat B0b12) +
+                                          BitVec.toNat B0b11) +
+                                      BitVec.toNat B0b10) +
+                                  BitVec.toNat B0b9) +
+                              BitVec.toNat B0b8)) %
+                          18446744073709551616) <<<
+                        1 %
+                      18446744073709551616 +
+                  0 then
+          0
+        else 1) +
+        (10 *
+              (256 *
+                  (256 *
+                      (256 *
+                          (256 *
+                              (256 * (256 * (256 * BitVec.toNat B0b15 + BitVec.toNat B0b14) + BitVec.toNat B0b13) +
+                                BitVec.toNat B0b12) +
+                            BitVec.toNat B0b11) +
+                        BitVec.toNat B0b10) +
+                    BitVec.toNat B0b9) +
+                BitVec.toNat B0b8)) >>>
+            64 %
+          18446744073709551616) %
+      18446744073709551616 =
+    0
+fnf goal: 5 * ↑n✝¹.toNat / 9223372036854775808 + ↑n✝².toNat +
+    -1 *
+      ((18446744073709551615 + 18446744073709551615 * (5 * ↑n✝¹.toNat / 9223372036854775808) +
+          18446744073709551606 * ↑n✝².toNat) /
+        18446744073709551616) =
+  0
+fnf of: ¬((if
+            ¬18446744073709551616 ≤
+                (10 * t10.toNat) >>> 64 % 18446744073709551616 +
+                    (5 * t8.toNat % 18446744073709551616) <<< 1 % 18446744073709551616 +
+                  0 then
+          0
+        else 1) +
+        (10 * t8.toNat) >>> 64 % 18446744073709551616) %
+      18446744073709551616 =
+    0
+fnf goal: ¬5 * ↑t10.toNat / 9223372036854775808 + ↑t8.toNat +
+      -1 *
+        ((18446744073709551615 + 18446744073709551615 * (5 * ↑t10.toNat / 9223372036854775808) +
+            18446744073709551606 * ↑t8.toNat) /
+          18446744073709551616) =
+    0
+fnf of: ((if
+          ¬18446744073709551616 ≤
+              (10 * t10.toNat) >>> 64 % 18446744073709551616 +
+                  (5 * t8.toNat % 18446744073709551616) <<< 1 % 18446744073709551616 +
+                0 then
+        0
+      else 1) +
+      (10 * t8.toNat) >>> 64 % 18446744073709551616) %
+    18446744073709551616 =
+  0
+fnf goal: 5 * ↑t10.toNat / 9223372036854775808 + ↑t8.toNat +
+    -1 *
+      ((18446744073709551615 + 18446744073709551615 * (5 * ↑t10.toNat / 9223372036854775808) +
+          18446744073709551606 * ↑t8.toNat) /
+        18446744073709551616) =
+  0
+loop 268435464: no summary: a condition on data: (BitVec.extractLsb' 64 64 (10#128 * BitVec.setWidth 128 t8) +
+    if
+        ¬18446744073709551616 ≤
+            (BitVec.extractLsb' 64 64 (10#128 * BitVec.setWidth 128 t10)).toNat + ((5#64 * t8) <<< 1).toNat +
+              false.toNat then
+      0#64
+    else 1#64) =
+  0#64
+123124 rounds: arrival 1, 8 names
+123285 rounds: premise of size 749 now 749
+123285 pc 268435464 steps 10
+123287 pc 268435468 steps 11
+123289 pc 268435472 steps 12
+123290 pc 268435476 steps 13
+123291 pc 268435480 steps 14
+123292 pc 268435484 steps 15
+123294 pc 268435488 steps 16
+123312 pc 268435492 steps 17
+123383 pc 268435496 steps 18
+123386 pc 268435500 steps 19
+123387 pc 268435504 steps 20
+123388 pc 268435508 steps 21
+split on #[n]: b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+a0 : Word
+hnn : ¬a0 = 0#64
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 64
+B0b0 B0b1 B0b2 B0b3 B0b4 B0b5 B0b6 B0b7 B0b8 B0b9 B0b10 B0b11 B0b12 B0b13 B0b14 B0b15 : Byte
+hE : E.Ok image [(b, 8192), (a0, 16)]
+right✝ : BitVec.toNat a0 + 16 < 2 ^ 64
+n✝¹² : BitVec 64
+hn✝¹² : Arm64.Prove.Held (n✝¹² = B0b15 ++ B0b14 ++ B0b13 ++ B0b12 ++ B0b11 ++ B0b10 ++ B0b9 ++ B0b8)
+n✝¹¹ : BitVec 64
+hn✝¹¹ : Arm64.Prove.Held (n✝¹¹ = B0b7 ++ B0b6 ++ B0b5 ++ B0b4 ++ B0b3 ++ B0b2 ++ B0b1 ++ B0b0)
+hrounds :
+  Arm64.Prove.Held
+    ((if
+            first_digit.tens
+                  (first_digit.read
+                    [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14,
+                      B0b15]) /
+                2 ^ 64 =
+              0 then
+          first_digit.lead 5
+            (first_digit.rest
+              (first_digit.read
+                [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14, B0b15]))
+        else
+          some
+            (first_digit.tens
+                  (first_digit.read
+                    [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14,
+                      B0b15]) /
+                2 ^ 64,
+              first_digit.rest
+                (first_digit.read
+                  [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14,
+                    B0b15]))).isSome =
+      true)
+n✝¹⁰ : BitVec 64
+hn✝¹⁰ : Arm64.Prove.Held (n✝¹⁰ = BitVec.extractLsb' 64 64 (10#128 * BitVec.setWidth 128 n✝¹²))
+x✝³ : n✝¹⁰.toNat ≤ 9
+n✝⁹ : BitVec 64
+hn✝⁹ : Arm64.Prove.Held (n✝⁹ = BitVec.extractLsb' 64 64 (10#128 * BitVec.setWidth 128 n✝¹¹))
+x✝² : n✝⁹.toNat ≤ 9
+n✝⁸ : BitVec 64
+hn✝⁸ : Arm64.Prove.Held (n✝⁸ = 10#64 * n✝¹² + n✝⁹)
+n✝⁷ : BitVec 64
+hn✝⁷ : Arm64.Prove.Held (n✝⁷ = (5#64 * n✝¹¹) <<< 1)
+n✝⁶ : BitVec 64
+hn✝⁶ : Arm64.Prove.Held (n✝⁶ = (5#64 * n✝¹²) <<< 1)
+n✝⁵ : BitVec 64
+hn✝⁵ :
+  Arm64.Prove.Held (n✝⁵ = n✝¹⁰ + if ¬18446744073709551616 ≤ n✝⁹.toNat + n✝⁶.toNat + false.toNat then 0#64 else 1#64)
+h : n✝⁵ = 0#64
+n✝⁴ : BitVec 64
+hn✝⁴ : Arm64.Prove.Held (n✝⁴ = BitVec.extractLsb' 64 64 (10#128 * BitVec.setWidth 128 n✝⁸))
+x✝¹ : n✝⁴.toNat ≤ 9
+n✝³ : BitVec 64
+hn✝³ : Arm64.Prove.Held (n✝³ = BitVec.extractLsb' 64 64 (10#128 * BitVec.setWidth 128 n✝⁷))
+x✝ : n✝³.toNat ≤ 9
+n✝² : BitVec 64
+hn✝² : Arm64.Prove.Held (n✝² = 10#64 * n✝⁸ + n✝³)
+n✝¹ : BitVec 64
+hn✝¹ : Arm64.Prove.Held (n✝¹ = (5#64 * n✝⁷) <<< 1)
+n✝ : BitVec 64
+hn✝ : Arm64.Prove.Held (n✝ = (5#64 * n✝⁸) <<< 1)
+n : BitVec 64
+hn : Arm64.Prove.Held (n = n✝⁴ + if ¬18446744073709551616 ≤ n✝³.toNat + n✝.toNat + false.toNat then 0#64 else 1#64)
+hbnd : 1 ≤ n.toNat
+⊢ Arm64.Prove.WP E [(b, 8192), (a0, 16)]
+    (Arm64.Prove.regs a0 r1 r2 r3 r4 r5 r6 r7 (268435516#64) (10#64) n✝¹ n n✝⁴ r13 r14 r15 r16 r17 r18 r19 r20 r21 r22
+      r23 r24 r25 r26 r27 r28 r29 E.stop (b + 8192#64) r32)
+    (268435508#64) (addFlags n✝³ n✝ false (n✝³ + n✝))
+    [Arm64.Prove.Mm.base fS,
+      Arm64.Prove.Mm.wr 8 Size.x n✝²
+        (Arm64.Prove.Mm.wr 0 Size.x n✝¹
+          (Arm64.Prove.Mm.base fun j =>
+            [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14, B0b15].getD
+              j 0#8))]
+    (Arm64.Prove.Post image { params := [Param.region true], result := some (4, false), stack := 8192 }
+      first_digit.contract []
+      [[B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14, B0b15]]
+      (Arm64.Prove.regs a0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25
+        r26 r27 r28 r29 E.stop (b + 8192#64) r32))
+tt: too many input bits: n.toNat
+tt: bits 12, nodes 8, facts 2
+123455 tt: nodes done
+tt: bits 12, nodes 8, facts 2
+123460 tt: nodes done
+tt: too many input bits: n✝⁵.toNat
+split on #[]: b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+a0 : Word
+hnn : ¬a0 = 0#64
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 64
+B0b0 B0b1 B0b2 B0b3 B0b4 B0b5 B0b6 B0b7 B0b8 B0b9 B0b10 B0b11 B0b12 B0b13 B0b14 B0b15 : Byte
+hE : E.Ok image [(b, 8192), (a0, 16)]
+right✝ : BitVec.toNat a0 + 16 < 2 ^ 64
+n✝¹² : BitVec 64
+hn✝¹² : Arm64.Prove.Held (n✝¹² = B0b15 ++ B0b14 ++ B0b13 ++ B0b12 ++ B0b11 ++ B0b10 ++ B0b9 ++ B0b8)
+n✝¹¹ : BitVec 64
+hn✝¹¹ : Arm64.Prove.Held (n✝¹¹ = B0b7 ++ B0b6 ++ B0b5 ++ B0b4 ++ B0b3 ++ B0b2 ++ B0b1 ++ B0b0)
+hrounds :
+  Arm64.Prove.Held
+    ((if
+            first_digit.tens
+                  (first_digit.read
+                    [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14,
+                      B0b15]) /
+                2 ^ 64 =
+              0 then
+          first_digit.lead 5
+            (first_digit.rest
+              (first_digit.read
+                [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14, B0b15]))
+        else
+          some
+            (first_digit.tens
+                  (first_digit.read
+                    [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14,
+                      B0b15]) /
+                2 ^ 64,
+              first_digit.rest
+                (first_digit.read
+                  [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14,
+                    B0b15]))).isSome =
+      true)
+n✝¹⁰ : BitVec 64
+hn✝¹⁰ : Arm64.Prove.Held (n✝¹⁰ = BitVec.extractLsb' 64 64 (10#128 * BitVec.setWidth 128 n✝¹²))
+x✝³ : n✝¹⁰.toNat ≤ 9
+n✝⁹ : BitVec 64
+hn✝⁹ : Arm64.Prove.Held (n✝⁹ = BitVec.extractLsb' 64 64 (10#128 * BitVec.setWidth 128 n✝¹¹))
+x✝² : n✝⁹.toNat ≤ 9
+n✝⁸ : BitVec 64
+hn✝⁸ : Arm64.Prove.Held (n✝⁸ = 10#64 * n✝¹² + n✝⁹)
+n✝⁷ : BitVec 64
+hn✝⁷ : Arm64.Prove.Held (n✝⁷ = (5#64 * n✝¹¹) <<< 1)
+n✝⁶ : BitVec 64
+hn✝⁶ : Arm64.Prove.Held (n✝⁶ = (5#64 * n✝¹²) <<< 1)
+n✝⁵ : BitVec 64
+hn✝⁵ :
+  Arm64.Prove.Held (n✝⁵ = n✝¹⁰ + if ¬18446744073709551616 ≤ n✝⁹.toNat + n✝⁶.toNat + false.toNat then 0#64 else 1#64)
+h : n✝⁵ = 0#64
+n✝⁴ : BitVec 64
+hn✝⁴ : Arm64.Prove.Held (n✝⁴ = BitVec.extractLsb' 64 64 (10#128 * BitVec.setWidth 128 n✝⁸))
+x✝¹ : n✝⁴.toNat ≤ 9
+n✝³ : BitVec 64
+hn✝³ : Arm64.Prove.Held (n✝³ = BitVec.extractLsb' 64 64 (10#128 * BitVec.setWidth 128 n✝⁷))
+x✝ : n✝³.toNat ≤ 9
+n✝² : BitVec 64
+hn✝² : Arm64.Prove.Held (n✝² = 10#64 * n✝⁸ + n✝³)
+n✝¹ : BitVec 64
+hn✝¹ : Arm64.Prove.Held (n✝¹ = (5#64 * n✝⁷) <<< 1)
+n✝ : BitVec 64
+hn✝ : Arm64.Prove.Held (n✝ = (5#64 * n✝⁸) <<< 1)
+n : BitVec 64
+hn : Arm64.Prove.Held (n = n✝⁴ + if ¬18446744073709551616 ≤ n✝³.toNat + n✝.toNat + false.toNat then 0#64 else 1#64)
+hbnd : 1 ≤ n.toNat
+⊢ Arm64.Prove.WP E [(b, 8192), (a0, 16)]
+    (Arm64.Prove.regs a0 r1 r2 r3 r4 r5 r6 r7 (268435516#64) (10#64) n✝¹ n n✝⁴ r13 r14 r15 r16 r17 r18 r19 r20 r21 r22
+      r23 r24 r25 r26 r27 r28 r29 E.stop (b + 8192#64) r32)
+    (268435508#64) (addFlags n✝³ n✝ false (n✝³ + n✝))
+    [Arm64.Prove.Mm.base fS,
+      Arm64.Prove.Mm.wr 8 Size.x n✝²
+        (Arm64.Prove.Mm.wr 0 Size.x n✝¹
+          (Arm64.Prove.Mm.base fun j =>
+            [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14, B0b15].getD
+              j 0#8))]
+    (Arm64.Prove.Post image { params := [Param.region true], result := some (4, false), stack := 8192 }
+      first_digit.contract []
+      [[B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14, B0b15]]
+      (Arm64.Prove.regs a0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25
+        r26 r27 r28 r29 E.stop (b + 8192#64) r32))
+fnf: range of 5 *
+  ↑(CC2Lean.le
+      (List.take 8
+        [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14, B0b15]))
+fnf goal: ¬(360287970189639680 * ↑(BitVec.toNat B0b7) + 1407374883553280 * ↑(BitVec.toNat B0b6) +
+                                    5497558138880 * ↑(BitVec.toNat B0b5) +
+                                  21474836480 * ↑(BitVec.toNat B0b4) +
+                                83886080 * ↑(BitVec.toNat B0b3) +
+                              327680 * ↑(BitVec.toNat B0b2) +
+                            1280 * ↑(BitVec.toNat B0b1) +
+                          5 * ↑(BitVec.toNat B0b0)) /
+                        9223372036854775808 +
+                      ↑(BitVec.toNat B0b15) +
+                    ↑(BitVec.toNat B0b14) +
+                  ↑(BitVec.toNat B0b13) +
+                ↑(BitVec.toNat B0b12) +
+              ↑(BitVec.toNat B0b11) +
+            ↑(BitVec.toNat B0b10) +
+          ↑(BitVec.toNat B0b9) +
+        ↑(BitVec.toNat B0b8) +
+      -1 *
+        ((18446744073709551615 +
+                            18446744073709551615 *
+                              ((360287970189639680 * ↑(BitVec.toNat B0b7) + 1407374883553280 * ↑(BitVec.toNat B0b6) +
+                                            5497558138880 * ↑(BitVec.toNat B0b5) +
+                                          21474836480 * ↑(BitVec.toNat B0b4) +
+                                        83886080 * ↑(BitVec.toNat B0b3) +
+                                      327680 * ↑(BitVec.toNat B0b2) +
+                                    1280 * ↑(BitVec.toNat B0b1) +
+                                  5 * ↑(BitVec.toNat B0b0)) /
+                                9223372036854775808) +
+                          17726168133330272256 * ↑(BitVec.toNat B0b15) +
+                        18443929323942445056 * ↑(BitVec.toNat B0b14) +
+                      18446733078593273856 * ↑(BitVec.toNat B0b13) +
+                    18446744030759878656 * ↑(BitVec.toNat B0b12) +
+                  18446744073541779456 * ↑(BitVec.toNat B0b11) +
+                18446744073708896256 * ↑(BitVec.toNat B0b10) +
+              18446744073709549056 * ↑(BitVec.toNat B0b9) +
+            18446744073709551606 * ↑(BitVec.toNat B0b8)) /
+          18446744073709551616) =
+    0
+omega 3912 ms ¬(BitVec.extractLsb' 64 64
+        (10#128 * BitVec.setWidth 128 (B0b15 ++ B0b14 ++ B0b13 ++ B0b12 ++ B0b11 ++ B0b10 ++ B0b9 ++ B0b8)) +
+      if
+          ¬18446744073709551616 ≤
+              (BitVec.extractLsb' 64 64
+                      (10#128 *
+                        BitVec.setWidth 128 (B0b7 ++ B0b6 ++ B0b5 ++ B0b4 ++ B0b3 ++ B0b2 ++ B0b1 ++ B0b0))).toNat +
+                  ((B0b15 ++ B0b14 ++ B0b13 ++ B0b12 ++ B0b11 ++ B0b10 ++ B0b9 ++ B0b8 +
+                        BitVec.setWidth 64
+                            (BitVec.setWidth 6 B0b15 ++ B0b14 ++ B0b13 ++ B0b12 ++ B0b11 ++ B0b10 ++ B0b9 ++ B0b8) <<<
+                          2) <<<
+                      1).toNat +
+                false.toNat then
+        0#64
+      else 1#64) =
+    0#64
+fnf of: ((if
+          ¬18446744073709551616 ≤
+              (10 *
+                        (256 *
+                            (256 *
+                                (256 *
+                                    (256 *
+                                        (256 *
+                                            (256 * (256 * BitVec.toNat B0b7 + BitVec.toNat B0b6) + BitVec.toNat B0b5) +
+                                          BitVec.toNat B0b4) +
+                                      BitVec.toNat B0b3) +
+                                  BitVec.toNat B0b2) +
+                              BitVec.toNat B0b1) +
+                          BitVec.toNat B0b0)) >>>
+                      64 %
+                    18446744073709551616 +
+                  (((256 *
+                                (256 *
+                                    (256 *
+                                        (256 *
+                                            (256 *
+                                                (256 * (256 * (BitVec.toNat B0b15 % 64) + BitVec.toNat B0b14) +
+                                                  BitVec.toNat B0b13) +
+                                              BitVec.toNat B0b12) +
+                                          BitVec.toNat B0b11) +
+                                      BitVec.toNat B0b10) +
+                                  BitVec.toNat B0b9) +
+                              BitVec.toNat B0b8) <<<
+                            2 +
+                          (256 *
+                              (256 *
+                                  (256 *
+                                      (256 *
+                                          (256 *
+                                              (256 * (256 * BitVec.toNat B0b15 + BitVec.toNat B0b14) +
+                                                BitVec.toNat B0b13) +
+                                            BitVec.toNat B0b12) +
+                                        BitVec.toNat B0b11) +
+                                    BitVec.toNat B0b10) +
+                                BitVec.toNat B0b9) +
+                            BitVec.toNat B0b8)) %
+                        18446744073709551616) <<<
+                      1 %
+                    18446744073709551616 +
+                0 then
+        0
+      else 1) +
+      (10 *
+            (256 *
+                (256 *
+                    (256 *
+                        (256 *
+                            (256 * (256 * (256 * BitVec.toNat B0b15 + BitVec.toNat B0b14) + BitVec.toNat B0b13) +
+                              BitVec.toNat B0b12) +
+                          BitVec.toNat B0b11) +
+                      BitVec.toNat B0b10) +
+                  BitVec.toNat B0b9) +
+              BitVec.toNat B0b8)) >>>
+          64 %
+        18446744073709551616) %
+    18446744073709551616 =
+  0
+fnf: range of 5 *
+  ↑(CC2Lean.le
+      (List.take 8
+        [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14, B0b15]))
+fnf goal: (360287970189639680 * ↑(BitVec.toNat B0b7) + 1407374883553280 * ↑(BitVec.toNat B0b6) +
+                                  5497558138880 * ↑(BitVec.toNat B0b5) +
+                                21474836480 * ↑(BitVec.toNat B0b4) +
+                              83886080 * ↑(BitVec.toNat B0b3) +
+                            327680 * ↑(BitVec.toNat B0b2) +
+                          1280 * ↑(BitVec.toNat B0b1) +
+                        5 * ↑(BitVec.toNat B0b0)) /
+                      9223372036854775808 +
+                    ↑(BitVec.toNat B0b15) +
+                  ↑(BitVec.toNat B0b14) +
+                ↑(BitVec.toNat B0b13) +
+              ↑(BitVec.toNat B0b12) +
+            ↑(BitVec.toNat B0b11) +
+          ↑(BitVec.toNat B0b10) +
+        ↑(BitVec.toNat B0b9) +
+      ↑(BitVec.toNat B0b8) +
+    -1 *
+      ((18446744073709551615 +
+                          18446744073709551615 *
+                            ((360287970189639680 * ↑(BitVec.toNat B0b7) + 1407374883553280 * ↑(BitVec.toNat B0b6) +
+                                          5497558138880 * ↑(BitVec.toNat B0b5) +
+                                        21474836480 * ↑(BitVec.toNat B0b4) +
+                                      83886080 * ↑(BitVec.toNat B0b3) +
+                                    327680 * ↑(BitVec.toNat B0b2) +
+                                  1280 * ↑(BitVec.toNat B0b1) +
+                                5 * ↑(BitVec.toNat B0b0)) /
+                              9223372036854775808) +
+                        17726168133330272256 * ↑(BitVec.toNat B0b15) +
+                      18443929323942445056 * ↑(BitVec.toNat B0b14) +
+                    18446733078593273856 * ↑(BitVec.toNat B0b13) +
+                  18446744030759878656 * ↑(BitVec.toNat B0b12) +
+                18446744073541779456 * ↑(BitVec.toNat B0b11) +
+              18446744073708896256 * ↑(BitVec.toNat B0b10) +
+            18446744073709549056 * ↑(BitVec.toNat B0b9) +
+          18446744073709551606 * ↑(BitVec.toNat B0b8)) /
+        18446744073709551616) =
+  0
+omega 4029 ms (BitVec.extractLsb' 64 64
+      (10#128 * BitVec.setWidth 128 (B0b15 ++ B0b14 ++ B0b13 ++ B0b12 ++ B0b11 ++ B0b10 ++ B0b9 ++ B0b8)) +
+    if
+        ¬18446744073709551616 ≤
+            (BitVec.extractLsb' 64 64
+                    (10#128 *
+                      BitVec.setWidth 128 (B0b7 ++ B0b6 ++ B0b5 ++ B0b4 ++ B0b3 ++ B0b2 ++ B0b1 ++ B0b0))).toNat +
+                ((B0b15 ++ B0b14 ++ B0b13 ++ B0b12 ++ B0b11 ++ B0b10 ++ B0b9 ++ B0b8 +
+                      BitVec.setWidth 64
+                          (BitVec.setWidth 6 B0b15 ++ B0b14 ++ B0b13 ++ B0b12 ++ B0b11 ++ B0b10 ++ B0b9 ++ B0b8) <<<
+                        2) <<<
+                    1).toNat +
+              false.toNat then
+      0#64
+    else 1#64) =
+  0#64
+131224 pc 268435496 steps 10
+131242 pc 268435500 steps 11
+131247 pc 268435504 steps 12
+131252 pc 268435508 steps 13
+131297 pc 268435508 steps 14
+fnf of: BitVec.toNat B0b15 < 40
+fnf: range of 5 *
+  ↑(CC2Lean.le
+      (List.take 8
+        [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14, B0b15]))
+fnf of: ¬¬18446744073709551616 ≤
+      (10 *
+                (((256 *
+                              (256 *
+                                  (256 *
+                                      (256 *
+                                          (256 *
+                                              (256 * (256 * (BitVec.toNat B0b7 % 64) + BitVec.toNat B0b6) +
+                                                BitVec.toNat B0b5) +
+                                            BitVec.toNat B0b4) +
+                                        BitVec.toNat B0b3) +
+                                    BitVec.toNat B0b2) +
+                                BitVec.toNat B0b1) +
+                            BitVec.toNat B0b0) <<<
+                          2 +
+                        (256 *
+                            (256 *
+                                (256 *
+                                    (256 *
+                                        (256 *
+                                            (256 * (256 * BitVec.toNat B0b7 + BitVec.toNat B0b6) + BitVec.toNat B0b5) +
+                                          BitVec.toNat B0b4) +
+                                      BitVec.toNat B0b3) +
+                                  BitVec.toNat B0b2) +
+                              BitVec.toNat B0b1) +
+                          BitVec.toNat B0b0)) %
+                      18446744073709551616 %
+                    9223372036854775808) <<<
+                  1) >>>
+              64 %
+            18446744073709551616 +
+          ((10 *
+                      (256 *
+                            (256 *
+                                (256 *
+                                    (256 *
+                                        (256 *
+                                            (256 * (256 * (BitVec.toNat B0b15 % 64) + BitVec.toNat B0b14) +
+                                              BitVec.toNat B0b13) +
+                                          BitVec.toNat B0b12) +
+                                      BitVec.toNat B0b11) +
+                                  BitVec.toNat B0b10) +
+                              BitVec.toNat B0b9) +
+                          BitVec.toNat B0b8) <<<
+                        2 %
+                    18446744073709551616 +
+                  (10 *
+                          (256 *
+                              (256 *
+                                  (256 *
+                                      (256 *
+                                          (256 *
+                                              (256 * (256 * BitVec.toNat B0b15 + BitVec.toNat B0b14) +
+                                                BitVec.toNat B0b13) +
+                                            BitVec.toNat B0b12) +
+                                        BitVec.toNat B0b11) +
+                                    BitVec.toNat B0b10) +
+                                BitVec.toNat B0b9) +
+                            BitVec.toNat B0b8) %
+                        18446744073709551616 +
+                      5 *
+                          ((10 *
+                                (256 *
+                                    (256 *
+                                        (256 *
+                                            (256 *
+                                                (256 *
+                                                    (256 * (256 * BitVec.toNat B0b7 + BitVec.toNat B0b6) +
+                                                      BitVec.toNat B0b5) +
+                                                  BitVec.toNat B0b4) +
+                                              BitVec.toNat B0b3) +
+                                          BitVec.toNat B0b2) +
+                                      BitVec.toNat B0b1) +
+                                  BitVec.toNat B0b0)) >>>
+                              64 %
+                            18446744073709551616) %
+                        18446744073709551616) %
+                    18446744073709551616) %
+                18446744073709551616) <<<
+              1 %
+            18446744073709551616 +
+        0
+fnf goal: ↑(BitVec.toNat B0b15) < 40
+omega 4734 ms BitVec.toNat B0b15 < 40
+fnf of: BitVec.toNat B0b14 < 40
+fnf: range of 5 *
+  ↑(CC2Lean.le
+      (List.take 8
+        [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14, B0b15]))
+fnf: range of 5 *
+  ↑(CC2Lean.le
+      (List.take 8
+        [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14, B0b15]))
+fnf goal: ¬¬18446744073709551616 ≤
+      (1801439850948198400 * ↑(BitVec.toNat B0b7) + 7036874417766400 * ↑(BitVec.toNat B0b6) +
+                                      27487790694400 * ↑(BitVec.toNat B0b5) +
+                                    107374182400 * ↑(BitVec.toNat B0b4) +
+                                  419430400 * ↑(BitVec.toNat B0b3) +
+                                1638400 * ↑(BitVec.toNat B0b2) +
+                              6400 * ↑(BitVec.toNat B0b1) +
+                            25 * ↑(BitVec.toNat B0b0)) /
+                          4611686018427387904 +
+                        7205759403792793600 * ↑(BitVec.toNat B0b15) +
+                      28147497671065600 * ↑(BitVec.toNat B0b14) +
+                    109951162777600 * ↑(BitVec.toNat B0b13) +
+                  429496729600 * ↑(BitVec.toNat B0b12) +
+                1677721600 * ↑(BitVec.toNat B0b11) +
+              6553600 * ↑(BitVec.toNat B0b10) +
+            25600 * ↑(BitVec.toNat B0b9) +
+          100 * ↑(BitVec.toNat B0b8) +
+        -18446744073709551616 *
+          ((5 *
+                              ((360287970189639680 * ↑(BitVec.toNat B0b7) + 1407374883553280 * ↑(BitVec.toNat B0b6) +
+                                            5497558138880 * ↑(BitVec.toNat B0b5) +
+                                          21474836480 * ↑(BitVec.toNat B0b4) +
+                                        83886080 * ↑(BitVec.toNat B0b3) +
+                                      327680 * ↑(BitVec.toNat B0b2) +
+                                    1280 * ↑(BitVec.toNat B0b1) +
+                                  5 * ↑(BitVec.toNat B0b0)) /
+                                9223372036854775808) +
+                            3602879701896396800 * ↑(BitVec.toNat B0b15) +
+                          14073748835532800 * ↑(BitVec.toNat B0b14) +
+                        54975581388800 * ↑(BitVec.toNat B0b13) +
+                      214748364800 * ↑(BitVec.toNat B0b12) +
+                    838860800 * ↑(BitVec.toNat B0b11) +
+                  3276800 * ↑(BitVec.toNat B0b10) +
+                12800 * ↑(BitVec.toNat B0b9) +
+              50 * ↑(BitVec.toNat B0b8)) /
+            9223372036854775808)
+omega 8301 ms ¬¬18446744073709551616 ≤
+      (BitVec.extractLsb' 64 64
+              (10#128 *
+                BitVec.setWidth 128
+                    (BitVec.setWidth 63
+                      (B0b7 ++ B0b6 ++ B0b5 ++ B0b4 ++ B0b3 ++ B0b2 ++ B0b1 ++ B0b0 +
+                        BitVec.setWidth 64
+                            (BitVec.setWidth 6 B0b7 ++ B0b6 ++ B0b5 ++ B0b4 ++ B0b3 ++ B0b2 ++ B0b1 ++ B0b0) <<<
+                          2)) <<<
+                  1)).toNat +
+          ((5#64 *
+                    BitVec.extractLsb' 64 64
+                      (10#128 * BitVec.setWidth 128 (B0b7 ++ B0b6 ++ B0b5 ++ B0b4 ++ B0b3 ++ B0b2 ++ B0b1 ++ B0b0)) +
+                  10#64 * (B0b15 ++ B0b14 ++ B0b13 ++ B0b12 ++ B0b11 ++ B0b10 ++ B0b9 ++ B0b8) +
+                10#64 *
+                  BitVec.setWidth 64
+                      (BitVec.setWidth 6 B0b15 ++ B0b14 ++ B0b13 ++ B0b12 ++ B0b11 ++ B0b10 ++ B0b9 ++ B0b8) <<<
+                    2) <<<
+              1).toNat +
+        false.toNat
+fnf of: ¬18446744073709551616 ≤
+    (10 *
+              (((256 *
+                            (256 *
+                                (256 *
+                                    (256 *
+                                        (256 *
+                                            (256 * (256 * (BitVec.toNat B0b7 % 64) + BitVec.toNat B0b6) +
+                                              BitVec.toNat B0b5) +
+                                          BitVec.toNat B0b4) +
+                                      BitVec.toNat B0b3) +
+                                  BitVec.toNat B0b2) +
+                              BitVec.toNat B0b1) +
+                          BitVec.toNat B0b0) <<<
+                        2 +
+                      (256 *
+                          (256 *
+                              (256 *
+                                  (256 *
+                                      (256 * (256 * (256 * BitVec.toNat B0b7 + BitVec.toNat B0b6) + BitVec.toNat B0b5) +
+                                        BitVec.toNat B0b4) +
+                                    BitVec.toNat B0b3) +
+                                BitVec.toNat B0b2) +
+                            BitVec.toNat B0b1) +
+                        BitVec.toNat B0b0)) %
+                    18446744073709551616 %
+                  9223372036854775808) <<<
+                1) >>>
+            64 %
+          18446744073709551616 +
+        ((10 *
+                    (256 *
+                          (256 *
+                              (256 *
+                                  (256 *
+                                      (256 *
+                                          (256 * (256 * (BitVec.toNat B0b15 % 64) + BitVec.toNat B0b14) +
+                                            BitVec.toNat B0b13) +
+                                        BitVec.toNat B0b12) +
+                                    BitVec.toNat B0b11) +
+                                BitVec.toNat B0b10) +
+                            BitVec.toNat B0b9) +
+                        BitVec.toNat B0b8) <<<
+                      2 %
+                  18446744073709551616 +
+                (10 *
+                        (256 *
+                            (256 *
+                                (256 *
+                                    (256 *
+                                        (256 *
+                                            (256 * (256 * BitVec.toNat B0b15 + BitVec.toNat B0b14) +
+                                              BitVec.toNat B0b13) +
+                                          BitVec.toNat B0b12) +
+                                      BitVec.toNat B0b11) +
+                                  BitVec.toNat B0b10) +
+                              BitVec.toNat B0b9) +
+                          BitVec.toNat B0b8) %
+                      18446744073709551616 +
+                    5 *
+                        ((10 *
+                              (256 *
+                                  (256 *
+                                      (256 *
+                                          (256 *
+                                              (256 *
+                                                  (256 * (256 * BitVec.toNat B0b7 + BitVec.toNat B0b6) +
+                                                    BitVec.toNat B0b5) +
+                                                BitVec.toNat B0b4) +
+                                            BitVec.toNat B0b3) +
+                                        BitVec.toNat B0b2) +
+                                    BitVec.toNat B0b1) +
+                                BitVec.toNat B0b0)) >>>
+                            64 %
+                          18446744073709551616) %
+                      18446744073709551616) %
+                  18446744073709551616) %
+              18446744073709551616) <<<
+            1 %
+          18446744073709551616 +
+      0
+fnf goal: ↑(BitVec.toNat B0b14) < 40
+omega 4758 ms BitVec.toNat B0b14 < 40
+fnf of: BitVec.toNat B0b13 < 40
+fnf: range of 5 *
+  ↑(CC2Lean.le
+      (List.take 8
+        [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14, B0b15]))
+fnf goal: ↑(BitVec.toNat B0b13) < 40
+omega 5043 ms BitVec.toNat B0b13 < 40
+fnf of: BitVec.toNat B0b12 < 40
+fnf: range of 5 *
+  ↑(CC2Lean.le
+      (List.take 8
+        [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14, B0b15]))
+fnf: range of 5 *
+  ↑(CC2Lean.le
+      (List.take 8
+        [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14, B0b15]))
+fnf goal: ¬18446744073709551616 ≤
+    (1801439850948198400 * ↑(BitVec.toNat B0b7) + 7036874417766400 * ↑(BitVec.toNat B0b6) +
+                                    27487790694400 * ↑(BitVec.toNat B0b5) +
+                                  107374182400 * ↑(BitVec.toNat B0b4) +
+                                419430400 * ↑(BitVec.toNat B0b3) +
+                              1638400 * ↑(BitVec.toNat B0b2) +
+                            6400 * ↑(BitVec.toNat B0b1) +
+                          25 * ↑(BitVec.toNat B0b0)) /
+                        4611686018427387904 +
+                      7205759403792793600 * ↑(BitVec.toNat B0b15) +
+                    28147497671065600 * ↑(BitVec.toNat B0b14) +
+                  109951162777600 * ↑(BitVec.toNat B0b13) +
+                429496729600 * ↑(BitVec.toNat B0b12) +
+              1677721600 * ↑(BitVec.toNat B0b11) +
+            6553600 * ↑(BitVec.toNat B0b10) +
+          25600 * ↑(BitVec.toNat B0b9) +
+        100 * ↑(BitVec.toNat B0b8) +
+      -18446744073709551616 *
+        ((5 *
+                            ((360287970189639680 * ↑(BitVec.toNat B0b7) + 1407374883553280 * ↑(BitVec.toNat B0b6) +
+                                          5497558138880 * ↑(BitVec.toNat B0b5) +
+                                        21474836480 * ↑(BitVec.toNat B0b4) +
+                                      83886080 * ↑(BitVec.toNat B0b3) +
+                                    327680 * ↑(BitVec.toNat B0b2) +
+                                  1280 * ↑(BitVec.toNat B0b1) +
+                                5 * ↑(BitVec.toNat B0b0)) /
+                              9223372036854775808) +
+                          3602879701896396800 * ↑(BitVec.toNat B0b15) +
+                        14073748835532800 * ↑(BitVec.toNat B0b14) +
+                      54975581388800 * ↑(BitVec.toNat B0b13) +
+                    214748364800 * ↑(BitVec.toNat B0b12) +
+                  838860800 * ↑(BitVec.toNat B0b11) +
+                3276800 * ↑(BitVec.toNat B0b10) +
+              12800 * ↑(BitVec.toNat B0b9) +
+            50 * ↑(BitVec.toNat B0b8)) /
+          9223372036854775808)
+omega 8735 ms ¬18446744073709551616 ≤
+    (BitVec.extractLsb' 64 64
+            (10#128 *
+              BitVec.setWidth 128
+                  (BitVec.setWidth 63
+                    (B0b7 ++ B0b6 ++ B0b5 ++ B0b4 ++ B0b3 ++ B0b2 ++ B0b1 ++ B0b0 +
+                      BitVec.setWidth 64
+                          (BitVec.setWidth 6 B0b7 ++ B0b6 ++ B0b5 ++ B0b4 ++ B0b3 ++ B0b2 ++ B0b1 ++ B0b0) <<<
+                        2)) <<<
+                1)).toNat +
+        ((5#64 *
+                  BitVec.extractLsb' 64 64
+                    (10#128 * BitVec.setWidth 128 (B0b7 ++ B0b6 ++ B0b5 ++ B0b4 ++ B0b3 ++ B0b2 ++ B0b1 ++ B0b0)) +
+                10#64 * (B0b15 ++ B0b14 ++ B0b13 ++ B0b12 ++ B0b11 ++ B0b10 ++ B0b9 ++ B0b8) +
+              10#64 *
+                BitVec.setWidth 64
+                    (BitVec.setWidth 6 B0b15 ++ B0b14 ++ B0b13 ++ B0b12 ++ B0b11 ++ B0b10 ++ B0b9 ++ B0b8) <<<
+                  2) <<<
+            1).toNat +
+      false.toNat
+fnf of: ¬((if
+            ¬18446744073709551616 ≤
+                (10 *
+                          (((256 *
+                                        (256 *
+                                            (256 *
+                                                (256 *
+                                                    (256 *
+                                                        (256 * (256 * (BitVec.toNat B0b7 % 64) + BitVec.toNat B0b6) +
+                                                          BitVec.toNat B0b5) +
+                                                      BitVec.toNat B0b4) +
+                                                  BitVec.toNat B0b3) +
+                                              BitVec.toNat B0b2) +
+                                          BitVec.toNat B0b1) +
+                                      BitVec.toNat B0b0) <<<
+                                    2 +
+                                  (256 *
+                                      (256 *
+                                          (256 *
+                                              (256 *
+                                                  (256 *
+                                                      (256 * (256 * BitVec.toNat B0b7 + BitVec.toNat B0b6) +
+                                                        BitVec.toNat B0b5) +
+                                                    BitVec.toNat B0b4) +
+                                                BitVec.toNat B0b3) +
+                                            BitVec.toNat B0b2) +
+                                        BitVec.toNat B0b1) +
+                                    BitVec.toNat B0b0)) %
+                                18446744073709551616 %
+                              9223372036854775808) <<<
+                            1) >>>
+                        64 %
+                      18446744073709551616 +
+                    ((10 *
+                                (256 *
+                                      (256 *
+                                          (256 *
+                                              (256 *
+                                                  (256 *
+                                                      (256 * (256 * (BitVec.toNat B0b15 % 64) + BitVec.toNat B0b14) +
+                                                        BitVec.toNat B0b13) +
+                                                    BitVec.toNat B0b12) +
+                                                BitVec.toNat B0b11) +
+                                            BitVec.toNat B0b10) +
+                                        BitVec.toNat B0b9) +
+                                    BitVec.toNat B0b8) <<<
+                                  2 %
+                              18446744073709551616 +
+                            (10 *
+                                    (256 *
+                                        (256 *
+                                            (256 *
+                                                (256 *
+                                                    (256 *
+                                                        (256 * (256 * BitVec.toNat B0b15 + BitVec.toNat B0b14) +
+                                                          BitVec.toNat B0b13) +
+                                                      BitVec.toNat B0b12) +
+                                                  BitVec.toNat B0b11) +
+                                              BitVec.toNat B0b10) +
+                                          BitVec.toNat B0b9) +
+                                      BitVec.toNat B0b8) %
+                                  18446744073709551616 +
+                                5 *
+                                    ((10 *
+                                          (256 *
+                                              (256 *
+                                                  (256 *
+                                                      (256 *
+                                                          (256 *
+                                                              (256 * (256 * BitVec.toNat B0b7 + BitVec.toNat B0b6) +
+                                                                BitVec.toNat B0b5) +
+                                                            BitVec.toNat B0b4) +
+                                                        BitVec.toNat B0b3) +
+                                                    BitVec.toNat B0b2) +
+                                                BitVec.toNat B0b1) +
+                                            BitVec.toNat B0b0)) >>>
+                                        64 %
+                                      18446744073709551616) %
+                                  18446744073709551616) %
+                              18446744073709551616) %
+                          18446744073709551616) <<<
+                        1 %
+                      18446744073709551616 +
+                  0 then
+          0
+        else 1) +
+        (10 *
+              ((2 *
+                      (256 *
+                            (256 *
+                                (256 *
+                                    (256 *
+                                        (256 *
+                                            (256 * (256 * (BitVec.toNat B0b15 % 64) + BitVec.toNat B0b14) +
+                                              BitVec.toNat B0b13) +
+                                          BitVec.toNat B0b12) +
+                                      BitVec.toNat B0b11) +
+                                  BitVec.toNat B0b10) +
+                              BitVec.toNat B0b9) +
+                          BitVec.toNat B0b8) <<<
+                        2 %
+                    18446744073709551616 +
+                  (2 *
+                          (256 *
+                              (256 *
+                                  (256 *
+                                      (256 *
+                                          (256 *
+                                              (256 * (256 * BitVec.toNat B0b15 + BitVec.toNat B0b14) +
+                                                BitVec.toNat B0b13) +
+                                            BitVec.toNat B0b12) +
+                                        BitVec.toNat B0b11) +
+                                    BitVec.toNat B0b10) +
+                                BitVec.toNat B0b9) +
+                            BitVec.toNat B0b8) %
+                        18446744073709551616 +
+                      (10 *
+                            (256 *
+                                (256 *
+                                    (256 *
+                                        (256 *
+                                            (256 *
+                                                (256 * (256 * BitVec.toNat B0b7 + BitVec.toNat B0b6) +
+                                                  BitVec.toNat B0b5) +
+                                              BitVec.toNat B0b4) +
+                                          BitVec.toNat B0b3) +
+                                      BitVec.toNat B0b2) +
+                                  BitVec.toNat B0b1) +
+                              BitVec.toNat B0b0)) >>>
+                          64 %
+                        18446744073709551616) %
+                    18446744073709551616) %
+                18446744073709551616)) >>>
+            64 %
+          18446744073709551616) %
+      18446744073709551616 =
+    0
+fnf goal: ↑(BitVec.toNat B0b12) < 40
+omega 4735 ms BitVec.toNat B0b12 < 40
+fnf of: BitVec.toNat B0b11 < 40
+fnf: range of 5 *
+  ↑(CC2Lean.le
+      (List.take 8
+        [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14, B0b15]))
+fnf goal: ↑(BitVec.toNat B0b11) < 40
+omega 4796 ms BitVec.toNat B0b11 < 40
+fnf of: BitVec.toNat B0b10 < 40
+fnf: range of 5 *
+  ↑(CC2Lean.le
+      (List.take 8
+        [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14, B0b15]))
+
+======
+107005 pc 268435456 steps 0
+107018 pc 268435460 steps 1
+107019 pc 268435464 steps 2
+107022 pc 268435468 steps 3
+107029 pc 268435472 steps 4
+107032 pc 268435476 steps 5
+107039 pc 268435480 steps 6
+107044 pc 268435484 steps 7
+107054 pc 268435488 steps 8
+107381 pc 268435492 steps 9
+fnf of: ¬((if
+            ¬18446744073709551616 ≤
+                (10 *
+                          (256 *
+                              (256 *
+                                  (256 *
+                                      (256 *
+                                          (256 *
+                                              (256 * (256 * BitVec.toNat B0b7 + BitVec.toNat B0b6) +
+                                                BitVec.toNat B0b5) +
+                                            BitVec.toNat B0b4) +
+                                        BitVec.toNat B0b3) +
+                                    BitVec.toNat B0b2) +
+                                BitVec.toNat B0b1) +
+                            BitVec.toNat B0b0)) >>>
+                        64 %
+                      18446744073709551616 +
+                    (((256 *
+                                  (256 *
+                                      (256 *
+                                          (256 *
+                                              (256 *
+                                                  (256 * (256 * (BitVec.toNat B0b15 % 64) + BitVec.toNat B0b14) +
+                                                    BitVec.toNat B0b13) +
+                                                BitVec.toNat B0b12) +
+                                            BitVec.toNat B0b11) +
+                                        BitVec.toNat B0b10) +
+                                    BitVec.toNat B0b9) +
+                                BitVec.toNat B0b8) <<<
+                              2 +
+                            (256 *
+                                (256 *
+                                    (256 *
+                                        (256 *
+                                            (256 *
+                                                (256 * (256 * BitVec.toNat B0b15 + BitVec.toNat B0b14) +
+                                                  BitVec.toNat B0b13) +
+                                              BitVec.toNat B0b12) +
+                                          BitVec.toNat B0b11) +
+                                      BitVec.toNat B0b10) +
+                                  BitVec.toNat B0b9) +
+                              BitVec.toNat B0b8)) %
+                          18446744073709551616) <<<
+                        1 %
+                      18446744073709551616 +
+                  0 then
+          0
+        else 1) +
+        (10 *
+              (256 *
+                  (256 *
+                      (256 *
+                          (256 *
+                              (256 * (256 * (256 * BitVec.toNat B0b15 + BitVec.toNat B0b14) + BitVec.toNat B0b13) +
+                                BitVec.toNat B0b12) +
+                            BitVec.toNat B0b11) +
+                        BitVec.toNat B0b10) +
+                    BitVec.toNat B0b9) +
+                BitVec.toNat B0b8)) >>>
+            64 %
+          18446744073709551616) %
+      18446744073709551616 =
+    0
+fnf: range of 5 *
+  ↑(CC2Lean.le
+      (List.take 8
+        [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14, B0b15]))
+fnf goal: ¬(360287970189639680 * ↑(BitVec.toNat B0b7) + 1407374883553280 * ↑(BitVec.toNat B0b6) +
+                                    5497558138880 * ↑(BitVec.toNat B0b5) +
+                                  21474836480 * ↑(BitVec.toNat B0b4) +
+                                83886080 * ↑(BitVec.toNat B0b3) +
+                              327680 * ↑(BitVec.toNat B0b2) +
+                            1280 * ↑(BitVec.toNat B0b1) +
+                          5 * ↑(BitVec.toNat B0b0)) /
+                        9223372036854775808 +
+                      ↑(BitVec.toNat B0b15) +
+                    ↑(BitVec.toNat B0b14) +
+                  ↑(BitVec.toNat B0b13) +
+                ↑(BitVec.toNat B0b12) +
+              ↑(BitVec.toNat B0b11) +
+            ↑(BitVec.toNat B0b10) +
+          ↑(BitVec.toNat B0b9) +
+        ↑(BitVec.toNat B0b8) +
+      -1 *
+        ((18446744073709551615 +
+                            18446744073709551615 *
+                              ((360287970189639680 * ↑(BitVec.toNat B0b7) + 1407374883553280 * ↑(BitVec.toNat B0b6) +
+                                            5497558138880 * ↑(BitVec.toNat B0b5) +
+                                          21474836480 * ↑(BitVec.toNat B0b4) +
+                                        83886080 * ↑(BitVec.toNat B0b3) +
+                                      327680 * ↑(BitVec.toNat B0b2) +
+                                    1280 * ↑(BitVec.toNat B0b1) +
+                                  5 * ↑(BitVec.toNat B0b0)) /
+                                9223372036854775808) +
+                          17726168133330272256 * ↑(BitVec.toNat B0b15) +
+                        18443929323942445056 * ↑(BitVec.toNat B0b14) +
+                      18446733078593273856 * ↑(BitVec.toNat B0b13) +
+                    18446744030759878656 * ↑(BitVec.toNat B0b12) +
+                  18446744073541779456 * ↑(BitVec.toNat B0b11) +
+                18446744073708896256 * ↑(BitVec.toNat B0b10) +
+              18446744073709549056 * ↑(BitVec.toNat B0b9) +
+            18446744073709551606 * ↑(BitVec.toNat B0b8)) /
+          18446744073709551616) =
+    0
+omega 3715 ms ¬(BitVec.extractLsb' 64 64
+        (10#128 * BitVec.setWidth 128 (B0b15 ++ B0b14 ++ B0b13 ++ B0b12 ++ B0b11 ++ B0b10 ++ B0b9 ++ B0b8)) +
+      if
+          ¬18446744073709551616 ≤
+              (BitVec.extractLsb' 64 64
+                      (10#128 *
+                        BitVec.setWidth 128 (B0b7 ++ B0b6 ++ B0b5 ++ B0b4 ++ B0b3 ++ B0b2 ++ B0b1 ++ B0b0))).toNat +
+                  ((B0b15 ++ B0b14 ++ B0b13 ++ B0b12 ++ B0b11 ++ B0b10 ++ B0b9 ++ B0b8 +
+                        BitVec.setWidth 64
+                            (BitVec.setWidth 6 B0b15 ++ B0b14 ++ B0b13 ++ B0b12 ++ B0b11 ++ B0b10 ++ B0b9 ++ B0b8) <<<
+                          2) <<<
+                      1).toNat +
+                false.toNat then
+        0#64
+      else 1#64) =
+    0#64
+fnf of: ((if
+          ¬18446744073709551616 ≤
+              (10 *
+                        (256 *
+                            (256 *
+                                (256 *
+                                    (256 *
+                                        (256 *
+                                            (256 * (256 * BitVec.toNat B0b7 + BitVec.toNat B0b6) + BitVec.toNat B0b5) +
+                                          BitVec.toNat B0b4) +
+                                      BitVec.toNat B0b3) +
+                                  BitVec.toNat B0b2) +
+                              BitVec.toNat B0b1) +
+                          BitVec.toNat B0b0)) >>>
+                      64 %
+                    18446744073709551616 +
+                  (((256 *
+                                (256 *
+                                    (256 *
+                                        (256 *
+                                            (256 *
+                                                (256 * (256 * (BitVec.toNat B0b15 % 64) + BitVec.toNat B0b14) +
+                                                  BitVec.toNat B0b13) +
+                                              BitVec.toNat B0b12) +
+                                          BitVec.toNat B0b11) +
+                                      BitVec.toNat B0b10) +
+                                  BitVec.toNat B0b9) +
+                              BitVec.toNat B0b8) <<<
+                            2 +
+                          (256 *
+                              (256 *
+                                  (256 *
+                                      (256 *
+                                          (256 *
+                                              (256 * (256 * BitVec.toNat B0b15 + BitVec.toNat B0b14) +
+                                                BitVec.toNat B0b13) +
+                                            BitVec.toNat B0b12) +
+                                        BitVec.toNat B0b11) +
+                                    BitVec.toNat B0b10) +
+                                BitVec.toNat B0b9) +
+                            BitVec.toNat B0b8)) %
+                        18446744073709551616) <<<
+                      1 %
+                    18446744073709551616 +
+                0 then
+        0
+      else 1) +
+      (10 *
+            (256 *
+                (256 *
+                    (256 *
+                        (256 *
+                            (256 * (256 * (256 * BitVec.toNat B0b15 + BitVec.toNat B0b14) + BitVec.toNat B0b13) +
+                              BitVec.toNat B0b12) +
+                          BitVec.toNat B0b11) +
+                      BitVec.toNat B0b10) +
+                  BitVec.toNat B0b9) +
+              BitVec.toNat B0b8)) >>>
+          64 %
+        18446744073709551616) %
+    18446744073709551616 =
+  0
+fnf: range of 5 *
+  ↑(CC2Lean.le
+      (List.take 8
+        [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14, B0b15]))
+fnf goal: (360287970189639680 * ↑(BitVec.toNat B0b7) + 1407374883553280 * ↑(BitVec.toNat B0b6) +
+                                  5497558138880 * ↑(BitVec.toNat B0b5) +
+                                21474836480 * ↑(BitVec.toNat B0b4) +
+                              83886080 * ↑(BitVec.toNat B0b3) +
+                            327680 * ↑(BitVec.toNat B0b2) +
+                          1280 * ↑(BitVec.toNat B0b1) +
+                        5 * ↑(BitVec.toNat B0b0)) /
+                      9223372036854775808 +
+                    ↑(BitVec.toNat B0b15) +
+                  ↑(BitVec.toNat B0b14) +
+                ↑(BitVec.toNat B0b13) +
+              ↑(BitVec.toNat B0b12) +
+            ↑(BitVec.toNat B0b11) +
+          ↑(BitVec.toNat B0b10) +
+        ↑(BitVec.toNat B0b9) +
+      ↑(BitVec.toNat B0b8) +
+    -1 *
+      ((18446744073709551615 +
+                          18446744073709551615 *
+                            ((360287970189639680 * ↑(BitVec.toNat B0b7) + 1407374883553280 * ↑(BitVec.toNat B0b6) +
+                                          5497558138880 * ↑(BitVec.toNat B0b5) +
+                                        21474836480 * ↑(BitVec.toNat B0b4) +
+                                      83886080 * ↑(BitVec.toNat B0b3) +
+                                    327680 * ↑(BitVec.toNat B0b2) +
+                                  1280 * ↑(BitVec.toNat B0b1) +
+                                5 * ↑(BitVec.toNat B0b0)) /
+                              9223372036854775808) +
+                        17726168133330272256 * ↑(BitVec.toNat B0b15) +
+                      18443929323942445056 * ↑(BitVec.toNat B0b14) +
+                    18446733078593273856 * ↑(BitVec.toNat B0b13) +
+                  18446744030759878656 * ↑(BitVec.toNat B0b12) +
+                18446744073541779456 * ↑(BitVec.toNat B0b11) +
+              18446744073708896256 * ↑(BitVec.toNat B0b10) +
+            18446744073709549056 * ↑(BitVec.toNat B0b9) +
+          18446744073709551606 * ↑(BitVec.toNat B0b8)) /
+        18446744073709551616) =
+  0
+omega 3971 ms (BitVec.extractLsb' 64 64
+      (10#128 * BitVec.setWidth 128 (B0b15 ++ B0b14 ++ B0b13 ++ B0b12 ++ B0b11 ++ B0b10 ++ B0b9 ++ B0b8)) +
+    if
+        ¬18446744073709551616 ≤
+            (BitVec.extractLsb' 64 64
+                    (10#128 *
+                      BitVec.setWidth 128 (B0b7 ++ B0b6 ++ B0b5 ++ B0b4 ++ B0b3 ++ B0b2 ++ B0b1 ++ B0b0))).toNat +
+                ((B0b15 ++ B0b14 ++ B0b13 ++ B0b12 ++ B0b11 ++ B0b10 ++ B0b9 ++ B0b8 +
+                      BitVec.setWidth 64
+                          (BitVec.setWidth 6 B0b15 ++ B0b14 ++ B0b13 ++ B0b12 ++ B0b11 ++ B0b10 ++ B0b9 ++ B0b8) <<<
+                        2) <<<
+                    1).toNat +
+              false.toNat then
+      0#64
+    else 1#64) =
+  0#64
+115827 pc 268435496 steps 10
+115844 pc 268435500 steps 11
+115849 pc 268435504 steps 12
+115854 pc 268435508 steps 13
+115899 pc 268435508 steps 14
+fnf of: BitVec.toNat B0b15 < 40
+fnf: range of 5 *
+  ↑(CC2Lean.le
+      (List.take 8
+        [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14, B0b15]))
+fnf of: ¬¬18446744073709551616 ≤
+      (10 *
+                (((256 *
+                              (256 *
+                                  (256 *
+                                      (256 *
+                                          (256 *
+                                              (256 * (256 * (BitVec.toNat B0b7 % 64) + BitVec.toNat B0b6) +
+                                                BitVec.toNat B0b5) +
+                                            BitVec.toNat B0b4) +
+                                        BitVec.toNat B0b3) +
+                                    BitVec.toNat B0b2) +
+                                BitVec.toNat B0b1) +
+                            BitVec.toNat B0b0) <<<
+                          2 +
+                        (256 *
+                            (256 *
+                                (256 *
+                                    (256 *
+                                        (256 *
+                                            (256 * (256 * BitVec.toNat B0b7 + BitVec.toNat B0b6) + BitVec.toNat B0b5) +
+                                          BitVec.toNat B0b4) +
+                                      BitVec.toNat B0b3) +
+                                  BitVec.toNat B0b2) +
+                              BitVec.toNat B0b1) +
+                          BitVec.toNat B0b0)) %
+                      18446744073709551616 %
+                    9223372036854775808) <<<
+                  1) >>>
+              64 %
+            18446744073709551616 +
+          ((10 *
+                      (256 *
+                            (256 *
+                                (256 *
+                                    (256 *
+                                        (256 *
+                                            (256 * (256 * (BitVec.toNat B0b15 % 64) + BitVec.toNat B0b14) +
+                                              BitVec.toNat B0b13) +
+                                          BitVec.toNat B0b12) +
+                                      BitVec.toNat B0b11) +
+                                  BitVec.toNat B0b10) +
+                              BitVec.toNat B0b9) +
+                          BitVec.toNat B0b8) <<<
+                        2 %
+                    18446744073709551616 +
+                  (10 *
+                          (256 *
+                              (256 *
+                                  (256 *
+                                      (256 *
+                                          (256 *
+                                              (256 * (256 * BitVec.toNat B0b15 + BitVec.toNat B0b14) +
+                                                BitVec.toNat B0b13) +
+                                            BitVec.toNat B0b12) +
+                                        BitVec.toNat B0b11) +
+                                    BitVec.toNat B0b10) +
+                                BitVec.toNat B0b9) +
+                            BitVec.toNat B0b8) %
+                        18446744073709551616 +
+                      5 *
+                          ((10 *
+                                (256 *
+                                    (256 *
+                                        (256 *
+                                            (256 *
+                                                (256 *
+                                                    (256 * (256 * BitVec.toNat B0b7 + BitVec.toNat B0b6) +
+                                                      BitVec.toNat B0b5) +
+                                                  BitVec.toNat B0b4) +
+                                              BitVec.toNat B0b3) +
+                                          BitVec.toNat B0b2) +
+                                      BitVec.toNat B0b1) +
+                                  BitVec.toNat B0b0)) >>>
+                              64 %
+                            18446744073709551616) %
+                        18446744073709551616) %
+                    18446744073709551616) %
+                18446744073709551616) <<<
+              1 %
+            18446744073709551616 +
+        0
+fnf goal: ↑(BitVec.toNat B0b15) < 40
+omega 4470 ms BitVec.toNat B0b15 < 40
+fnf of: BitVec.toNat B0b14 < 40
+fnf: range of 5 *
+  ↑(CC2Lean.le
+      (List.take 8
+        [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14, B0b15]))
+120935 rounds: the way without them ended: time
+121055 pc 268435456 steps 0
+121066 pc 268435460 steps 1
+121066 rounds: arrival 0, 2 names
+121198 rounds: premise of size 137 now 749
+121199 pc 268435464 steps 2
+121201 pc 268435468 steps 3
+121203 pc 268435472 steps 4
+121205 pc 268435476 steps 5
+121206 pc 268435480 steps 6
+121208 pc 268435484 steps 7
+121210 pc 268435488 steps 8
+121224 pc 268435492 steps 9
+121260 pc 268435496 steps 10
+121263 pc 268435500 steps 11
+121264 pc 268435504 steps 12
+121265 pc 268435508 steps 13
+split on #[n]: b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+a0 : Word
+hnn : ¬a0 = 0#64
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 64
+B0b0 B0b1 B0b2 B0b3 B0b4 B0b5 B0b6 B0b7 B0b8 B0b9 B0b10 B0b11 B0b12 B0b13 B0b14 B0b15 : Byte
+hE : E.Ok image [(b, 8192), (a0, 16)]
+right✝ : BitVec.toNat a0 + 16 < 2 ^ 64
+n✝⁶ : BitVec 64
+hn✝⁶ : Arm64.Prove.Held (n✝⁶ = B0b15 ++ B0b14 ++ B0b13 ++ B0b12 ++ B0b11 ++ B0b10 ++ B0b9 ++ B0b8)
+n✝⁵ : BitVec 64
+hn✝⁵ : Arm64.Prove.Held (n✝⁵ = B0b7 ++ B0b6 ++ B0b5 ++ B0b4 ++ B0b3 ++ B0b2 ++ B0b1 ++ B0b0)
+hrounds :
+  Arm64.Prove.Held
+    ((if
+            first_digit.tens
+                  (first_digit.read
+                    [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14,
+                      B0b15]) /
+                2 ^ 64 =
+              0 then
+          first_digit.lead 5
+            (first_digit.rest
+              (first_digit.read
+                [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14, B0b15]))
+        else
+          some
+            (first_digit.tens
+                  (first_digit.read
+                    [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14,
+                      B0b15]) /
+                2 ^ 64,
+              first_digit.rest
+                (first_digit.read
+                  [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14,
+                    B0b15]))).isSome =
+      true)
+n✝⁴ : BitVec 64
+hn✝⁴ : Arm64.Prove.Held (n✝⁴ = BitVec.extractLsb' 64 64 (10#128 * BitVec.setWidth 128 n✝⁶))
+x✝¹ : n✝⁴.toNat ≤ 9
+n✝³ : BitVec 64
+hn✝³ : Arm64.Prove.Held (n✝³ = BitVec.extractLsb' 64 64 (10#128 * BitVec.setWidth 128 n✝⁵))
+x✝ : n✝³.toNat ≤ 9
+n✝² : BitVec 64
+hn✝² : Arm64.Prove.Held (n✝² = 10#64 * n✝⁶ + n✝³)
+n✝¹ : BitVec 64
+hn✝¹ : Arm64.Prove.Held (n✝¹ = (5#64 * n✝⁵) <<< 1)
+n✝ : BitVec 64
+hn✝ : Arm64.Prove.Held (n✝ = (5#64 * n✝⁶) <<< 1)
+n : BitVec 64
+hn : Arm64.Prove.Held (n = n✝⁴ + if ¬18446744073709551616 ≤ n✝³.toNat + n✝.toNat + false.toNat then 0#64 else 1#64)
+hbnd : 1 ≤ n.toNat
+⊢ Arm64.Prove.WP E [(b, 8192), (a0, 16)]
+    (Arm64.Prove.regs a0 r1 r2 r3 r4 r5 r6 r7 (268435516#64) (10#64) n✝¹ n n✝⁴ r13 r14 r15 r16 r17 r18 r19 r20 r21 r22
+      r23 r24 r25 r26 r27 r28 r29 E.stop (b + 8192#64) r32)
+    (268435508#64) (addFlags n✝³ n✝ false (n✝³ + n✝))
+    [Arm64.Prove.Mm.base fS,
+      Arm64.Prove.Mm.wr 8 Size.x n✝²
+        (Arm64.Prove.Mm.wr 0 Size.x n✝¹
+          (Arm64.Prove.Mm.base fun j =>
+            [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14, B0b15].getD
+              j 0))]
+    (Arm64.Prove.Post image { params := [Param.region true], result := some (4, false), stack := 8192 }
+      first_digit.contract []
+      [[B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14, B0b15]]
+      (Arm64.Prove.regs a0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25
+        r26 r27 r28 r29 E.stop (b + 8192#64) r32))
+tt: too many input bits: n.toNat
+tt: bits 8, nodes 6, facts 1
+121328 tt: nodes done
+tt: bits 8, nodes 6, facts 1
+121331 tt: nodes done
+tt: too many input bits: BitVec.toNat a0
+split on #[]: b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+a0 : Word
+hnn : ¬a0 = 0#64
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 64
+B0b0 B0b1 B0b2 B0b3 B0b4 B0b5 B0b6 B0b7 B0b8 B0b9 B0b10 B0b11 B0b12 B0b13 B0b14 B0b15 : Byte
+hE : E.Ok image [(b, 8192), (a0, 16)]
+right✝ : BitVec.toNat a0 + 16 < 2 ^ 64
+n✝⁶ : BitVec 64
+hn✝⁶ : Arm64.Prove.Held (n✝⁶ = B0b15 ++ B0b14 ++ B0b13 ++ B0b12 ++ B0b11 ++ B0b10 ++ B0b9 ++ B0b8)
+n✝⁵ : BitVec 64
+hn✝⁵ : Arm64.Prove.Held (n✝⁵ = B0b7 ++ B0b6 ++ B0b5 ++ B0b4 ++ B0b3 ++ B0b2 ++ B0b1 ++ B0b0)
+hrounds :
+  Arm64.Prove.Held
+    ((if
+            first_digit.tens
+                  (first_digit.read
+                    [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14,
+                      B0b15]) /
+                2 ^ 64 =
+              0 then
+          first_digit.lead 5
+            (first_digit.rest
+              (first_digit.read
+                [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14, B0b15]))
+        else
+          some
+            (first_digit.tens
+                  (first_digit.read
+                    [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14,
+                      B0b15]) /
+                2 ^ 64,
+              first_digit.rest
+                (first_digit.read
+                  [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14,
+                    B0b15]))).isSome =
+      true)
+n✝⁴ : BitVec 64
+hn✝⁴ : Arm64.Prove.Held (n✝⁴ = BitVec.extractLsb' 64 64 (10#128 * BitVec.setWidth 128 n✝⁶))
+x✝¹ : n✝⁴.toNat ≤ 9
+n✝³ : BitVec 64
+hn✝³ : Arm64.Prove.Held (n✝³ = BitVec.extractLsb' 64 64 (10#128 * BitVec.setWidth 128 n✝⁵))
+x✝ : n✝³.toNat ≤ 9
+n✝² : BitVec 64
+hn✝² : Arm64.Prove.Held (n✝² = 10#64 * n✝⁶ + n✝³)
+n✝¹ : BitVec 64
+hn✝¹ : Arm64.Prove.Held (n✝¹ = (5#64 * n✝⁵) <<< 1)
+n✝ : BitVec 64
+hn✝ : Arm64.Prove.Held (n✝ = (5#64 * n✝⁶) <<< 1)
+n : BitVec 64
+hn : Arm64.Prove.Held (n = n✝⁴ + if ¬18446744073709551616 ≤ n✝³.toNat + n✝.toNat + false.toNat then 0#64 else 1#64)
+hbnd : 1 ≤ n.toNat
+⊢ Arm64.Prove.WP E [(b, 8192), (a0, 16)]
+    (Arm64.Prove.regs a0 r1 r2 r3 r4 r5 r6 r7 (268435516#64) (10#64) n✝¹ n n✝⁴ r13 r14 r15 r16 r17 r18 r19 r20 r21 r22
+      r23 r24 r25 r26 r27 r28 r29 E.stop (b + 8192#64) r32)
+    (268435508#64) (addFlags n✝³ n✝ false (n✝³ + n✝))
+    [Arm64.Prove.Mm.base fS,
+      Arm64.Prove.Mm.wr 8 Size.x n✝²
+        (Arm64.Prove.Mm.wr 0 Size.x n✝¹
+          (Arm64.Prove.Mm.base fun j =>
+            [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14, B0b15].getD
+              j 0))]
+    (Arm64.Prove.Post image { params := [Param.region true], result := some (4, false), stack := 8192 }
+      first_digit.contract []
+      [[B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14, B0b15]]
+      (Arm64.Prove.regs a0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25
+        r26 r27 r28 r29 E.stop (b + 8192#64) r32))
+121635 pc 268435508 steps 14
+121857 rounds: failed: at 268435508#64: table load from n + 268435516#64
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+a0 : Word
+hnn : ¬a0 = 0#64
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 64
+B0b0 B0b1 B0b2 B0b3 B0b4 B0b5 B0b6 B0b7 B0b8 B0b9 B0b10 B0b11 B0b12 B0b13 B0b14 B0b15 : Byte
+hE : E.Ok image [(b, 8192), (a0, 16)]
+right✝ : BitVec.toNat a0 + 16 < 2 ^ 64
+n✝⁶ : BitVec 64
+hn✝⁶ : Arm64.Prove.Held (n✝⁶ = B0b15 ++ B0b14 ++ B0b13 ++ B0b12 ++ B0b11 ++ B0b10 ++ B0b9 ++ B0b8)
+n✝⁵ : BitVec 64
+hn✝⁵ : Arm64.Prove.Held (n✝⁵ = B0b7 ++ B0b6 ++ B0b5 ++ B0b4 ++ B0b3 ++ B0b2 ++ B0b1 ++ B0b0)
+hrounds :
+  Arm64.Prove.Held
+    ((if
+            first_digit.tens
+                  (first_digit.read
+                    [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14,
+                      B0b15]) /
+                2 ^ 64 =
+              0 then
+          first_digit.lead 5
+            (first_digit.rest
+              (first_digit.read
+                [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14, B0b15]))
+        else
+          some
+            (first_digit.tens
+                  (first_digit.read
+                    [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14,
+                      B0b15]) /
+                2 ^ 64,
+              first_digit.rest
+                (first_digit.read
+                  [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14,
+                    B0b15]))).isSome =
+      true)
+n✝⁴ : BitVec 64
+hn✝⁴ : Arm64.Prove.Held (n✝⁴ = BitVec.extractLsb' 64 64 (10#128 * BitVec.setWidth 128 n✝⁶))
+x✝¹ : n✝⁴.toNat ≤ 9
+n✝³ : BitVec 64
+hn✝³ : Arm64.Prove.Held (n✝³ = BitVec.extractLsb' 64 64 (10#128 * BitVec.setWidth 128 n✝⁵))
+x✝ : n✝³.toNat ≤ 9
+n✝² : BitVec 64
+hn✝² : Arm64.Prove.Held (n✝² = 10#64 * n✝⁶ + n✝³)
+n✝¹ : BitVec 64
+hn✝¹ : Arm64.Prove.Held (n✝¹ = (5#64 * n✝⁵) <<< 1)
+n✝ : BitVec 64
+hn✝ : Arm64.Prove.Held (n✝ = (5#64 * n✝⁶) <<< 1)
+n : BitVec 64
+hn : Arm64.Prove.Held (n = n✝⁴ + if ¬18446744073709551616 ≤ n✝³.toNat + n✝.toNat + false.toNat then 0#64 else 1#64)
+hbnd : 1 ≤ n.toNat
+⊢ Arm64.Prove.WP E [(b, 8192), (a0, 16)]
+    (Arm64.Prove.regs a0 r1 r2 r3 r4 r5 r6 r7 (268435516#64) (10#64) n✝¹ n n✝⁴ r13 r14 r15 r16 r17 r18 r19 r20 r21 r22
+      r23 r24 r25 r26 r27 r28 r29 E.stop (b + 8192#64) r32)
+    (268435508#64) (addFlags n✝³ n✝ false (n✝³ + n✝))
+    [Arm64.Prove.Mm.base fS,
+      Arm64.Prove.Mm.wr 8 Size.x n✝²
+        (Arm64.Prove.Mm.wr 0 Size.x n✝¹
+          (Arm64.Prove.Mm.base fun j =>
+            [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14, B0b15].getD
+              j 0))]
+    (Arm64.Prove.Post image { params := [Param.region true], result := some (4, false), stack := 8192 }
+      first_digit.contract []
+      [[B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14, B0b15]]
+      (Arm64.Prove.regs a0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25
+        r26 r27 r28 r29 E.stop (b + 8192#64) r32))
+121983 pc 268435456 steps 0
+121990 pc 268435460 steps 1
+121990 pc 268435464 steps 2
+121994 pc 268435468 steps 3
+122001 pc 268435472 steps 4
+122004 pc 268435476 steps 5
+122045 pc 268435480 steps 6
+122051 pc 268435484 steps 7
+122062 pc 268435488 steps 8
+fnf of: ¬((if
+            ¬18446744073709551616 ≤
+                (10 * n✝¹.toNat) >>> 64 % 18446744073709551616 +
+                    (5 * n✝².toNat % 18446744073709551616) <<< 1 % 18446744073709551616 +
+                  0 then
+          0
+        else 1) +
+        (10 * n✝².toNat) >>> 64 % 18446744073709551616) %
+      18446744073709551616 =
+    0
+122494 pc 268435492 steps 9
+fnf goal: ¬5 * ↑n✝¹.toNat / 9223372036854775808 + ↑n✝².toNat +
+      -1 *
+        ((18446744073709551615 + 18446744073709551615 * (5 * ↑n✝¹.toNat / 9223372036854775808) +
+            18446744073709551606 * ↑n✝².toNat) /
+          18446744073709551616) =
+    0
+fnf of: ((if
+          ¬18446744073709551616 ≤
+              (10 * n✝¹.toNat) >>> 64 % 18446744073709551616 +
+                  (5 * n✝².toNat % 18446744073709551616) <<< 1 % 18446744073709551616 +
+                0 then
+        0
+      else 1) +
+      (10 * n✝².toNat) >>> 64 % 18446744073709551616) %
+    18446744073709551616 =
+  0
+fnf of: ¬((if
+            ¬18446744073709551616 ≤
+                (10 *
+                          (256 *
+                              (256 *
+                                  (256 *
+                                      (256 *
+                                          (256 *
+                                              (256 * (256 * BitVec.toNat B0b7 + BitVec.toNat B0b6) +
+                                                BitVec.toNat B0b5) +
+                                            BitVec.toNat B0b4) +
+                                        BitVec.toNat B0b3) +
+                                    BitVec.toNat B0b2) +
+                                BitVec.toNat B0b1) +
+                            BitVec.toNat B0b0)) >>>
+                        64 %
+                      18446744073709551616 +
+                    (((256 *
+                                  (256 *
+                                      (256 *
+                                          (256 *
+                                              (256 *
+                                                  (256 * (256 * (BitVec.toNat B0b15 % 64) + BitVec.toNat B0b14) +
+                                                    BitVec.toNat B0b13) +
+                                                BitVec.toNat B0b12) +
+                                            BitVec.toNat B0b11) +
+                                        BitVec.toNat B0b10) +
+                                    BitVec.toNat B0b9) +
+                                BitVec.toNat B0b8) <<<
+                              2 +
+                            (256 *
+                                (256 *
+                                    (256 *
+                                        (256 *
+                                            (256 *
+                                                (256 * (256 * BitVec.toNat B0b15 + BitVec.toNat B0b14) +
+                                                  BitVec.toNat B0b13) +
+                                              BitVec.toNat B0b12) +
+                                          BitVec.toNat B0b11) +
+                                      BitVec.toNat B0b10) +
+                                  BitVec.toNat B0b9) +
+                              BitVec.toNat B0b8)) %
+                          18446744073709551616) <<<
+                        1 %
+                      18446744073709551616 +
+                  0 then
+          0
+        else 1) +
+        (10 *
+              (256 *
+                  (256 *
+                      (256 *
+                          (256 *
+                              (256 * (256 * (256 * BitVec.toNat B0b15 + BitVec.toNat B0b14) + BitVec.toNat B0b13) +
+                                BitVec.toNat B0b12) +
+                            BitVec.toNat B0b11) +
+                        BitVec.toNat B0b10) +
+                    BitVec.toNat B0b9) +
+                BitVec.toNat B0b8)) >>>
+            64 %
+          18446744073709551616) %
+      18446744073709551616 =
+    0
+fnf goal: 5 * ↑n✝¹.toNat / 9223372036854775808 + ↑n✝².toNat +
+    -1 *
+      ((18446744073709551615 + 18446744073709551615 * (5 * ↑n✝¹.toNat / 9223372036854775808) +
+          18446744073709551606 * ↑n✝².toNat) /
+        18446744073709551616) =
+  0
+fnf of: ¬((if
+            ¬18446744073709551616 ≤
+                (10 * t10.toNat) >>> 64 % 18446744073709551616 +
+                    (5 * t8.toNat % 18446744073709551616) <<< 1 % 18446744073709551616 +
+                  0 then
+          0
+        else 1) +
+        (10 * t8.toNat) >>> 64 % 18446744073709551616) %
+      18446744073709551616 =
+    0
+fnf goal: ¬5 * ↑t10.toNat / 9223372036854775808 + ↑t8.toNat +
+      -1 *
+        ((18446744073709551615 + 18446744073709551615 * (5 * ↑t10.toNat / 9223372036854775808) +
+            18446744073709551606 * ↑t8.toNat) /
+          18446744073709551616) =
+    0
+fnf of: ((if
+          ¬18446744073709551616 ≤
+              (10 * t10.toNat) >>> 64 % 18446744073709551616 +
+                  (5 * t8.toNat % 18446744073709551616) <<< 1 % 18446744073709551616 +
+                0 then
+        0
+      else 1) +
+      (10 * t8.toNat) >>> 64 % 18446744073709551616) %
+    18446744073709551616 =
+  0
+fnf goal: 5 * ↑t10.toNat / 9223372036854775808 + ↑t8.toNat +
+    -1 *
+      ((18446744073709551615 + 18446744073709551615 * (5 * ↑t10.toNat / 9223372036854775808) +
+          18446744073709551606 * ↑t8.toNat) /
+        18446744073709551616) =
+  0
+loop 268435464: no summary: a condition on data: (BitVec.extractLsb' 64 64 (10#128 * BitVec.setWidth 128 t8) +
+    if
+        ¬18446744073709551616 ≤
+            (BitVec.extractLsb' 64 64 (10#128 * BitVec.setWidth 128 t10)).toNat + ((5#64 * t8) <<< 1).toNat +
+              false.toNat then
+      0#64
+    else 1#64) =
+  0#64
+123124 rounds: arrival 1, 8 names
+123285 rounds: premise of size 749 now 749
+123285 pc 268435464 steps 10
+123287 pc 268435468 steps 11
+123289 pc 268435472 steps 12
+123290 pc 268435476 steps 13
+123291 pc 268435480 steps 14
+123292 pc 268435484 steps 15
+123294 pc 268435488 steps 16
+123312 pc 268435492 steps 17
+123383 pc 268435496 steps 18
+123386 pc 268435500 steps 19
+123387 pc 268435504 steps 20
+123388 pc 268435508 steps 21
+split on #[n]: b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+a0 : Word
+hnn : ¬a0 = 0#64
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 64
+B0b0 B0b1 B0b2 B0b3 B0b4 B0b5 B0b6 B0b7 B0b8 B0b9 B0b10 B0b11 B0b12 B0b13 B0b14 B0b15 : Byte
+hE : E.Ok image [(b, 8192), (a0, 16)]
+right✝ : BitVec.toNat a0 + 16 < 2 ^ 64
+n✝¹² : BitVec 64
+hn✝¹² : Arm64.Prove.Held (n✝¹² = B0b15 ++ B0b14 ++ B0b13 ++ B0b12 ++ B0b11 ++ B0b10 ++ B0b9 ++ B0b8)
+n✝¹¹ : BitVec 64
+hn✝¹¹ : Arm64.Prove.Held (n✝¹¹ = B0b7 ++ B0b6 ++ B0b5 ++ B0b4 ++ B0b3 ++ B0b2 ++ B0b1 ++ B0b0)
+hrounds :
+  Arm64.Prove.Held
+    ((if
+            first_digit.tens
+                  (first_digit.read
+                    [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14,
+                      B0b15]) /
+                2 ^ 64 =
+              0 then
+          first_digit.lead 5
+            (first_digit.rest
+              (first_digit.read
+                [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14, B0b15]))
+        else
+          some
+            (first_digit.tens
+                  (first_digit.read
+                    [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14,
+                      B0b15]) /
+                2 ^ 64,
+              first_digit.rest
+                (first_digit.read
+                  [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14,
+                    B0b15]))).isSome =
+      true)
+n✝¹⁰ : BitVec 64
+hn✝¹⁰ : Arm64.Prove.Held (n✝¹⁰ = BitVec.extractLsb' 64 64 (10#128 * BitVec.setWidth 128 n✝¹²))
+x✝³ : n✝¹⁰.toNat ≤ 9
+n✝⁹ : BitVec 64
+hn✝⁹ : Arm64.Prove.Held (n✝⁹ = BitVec.extractLsb' 64 64 (10#128 * BitVec.setWidth 128 n✝¹¹))
+x✝² : n✝⁹.toNat ≤ 9
+n✝⁸ : BitVec 64
+hn✝⁸ : Arm64.Prove.Held (n✝⁸ = 10#64 * n✝¹² + n✝⁹)
+n✝⁷ : BitVec 64
+hn✝⁷ : Arm64.Prove.Held (n✝⁷ = (5#64 * n✝¹¹) <<< 1)
+n✝⁶ : BitVec 64
+hn✝⁶ : Arm64.Prove.Held (n✝⁶ = (5#64 * n✝¹²) <<< 1)
+n✝⁵ : BitVec 64
+hn✝⁵ :
+  Arm64.Prove.Held (n✝⁵ = n✝¹⁰ + if ¬18446744073709551616 ≤ n✝⁹.toNat + n✝⁶.toNat + false.toNat then 0#64 else 1#64)
+h : n✝⁵ = 0#64
+n✝⁴ : BitVec 64
+hn✝⁴ : Arm64.Prove.Held (n✝⁴ = BitVec.extractLsb' 64 64 (10#128 * BitVec.setWidth 128 n✝⁸))
+x✝¹ : n✝⁴.toNat ≤ 9
+n✝³ : BitVec 64
+hn✝³ : Arm64.Prove.Held (n✝³ = BitVec.extractLsb' 64 64 (10#128 * BitVec.setWidth 128 n✝⁷))
+x✝ : n✝³.toNat ≤ 9
+n✝² : BitVec 64
+hn✝² : Arm64.Prove.Held (n✝² = 10#64 * n✝⁸ + n✝³)
+n✝¹ : BitVec 64
+hn✝¹ : Arm64.Prove.Held (n✝¹ = (5#64 * n✝⁷) <<< 1)
+n✝ : BitVec 64
+hn✝ : Arm64.Prove.Held (n✝ = (5#64 * n✝⁸) <<< 1)
+n : BitVec 64
+hn : Arm64.Prove.Held (n = n✝⁴ + if ¬18446744073709551616 ≤ n✝³.toNat + n✝.toNat + false.toNat then 0#64 else 1#64)
+hbnd : 1 ≤ n.toNat
+⊢ Arm64.Prove.WP E [(b, 8192), (a0, 16)]
+    (Arm64.Prove.regs a0 r1 r2 r3 r4 r5 r6 r7 (268435516#64) (10#64) n✝¹ n n✝⁴ r13 r14 r15 r16 r17 r18 r19 r20 r21 r22
+      r23 r24 r25 r26 r27 r28 r29 E.stop (b + 8192#64) r32)
+    (268435508#64) (addFlags n✝³ n✝ false (n✝³ + n✝))
+    [Arm64.Prove.Mm.base fS,
+      Arm64.Prove.Mm.wr 8 Size.x n✝²
+        (Arm64.Prove.Mm.wr 0 Size.x n✝¹
+          (Arm64.Prove.Mm.base fun j =>
+            [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14, B0b15].getD
+              j 0#8))]
+    (Arm64.Prove.Post image { params := [Param.region true], result := some (4, false), stack := 8192 }
+      first_digit.contract []
+      [[B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14, B0b15]]
+      (Arm64.Prove.regs a0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25
+        r26 r27 r28 r29 E.stop (b + 8192#64) r32))
+tt: too many input bits: n.toNat
+tt: bits 12, nodes 8, facts 2
+123455 tt: nodes done
+tt: bits 12, nodes 8, facts 2
+123460 tt: nodes done
+tt: too many input bits: n✝⁵.toNat
+split on #[]: b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+a0 : Word
+hnn : ¬a0 = 0#64
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 64
+B0b0 B0b1 B0b2 B0b3 B0b4 B0b5 B0b6 B0b7 B0b8 B0b9 B0b10 B0b11 B0b12 B0b13 B0b14 B0b15 : Byte
+hE : E.Ok image [(b, 8192), (a0, 16)]
+right✝ : BitVec.toNat a0 + 16 < 2 ^ 64
+n✝¹² : BitVec 64
+hn✝¹² : Arm64.Prove.Held (n✝¹² = B0b15 ++ B0b14 ++ B0b13 ++ B0b12 ++ B0b11 ++ B0b10 ++ B0b9 ++ B0b8)
+n✝¹¹ : BitVec 64
+hn✝¹¹ : Arm64.Prove.Held (n✝¹¹ = B0b7 ++ B0b6 ++ B0b5 ++ B0b4 ++ B0b3 ++ B0b2 ++ B0b1 ++ B0b0)
+hrounds :
+  Arm64.Prove.Held
+    ((if
+            first_digit.tens
+                  (first_digit.read
+                    [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14,
+                      B0b15]) /
+                2 ^ 64 =
+              0 then
+          first_digit.lead 5
+            (first_digit.rest
+              (first_digit.read
+                [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14, B0b15]))
+        else
+          some
+            (first_digit.tens
+                  (first_digit.read
+                    [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14,
+                      B0b15]) /
+                2 ^ 64,
+              first_digit.rest
+                (first_digit.read
+                  [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14,
+                    B0b15]))).isSome =
+      true)
+n✝¹⁰ : BitVec 64
+hn✝¹⁰ : Arm64.Prove.Held (n✝¹⁰ = BitVec.extractLsb' 64 64 (10#128 * BitVec.setWidth 128 n✝¹²))
+x✝³ : n✝¹⁰.toNat ≤ 9
+n✝⁹ : BitVec 64
+hn✝⁹ : Arm64.Prove.Held (n✝⁹ = BitVec.extractLsb' 64 64 (10#128 * BitVec.setWidth 128 n✝¹¹))
+x✝² : n✝⁹.toNat ≤ 9
+n✝⁸ : BitVec 64
+hn✝⁸ : Arm64.Prove.Held (n✝⁸ = 10#64 * n✝¹² + n✝⁹)
+n✝⁷ : BitVec 64
+hn✝⁷ : Arm64.Prove.Held (n✝⁷ = (5#64 * n✝¹¹) <<< 1)
+n✝⁶ : BitVec 64
+hn✝⁶ : Arm64.Prove.Held (n✝⁶ = (5#64 * n✝¹²) <<< 1)
+n✝⁵ : BitVec 64
+hn✝⁵ :
+  Arm64.Prove.Held (n✝⁵ = n✝¹⁰ + if ¬18446744073709551616 ≤ n✝⁹.toNat + n✝⁶.toNat + false.toNat then 0#64 else 1#64)
+h : n✝⁵ = 0#64
+n✝⁴ : BitVec 64
+hn✝⁴ : Arm64.Prove.Held (n✝⁴ = BitVec.extractLsb' 64 64 (10#128 * BitVec.setWidth 128 n✝⁸))
+x✝¹ : n✝⁴.toNat ≤ 9
+n✝³ : BitVec 64
+hn✝³ : Arm64.Prove.Held (n✝³ = BitVec.extractLsb' 64 64 (10#128 * BitVec.setWidth 128 n✝⁷))
+x✝ : n✝³.toNat ≤ 9
+n✝² : BitVec 64
+hn✝² : Arm64.Prove.Held (n✝² = 10#64 * n✝⁸ + n✝³)
+n✝¹ : BitVec 64
+hn✝¹ : Arm64.Prove.Held (n✝¹ = (5#64 * n✝⁷) <<< 1)
+n✝ : BitVec 64
+hn✝ : Arm64.Prove.Held (n✝ = (5#64 * n✝⁸) <<< 1)
+n : BitVec 64
+hn : Arm64.Prove.Held (n = n✝⁴ + if ¬18446744073709551616 ≤ n✝³.toNat + n✝.toNat + false.toNat then 0#64 else 1#64)
+hbnd : 1 ≤ n.toNat
+⊢ Arm64.Prove.WP E [(b, 8192), (a0, 16)]
+    (Arm64.Prove.regs a0 r1 r2 r3 r4 r5 r6 r7 (268435516#64) (10#64) n✝¹ n n✝⁴ r13 r14 r15 r16 r17 r18 r19 r20 r21 r22
+      r23 r24 r25 r26 r27 r28 r29 E.stop (b + 8192#64) r32)
+    (268435508#64) (addFlags n✝³ n✝ false (n✝³ + n✝))
+    [Arm64.Prove.Mm.base fS,
+      Arm64.Prove.Mm.wr 8 Size.x n✝²
+        (Arm64.Prove.Mm.wr 0 Size.x n✝¹
+          (Arm64.Prove.Mm.base fun j =>
+            [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14, B0b15].getD
+              j 0#8))]
+    (Arm64.Prove.Post image { params := [Param.region true], result := some (4, false), stack := 8192 }
+      first_digit.contract []
+      [[B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14, B0b15]]
+      (Arm64.Prove.regs a0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25
+        r26 r27 r28 r29 E.stop (b + 8192#64) r32))
+fnf: range of 5 *
+  ↑(CC2Lean.le
+      (List.take 8
+        [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14, B0b15]))
+fnf goal: ¬(360287970189639680 * ↑(BitVec.toNat B0b7) + 1407374883553280 * ↑(BitVec.toNat B0b6) +
+                                    5497558138880 * ↑(BitVec.toNat B0b5) +
+                                  21474836480 * ↑(BitVec.toNat B0b4) +
+                                83886080 * ↑(BitVec.toNat B0b3) +
+                              327680 * ↑(BitVec.toNat B0b2) +
+                            1280 * ↑(BitVec.toNat B0b1) +
+                          5 * ↑(BitVec.toNat B0b0)) /
+                        9223372036854775808 +
+                      ↑(BitVec.toNat B0b15) +
+                    ↑(BitVec.toNat B0b14) +
+                  ↑(BitVec.toNat B0b13) +
+                ↑(BitVec.toNat B0b12) +
+              ↑(BitVec.toNat B0b11) +
+            ↑(BitVec.toNat B0b10) +
+          ↑(BitVec.toNat B0b9) +
+        ↑(BitVec.toNat B0b8) +
+      -1 *
+        ((18446744073709551615 +
+                            18446744073709551615 *
+                              ((360287970189639680 * ↑(BitVec.toNat B0b7) + 1407374883553280 * ↑(BitVec.toNat B0b6) +
+                                            5497558138880 * ↑(BitVec.toNat B0b5) +
+                                          21474836480 * ↑(BitVec.toNat B0b4) +
+                                        83886080 * ↑(BitVec.toNat B0b3) +
+                                      327680 * ↑(BitVec.toNat B0b2) +
+                                    1280 * ↑(BitVec.toNat B0b1) +
+                                  5 * ↑(BitVec.toNat B0b0)) /
+                                9223372036854775808) +
+                          17726168133330272256 * ↑(BitVec.toNat B0b15) +
+                        18443929323942445056 * ↑(BitVec.toNat B0b14) +
+                      18446733078593273856 * ↑(BitVec.toNat B0b13) +
+                    18446744030759878656 * ↑(BitVec.toNat B0b12) +
+                  18446744073541779456 * ↑(BitVec.toNat B0b11) +
+                18446744073708896256 * ↑(BitVec.toNat B0b10) +
+              18446744073709549056 * ↑(BitVec.toNat B0b9) +
+            18446744073709551606 * ↑(BitVec.toNat B0b8)) /
+          18446744073709551616) =
+    0
+omega 3912 ms ¬(BitVec.extractLsb' 64 64
+        (10#128 * BitVec.setWidth 128 (B0b15 ++ B0b14 ++ B0b13 ++ B0b12 ++ B0b11 ++ B0b10 ++ B0b9 ++ B0b8)) +
+      if
+          ¬18446744073709551616 ≤
+              (BitVec.extractLsb' 64 64
+                      (10#128 *
+                        BitVec.setWidth 128 (B0b7 ++ B0b6 ++ B0b5 ++ B0b4 ++ B0b3 ++ B0b2 ++ B0b1 ++ B0b0))).toNat +
+                  ((B0b15 ++ B0b14 ++ B0b13 ++ B0b12 ++ B0b11 ++ B0b10 ++ B0b9 ++ B0b8 +
+                        BitVec.setWidth 64
+                            (BitVec.setWidth 6 B0b15 ++ B0b14 ++ B0b13 ++ B0b12 ++ B0b11 ++ B0b10 ++ B0b9 ++ B0b8) <<<
+                          2) <<<
+                      1).toNat +
+                false.toNat then
+        0#64
+      else 1#64) =
+    0#64
+fnf of: ((if
+          ¬18446744073709551616 ≤
+              (10 *
+                        (256 *
+                            (256 *
+                                (256 *
+                                    (256 *
+                                        (256 *
+                                            (256 * (256 * BitVec.toNat B0b7 + BitVec.toNat B0b6) + BitVec.toNat B0b5) +
+                                          BitVec.toNat B0b4) +
+                                      BitVec.toNat B0b3) +
+                                  BitVec.toNat B0b2) +
+                              BitVec.toNat B0b1) +
+                          BitVec.toNat B0b0)) >>>
+                      64 %
+                    18446744073709551616 +
+                  (((256 *
+                                (256 *
+                                    (256 *
+                                        (256 *
+                                            (256 *
+                                                (256 * (256 * (BitVec.toNat B0b15 % 64) + BitVec.toNat B0b14) +
+                                                  BitVec.toNat B0b13) +
+                                              BitVec.toNat B0b12) +
+                                          BitVec.toNat B0b11) +
+                                      BitVec.toNat B0b10) +
+                                  BitVec.toNat B0b9) +
+                              BitVec.toNat B0b8) <<<
+                            2 +
+                          (256 *
+                              (256 *
+                                  (256 *
+                                      (256 *
+                                          (256 *
+                                              (256 * (256 * BitVec.toNat B0b15 + BitVec.toNat B0b14) +
+                                                BitVec.toNat B0b13) +
+                                            BitVec.toNat B0b12) +
+                                        BitVec.toNat B0b11) +
+                                    BitVec.toNat B0b10) +
+                                BitVec.toNat B0b9) +
+                            BitVec.toNat B0b8)) %
+                        18446744073709551616) <<<
+                      1 %
+                    18446744073709551616 +
+                0 then
+        0
+      else 1) +
+      (10 *
+            (256 *
+                (256 *
+                    (256 *
+                        (256 *
+                            (256 * (256 * (256 * BitVec.toNat B0b15 + BitVec.toNat B0b14) + BitVec.toNat B0b13) +
+                              BitVec.toNat B0b12) +
+                          BitVec.toNat B0b11) +
+                      BitVec.toNat B0b10) +
+                  BitVec.toNat B0b9) +
+              BitVec.toNat B0b8)) >>>
+          64 %
+        18446744073709551616) %
+    18446744073709551616 =
+  0
+fnf: range of 5 *
+  ↑(CC2Lean.le
+      (List.take 8
+        [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14, B0b15]))
+fnf goal: (360287970189639680 * ↑(BitVec.toNat B0b7) + 1407374883553280 * ↑(BitVec.toNat B0b6) +
+                                  5497558138880 * ↑(BitVec.toNat B0b5) +
+                                21474836480 * ↑(BitVec.toNat B0b4) +
+                              83886080 * ↑(BitVec.toNat B0b3) +
+                            327680 * ↑(BitVec.toNat B0b2) +
+                          1280 * ↑(BitVec.toNat B0b1) +
+                        5 * ↑(BitVec.toNat B0b0)) /
+                      9223372036854775808 +
+                    ↑(BitVec.toNat B0b15) +
+                  ↑(BitVec.toNat B0b14) +
+                ↑(BitVec.toNat B0b13) +
+              ↑(BitVec.toNat B0b12) +
+            ↑(BitVec.toNat B0b11) +
+          ↑(BitVec.toNat B0b10) +
+        ↑(BitVec.toNat B0b9) +
+      ↑(BitVec.toNat B0b8) +
+    -1 *
+      ((18446744073709551615 +
+                          18446744073709551615 *
+                            ((360287970189639680 * ↑(BitVec.toNat B0b7) + 1407374883553280 * ↑(BitVec.toNat B0b6) +
+                                          5497558138880 * ↑(BitVec.toNat B0b5) +
+                                        21474836480 * ↑(BitVec.toNat B0b4) +
+                                      83886080 * ↑(BitVec.toNat B0b3) +
+                                    327680 * ↑(BitVec.toNat B0b2) +
+                                  1280 * ↑(BitVec.toNat B0b1) +
+                                5 * ↑(BitVec.toNat B0b0)) /
+                              9223372036854775808) +
+                        17726168133330272256 * ↑(BitVec.toNat B0b15) +
+                      18443929323942445056 * ↑(BitVec.toNat B0b14) +
+                    18446733078593273856 * ↑(BitVec.toNat B0b13) +
+                  18446744030759878656 * ↑(BitVec.toNat B0b12) +
+                18446744073541779456 * ↑(BitVec.toNat B0b11) +
+              18446744073708896256 * ↑(BitVec.toNat B0b10) +
+            18446744073709549056 * ↑(BitVec.toNat B0b9) +
+          18446744073709551606 * ↑(BitVec.toNat B0b8)) /
+        18446744073709551616) =
+  0
+omega 4029 ms (BitVec.extractLsb' 64 64
+      (10#128 * BitVec.setWidth 128 (B0b15 ++ B0b14 ++ B0b13 ++ B0b12 ++ B0b11 ++ B0b10 ++ B0b9 ++ B0b8)) +
+    if
+        ¬18446744073709551616 ≤
+            (BitVec.extractLsb' 64 64
+                    (10#128 *
+                      BitVec.setWidth 128 (B0b7 ++ B0b6 ++ B0b5 ++ B0b4 ++ B0b3 ++ B0b2 ++ B0b1 ++ B0b0))).toNat +
+                ((B0b15 ++ B0b14 ++ B0b13 ++ B0b12 ++ B0b11 ++ B0b10 ++ B0b9 ++ B0b8 +
+                      BitVec.setWidth 64
+                          (BitVec.setWidth 6 B0b15 ++ B0b14 ++ B0b13 ++ B0b12 ++ B0b11 ++ B0b10 ++ B0b9 ++ B0b8) <<<
+                        2) <<<
+                    1).toNat +
+              false.toNat then
+      0#64
+    else 1#64) =
+  0#64
+131224 pc 268435496 steps 10
+131242 pc 268435500 steps 11
+131247 pc 268435504 steps 12
+131252 pc 268435508 steps 13
+131297 pc 268435508 steps 14
+fnf of: BitVec.toNat B0b15 < 40
+fnf: range of 5 *
+  ↑(CC2Lean.le
+      (List.take 8
+        [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14, B0b15]))
+fnf of: ¬¬18446744073709551616 ≤
+      (10 *
+                (((256 *
+                              (256 *
+                                  (256 *
+                                      (256 *
+                                          (256 *
+                                              (256 * (256 * (BitVec.toNat B0b7 % 64) + BitVec.toNat B0b6) +
+                                                BitVec.toNat B0b5) +
+                                            BitVec.toNat B0b4) +
+                                        BitVec.toNat B0b3) +
+                                    BitVec.toNat B0b2) +
+                                BitVec.toNat B0b1) +
+                            BitVec.toNat B0b0) <<<
+                          2 +
+                        (256 *
+                            (256 *
+                                (256 *
+                                    (256 *
+                                        (256 *
+                                            (256 * (256 * BitVec.toNat B0b7 + BitVec.toNat B0b6) + BitVec.toNat B0b5) +
+                                          BitVec.toNat B0b4) +
+                                      BitVec.toNat B0b3) +
+                                  BitVec.toNat B0b2) +
+                              BitVec.toNat B0b1) +
+                          BitVec.toNat B0b0)) %
+                      18446744073709551616 %
+                    9223372036854775808) <<<
+                  1) >>>
+              64 %
+            18446744073709551616 +
+          ((10 *
+                      (256 *
+                            (256 *
+                                (256 *
+                                    (256 *
+                                        (256 *
+                                            (256 * (256 * (BitVec.toNat B0b15 % 64) + BitVec.toNat B0b14) +
+                                              BitVec.toNat B0b13) +
+                                          BitVec.toNat B0b12) +
+                                      BitVec.toNat B0b11) +
+                                  BitVec.toNat B0b10) +
+                              BitVec.toNat B0b9) +
+                          BitVec.toNat B0b8) <<<
+                        2 %
+                    18446744073709551616 +
+                  (10 *
+                          (256 *
+                              (256 *
+                                  (256 *
+                                      (256 *
+                                          (256 *
+                                              (256 * (256 * BitVec.toNat B0b15 + BitVec.toNat B0b14) +
+                                                BitVec.toNat B0b13) +
+                                            BitVec.toNat B0b12) +
+                                        BitVec.toNat B0b11) +
+                                    BitVec.toNat B0b10) +
+                                BitVec.toNat B0b9) +
+                            BitVec.toNat B0b8) %
+                        18446744073709551616 +
+                      5 *
+                          ((10 *
+                                (256 *
+                                    (256 *
+                                        (256 *
+                                            (256 *
+                                                (256 *
+                                                    (256 * (256 * BitVec.toNat B0b7 + BitVec.toNat B0b6) +
+                                                      BitVec.toNat B0b5) +
+                                                  BitVec.toNat B0b4) +
+                                              BitVec.toNat B0b3) +
+                                          BitVec.toNat B0b2) +
+                                      BitVec.toNat B0b1) +
+                                  BitVec.toNat B0b0)) >>>
+                              64 %
+                            18446744073709551616) %
+                        18446744073709551616) %
+                    18446744073709551616) %
+                18446744073709551616) <<<
+              1 %
+            18446744073709551616 +
+        0
+fnf goal: ↑(BitVec.toNat B0b15) < 40
+omega 4734 ms BitVec.toNat B0b15 < 40
+fnf of: BitVec.toNat B0b14 < 40
+fnf: range of 5 *
+  ↑(CC2Lean.le
+      (List.take 8
+        [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14, B0b15]))
+fnf: range of 5 *
+  ↑(CC2Lean.le
+      (List.take 8
+        [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14, B0b15]))
+fnf goal: ¬¬18446744073709551616 ≤
+      (1801439850948198400 * ↑(BitVec.toNat B0b7) + 7036874417766400 * ↑(BitVec.toNat B0b6) +
+                                      27487790694400 * ↑(BitVec.toNat B0b5) +
+                                    107374182400 * ↑(BitVec.toNat B0b4) +
+                                  419430400 * ↑(BitVec.toNat B0b3) +
+                                1638400 * ↑(BitVec.toNat B0b2) +
+                              6400 * ↑(BitVec.toNat B0b1) +
+                            25 * ↑(BitVec.toNat B0b0)) /
+                          4611686018427387904 +
+                        7205759403792793600 * ↑(BitVec.toNat B0b15) +
+                      28147497671065600 * ↑(BitVec.toNat B0b14) +
+                    109951162777600 * ↑(BitVec.toNat B0b13) +
+                  429496729600 * ↑(BitVec.toNat B0b12) +
+                1677721600 * ↑(BitVec.toNat B0b11) +
+              6553600 * ↑(BitVec.toNat B0b10) +
+            25600 * ↑(BitVec.toNat B0b9) +
+          100 * ↑(BitVec.toNat B0b8) +
+        -18446744073709551616 *
+          ((5 *
+                              ((360287970189639680 * ↑(BitVec.toNat B0b7) + 1407374883553280 * ↑(BitVec.toNat B0b6) +
+                                            5497558138880 * ↑(BitVec.toNat B0b5) +
+                                          21474836480 * ↑(BitVec.toNat B0b4) +
+                                        83886080 * ↑(BitVec.toNat B0b3) +
+                                      327680 * ↑(BitVec.toNat B0b2) +
+                                    1280 * ↑(BitVec.toNat B0b1) +
+                                  5 * ↑(BitVec.toNat B0b0)) /
+                                9223372036854775808) +
+                            3602879701896396800 * ↑(BitVec.toNat B0b15) +
+                          14073748835532800 * ↑(BitVec.toNat B0b14) +
+                        54975581388800 * ↑(BitVec.toNat B0b13) +
+                      214748364800 * ↑(BitVec.toNat B0b12) +
+                    838860800 * ↑(BitVec.toNat B0b11) +
+                  3276800 * ↑(BitVec.toNat B0b10) +
+                12800 * ↑(BitVec.toNat B0b9) +
+              50 * ↑(BitVec.toNat B0b8)) /
+            9223372036854775808)
+omega 8301 ms ¬¬18446744073709551616 ≤
+      (BitVec.extractLsb' 64 64
+              (10#128 *
+                BitVec.setWidth 128
+                    (BitVec.setWidth 63
+                      (B0b7 ++ B0b6 ++ B0b5 ++ B0b4 ++ B0b3 ++ B0b2 ++ B0b1 ++ B0b0 +
+                        BitVec.setWidth 64
+                            (BitVec.setWidth 6 B0b7 ++ B0b6 ++ B0b5 ++ B0b4 ++ B0b3 ++ B0b2 ++ B0b1 ++ B0b0) <<<
+                          2)) <<<
+                  1)).toNat +
+          ((5#64 *
+                    BitVec.extractLsb' 64 64
+                      (10#128 * BitVec.setWidth 128 (B0b7 ++ B0b6 ++ B0b5 ++ B0b4 ++ B0b3 ++ B0b2 ++ B0b1 ++ B0b0)) +
+                  10#64 * (B0b15 ++ B0b14 ++ B0b13 ++ B0b12 ++ B0b11 ++ B0b10 ++ B0b9 ++ B0b8) +
+                10#64 *
+                  BitVec.setWidth 64
+                      (BitVec.setWidth 6 B0b15 ++ B0b14 ++ B0b13 ++ B0b12 ++ B0b11 ++ B0b10 ++ B0b9 ++ B0b8) <<<
+                    2) <<<
+              1).toNat +
+        false.toNat
+fnf of: ¬18446744073709551616 ≤
+    (10 *
+              (((256 *
+                            (256 *
+                                (256 *
+                                    (256 *
+                                        (256 *
+                                            (256 * (256 * (BitVec.toNat B0b7 % 64) + BitVec.toNat B0b6) +
+                                              BitVec.toNat B0b5) +
+                                          BitVec.toNat B0b4) +
+                                      BitVec.toNat B0b3) +
+                                  BitVec.toNat B0b2) +
+                              BitVec.toNat B0b1) +
+                          BitVec.toNat B0b0) <<<
+                        2 +
+                      (256 *
+                          (256 *
+                              (256 *
+                                  (256 *
+                                      (256 * (256 * (256 * BitVec.toNat B0b7 + BitVec.toNat B0b6) + BitVec.toNat B0b5) +
+                                        BitVec.toNat B0b4) +
+                                    BitVec.toNat B0b3) +
+                                BitVec.toNat B0b2) +
+                            BitVec.toNat B0b1) +
+                        BitVec.toNat B0b0)) %
+                    18446744073709551616 %
+                  9223372036854775808) <<<
+                1) >>>
+            64 %
+          18446744073709551616 +
+        ((10 *
+                    (256 *
+                          (256 *
+                              (256 *
+                                  (256 *
+                                      (256 *
+                                          (256 * (256 * (BitVec.toNat B0b15 % 64) + BitVec.toNat B0b14) +
+                                            BitVec.toNat B0b13) +
+                                        BitVec.toNat B0b12) +
+                                    BitVec.toNat B0b11) +
+                                BitVec.toNat B0b10) +
+                            BitVec.toNat B0b9) +
+                        BitVec.toNat B0b8) <<<
+                      2 %
+                  18446744073709551616 +
+                (10 *
+                        (256 *
+                            (256 *
+                                (256 *
+                                    (256 *
+                                        (256 *
+                                            (256 * (256 * BitVec.toNat B0b15 + BitVec.toNat B0b14) +
+                                              BitVec.toNat B0b13) +
+                                          BitVec.toNat B0b12) +
+                                      BitVec.toNat B0b11) +
+                                  BitVec.toNat B0b10) +
+                              BitVec.toNat B0b9) +
+                          BitVec.toNat B0b8) %
+                      18446744073709551616 +
+                    5 *
+                        ((10 *
+                              (256 *
+                                  (256 *
+                                      (256 *
+                                          (256 *
+                                              (256 *
+                                                  (256 * (256 * BitVec.toNat B0b7 + BitVec.toNat B0b6) +
+                                                    BitVec.toNat B0b5) +
+                                                BitVec.toNat B0b4) +
+                                            BitVec.toNat B0b3) +
+                                        BitVec.toNat B0b2) +
+                                    BitVec.toNat B0b1) +
+                                BitVec.toNat B0b0)) >>>
+                            64 %
+                          18446744073709551616) %
+                      18446744073709551616) %
+                  18446744073709551616) %
+              18446744073709551616) <<<
+            1 %
+          18446744073709551616 +
+      0
+fnf goal: ↑(BitVec.toNat B0b14) < 40
+omega 4758 ms BitVec.toNat B0b14 < 40
+fnf of: BitVec.toNat B0b13 < 40
+fnf: range of 5 *
+  ↑(CC2Lean.le
+      (List.take 8
+        [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14, B0b15]))
+fnf goal: ↑(BitVec.toNat B0b13) < 40
+omega 5043 ms BitVec.toNat B0b13 < 40
+fnf of: BitVec.toNat B0b12 < 40
+fnf: range of 5 *
+  ↑(CC2Lean.le
+      (List.take 8
+        [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14, B0b15]))
+fnf: range of 5 *
+  ↑(CC2Lean.le
+      (List.take 8
+        [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14, B0b15]))
+fnf goal: ¬18446744073709551616 ≤
+    (1801439850948198400 * ↑(BitVec.toNat B0b7) + 7036874417766400 * ↑(BitVec.toNat B0b6) +
+                                    27487790694400 * ↑(BitVec.toNat B0b5) +
+                                  107374182400 * ↑(BitVec.toNat B0b4) +
+                                419430400 * ↑(BitVec.toNat B0b3) +
+                              1638400 * ↑(BitVec.toNat B0b2) +
+                            6400 * ↑(BitVec.toNat B0b1) +
+                          25 * ↑(BitVec.toNat B0b0)) /
+                        4611686018427387904 +
+                      7205759403792793600 * ↑(BitVec.toNat B0b15) +
+                    28147497671065600 * ↑(BitVec.toNat B0b14) +
+                  109951162777600 * ↑(BitVec.toNat B0b13) +
+                429496729600 * ↑(BitVec.toNat B0b12) +
+              1677721600 * ↑(BitVec.toNat B0b11) +
+            6553600 * ↑(BitVec.toNat B0b10) +
+          25600 * ↑(BitVec.toNat B0b9) +
+        100 * ↑(BitVec.toNat B0b8) +
+      -18446744073709551616 *
+        ((5 *
+                            ((360287970189639680 * ↑(BitVec.toNat B0b7) + 1407374883553280 * ↑(BitVec.toNat B0b6) +
+                                          5497558138880 * ↑(BitVec.toNat B0b5) +
+                                        21474836480 * ↑(BitVec.toNat B0b4) +
+                                      83886080 * ↑(BitVec.toNat B0b3) +
+                                    327680 * ↑(BitVec.toNat B0b2) +
+                                  1280 * ↑(BitVec.toNat B0b1) +
+                                5 * ↑(BitVec.toNat B0b0)) /
+                              9223372036854775808) +
+                          3602879701896396800 * ↑(BitVec.toNat B0b15) +
+                        14073748835532800 * ↑(BitVec.toNat B0b14) +
+                      54975581388800 * ↑(BitVec.toNat B0b13) +
+                    214748364800 * ↑(BitVec.toNat B0b12) +
+                  838860800 * ↑(BitVec.toNat B0b11) +
+                3276800 * ↑(BitVec.toNat B0b10) +
+              12800 * ↑(BitVec.toNat B0b9) +
+            50 * ↑(BitVec.toNat B0b8)) /
+          9223372036854775808)
+omega 8735 ms ¬18446744073709551616 ≤
+    (BitVec.extractLsb' 64 64
+            (10#128 *
+              BitVec.setWidth 128
+                  (BitVec.setWidth 63
+                    (B0b7 ++ B0b6 ++ B0b5 ++ B0b4 ++ B0b3 ++ B0b2 ++ B0b1 ++ B0b0 +
+                      BitVec.setWidth 64
+                          (BitVec.setWidth 6 B0b7 ++ B0b6 ++ B0b5 ++ B0b4 ++ B0b3 ++ B0b2 ++ B0b1 ++ B0b0) <<<
+                        2)) <<<
+                1)).toNat +
+        ((5#64 *
+                  BitVec.extractLsb' 64 64
+                    (10#128 * BitVec.setWidth 128 (B0b7 ++ B0b6 ++ B0b5 ++ B0b4 ++ B0b3 ++ B0b2 ++ B0b1 ++ B0b0)) +
+                10#64 * (B0b15 ++ B0b14 ++ B0b13 ++ B0b12 ++ B0b11 ++ B0b10 ++ B0b9 ++ B0b8) +
+              10#64 *
+                BitVec.setWidth 64
+                    (BitVec.setWidth 6 B0b15 ++ B0b14 ++ B0b13 ++ B0b12 ++ B0b11 ++ B0b10 ++ B0b9 ++ B0b8) <<<
+                  2) <<<
+            1).toNat +
+      false.toNat
+fnf of: ¬((if
+            ¬18446744073709551616 ≤
+                (10 *
+                          (((256 *
+                                        (256 *
+                                            (256 *
+                                                (256 *
+                                                    (256 *
+                                                        (256 * (256 * (BitVec.toNat B0b7 % 64) + BitVec.toNat B0b6) +
+                                                          BitVec.toNat B0b5) +
+                                                      BitVec.toNat B0b4) +
+                                                  BitVec.toNat B0b3) +
+                                              BitVec.toNat B0b2) +
+                                          BitVec.toNat B0b1) +
+                                      BitVec.toNat B0b0) <<<
+                                    2 +
+                                  (256 *
+                                      (256 *
+                                          (256 *
+                                              (256 *
+                                                  (256 *
+                                                      (256 * (256 * BitVec.toNat B0b7 + BitVec.toNat B0b6) +
+                                                        BitVec.toNat B0b5) +
+                                                    BitVec.toNat B0b4) +
+                                                BitVec.toNat B0b3) +
+                                            BitVec.toNat B0b2) +
+                                        BitVec.toNat B0b1) +
+                                    BitVec.toNat B0b0)) %
+                                18446744073709551616 %
+                              9223372036854775808) <<<
+                            1) >>>
+                        64 %
+                      18446744073709551616 +
+                    ((10 *
+                                (256 *
+                                      (256 *
+                                          (256 *
+                                              (256 *
+                                                  (256 *
+                                                      (256 * (256 * (BitVec.toNat B0b15 % 64) + BitVec.toNat B0b14) +
+                                                        BitVec.toNat B0b13) +
+                                                    BitVec.toNat B0b12) +
+                                                BitVec.toNat B0b11) +
+                                            BitVec.toNat B0b10) +
+                                        BitVec.toNat B0b9) +
+                                    BitVec.toNat B0b8) <<<
+                                  2 %
+                              18446744073709551616 +
+                            (10 *
+                                    (256 *
+                                        (256 *
+                                            (256 *
+                                                (256 *
+                                                    (256 *
+                                                        (256 * (256 * BitVec.toNat B0b15 + BitVec.toNat B0b14) +
+                                                          BitVec.toNat B0b13) +
+                                                      BitVec.toNat B0b12) +
+                                                  BitVec.toNat B0b11) +
+                                              BitVec.toNat B0b10) +
+                                          BitVec.toNat B0b9) +
+                                      BitVec.toNat B0b8) %
+                                  18446744073709551616 +
+                                5 *
+                                    ((10 *
+                                          (256 *
+                                              (256 *
+                                                  (256 *
+                                                      (256 *
+                                                          (256 *
+                                                              (256 * (256 * BitVec.toNat B0b7 + BitVec.toNat B0b6) +
+                                                                BitVec.toNat B0b5) +
+                                                            BitVec.toNat B0b4) +
+                                                        BitVec.toNat B0b3) +
+                                                    BitVec.toNat B0b2) +
+                                                BitVec.toNat B0b1) +
+                                            BitVec.toNat B0b0)) >>>
+                                        64 %
+                                      18446744073709551616) %
+                                  18446744073709551616) %
+                              18446744073709551616) %
+                          18446744073709551616) <<<
+                        1 %
+                      18446744073709551616 +
+                  0 then
+          0
+        else 1) +
+        (10 *
+              ((2 *
+                      (256 *
+                            (256 *
+                                (256 *
+                                    (256 *
+                                        (256 *
+                                            (256 * (256 * (BitVec.toNat B0b15 % 64) + BitVec.toNat B0b14) +
+                                              BitVec.toNat B0b13) +
+                                          BitVec.toNat B0b12) +
+                                      BitVec.toNat B0b11) +
+                                  BitVec.toNat B0b10) +
+                              BitVec.toNat B0b9) +
+                          BitVec.toNat B0b8) <<<
+                        2 %
+                    18446744073709551616 +
+                  (2 *
+                          (256 *
+                              (256 *
+                                  (256 *
+                                      (256 *
+                                          (256 *
+                                              (256 * (256 * BitVec.toNat B0b15 + BitVec.toNat B0b14) +
+                                                BitVec.toNat B0b13) +
+                                            BitVec.toNat B0b12) +
+                                        BitVec.toNat B0b11) +
+                                    BitVec.toNat B0b10) +
+                                BitVec.toNat B0b9) +
+                            BitVec.toNat B0b8) %
+                        18446744073709551616 +
+                      (10 *
+                            (256 *
+                                (256 *
+                                    (256 *
+                                        (256 *
+                                            (256 *
+                                                (256 * (256 * BitVec.toNat B0b7 + BitVec.toNat B0b6) +
+                                                  BitVec.toNat B0b5) +
+                                              BitVec.toNat B0b4) +
+                                          BitVec.toNat B0b3) +
+                                      BitVec.toNat B0b2) +
+                                  BitVec.toNat B0b1) +
+                              BitVec.toNat B0b0)) >>>
+                          64 %
+                        18446744073709551616) %
+                    18446744073709551616) %
+                18446744073709551616)) >>>
+            64 %
+          18446744073709551616) %
+      18446744073709551616 =
+    0
+fnf goal: ↑(BitVec.toNat B0b12) < 40
+omega 4735 ms BitVec.toNat B0b12 < 40
+fnf of: BitVec.toNat B0b11 < 40
+fnf: range of 5 *
+  ↑(CC2Lean.le
+      (List.take 8
+        [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14, B0b15]))
+fnf goal: ↑(BitVec.toNat B0b11) < 40
+omega 4796 ms BitVec.toNat B0b11 < 40
+fnf of: BitVec.toNat B0b10 < 40
+fnf: range of 5 *
+  ↑(CC2Lean.le
+      (List.take 8
+        [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7, B0b8, B0b9, B0b10, B0b11, B0b12, B0b13, B0b14, B0b15]))
