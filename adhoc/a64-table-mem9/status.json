@@ -1,0 +1,35 @@
+{
+ "name": "a64-table-mem9",
+ "tool": "arm2lean",
+ "tool_commit": "8db103d0f1a1d96c9aeda0f0b446084e8bb6b98b",
+ "script": "scratch/mem.sh",
+ "stage": "script",
+ "args": [
+  "D25",
+  "sync"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 1,
+ "timed_out": false,
+ "seconds": 28.5,
+ "lines_total": 2,
+ "output_bytes_total": 11,
+ "memory_limit_mb": 6144,
+ "peak_mb": 4551,
+ "cgroup_peak_mb": 4767,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 2,
+ "files": [
+  "mem.txt",
+  "row.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52953408691,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/52953408691",
+ "runner_result": "success"
+}
