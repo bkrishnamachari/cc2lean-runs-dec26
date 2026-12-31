@@ -1,0 +1,60 @@
+Build completed successfully (22 jobs).
+{
+ "id": "gate",
+ "elf_sha256": "4950d4e7909eeae67e28291d8eeb03840afbcbaa403999b61c1647f8e27e0e6f",
+ "label": "inconclusive",
+ "cause": "proof: time limit",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 4,
+  "loops": 0,
+  "ms": 6578,
+  "omega": 723,
+  "omega_ms": 6226,
+  "paths": 102,
+  "steps": 611,
+  "written": []
+ },
+ "run": null,
+ "seconds": 200.1
+}
+{
+ "id": "gate",
+ "elf_sha256": "4950d4e7909eeae67e28291d8eeb03840afbcbaa403999b61c1647f8e27e0e6f",
+ "label": "inconclusive",
+ "cause": "proof: time limit",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 4,
+  "loops": 0,
+  "ms": 6578,
+  "omega": 723,
+  "omega_ms": 6226,
+  "paths": 102,
+  "steps": 611,
+  "written": []
+ },
+ "run": null,
+ "seconds": 200.1
+}
+-- build/loops/gate/out/gate.contract.log
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/build/loops/gate/out/Contractgate.lean:5:5: warning: Variable name `on` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _on
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/build/loops/gate/out/Contractgate.lean:8:9: warning: Variable name `n` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _n
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+-- build/loops/gate/out/gate.log
+-- build/loops/gate/out/gate.probe.log
+contract-run {"frame":0,"leaf_ms":0,"loaded":[],"loop_trials":4,"loops":0,"ms":6578,"omega":723,"omega_ms":6226,"paths":102,"steps":611,"written":[]}
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/build/loops/gate/out/Probegate.lean:23:8: warning: declaration uses `sorry`
