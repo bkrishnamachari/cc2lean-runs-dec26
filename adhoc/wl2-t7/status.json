@@ -1,0 +1,41 @@
+{
+ "name": "wl2-t7",
+ "tool": "wasm2lean",
+ "tool_commit": "c9ecb3a0004cc35925d53e35843cbe2d8d365a3a",
+ "script": "scratch/run.sh",
+ "stage": "script",
+ "args": [
+  "only",
+  "Overlay",
+  "Split",
+  "Head",
+  "Pad"
+ ],
+ "build": false,
+ "minutes": 20,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 90.6,
+ "lines_total": 4,
+ "output_bytes_total": 210,
+ "memory_limit_mb": 6144,
+ "peak_mb": 920,
+ "cgroup_peak_mb": 1201,
+ "oom_kills": 0,
+ "lines_left_out": 3,
+ "lines_published": 3,
+ "files": [
+  "Head.txt",
+  "Overlay.txt",
+  "Pad.txt",
+  "Split.txt",
+  "build.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52944759113,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/52944759113",
+ "runner_result": "success"
+}

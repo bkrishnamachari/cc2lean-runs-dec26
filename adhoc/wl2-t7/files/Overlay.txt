@@ -1,0 +1,27 @@
+0.0 note a return
+0.0 note regions done
+0.0 note simp done
+0.0 note simp 2 done
+0.0 note return done
+0.1 note plan: steps [some (0), some (0), some (0), some (0), some (0), some (1)], bounds [x0.toNat], filled from [1056]
+0.2 note loop: steps [some (0), some (0), some (0), some (0), some (0), some (1)], at most x0.toNat times, filled from [1056]
+0.3 note plan: steps [some (0), some (0), some (0), some (0), some (0), some (1)], bounds [x0.toNat], filled from [P 2]
+0.4 note loop: steps [some (0), some (0), some (0), some (0), some (0), some (1)], at most x0.toNat times, filled from [P 2]
+0.6 note a return
+0.7 note regions done
+0.7 note simp done
+0.7 note simp 2 done
+0.8 note return done
+0.8 note plan: steps [some (0), some (0), some (0), some (0), some (0), some (1)], bounds [x1.toNat], filled from [1056]
+0.9 note loop: steps [some (0), some (0), some (0), some (0), some (0), some (1)], at most x1.toNat times, filled from [1056]
+1.1 note plan: steps [some (0), some (0), some (0), some (0), some (0), some (1)], bounds [x0.toNat], filled from [P 2]
+1.3 note loop: steps [some (0), some (0), some (0), some (0), some (0), some (1)], at most x0.toNat times, filled from [P 2]
+1.5 note a return
+1.7 note regions done
+1.7 note simp done
+1.7 note simp 2 done
+1.9 note return done
+1.9 note open: true ofPart
+1.9 note open type: BitVec.ofNat 8     (Lp.fil       (Lp.fil (Lp.fil f0 1056 x0.toNat fun i => (List.getD l0 i 0#8).toNat) 1056 x1.toNat fun i =>         (List.getD l1 i 0#8).toNat)       (P 2) x0.toNat (fun i => if i < x1.toNat then (List.getD l1 i 0#8).toNat else (List.getD l0 i 0#8).toNat)       (P 2 + _fvar.118005)) =   (l1 ++ List.drop x1.toNat l0).getD _fvar.118005 0
+1.9 note open in: fun a => ?h2✝
+1.9 note no proof with loops: open part
