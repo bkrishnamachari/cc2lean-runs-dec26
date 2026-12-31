@@ -1,0 +1,88 @@
+✔ [2/24] Built CC2Lean (411ms)
+✔ [4/24] Built Logic.Model (693ms)
+✔ [5/24] Built Judge (657ms)
+✔ [6/24] Built Judge:c.o (587ms)
+✔ [7/24] Built «contract-judge»:exe (1.1s)
+✔ [8/24] Built Machine.RiscV.Model.Specification (1.8s)
+✔ [9/24] Built Machine.RiscV.Decode.Decode (1.0s)
+✔ [10/24] Built RV2Lean.Core (545ms)
+✔ [11/24] Built RV2Lean.Ops (452ms)
+✔ [12/24] Built RV2Lean.Compressed (509ms)
+✔ [13/24] Built RV2Lean.ContractRun (5.1s)
+✔ [14/24] Built RV2Lean.ContractMeets (1.4s)
+✔ [15/24] Built RV2Lean.ContractWitness (2.5s)
+✔ [16/24] Built RV2Lean.ContractNorm (7.6s)
+✔ [17/24] Built RV2Lean.ContractLoop (1.2s)
+✔ [18/24] Built RV2Lean.ContractFold (453ms)
+✔ [19/24] Built RV2Lean.ContractTactic (13s)
+✖ [20/24] Building RV2Lean.ContractRounds (3.4s)
+trace: .> LEAN_PATH=/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/.lake/build/lib/lean /home/runner/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/RV2Lean/ContractRounds.lean -o /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/.lake/build/lib/lean/RV2Lean/ContractRounds.olean -i /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/.lake/build/lib/lean/RV2Lean/ContractRounds.ilean -c /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/.lake/build/ir/RV2Lean/ContractRounds.c --setup /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/.lake/build/ir/RV2Lean/ContractRounds.setup.json --json
+error: RV2Lean/ContractRounds.lean:185:10: mutable variable `ts` cannot be shadowed
+error: RV2Lean/ContractRounds.lean:174:18: failed to synthesize instance of type class
+  OfNat MessageData 0
+numerals are polymorphic in Lean, but the numeral `0` cannot be used in a context where the expected type is
+  MessageData
+due to the absence of the instance above
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+error: RV2Lean/ContractRounds.lean:241:12: failed to synthesize instance of type class
+  OfNat MessageData 0
+numerals are polymorphic in Lean, but the numeral `0` cannot be used in a context where the expected type is
+  MessageData
+due to the absence of the instance above
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+error: RV2Lean/ContractRounds.lean:241:5: failed to synthesize instance of type class
+  LT MessageData
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+error: RV2Lean/ContractRounds.lean:229:129: Invalid field notation: Type of
+  acc
+is not known; cannot resolve field `push`
+
+Hint: Consider replacing the field projection with a call to one of the following:
+  • `Array.push`
+  • `ByteArray.push`
+  • `FloatArray.push`
+  • `String.push`
+  • `Vector.push`
+  • `Array.Perm.push`
+  • `ByteArray.IsValidUTF8.push`
+  • `IR.push`
+  • `PersistentArray.push`
+  • `Vector.Perm.push`
+  • `Doc.DocCode.push`
+  • `AutoBoundImplicitContext.push`
+  • `Firefox.FrameTable.push`
+  • `Parser.SyntaxStack.push`
+  • `PrettyPrinter.Formatter.push`
+  • `SubExpr.Pos.push`
+  • `Syntax.TSepArray.push`
+  • `FunInd.SeenCalls.push`
+  • `LazyDiscrTree.MatchResult.push`
+  • `LazyDiscrTree.PreDiscrTree.push`
+  • `Block.push`
+  • `Std.Http.Internal.ChunkedBuffer.push`
+  • `Std.Sat.AIG.RefVec.push`
+  • `Term.Quotation.ArrayStxBuilder.push`
+  • `BVDecide.Normalize.Mode.push`
+error: RV2Lean/ContractRounds.lean:232:39: Invalid field notation: Type of
+  id
+is not known; cannot resolve field `getType`
+
+Hint: Consider replacing the field projection with a call to one of the following:
+  • `FVarId.getType`
+  • `MVarId.getType`
+  • `Compiler.LCNF.getType`
+  • `IR.Checker.getType`
+  • `IR.LocalContext.getType`
+  • `Compiler.LCNF.InferType.Pure.getType`
+error: RV2Lean/ContractRounds.lean:238:12: failed to synthesize instance of type class
+  HAdd MessageData Nat MessageData
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+✔ [21/24] Built RV2Lean.ContractClass (4.2s)
+✔ [22/24] Built RV2Lean.ContractFloor (5.1s)
+Some required targets logged failures:
+- RV2Lean.ContractRounds
+error: build failed
