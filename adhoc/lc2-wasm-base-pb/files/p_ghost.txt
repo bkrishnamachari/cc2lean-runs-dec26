@@ -1,0 +1,62 @@
+{
+ "id": "p_ghost",
+ "sha256": "235f629d2c2f8b1226e7f2c46a959803b4e06f721da5cb4d1c4bad53ff05cf38",
+ "label": "inconclusive",
+ "cause": "the separate check refused the proof: while checking 'P_p_ghost.case_92': limit",
+ "seconds": 25.5,
+ "cpu": 26.0,
+ "rss_mb": 5502.1328125,
+ "all_lengths": false
+}
+proved P_p_ghost: 96 cases, 2172 ms before the kernel is done
+assumes the start values of globals [], data segments: false
+steps [(bounds, (49, 7)), (kernel case, (48, 2)), (absurdQ, (48, 24)), (splitGoal, (96, 108)), (condNorm, (96, 49)), (facts, (49, 5)), (simpTarget, (96, 286)), (hyps, (145, 802)), (exfalso, (96, 218)), (leaf, (96, 1125)), (finish, (48, 1240)), (kernel run, (48, 0)), (normalize, (96, 201)), (simpHyps, (96, 218)), (search, (50, 2))]
+note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 1)
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true

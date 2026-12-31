@@ -1,0 +1,84 @@
+{
+ "id": "ledger2",
+ "sha256": "a1037381fab4a8db9225c23bb6aab5251fd1212b46eee05b0438a9c7ad219271",
+ "label": "inconclusive",
+ "cause": "path not excluded (code 2, Wasm2Lean.Contract.T.o32 (Wasm2Lean.IBinOp.add) (Wasm2Lean.Contract.T.v 32 1) (Wasm2Lean.Contract.T.c 1024)): x0 : BitVec 64 ht0 H : x0.toNat < 4294967296 hgt : \u00acx0.toNat \u2264 16 hne\u271d\u00b9\u2074 : \u00acx0.toNat = 4294967295 hne\u271d\u00b9\u00b3 : \u00acx0.toNat = 4294967294 hne\u271d\u00b9\u00b2 : \u00acx0.toNat = 4294967293 h",
+ "seconds": 1.4,
+ "cpu": 1.5,
+ "rss_mb": 1941.515625,
+ "all_lengths": false
+}
+/tmp/o-ledger2/Proof.lean:116:0: error: path not excluded (code 2, Wasm2Lean.Contract.T.o32
+  (Wasm2Lean.IBinOp.add)
+  (Wasm2Lean.Contract.T.v 32 1)
+  (Wasm2Lean.Contract.T.c 1024)): x0 : BitVec 64
+ht0 H : x0.toNat < 4294967296
+hgt : ¬x0.toNat ≤ 16
+hne✝¹⁴ : ¬x0.toNat = 4294967295
+hne✝¹³ : ¬x0.toNat = 4294967294
+hne✝¹² : ¬x0.toNat = 4294967293
+hne✝¹¹ : ¬x0.toNat = 4294967292
+hne✝¹⁰ : ¬x0.toNat = 4294967291
+hne✝⁹ : ¬x0.toNat = 4294967290
+hne✝⁸ : ¬x0.toNat = 4294967289
+hne✝⁷ : ¬x0.toNat = 4294967288
+hne✝⁶ : ¬x0.toNat = 4294967287
+hne✝⁵ : ¬x0.toNat = 4294967286
+hne✝⁴ : ¬x0.toNat = 4294967285
+hne✝³ : ¬x0.toNat = 4294967284
+hne✝² : ¬x0.toNat = 4294967283
+hne✝¹ : ¬x0.toNat = 4294967282
+hne✝ : ¬x0.toNat = 4294967281
+hne : ¬x0.toNat = 4294967280
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 68464 ≤ (ps.getD k 0#32).toNat
+hpc : b2n (I32.rel IRelOp.gtU (BitVec.ofNat 32 (x0.toNat % 4294967296)) 1899#32) = 0
+⊢ False
+steps [(bounds, (2, 1)), (facts, (2, 0)), (hyps, (2, 15)), (absurdQ, (1, 0)), (search, (3, 0))]
+note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 2)
+note any contents of the data segments: leaves 1, only steer: false
+steps [(bounds, (36, 0)), (absurdQ, (34, 9)), (kernel case, (33, 5)), (address, (2, 2)), (splitGoal, (2, 8)), (allExcluded, (2, 0)), (condNorm, (2, 1)), (facts, (36, 2)), (simpTarget, (35, 48)), (hyps, (75, 194)), (leaf, (35, 127)), (exfalso, (2, 6)), (kernel run, (35, 1)), (finish, (33, 128)), (normalize, (35, 44)), (simpHyps, (35, 6)), (lastAbsurd, (2, 23)), (absurdT, (2, 79)), (search, (39, 1))]
+note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 2)
+note not excluded: x0 : BitVec 64
+ht0 H : x0.toNat < 4294967296
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hgt : 16 < x0.toNat
+hp : True
+hpc : x0.toNat ≤ 1899
+⊢ False
+note time absurdT 41 ms
+note values at the upper end of x0.toNat
+note not excluded: x0 : BitVec 64
+ht0 H : x0.toNat < 4294967296
+hne✝¹⁴ : ¬x0.toNat = 4294967295
+hne✝¹³ : ¬x0.toNat = 4294967294
+hne✝¹² : ¬x0.toNat = 4294967293
+hne✝¹¹ : ¬x0.toNat = 4294967292
+hne✝¹⁰ : ¬x0.toNat = 4294967291
+hne✝⁹ : ¬x0.toNat = 4294967290
+hne✝⁸ : ¬x0.toNat = 4294967289
+hne✝⁷ : ¬x0.toNat = 4294967288
+hne✝⁶ : ¬x0.toNat = 4294967287
+hne✝⁵ : ¬x0.toNat = 4294967286
+hne✝⁴ : ¬x0.toNat = 4294967285
+hne✝³ : ¬x0.toNat = 4294967284
+hne✝² : ¬x0.toNat = 4294967283
+hne✝¹ : ¬x0.toNat = 4294967282
+hne✝ : ¬x0.toNat = 4294967281
+hne : ¬x0.toNat = 4294967280
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hgt : 16 < x0.toNat
+hp : True
+hpc : x0.toNat ≤ 1899
+⊢ False
+note failed: now all lengths at once
+note a return
+note regions done
+note simp done
+note simp 2 done
+note return done
+note no proof with loops: a data segment at a place that is not known
+/tmp/o-ledger2/Proof.lean:118:0: error: P_ledger2 is not proved

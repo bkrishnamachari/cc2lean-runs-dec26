@@ -1,0 +1,84 @@
+{
+ "id": "drop",
+ "sha256": "bd8cbc0a1730008b056d97622375e19170d590e9af932ebf3dca689b7f3c20f2",
+ "label": "inconclusive",
+ "cause": "leaf open: drop.contract.post { scalars := [16#64, x1], regions := [] } { ret := BitVec.ofNat 64 ((bin32 IBinOp.xor (BitVec.ofNat 32 (x1.toNat % 4294967296)) 16#32).toNat % 4294967296), regions := [] } = true steps [(bounds, (2, 1)), (absurdQ, (1, 1)), (splitGoal, (1, 77)), (condNorm, (1, 1)), (fact",
+ "seconds": 1.2,
+ "cpu": 1.2,
+ "rss_mb": 1934.5,
+ "all_lengths": false
+}
+/tmp/o-drop/Proof.lean:92:0: error: leaf open: drop.contract.post { scalars := [16#64, x1], regions := [] }
+    { ret := BitVec.ofNat 64 ((bin32 IBinOp.xor (BitVec.ofNat 32 (x1.toNat % 4294967296)) 16#32).toNat % 4294967296),
+      regions := [] } =
+  true
+steps [(bounds, (2, 1)), (absurdQ, (1, 1)), (splitGoal, (1, 77)), (condNorm, (1, 1)), (facts, (2, 0)), (simpTarget, (1, 3)), (hyps, (4, 21)), (exfalso, (1, 1)), (leaf, (1, 109)), (kernel run, (1, 0)), (normalize, (1, 2)), (simpHyps, (1, 0)), (search, (3, 0))]
+note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 2)
+note any contents of the data segments: leaves 1, only steer: true
+note open:y : BitVec 64
+h✝ h : y.toNat < 4294967296
+⊢ (y.toNat ^^^ 16) % 4294967296 = 16 ^^^ y.toNat
+note general open: ∀ (y : BitVec 64),
+  y.toNat < 4294967296 →
+    y.toNat < 4294967296 → (y.toNat % 4294967296 ^^^ 16) % 4294967296 % 18446744073709551616 = 16 ^^^ y.toNat
+note open:x1 : BitVec 64
+ht1 right✝ : x1.toNat < 4294967296
+ps : List (BitVec 32)
+m0 : Nat → Nat
+⊢ (x1.toNat ^^^ 16) % 4294967296 = 16 ^^^ x1.toNat
+note open:x1 : BitVec 64
+ht1 right✝ : x1.toNat < 4294967296
+ht0 left✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66624 ≤ (ps.getD k 0#32).toNat
+⊢ (x1.toNat ^^^ 16) % 4294967296 = 16 ^^^ x1.toNat
+note time splitGoal 77 ms
+note not excluded: x1 : BitVec 64
+ht1 right✝ : x1.toNat < 4294967296
+ht0 left✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : True
+⊢ (x1.toNat ^^^ 16) % 4294967296 = 16 ^^^ x1.toNat
+note time leaf 109 ms
+steps [(bounds, (2, 0)), (absurdQ, (1, 1)), (splitGoal, (1, 56)), (condNorm, (1, 1)), (facts, (2, 0)), (simpTarget, (1, 2)), (hyps, (4, 8)), (exfalso, (1, 1)), (leaf, (1, 85)), (kernel run, (1, 0)), (normalize, (1, 1)), (simpHyps, (1, 0)), (search, (3, 0))]
+note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 2)
+note open:y : BitVec 64
+h✝ h : y.toNat < 4294967296
+⊢ (y.toNat ^^^ 16) % 4294967296 = 16 ^^^ y.toNat
+note general open: ∀ (y : BitVec 64),
+  y.toNat < 4294967296 →
+    y.toNat < 4294967296 → (y.toNat % 4294967296 ^^^ 16) % 4294967296 % 18446744073709551616 = 16 ^^^ y.toNat
+note open:x1 : BitVec 64
+ht1 right✝ : x1.toNat < 4294967296
+ps : List (BitVec 32)
+m0 : Nat → Nat
+⊢ (x1.toNat ^^^ 16) % 4294967296 = 16 ^^^ x1.toNat
+note open:x1 : BitVec 64
+ht1 right✝ : x1.toNat < 4294967296
+ht0 left✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66624 ≤ (ps.getD k 0#32).toNat
+⊢ (x1.toNat ^^^ 16) % 4294967296 = 16 ^^^ x1.toNat
+note time splitGoal 56 ms
+note not excluded: x1 : BitVec 64
+ht1 right✝ : x1.toNat < 4294967296
+ht0 left✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : True
+⊢ (x1.toNat ^^^ 16) % 4294967296 = 16 ^^^ x1.toNat
+note time leaf 85 ms
+note failed: now all lengths at once
+note a return
+note regions done
+note simp done
+note simp 2 done
+note no proof with loops: postcondition: (Wasm2Lean.Contract.bin32 Wasm2Lean.IBinOp.xor (BitVec.setWidth 32 x1)
+          (BitVec.setWidth 32 x0)).toNat %
+      4294967296 %
+    18446744073709551616 =
+  x0.toNat ^^^ x1.toNat
+/tmp/o-drop/Proof.lean:94:0: error: P_drop is not proved
