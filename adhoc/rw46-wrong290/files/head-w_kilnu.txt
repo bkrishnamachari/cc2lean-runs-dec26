@@ -1,0 +1,150 @@
+486934 note tree leaves 2 bad [2] fixed 0
+486937 note tree leaves 1 bad [] fixed 1
+486937 note any contents of the data segments: leaves 1, only steer: false
+486937 note data changes the end: the outcome has data in it
+486938 note the case 0 needs the data segments
+487131 note tree leaves 2 bad [2] fixed 0
+487132 note constant tables under conditions of the path: 3 leaves
+487132 note finish
+cut: an input outside of numbers at some (Bool.rec)
+613507 note time bounds of the input 126373 ms
+614783 note open:y : BitVec 64
+614839 note general open: ∀ (y : BitVec 64),
+615923 note open:x0 : BitVec 64
+617047 note open:x0 : BitVec 64
+617085 note slow 3479 ms false: ⊢ 35 =
+617085 note time splitGoal 3494 ms
+618195 note not excluded: x0 : BitVec 64
+618228 note time leaf 131094 ms
+618229 note tables: leaf open: w_kilnu.contract.post { scalars := [x0], regions := [Wasm2Lean.Contract.ofF w✝ 2 0] }
+618230 note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 2)
+618241 note tree leaves 1 bad [] fixed 1
+618241 note finish
+618375 note branch: case isFalse
+618472 note branch: case isFalse
+618560 note branch: case isFalse
+618561 note time splitGoal 295 ms
+618561 note time leaf 319 ms
+618561 note time finish 320 ms
+618565 note tree leaves 1 bad [] fixed 1
+618565 note finish
+618693 note branch: case isFalse
+618780 note branch: case isFalse
+618868 note branch: case isFalse
+618868 note time splitGoal 282 ms
+618868 note time leaf 302 ms
+618870 note time finish 305 ms
+618874 note tree leaves 1 bad [] fixed 1
+618874 note finish
+619008 note branch: case isFalse
+619095 note branch: case isFalse
+619185 note branch: case isFalse
+619185 note time splitGoal 289 ms
+619185 note time leaf 310 ms
+619186 note time finish 312 ms
+619190 note tree leaves 1 bad [] fixed 1
+619190 note finish
+619321 note branch: case isFalse
+619410 note branch: case isFalse
+619499 note branch: case isFalse
+619499 note time splitGoal 286 ms
+619499 note time leaf 308 ms
+619500 note time finish 310 ms
+619505 note tree leaves 1 bad [] fixed 1
+619505 note finish
+619636 note branch: case isFalse
+619726 note branch: case isFalse
+619814 note branch: case isFalse
+619814 note time splitGoal 287 ms
+619814 note time leaf 308 ms
+619815 note time finish 310 ms
+619821 note tree leaves 1 bad [] fixed 1
+619821 note finish
+619951 note branch: case isFalse
+620041 note branch: case isFalse
+620129 note branch: case isFalse
+620129 note time splitGoal 286 ms
+620129 note time leaf 307 ms
+620131 note time finish 310 ms
+620137 note tree leaves 1 bad [] fixed 1
+620137 note finish
+620269 note branch: case isFalse
+620356 note branch: case isFalse
+620444 note branch: case isFalse
+620444 note time splitGoal 283 ms
+620445 note time leaf 307 ms
+620446 note time finish 309 ms
+620452 note tree leaves 1 bad [] fixed 1
+620452 note finish
+620585 note branch: case isFalse
+620675 note branch: case isFalse
+620765 note branch: case isFalse
+620765 note time splitGoal 291 ms
+620765 note time leaf 312 ms
+620766 note time finish 314 ms
+620773 note tree leaves 1 bad [] fixed 1
+620773 note finish
+620906 note branch: case isFalse
+620995 note branch: case isFalse
+621088 note branch: case isFalse
+621089 note time splitGoal 293 ms
+621089 note time leaf 315 ms
+621092 note time finish 319 ms
+621100 note tree leaves 1 bad [] fixed 1
+621100 note finish
+621236 note branch: case isFalse
+621333 note branch: case isFalse
+621433 note branch: case isFalse
+621433 note time splitGoal 310 ms
+621433 note time leaf 332 ms
+621436 note time finish 336 ms
+621445 note tree leaves 1 bad [] fixed 1
+621445 note finish
+621583 note branch: case isFalse
+621674 note branch: case isFalse
+621764 note branch: case isFalse
+621764 note time splitGoal 295 ms
+621764 note time leaf 318 ms
+621766 note time finish 321 ms
+621775 note tree leaves 1 bad [] fixed 1
+621775 note finish
+621913 note branch: case isFalse
+622005 note branch: case isFalse
+622104 note branch: case isFalse
+622104 note time splitGoal 306 ms
+622104 note time leaf 328 ms
+622108 note time finish 333 ms
+622118 note tree leaves 1 bad [] fixed 1
+622118 note finish
+622255 note branch: case isFalse
+622347 note branch: case isFalse
+622439 note branch: case isFalse
+622439 note time splitGoal 298 ms
+622439 note time leaf 320 ms
+622440 note time finish 322 ms
+622450 note tree leaves 1 bad [] fixed 1
+622450 note finish
+622583 note branch: case isFalse
+622670 note branch: case isFalse
+622758 note branch: case isFalse
+622758 note time splitGoal 286 ms
+622758 note time leaf 307 ms
+622759 note time finish 309 ms
+622769 note tree leaves 1 bad [] fixed 1
+622769 note finish
+622903 note branch: case isFalse
+622993 note branch: case isFalse
+623083 note branch: case isFalse
+623083 note time splitGoal 292 ms
+623083 note time leaf 313 ms
+623084 note time finish 315 ms
+623095 note tree leaves 1 bad [] fixed 1
+623095 note finish
+623243 note branch: case isFalse
+623339 note branch: case isFalse
+623434 note branch: case isFalse
+623434 note time splitGoal 316 ms
+623434 note time leaf 337 ms
+623435 note time finish 340 ms
+623446 note tree leaves 1 bad [] fixed 1
+623446 note finish

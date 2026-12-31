@@ -1,0 +1,5 @@
+model name	: AMD EPYC 9V45 96-Core Processor
+head  w_kmin    inconclusive    104.0 s   4427 MB  Tactic `simp` failed with a nested error: maximum recursion depth has been reached use `se | 0
+head  w_kneg    inconclusive    103.8 s   4427 MB  Tactic `simp` failed with a nested error: maximum recursion depth has been reached use `se | 0
+head  w_kedge   inconclusive     72.4 s   4069 MB  Tactic `simp` failed with a nested error: maximum recursion depth has been reached use `se | 0
+head  w_kilnu   inconclusive    144.1 s   2092 MB  leaf open: w_kilnu.contract.post { scalars := [4294967295#64], regions := [ofF w✝ 2 0] } { | 0

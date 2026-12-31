@@ -1,0 +1,43 @@
+{
+ "name": "rw46-wrong290",
+ "tool": "wasm2lean",
+ "tool_commit": "63951eb5dc26e537e9dda5cabebdf90696d36981",
+ "script": "scratch/run.sh",
+ "stage": "script",
+ "args": [
+  "head",
+  "290",
+  "w_kmin",
+  "w_kneg",
+  "w_kedge",
+  "w_kilnu"
+ ],
+ "build": true,
+ "minutes": 30,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 427.4,
+ "lines_total": 3,
+ "output_bytes_total": 120,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2566,
+ "cgroup_peak_mb": 3129,
+ "oom_kills": 0,
+ "lines_left_out": 1,
+ "lines_published": 3,
+ "files": [
+  "0rows.txt",
+  "build-head.txt",
+  "head-w_kedge.txt",
+  "head-w_kilnu.txt",
+  "head-w_kmin.txt",
+  "head-w_kneg.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53045408643,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53045408643",
+ "runner_result": "success"
+}
