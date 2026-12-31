@@ -1,0 +1,29 @@
+      1 tactic execution of Lean.Parser.Tactic.omega took 61.5s
+CortexM/Prove/SoftDivB.lean:20:50: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (400000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+CortexM/Prove/SoftDivB.lean:14:2: error: (deterministic) timeout at `«tactic execution»`, maximum number of heartbeats (400000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+CortexM/Prove/SoftDivB.lean:8:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (400000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+tactic execution of Lean.Parser.Tactic.omega took 61.5s
+cumulative profiling times:
+	attribute application 0.0109ms
+	elaboration 20.1ms
+	import 865ms
+	initialization 47.5ms
+	instantiate metavars 0.0151ms
+	interpretation 26.2ms
+	let-to-have transformation 0.0118ms
+	linting 2.37ms
+	parsing 15.7ms
+	tactic execution 61.7s
+	typeclass inference 18.3ms

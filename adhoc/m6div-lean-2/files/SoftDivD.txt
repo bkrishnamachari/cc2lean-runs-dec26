@@ -1,0 +1,53 @@
+CortexM/Prove/SoftDivD.lean:44:59: error: Application type mismatch: The argument
+  step 2 (Instr.addSp 4294967284#32) rfl (4#32) rfl
+has type
+  instr img (t + 4#32) = some (Instr.addSp 4294967284#32, 2)
+but is expected to have type
+  instr img (t + 2 + 2) = some (Instr.addSp 4294967284#32, 2)
+in the application
+  ex hE (step 2 (Instr.addSp 4294967284#32) rfl (4#32) rfl)
+CortexM/Prove/SoftDivD.lean:52:4: error: Type mismatch
+  main
+has type
+  WP E G (regs n d a2 a3 a4 a5 a6 (g.at o + 24#32) a8 a9 a10 a11 a12 (g.at o) lr a15) (t + 6#32) f 0
+    (C.set j (wrl C[j] (o + 12) [a4, a5, a6, a7, lr])) Q
+but is expected to have type
+  WP E G (regs n d a2 a3 a4 a5 a6 (g.at o + 24#32) a8 a9 a10 a11 a12 (g.at o) lr a15) (t + 2 + 2 + 2)
+    (if false = true then
+      Alu.add.flags f
+        (gt
+          (regs n d a2 a3 a4 a5 a6 a7 a8 a9 a10 a11 a12
+            (regs n d a2 a3 a4 a5 a6 a7 a8 a9 a10 a11 a12 sp lr a15 13 - BitVec.ofNat 32 (4 * (0 + 1 + 1 + 1 + 1 + 1)))
+            lr a15)
+          (t + 2) 13)
+        (oval (Opnd.imm (12#32) none)
+          (regs n d a2 a3 a4 a5 a6 a7 a8 a9 a10 a11 a12
+            (regs n d a2 a3 a4 a5 a6 a7 a8 a9 a10 a11 a12 sp lr a15 13 - BitVec.ofNat 32 (4 * (0 + 1 + 1 + 1 + 1 + 1)))
+            lr a15)
+          (t + 2) f.c)
+        (ocar (Opnd.imm (12#32) none)
+          (regs n d a2 a3 a4 a5 a6 a7 a8 a9 a10 a11 a12
+            (regs n d a2 a3 a4 a5 a6 a7 a8 a9 a10 a11 a12 sp lr a15 13 - BitVec.ofNat 32 (4 * (0 + 1 + 1 + 1 + 1 + 1)))
+            lr a15)
+          (t + 2) f.c)
+    else f)
+    0
+    (C.set j
+      (wrl C[j] (o + 12)
+        [regs n d a2 a3 a4 a5 a6 a7 a8 a9 a10 a11 a12 sp lr a15 4,
+          regs n d a2 a3 a4 a5 a6 a7 a8 a9 a10 a11 a12 sp lr a15 5,
+          regs n d a2 a3 a4 a5 a6 a7 a8 a9 a10 a11 a12 sp lr a15 6,
+          regs n d a2 a3 a4 a5 a6 a7 a8 a9 a10 a11 a12 sp lr a15 7,
+          regs n d a2 a3 a4 a5 a6 a7 a8 a9 a10 a11 a12 sp lr a15 14]))
+    Q
+CortexM/Prove/SoftDivD.lean:54:66: error(lean.unknownIdentifier): Unknown identifier `main`
+cumulative profiling times:
+	attribute application 0.0688ms
+	congr simp thm 5.33ms
+	elaboration 34.6ms
+	fix level params 0.0676ms
+	import 750ms
+	initialization 51.1ms
+	instantiate metavars 0.0462ms
+	interpretation 35.2ms
+	let-to-have transformation 0.0485ms
