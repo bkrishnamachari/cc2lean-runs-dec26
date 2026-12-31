@@ -1,0 +1,45 @@
+{
+ "id": "dial",
+ "elf_sha256": "41adffa280566188e1743c12812d9196bf14d1392b228911f9d277dcb158f56e",
+ "label": "unconditional",
+ "cause": "",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [
+   1
+  ],
+  "loop_trials": 0,
+  "loops": 0,
+  "ms": 54,
+  "omega": 49,
+  "omega_ms": 20,
+  "paths": 40,
+  "steps": 129,
+  "tables": 0,
+  "written": []
+ },
+ "run": {
+  "frame": 0,
+  "leaf_ms": 1426,
+  "loaded": [
+   0
+  ],
+  "loop_trials": 0,
+  "loops": 0,
+  "ms": 1529,
+  "omega": 49,
+  "omega_ms": 25,
+  "paths": 40,
+  "steps": 129,
+  "tables": 0,
+  "written": []
+ },
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "module_sha256": "8afb07607e6edc44c8c02da4815829165e2ca113132664e3994e0f8622e27cd4",
+ "seconds": 4.4
+}

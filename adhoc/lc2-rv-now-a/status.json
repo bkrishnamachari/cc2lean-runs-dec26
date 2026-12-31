@@ -1,0 +1,42 @@
+{
+ "name": "lc2-rv-now-a",
+ "tool": "rv2lean",
+ "tool_commit": "aed178410a33ad30577ffdc9f525ed2a5c4a1b4f",
+ "script": "scratch/run.sh",
+ "stage": "script",
+ "args": [
+  "r_shift",
+  "own_scale",
+  "r_scale",
+  "own_loop",
+  "dial"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 16.1,
+ "lines_total": 5,
+ "output_bytes_total": 395,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2082,
+ "cgroup_peak_mb": 2198,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 5,
+ "files": [
+  "build.txt",
+  "dial.txt",
+  "own_loop.txt",
+  "own_scale.txt",
+  "r_scale.txt",
+  "r_shift.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53028641438,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53028641438",
+ "runner_result": "success"
+}

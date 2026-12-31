@@ -1,0 +1,7 @@
+{
+ "id": "r_scale",
+ "elf_sha256": "bd1829b404624daa008c6ce13b4f40f127d828d11737ae2a7f4c7cf4ca31b162",
+ "label": "inconclusive",
+ "cause": "symbolic run: no small range for V.shr (V.mul v0.toNat v0.toNat) 2 at pc 131096",
+ "seconds": 1.5
+}
