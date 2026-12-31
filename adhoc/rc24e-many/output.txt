@@ -1,0 +1,66 @@
+many_ok armv6m exit 0 seconds 21
+[3 lines with terms left out]
+loops: 0 summaries, 0 trial runs, at most 2 open conditions at one branch of a path
+[2 lines with terms left out]
+meets; no data; Classical.choice, Quot.sound, propext
+callable; no data; Classical.choice, Quot.sound, propext
+[1 lines with terms left out]
+----
+many_ok armv7m exit 0 seconds 14
+loops: 0 summaries, 0 trial runs, at most 2 open conditions at one branch of a path
+[2 lines with terms left out]
+meets; no data; Classical.choice, Quot.sound, propext
+callable; no data; Classical.choice, Quot.sound, propext
+[1 lines with terms left out]
+----
+many_bad armv6m exit 1 seconds 3
+Image_meets.lean:10: error: [text left out]
+[21 lines with terms left out]
+Image_fails.lean:10: error: no counterexample at the edges of the types
+[2 lines with terms left out]
+----
+many_bad armv7m exit 1 seconds 4
+Image_meets.lean:10: error: [text left out]
+[22 lines with terms left out]
+Image_fails.lean:10: error: no counterexample at the edges of the types
+[2 lines with terms left out]
+----
+manyw_ok armv6m exit 0 seconds 27
+[4 lines with terms left out]
+loops: 0 summaries, 6 trial runs, at most 2 open conditions at one branch of a path
+[2 lines with terms left out]
+meets; no data; Classical.choice, Quot.sound, propext
+callable; no data; Classical.choice, Quot.sound, propext
+[1 lines with terms left out]
+----
+manyw_ok armv7m exit 0 seconds 18
+loops: 0 summaries, 0 trial runs, at most 2 open conditions at one branch of a path
+[2 lines with terms left out]
+meets; no data; Classical.choice, Quot.sound, propext
+callable; no data; Classical.choice, Quot.sound, propext
+[1 lines with terms left out]
+----
+manyw_bad armv6m exit 1 seconds 5
+Image_meets.lean:10: error: [text left out]
+[21 lines with terms left out]
+Image_fails.lean:10: error: no counterexample at the edges of the types
+[2 lines with terms left out]
+----
+manyw_bad armv7m exit 1 seconds 3
+Image_meets.lean:10: error: [text left out]
+[22 lines with terms left out]
+Image_fails.lean:10: error: no counterexample at the edges of the types
+[2 lines with terms left out]
+----
+last_bad armv6m exit 1 seconds 7
+Image_meets.lean:10: error: [text left out]
+[24 lines with terms left out]
+fails; no data; Classical.choice, Quot.sound, propext
+[1 lines with terms left out]
+----
+last_bad armv7m exit 1 seconds 11
+Image_meets.lean:10: error: [text left out]
+[24 lines with terms left out]
+fails; no data; Classical.choice, Quot.sound, propext
+[1 lines with terms left out]
+----

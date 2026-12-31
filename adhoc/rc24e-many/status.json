@@ -1,0 +1,37 @@
+{
+ "name": "rc24e-many",
+ "tool": "cortexm2lean",
+ "tool_commit": "84a726dd5ba27ad411c190e4a1ee8c42b8c892dc",
+ "script": "scratch/try.sh",
+ "stage": "script",
+ "args": [
+  "many_ok",
+  "many_bad",
+  "manyw_ok",
+  "manyw_bad",
+  "last_bad"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 113.7,
+ "lines_total": 243,
+ "output_bytes_total": 15441,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2304,
+ "cgroup_peak_mb": 2392,
+ "oom_kills": 0,
+ "lines_left_out": 163,
+ "lines_published": 66,
+ "files": [
+  "all.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53021785329,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53021785329",
+ "runner_result": "success"
+}
