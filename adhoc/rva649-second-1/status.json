@@ -1,0 +1,33 @@
+{
+ "name": "rva649-second-1",
+ "tool": "arm2lean",
+ "tool_commit": "15c396062a0285cf9a2e38648dd78368c74102f7",
+ "script": "scratch/review-a64-9/run.sh",
+ "stage": "script",
+ "args": [
+  "second"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 91.2,
+ "lines_total": 16,
+ "output_bytes_total": 3817,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2324,
+ "cgroup_peak_mb": 2381,
+ "oom_kills": 0,
+ "lines_left_out": 11,
+ "lines_published": 9,
+ "files": [
+  "probes.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53006173572,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53006173572",
+ "runner_result": "success"
+}
