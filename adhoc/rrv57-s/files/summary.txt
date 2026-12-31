@@ -1,0 +1,2 @@
+case ok-seal exit 0 judge accepted {"frame": 0, "conditional": false, "elf_sha256": "26a8c7e447eaa712de3fd338d98c4d71394f1834b11cc7ead5d35fd454aaf6a0"} unconditional 4.0 loops 2 paths 2 cause 
+case bad-seal exit 1 judge none inconclusive 3.6 loops 2 paths 2 cause proof: contract_arith: open case refine_2.isTrue v0✝ : BitVec 64 r0✝ r1✝ : List (BitVec 8) p0✝ p1✝ : Nat s✝ : Machine.RiscV.State i✝ : Nat f✝¹⁴ : v0✝.toNat ≤ 50

@@ -1,0 +1,36 @@
+{
+ "name": "rrv57-s",
+ "tool": "rv2lean",
+ "tool_commit": "3e35598c23586973200d26514ee34abb695bea05",
+ "script": "scratch/own.sh",
+ "stage": "script",
+ "args": [
+  "ok-seal:stamp",
+  "bad-seal:stamp"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 11.4,
+ "lines_total": 2,
+ "output_bytes_total": 448,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2067,
+ "cgroup_peak_mb": 2175,
+ "oom_kills": 0,
+ "lines_left_out": 2,
+ "lines_published": 1,
+ "files": [
+  "bad-seal.json",
+  "ok-seal.json",
+  "summary.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53002723206,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53002723206",
+ "runner_result": "success"
+}
