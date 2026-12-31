@@ -1,0 +1,34 @@
+{
+ "name": "wt2-diag3",
+ "tool": "wasm2lean",
+ "tool_commit": "1dcca7b2e8bd353c5aa57beed0441d5dafd017d3",
+ "script": "scratch/diag.sh",
+ "stage": "script",
+ "args": [
+  "D25",
+  "100"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 100.3,
+ "lines_total": 10,
+ "output_bytes_total": 506,
+ "memory_limit_mb": 6144,
+ "peak_mb": 477,
+ "cgroup_peak_mb": 591,
+ "oom_kills": 0,
+ "lines_left_out": 7,
+ "lines_published": 4,
+ "files": [
+  "steps.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53007434272,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53007434272",
+ "runner_result": "success"
+}
