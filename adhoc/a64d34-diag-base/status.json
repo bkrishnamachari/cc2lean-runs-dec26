@@ -1,0 +1,36 @@
+{
+ "name": "a64d34-diag-base",
+ "tool": "arm2lean",
+ "tool_commit": "049164e0d6f4a2ec1bcdf298bf3bf3bc934fdbba",
+ "script": "scratch/a64-d34/diag.sh",
+ "stage": "script",
+ "args": [
+  "D34",
+  "285",
+  "MeetsContractAnyData",
+  "MeetsContract"
+ ],
+ "build": true,
+ "minutes": 15,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V74 80-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 145.4,
+ "lines_total": 23,
+ "output_bytes_total": 1677,
+ "memory_limit_mb": 6144,
+ "peak_mb": 4658,
+ "cgroup_peak_mb": 4877,
+ "oom_kills": 0,
+ "lines_left_out": 21,
+ "lines_published": 4,
+ "files": [
+  "diag.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52938687034,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/52938687034",
+ "runner_result": "success"
+}
