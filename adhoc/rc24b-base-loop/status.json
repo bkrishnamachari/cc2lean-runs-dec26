@@ -1,0 +1,36 @@
+{
+ "name": "rc24b-base-loop",
+ "tool": "cortexm2lean",
+ "tool_commit": "888d5950c96bb491e1bd4a750bd8f10dad2a174c",
+ "script": "scratch/try.sh",
+ "stage": "script",
+ "args": [
+  "loop3_ok",
+  "loop3_bad",
+  "loopn_ok",
+  "loopn_bad"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 1186.9,
+ "lines_total": 80,
+ "output_bytes_total": 7040,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2296,
+ "cgroup_peak_mb": 2378,
+ "oom_kills": 0,
+ "lines_left_out": 24,
+ "lines_published": 40,
+ "files": [
+  "all.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52973730370,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/52973730370",
+ "runner_result": "success"
+}
