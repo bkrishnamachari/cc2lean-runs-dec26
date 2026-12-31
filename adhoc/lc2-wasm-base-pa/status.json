@@ -1,0 +1,43 @@
+{
+ "name": "lc2-wasm-base-pa",
+ "tool": "wasm2lean",
+ "tool_commit": "44101f473cc931b7ce3d4b75247f613a88dbe077",
+ "script": "scratch/run.sh",
+ "stage": "script",
+ "args": [
+  "p_r_shift",
+  "p_own_scale",
+  "p_r_scale",
+  "p_own_loop",
+  "p_ledger",
+  "p_drop"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V74 80-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 25.3,
+ "lines_total": 6,
+ "output_bytes_total": 361,
+ "memory_limit_mb": 6144,
+ "peak_mb": 748,
+ "cgroup_peak_mb": 822,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 6,
+ "files": [
+  "p_drop.txt",
+  "p_ledger.txt",
+  "p_own_loop.txt",
+  "p_own_scale.txt",
+  "p_r_scale.txt",
+  "p_r_shift.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53029225477,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53029225477",
+ "runner_result": "success"
+}

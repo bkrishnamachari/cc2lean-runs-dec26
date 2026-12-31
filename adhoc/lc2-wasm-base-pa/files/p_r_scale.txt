@@ -1,0 +1,32 @@
+{
+ "id": "p_r_scale",
+ "sha256": "266a1e1be3f8d1fb494f347b7e60b435e17d90ff725fee2533fb920a2d0438d0",
+ "label": "start-data",
+ "cause": "",
+ "seconds": 6.7,
+ "cpu": 7.4,
+ "rss_mb": 2025.1015625,
+ "all_lengths": false,
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "premises": [
+  "the data segments are in memory as in the file, which an earlier call or the host can change"
+ ],
+ "written": []
+}
+proved P_p_r_scale: 116 cases, 4012 ms before the kernel is done
+assumes the start values of globals [], data segments: true
+steps [(bounds, (2, 1)), (facts, (2, 0)), (hyps, (2, 22)), (absurdQ, (1, 0)), (search, (3, 0))]
+note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 1)
+note any contents of the data segments: leaves 1, only steer: false
+steps [(bounds, (61, 8)), (kernel case, (60, 3)), (absurdQ, (60, 43)), (splitGoal, (60, 1250)), (condNorm, (60, 49)), (facts, (61, 7)), (simpTarget, (60, 280)), (hyps, (121, 1339)), (exfalso, (60, 86)), (leaf, (60, 1831)), (finish, (60, 1989)), (kernel run, (60, 3)), (normalize, (60, 125)), (simpHyps, (60, 4)), (search, (62, 2))]
+note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 1)
+note time splitGoal 55 ms
+note time leaf 68 ms
+note time finish 71 ms
+note time hyps 41 ms
+note time hyps 42 ms
+note time hyps 44 ms
