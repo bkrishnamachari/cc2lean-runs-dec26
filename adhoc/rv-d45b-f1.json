@@ -1,0 +1,13 @@
+{
+ "tool": "rv2lean",
+ "commit": "dfadde24c8bfee93b7c0ca1c91499e14494a66c9",
+ "script": "scratch/rounds.sh",
+ "args": [
+  "dice_reroll",
+  "tile_square",
+  "scarf_rows",
+  "pond_days"
+ ],
+ "build": true,
+ "minutes": 20
+}
