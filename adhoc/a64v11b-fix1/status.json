@@ -1,0 +1,33 @@
+{
+ "name": "a64v11b-fix1",
+ "tool": "arm2lean",
+ "tool_commit": "8694cf225f00511a16259b9d8090dc765c69f516",
+ "script": "scratch/a64-v11b/tests.sh",
+ "stage": "script",
+ "args": [],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 105.8,
+ "lines_total": 15,
+ "output_bytes_total": 1235,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2335,
+ "cgroup_peak_mb": 2394,
+ "oom_kills": 0,
+ "lines_left_out": 13,
+ "lines_published": 3,
+ "files": [
+  "errors.txt",
+  "tail.txt",
+  "tests.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52968062351,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/52968062351",
+ "runner_result": "success"
+}
