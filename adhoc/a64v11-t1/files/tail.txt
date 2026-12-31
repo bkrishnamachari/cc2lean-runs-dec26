@@ -1,0 +1,21 @@
+test_contract_that_changes_the_language (tests.test_prove.Prove.test_contract_that_changes_the_language)
+Contract files that replace the words of the theorem file. Each of them made a tool that reads Lean's own output say `proved`. ... ok
+test_contract_that_defines_the_class_itself (tests.test_prove.Prove.test_contract_that_defines_the_class_itself)
+A contract file that puts its own `MeetsContractStartData` before the library's and turns the kernel check into `trivial`. ... ok
+test_failed_compile_leaves_nothing (tests.test_prove.Prove.test_failed_compile_leaves_nothing) ... ok
+test_memory_limit (tests.test_prove.Prove.test_memory_limit) ... ok
+test_proof_and_witness (tests.test_prove.Prove.test_proof_and_witness) ... ok
+test_start_data (tests.test_prove.Prove.test_start_data)
+The class `start-data` is one statement: the claim for any data plus the premise that the generated list of every ... ok
+test_start_data_is_every_writable_section (tests.test_prove.Prove.test_start_data_is_every_writable_section)
+The second reader refuses an image text whose `startData` is not exactly the writable sections of the ELF. ... ok
+test_start_data_with_bytes_outside_the_sections (tests.test_prove.Prove.test_start_data_with_bytes_outside_the_sections)
+`one_more` reaches two objects in two sections, three bytes apart, and the importer joins them into one range. Those three ... ok
+test_start_values_of_globals (tests.test_prove.Prove.test_start_values_of_globals)
+`once_at_start` returns a global that it then changes: proved from the start data of the image only (scorecard v1.1; ... ok
+test_theorem_about_nothing (tests.test_prove.Prove.test_theorem_about_nothing) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 70.513s
+
+OK
