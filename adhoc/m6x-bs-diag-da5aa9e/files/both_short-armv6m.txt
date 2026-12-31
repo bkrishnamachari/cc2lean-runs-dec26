@@ -1,0 +1,15 @@
+ 581 ends at 403506 ms after 5386 steps and its goals took 99 ms
+diag path number 586 ends at 405720 ms after 5417 steps and its goals took 111 ms
+diag path number 591 ends at 407299 ms after 5454 steps and its goals took 113 ms
+diag path number 596 ends at 408561 ms after 5505 steps and its goals took 99 ms
+diag path number 601 ends at 409517 ms after 5508 steps and its goals took 100 ms
+diag path number 606 ends at 411141 ms after 5539 steps and its goals took 118 ms
+loops: 0 summaries, 0 trial runs, at most 2 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; Classical.choice, Quot.sound, propext
+callable; no data; Classical.choice, Quot.sound, propext
+
+{"seconds": 262.6, "peak_mb": 2494, "callable": true, "check_seconds": 28.0, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "bd4a5086ae00d88eb5cf28d46477ee5d42dad41b6ce7171a72a5d489e09c4ba1", "bytes_checked": 102, "prover_sha256": "ba3607ca08632dde514bb447abd0d75fc582a9bdac31e7aca61a1488a8613516", "prover_commit": "da5aa9e390339039f6ec9c582e006dd5fb72a9b2", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.hS8pudGNbo/Proof/Image_callable.lean
