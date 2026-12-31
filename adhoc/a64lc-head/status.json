@@ -1,0 +1,31 @@
+{
+ "name": "a64lc-head",
+ "tool": "arm2lean",
+ "tool_commit": "3916d6dac91b4b672192a0eb3674515968d021c7",
+ "script": "scratch/run.sh",
+ "stage": "script",
+ "args": [],
+ "build": true,
+ "minutes": 35,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V74 80-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 401.4,
+ "lines_total": 6,
+ "output_bytes_total": 376,
+ "memory_limit_mb": 6144,
+ "peak_mb": 3973,
+ "cgroup_peak_mb": 4372,
+ "oom_kills": 0,
+ "lines_left_out": 2,
+ "lines_published": 6,
+ "files": [
+  "rows.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53026570107,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53026570107",
+ "runner_result": "success"
+}
