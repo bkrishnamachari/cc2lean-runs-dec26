@@ -1,0 +1,37 @@
+[1 lines with terms left out]
+191003 note time hyps 100 ms
+191019 note tree leaves 2 bad [2] fixed 0
+191034 note tree leaves 1 bad [] fixed 1
+191034 note any contents of the data segments: leaves 1, only steer: false
+191035 note the case 0 needs the data segments
+192246 note tree leaves 2 bad [2] fixed 0
+192254 note constant tables under conditions of the path: 8 leaves
+192254 note finish
+192278 note table index: at most 8702, table to 8702
+192292 note table index: at most 94718, table to 103422
+192399 note table index: at most 205296, table to 308750
+192399 note time table bound 107 ms
+192653 note table index: at most 87, table to 308847
+192653 note time table bound 253 ms
+192906 note table index: at most 87, table to 308846
+192906 note time table bound 253 ms
+193163 note table index: at most 87, table to 308845
+193163 note time table bound 256 ms
+193192 note block rule: 21 bits
+cut: exposed for a read 
+tt: bits 21, nodes 64, facts 1
+[3 lines with terms left out]
+193877 tt: block: start, table node 38
+194247 tt: block: first entries of 4352 blocks
+194544 tt: block: values of 47360 entries
+195495 tt: block: tables
+195503 tt: block: planes checked
+195504 tt: block: blocks checked
+195545 tt: block: done
+[1 lines with terms left out]
+195801 tt: runs: start, 33 stretches
+196000 tt: runs: checked
+cut: one number below 30
+196010 note time one value 2837 ms
+196010 note time leaf 2843 ms
+196019 note time finish 3765 ms
