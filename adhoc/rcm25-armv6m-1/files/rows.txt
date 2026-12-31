@@ -1,0 +1,11 @@
+stamp_raw_bad armv6m inconclusive contract goal not solved 6.2 1582 
+stamp_dst_short armv6m inconclusive memory bound not proved 6.8 1572 
+lop_ok armv6m unconditional  3.1 1617 ['Classical.choice', 'Quot.sound', 'propext'] loops: 1 summaries
+lop_all_bad armv6m inconclusive contract goal not solved 2.5 1573 
+pick_ok armv6m inconclusive contract goal not solved 1.5 1539 
+skip_ok armv6m inconclusive contract goal not solved 1.5 1539 
+turned_ok armv6m inconclusive contract goal not solved 1.5 1539 
+join_ok armv6m inconclusive contract goal not solved 1.7 1551 
+both_ok armv6m unconditional  2.5 1566 ['Classical.choice', 'Quot.sound', 'propext'] loops: 2 summaries
+both_noend armv6m inconclusive memory bound not proved 2.1 1541 
+folds_ok armv6m unconditional  1.7 1564 ['Classical.choice', 'Quot.sound', 'propext'] loops: 0 summaries
