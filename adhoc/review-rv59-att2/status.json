@@ -1,0 +1,37 @@
+{
+ "name": "review-rv59-att2",
+ "tool": "rv2lean",
+ "tool_commit": "5dc8b3f3d5e9a2fc8aacdde22b0145bbdd49ba4f",
+ "script": "scratch/run.sh",
+ "stage": "script",
+ "args": [
+  "ok_lobe",
+  "no_lobe1",
+  "no_stage",
+  "no_out",
+  "no_next"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 26.8,
+ "lines_total": 20,
+ "output_bytes_total": 1974,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2144,
+ "cgroup_peak_mb": 2209,
+ "oom_kills": 0,
+ "lines_left_out": 20,
+ "lines_published": 1,
+ "files": [
+  "results.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53002985624,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53002985624",
+ "runner_result": "success"
+}
