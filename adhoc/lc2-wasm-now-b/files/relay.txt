@@ -1,0 +1,170 @@
+{
+ "id": "relay",
+ "sha256": "8d5a3f9f81d73be1de391a8a1f4766570c6c2c48ee9e055e21c8edf4f325b133",
+ "label": "inconclusive",
+ "cause": "leaf open: relay.contract.post { scalars := [x0, x1], regions := [] } { ret := BitVec.ofNat 64 ((bin32 IBinOp.add (BitVec.ofNat 32 (Nat.shiftRight 867311755913412281817801079474798588252335569301527661476506193787082294270673900633557819068609172751820006036434936627815523232680966768329153649166096",
+ "seconds": 2.7,
+ "cpu": 2.8,
+ "rss_mb": 1951.30859375,
+ "all_lengths": false
+}
+/tmp/o-relay/Proof.lean:92:0: error: leaf open: relay.contract.post { scalars := [x0, x1], regions := [] }
+    {
+      ret :=
+        BitVec.ofNat 64
+          ((bin32 IBinOp.add
+                (BitVec.ofNat 32
+                  (Nat.shiftRight
+                      8673117559134122818178010794747985882523355693015276614765061937870822942706739006335578190686091727518200060364349366278155232326809667683291536491660968570951612680603703897794115033622374752430424395494196224352732399612851527030726731166809578806221152265
+                      (8 *
+                        (Nat.shiftRight
+                            220118679132834746154553073165808086359372432487705772894851780367657871517155612760994493345780748730101102196439647656829017801126507442931715
+                            (8 *
+                              (bin32 IBinOp.shrU
+                                  (BitVec.ofNat 32
+                                    (bin32 IBinOp.mul (BitVec.ofNat 32 (x0.toNat % 4294967296))
+                                        (BitVec.ofNat 32 (x0.toNat % 4294967296))).toNat)
+                                  6#32).toNat) %
+                          256)) %
+                    256))
+                (BitVec.ofNat 32 (x1.toNat % 4294967296))).toNat %
+            4294967296),
+      regions := [] } =
+  true
+steps [(bounds, (3, 2)), (facts, (3, 0)), (hyps, (2, 28)), (absurdQ, (1, 1)), (search, (6, 0))]
+note tables: the cases first (few values: true)
+note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 2)
+note any contents of the data segments: leaves 1, only steer: false
+steps [(bounds, (37, 2)), (kernel case, (33, 2)), (absurdQ, (34, 16)), (address, (2, 2)), (splitGoal, (36, 40)), (allExcluded, (2, 1)), (condNorm, (36, 64)), (table bound, (2, 7)), (facts, (37, 1)), (simpTarget, (36, 215)), (bounds of the input, (1, 1)), (hyps, (76, 398)), (exfalso, (36, 71)), (leaf, (38, 559)), (finish, (33, 512)), (kernel run, (36, 2)), (block rule, (2, 21)), (normalize, (36, 105)), (simpHyps, (36, 18)), (lastAbsurd, (2, 45)), (absurdT, (2, 176)), (search, (42, 2))]
+note tables: the cases first (few values: true)
+note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 2)
+note time leaf 45 ms
+note not excluded: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+x1 : BitVec 64
+ht1 : x1.toNat < 4294967296
+left✝ : x0.toNat < 4294967296
+right✝ : x1.toNat < 4294967296
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hgt : 16 < x0.toNat
+hp : True
+hpc : x0.toNat ≤ 59
+⊢ False
+note time absurdT 89 ms
+note values at the upper end of x0.toNat
+note not excluded: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+x1 : BitVec 64
+ht1 : x1.toNat < 4294967296
+left✝ : x0.toNat < 4294967296
+right✝ : x1.toNat < 4294967296
+hne✝¹⁴ : ¬x0.toNat = 4294967295
+hne✝¹³ : ¬x0.toNat = 4294967294
+hne✝¹² : ¬x0.toNat = 4294967293
+hne✝¹¹ : ¬x0.toNat = 4294967292
+hne✝¹⁰ : ¬x0.toNat = 4294967291
+hne✝⁹ : ¬x0.toNat = 4294967290
+hne✝⁸ : ¬x0.toNat = 4294967289
+hne✝⁷ : ¬x0.toNat = 4294967288
+hne✝⁶ : ¬x0.toNat = 4294967287
+hne✝⁵ : ¬x0.toNat = 4294967286
+hne✝⁴ : ¬x0.toNat = 4294967285
+hne✝³ : ¬x0.toNat = 4294967284
+hne✝² : ¬x0.toNat = 4294967283
+hne✝¹ : ¬x0.toNat = 4294967282
+hne✝ : ¬x0.toNat = 4294967281
+hne : ¬x0.toNat = 4294967280
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hgt : 16 < x0.toNat
+hp : True
+hpc : x0.toNat ≤ 59
+⊢ False
+note time absurdT 87 ms
+note tables: no proof by cases: path not excluded (code 2, Wasm2Lean.Contract.T.o32
+  (Wasm2Lean.IBinOp.add)
+  (Wasm2Lean.Contract.T.o32
+    (Wasm2Lean.IBinOp.shrU)
+    (Wasm2Lean.Contract.T.o32 (Wasm2Lean.IBinOp.mul) (Wasm2Lean.Contract.T.v 32 1) (Wasm2Lean.Contract.T.v 32 1))
+    (Wasm2Lean.Contract.T.c 6))
+  (Wasm2Lean.Contract.T.c 1072)): x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+x1 : BitVec 64
+ht1 : x1.toNat < 4294967296
+left✝ : x0.toNat < 4294967296
+right✝ : x1.toNat < 4294967296
+hgt : ¬x0.toNat ≤ 16
+hne✝¹⁴ : ¬x0.toNat = 4294967295
+hne✝¹³ : ¬x0.toNat = 4294967294
+hne✝¹² : ¬x0.toNat = 4294967293
+hne✝¹¹ : ¬x0.toNat = 4294967292
+hne✝¹⁰ : ¬x0.toNat = 4294967291
+hne✝⁹ : ¬x0.toNat = 4294967290
+hne✝⁸ : ¬x0.toNat = 4294967289
+hne✝⁷ : ¬x0.toNat = 4294967288
+hne✝⁶ : ¬x0.toNat = 4294967287
+hne✝⁵ : ¬x0.toNat = 4294967286
+hne✝⁴ : ¬x0.toNat = 4294967285
+hne✝³ : ¬x0.toNat = 4294967284
+hne✝² : ¬x0.toNat = 4294967283
+hne✝¹ : ¬x0.toNat = 4294967282
+hne✝ : ¬x0.toNat = 4294967281
+hne : ¬x0.toNat = 4294967280
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66672 ≤ (ps.getD k 0#32).toNat
+hpc :
+  Wasm2Lean.Contract.b2n (Wasm2Lean.I32.rel Wasm2Lean.IRelOp.gtU (BitVec.ofNat 32 (x0.toNat % 4294967296)) 59#32) = 0
+⊢ False
+note constant tables under conditions of the path: 4 leaves
+note table index: at most 54, table to 59
+note table index: at most 38, table to 107
+note tables: leaf open: relay.contract.post { scalars := [x0, x1], regions := [] }
+    {
+      ret :=
+        BitVec.ofNat 64
+          ((Wasm2Lean.Contract.bin32 Wasm2Lean.IBinOp.add
+                (BitVec.ofNat 32
+                  (Nat.shiftRight
+                      8673117559134122818178010794747985882523355693015276614765061937870822942706739006335578190686091727518200060364349366278155232326809667683291536491660968570951612680603703897794115033622374752430424395494196224352732399612851527030726731166809578806221152265
+                      (8 *
+                        (Nat.shiftRight
+                            220118679132834746154553073165808086359372432487705772894851780367657871517155612760994493345780748730101102196439647656829017801126507442931715
+                            (8 *
+                              (Wasm2Lean.Contract.bin32 Wasm2Lean.IBinOp.shrU
+                                  (BitVec.ofNat 32
+                                    (Wasm2Lean.Contract.bin32 Wasm2Lean.IBinOp.mul
+                                        (BitVec.ofNat 32 (x0.toNat % 4294967296))
+                                        (BitVec.ofNat 32 (x0.toNat % 4294967296))).toNat)
+                                  6#32).toNat) %
+                          256)) %
+                    256))
+                (BitVec.ofNat 32 (x1.toNat % 4294967296))).toNat %
+            4294967296),
+      regions := [] } =
+  true
+note failed: now all lengths at once
+note a return
+note regions done
+note simp done
+note simp 2 done
+note return done
+note no proof with loops: load outside the memory: x0.toNat * x0.toNat % 4294967296 / 64 + 1072 + 1 ≤ sz
+from [BitVec 64,
+ x0.toNat < 4294967296,
+ BitVec 64,
+ x1.toNat < 4294967296,
+ x0.toNat < 4294967296,
+ x1.toNat < 4294967296,
+ List (Nat × Nat),
+ Type,
+ Wasm2Lean.Host σ,
+ Wasm2Lean.World σ,
+ Nat,
+ Nat,
+ host.indirect = none,
+ 66672 ≤ sz,
+ sz ≤ 4294967296,
+ ¬59 < x0.toNat]
+/tmp/o-relay/Proof.lean:94:0: error: P_relay is not proved

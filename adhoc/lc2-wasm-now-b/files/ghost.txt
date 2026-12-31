@@ -1,0 +1,168 @@
+{
+ "id": "ghost",
+ "sha256": "28cf79bdd50a2d2fa8abcf96c8c9ffc07f87ec5155f1c00870d89b1d95e738cb",
+ "label": "start-data",
+ "cause": "",
+ "seconds": 5.8,
+ "cpu": 6.0,
+ "rss_mb": 1968.55859375,
+ "all_lengths": false,
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "premises": [
+  "the data segments are in memory as in the file, which an earlier call or the host can change"
+ ],
+ "written": []
+}
+proved P_ghost: 74 cases, 3494 ms before the kernel is done
+assumes the start values of globals [], data segments: true
+steps [(bounds, (20, 2)), (kernel case, (17, 1)), (absurdQ, (18, 10)), (address, (1, 1)), (splitGoal, (35, 119)), (allExcluded, (1, 0)), (condNorm, (35, 31)), (facts, (20, 2)), (simpTarget, (35, 246)), (hyps, (56, 384)), (exfalso, (35, 138)), (leaf, (35, 863)), (finish, (17, 847)), (kernel run, (18, 0)), (normalize, (35, 148)), (simpHyps, (35, 161)), (lastAbsurd, (1, 16)), (absurdT, (1, 77)), (search, (24, 0))]
+note tables: the cases first (few values: true)
+note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 2)
+note any contents of the data segments: leaves 2, only steer: true
+note time finish 61 ms
+note any contents of the data segments: leaves 2, only steer: true
+note time finish 47 ms
+note any contents of the data segments: leaves 2, only steer: true
+note time finish 48 ms
+note any contents of the data segments: leaves 2, only steer: true
+note time finish 49 ms
+note any contents of the data segments: leaves 2, only steer: true
+note time finish 49 ms
+note any contents of the data segments: leaves 2, only steer: true
+note time finish 49 ms
+note any contents of the data segments: leaves 2, only steer: true
+note time finish 49 ms
+note any contents of the data segments: leaves 2, only steer: true
+note time finish 49 ms
+note any contents of the data segments: leaves 2, only steer: true
+note time finish 49 ms
+note any contents of the data segments: leaves 2, only steer: true
+note time finish 50 ms
+note any contents of the data segments: leaves 2, only steer: true
+note time finish 50 ms
+note any contents of the data segments: leaves 2, only steer: true
+note time finish 49 ms
+note any contents of the data segments: leaves 2, only steer: true
+note time finish 50 ms
+note any contents of the data segments: leaves 2, only steer: true
+note time finish 50 ms
+note any contents of the data segments: leaves 2, only steer: true
+note time finish 50 ms
+note any contents of the data segments: leaves 2, only steer: true
+note time finish 50 ms
+note any contents of the data segments: leaves 2, only steer: true
+note time finish 48 ms
+note any contents of the data segments: leaves 2, only steer: true
+note time splitGoal 54 ms
+note time leaf 78 ms
+note not excluded: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+x1 : BitVec 64
+ht1 : x1.toNat < 4294967296
+left✝ : x0.toNat < 4294967296
+right✝ : x1.toNat < 4294967296
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hgt : 16 < x0.toNat
+hp : True
+hpc : x0.toNat ≤ 47
+⊢ False
+note time absurdT 77 ms
+steps [(bounds, (37, 4)), (kernel case, (34, 1)), (absurdQ, (34, 17)), (address, (2, 3)), (splitGoal, (38, 399)), (allExcluded, (2, 0)), (condNorm, (38, 33)), (table bound, (1, 4)), (facts, (37, 7)), (simpTarget, (38, 286)), (bounds of the input, (3, 1)), (hyps, (78, 445)), (exfalso, (38, 80)), (leaf, (38, 1007)), (finish, (34, 946)), (kernel run, (36, 2)), (normalize, (38, 128)), (simpHyps, (38, 48)), (lastAbsurd, (2, 44)), (absurdT, (2, 139)), (search, (42, 0))]
+note tables: the cases first (few values: true)
+note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 2)
+note time splitGoal 59 ms
+note time leaf 85 ms
+note not excluded: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+x1 : BitVec 64
+ht1 : x1.toNat < 4294967296
+left✝ : x0.toNat < 4294967296
+right✝ : x1.toNat < 4294967296
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hgt : 16 < x0.toNat
+hp : True
+hpc : x0.toNat ≤ 47
+⊢ False
+note time absurdT 49 ms
+note values at the upper end of x0.toNat
+note time splitGoal 56 ms
+note time leaf 86 ms
+note not excluded: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+x1 : BitVec 64
+ht1 : x1.toNat < 4294967296
+left✝ : x0.toNat < 4294967296
+right✝ : x1.toNat < 4294967296
+hne✝¹⁴ : ¬x0.toNat = 4294967295
+hne✝¹³ : ¬x0.toNat = 4294967294
+hne✝¹² : ¬x0.toNat = 4294967293
+hne✝¹¹ : ¬x0.toNat = 4294967292
+hne✝¹⁰ : ¬x0.toNat = 4294967291
+hne✝⁹ : ¬x0.toNat = 4294967290
+hne✝⁸ : ¬x0.toNat = 4294967289
+hne✝⁷ : ¬x0.toNat = 4294967288
+hne✝⁶ : ¬x0.toNat = 4294967287
+hne✝⁵ : ¬x0.toNat = 4294967286
+hne✝⁴ : ¬x0.toNat = 4294967285
+hne✝³ : ¬x0.toNat = 4294967284
+hne✝² : ¬x0.toNat = 4294967283
+hne✝¹ : ¬x0.toNat = 4294967282
+hne✝ : ¬x0.toNat = 4294967281
+hne : ¬x0.toNat = 4294967280
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hgt : 16 < x0.toNat
+hp : True
+hpc : x0.toNat ≤ 47
+⊢ False
+note time absurdT 90 ms
+note tables: no proof by cases: path not excluded (code 2, Wasm2Lean.Contract.T.o32
+  (Wasm2Lean.IBinOp.add)
+  (Wasm2Lean.Contract.T.o32
+    (Wasm2Lean.IBinOp.shrU)
+    (Wasm2Lean.Contract.T.o32 (Wasm2Lean.IBinOp.mul) (Wasm2Lean.Contract.T.v 32 1) (Wasm2Lean.Contract.T.v 32 1))
+    (Wasm2Lean.Contract.T.c 6))
+  (Wasm2Lean.Contract.T.c 1024)): x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+x1 : BitVec 64
+ht1 : x1.toNat < 4294967296
+left✝ : x0.toNat < 4294967296
+right✝ : x1.toNat < 4294967296
+hgt : ¬x0.toNat ≤ 16
+hne✝¹⁴ : ¬x0.toNat = 4294967295
+hne✝¹³ : ¬x0.toNat = 4294967294
+hne✝¹² : ¬x0.toNat = 4294967293
+hne✝¹¹ : ¬x0.toNat = 4294967292
+hne✝¹⁰ : ¬x0.toNat = 4294967291
+hne✝⁹ : ¬x0.toNat = 4294967290
+hne✝⁸ : ¬x0.toNat = 4294967289
+hne✝⁷ : ¬x0.toNat = 4294967288
+hne✝⁶ : ¬x0.toNat = 4294967287
+hne✝⁵ : ¬x0.toNat = 4294967286
+hne✝⁴ : ¬x0.toNat = 4294967285
+hne✝³ : ¬x0.toNat = 4294967284
+hne✝² : ¬x0.toNat = 4294967283
+hne✝¹ : ¬x0.toNat = 4294967282
+hne✝ : ¬x0.toNat = 4294967281
+hne : ¬x0.toNat = 4294967280
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66624 ≤ (ps.getD k 0#32).toNat
+hpc :
+  Wasm2Lean.Contract.b2n (Wasm2Lean.I32.rel Wasm2Lean.IRelOp.gtU (BitVec.ofNat 32 (x0.toNat % 4294967296)) 47#32) = 0
+⊢ False
+note constant tables under conditions of the path: 4 leaves
+note time splitGoal 55 ms
+note time leaf 81 ms
+note table index: at most 34, table to 49
+note time splitGoal 56 ms
+note time leaf 92 ms
+note time splitGoal 46 ms
+note time leaf 82 ms
+note time finish 264 ms
