@@ -1,0 +1,279 @@
+test_account (__main__.Rounds.test_account) ... /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/bench/test_rounds.py:106: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp4sb15hch/c/Contract.lean' mode='w' encoding='UTF-8'>
+  open(os.path.join(d, 'Contract.lean'), 'w').write(text)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/bench/test_rounds.py:107: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp4sb15hch/c/contract.json' mode='w' encoding='UTF-8'>
+  json.dump({'id': i, 'params': [{'name': r, 'kind': 'region'} for r in rg], 'returns': 'u32'}, open(os.path.join(d, 'contract.json'), 'w'))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/wasm2lean/contract.py:118: ResourceWarning: unclosed file <_io.BufferedReader name='/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/bench/contracts/example-rounds/rounds.wasm'>
+  data = open(wasm, 'rb').read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/wasm2lean/contract.py:119: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp4sb15hch/c/contract.json' mode='r' encoding='UTF-8'>
+  c = json.load(open(os.path.join(cdir, 'contract.json')))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/wasm2lean/contract.py:165: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp4sb15hch/out/Proof.lean' mode='w' encoding='UTF-8'>
+  open(lf, 'w').write(src)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/wasm2lean/contract.py:171: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp4sb15hch/out/lean.log' mode='w' encoding='UTF-8'>
+  open(os.path.join(out, 'lean.log'), 'w').write(r['out'])
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/bench/test_rounds.py:110: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp4sb15hch/out/lean.log' mode='r' encoding='UTF-8'>
+  r['log'] = open(log).read() if os.path.exists(log) else ''
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+Years {'id': 'Years', 'label': 'inconclusive', 'cause': 'no proof by rounds steps [(hyps, (2, 64))] note time hyps 50 ms note round 0 note round 1 note round 2 note round 3 note round 4 note round 5 note the precondition ends the loop note round 6 note the precondition ends the loop note round 7 note the precondition ends the loop note round 8 note the pr', 'seconds': 4.2, 'cpu': 4.3, 'rss_mb': 2033.48046875, 'all_lengths': False, 'by_rounds': False}
+FAIL
+test_table_at_the_end (__main__.Rounds.test_table_at_the_end) ... /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/bench/test_rounds.py:106: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpjq3_dntc/c/Contract.lean' mode='w' encoding='UTF-8'>
+  open(os.path.join(d, 'Contract.lean'), 'w').write(text)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/bench/test_rounds.py:107: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpjq3_dntc/c/contract.json' mode='w' encoding='UTF-8'>
+  json.dump({'id': i, 'params': [{'name': r, 'kind': 'region'} for r in rg], 'returns': 'u32'}, open(os.path.join(d, 'contract.json'), 'w'))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/wasm2lean/contract.py:118: ResourceWarning: unclosed file <_io.BufferedReader name='/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/bench/contracts/example-rounds/rounds.wasm'>
+  data = open(wasm, 'rb').read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/wasm2lean/contract.py:119: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpjq3_dntc/c/contract.json' mode='r' encoding='UTF-8'>
+  c = json.load(open(os.path.join(cdir, 'contract.json')))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/wasm2lean/contract.py:165: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpjq3_dntc/out/Proof.lean' mode='w' encoding='UTF-8'>
+  open(lf, 'w').write(src)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/wasm2lean/contract.py:171: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpjq3_dntc/out/lean.log' mode='w' encoding='UTF-8'>
+  open(os.path.join(out, 'lean.log'), 'w').write(r['out'])
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/bench/test_rounds.py:110: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpjq3_dntc/out/lean.log' mode='r' encoding='UTF-8'>
+  r['log'] = open(log).read() if os.path.exists(log) else ''
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+Tank {'id': 'Tank', 'label': 'inconclusive', 'cause': 'time limit', 'seconds': 149.8, 'cpu': 149.7, 'rss_mb': 3739.16015625, 'all_lengths': False, 'by_rounds': False}
+FAIL
+test_clock_with_a_carry (__main__.Rounds.test_clock_with_a_carry) ... /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/bench/test_rounds.py:106: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpo043m_sj/c/Contract.lean' mode='w' encoding='UTF-8'>
+  open(os.path.join(d, 'Contract.lean'), 'w').write(text)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/bench/test_rounds.py:107: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpo043m_sj/c/contract.json' mode='w' encoding='UTF-8'>
+  json.dump({'id': i, 'params': [{'name': r, 'kind': 'region'} for r in rg], 'returns': 'u32'}, open(os.path.join(d, 'contract.json'), 'w'))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/wasm2lean/contract.py:118: ResourceWarning: unclosed file <_io.BufferedReader name='/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/bench/contracts/example-rounds/rounds.wasm'>
+  data = open(wasm, 'rb').read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/wasm2lean/contract.py:119: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpo043m_sj/c/contract.json' mode='r' encoding='UTF-8'>
+  c = json.load(open(os.path.join(cdir, 'contract.json')))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/wasm2lean/contract.py:165: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpo043m_sj/out/Proof.lean' mode='w' encoding='UTF-8'>
+  open(lf, 'w').write(src)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/wasm2lean/contract.py:171: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpo043m_sj/out/lean.log' mode='w' encoding='UTF-8'>
+  open(os.path.join(out, 'lean.log'), 'w').write(r['out'])
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/bench/test_rounds.py:110: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpo043m_sj/out/lean.log' mode='r' encoding='UTF-8'>
+  r['log'] = open(log).read() if os.path.exists(log) else ''
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+Ticks {'id': 'Ticks', 'label': 'inconclusive', 'cause': 'no proof by rounds steps [(hyps, (2, 68))] note time hyps 50 ms note round 0 note round 1 note round 2 note round 3 note round 4 note round 5 note the precondition ends the loop note round 6 note the precondition ends the loop note round 7 note the precondition ends the loop note round 8 note the pr', 'seconds': 6.4, 'cpu': 6.5, 'rss_mb': 2048.1953125, 'all_lengths': False, 'by_rounds': False}
+FAIL
+
+======================================================================
+FAIL: test_account (__main__.Rounds.test_account)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/bench/test_rounds.py", line 128, in test_account
+    def test_account(self): self.assertTrue(self.proved('Years', 'unconditional')['by_rounds'])
+                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/bench/test_rounds.py", line 117, in proved
+    self.assertEqual(r['label'], label, r['cause'] + '\n' + r['log'][-3000:])
+AssertionError: 'inconclusive' != 'unconditional'
+- inconclusive
++ unconditional
+ : no proof by rounds steps [(hyps, (2, 64))] note time hyps 50 ms note round 0 note round 1 note round 2 note round 3 note round 4 note round 5 note the precondition ends the loop note round 6 note the precondition ends the loop note round 7 note the precondition ends the loop note round 8 note the pr
+/tmp/tmp4sb15hch/out/Proof.lean:111:0: error: no proof by rounds
+steps [(hyps, (2, 64))]
+note time hyps 50 ms
+note round 0
+note round 1
+note round 2
+note round 3
+note round 4
+note round 5
+note the precondition ends the loop
+note round 6
+note the precondition ends the loop
+note round 7
+note the precondition ends the loop
+note round 8
+note the precondition ends the loop
+note round 9
+note the precondition ends the loop
+note round 10
+note the precondition ends the loop
+note round 11
+note the precondition ends the loop
+note round 12
+note the precondition ends the loop
+note round 13
+note the precondition ends the loop
+note round 14
+note the precondition ends the loop
+note round 15
+note the precondition ends the loop
+note round 16
+note the precondition ends the loop
+note round 17
+note the precondition ends the loop
+note round 18
+note the precondition ends the loop
+note round 19
+note the precondition ends the loop
+note round 20
+note the precondition ends the loop
+note round 21
+note the precondition ends the loop
+note round 22
+note the precondition ends the loop
+note round 23
+note the precondition ends the loop
+note round 24
+note the precondition ends the loop
+note round 25
+note the precondition ends the loop
+note round 26
+note the precondition ends the loop
+note round 27
+note the precondition ends the loop
+note round 28
+note the precondition ends the loop
+note round 29
+note the precondition ends the loop
+note round 30
+note the precondition ends the loop
+note round 31
+note the precondition ends the loop
+note round 32
+note the precondition ends the loop
+note round 33
+note the precondition ends the loop
+note round 34
+note the precondition ends the loop
+note round 35
+note the precondition ends the loop
+note round 36
+note the precondition ends the loop
+note round 37
+note the precondition ends the loop
+note round 38
+note the precondition ends the loop
+note round 39
+note the precondition ends the loop
+note no proof by rounds: too many rounds of a loop without a summary
+/tmp/tmp4sb15hch/out/Proof.lean:113:0: error: P_Years is not proved
+
+
+======================================================================
+FAIL: test_table_at_the_end (__main__.Rounds.test_table_at_the_end)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/bench/test_rounds.py", line 130, in test_table_at_the_end
+    def test_table_at_the_end(self): self.assertTrue(self.proved('Tank', 'start-data')['by_rounds'])
+                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/bench/test_rounds.py", line 117, in proved
+    self.assertEqual(r['label'], label, r['cause'] + '\n' + r['log'][-3000:])
+AssertionError: 'inconclusive' != 'start-data'
+- inconclusive
++ start-data
+ : time limit
+
+
+======================================================================
+FAIL: test_clock_with_a_carry (__main__.Rounds.test_clock_with_a_carry)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/bench/test_rounds.py", line 129, in test_clock_with_a_carry
+    def test_clock_with_a_carry(self): self.proved('Ticks', 'unconditional')
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/bench/test_rounds.py", line 117, in proved
+    self.assertEqual(r['label'], label, r['cause'] + '\n' + r['log'][-3000:])
+AssertionError: 'inconclusive' != 'unconditional'
+- inconclusive
++ unconditional
+ : no proof by rounds steps [(hyps, (2, 68))] note time hyps 50 ms note round 0 note round 1 note round 2 note round 3 note round 4 note round 5 note the precondition ends the loop note round 6 note the precondition ends the loop note round 7 note the precondition ends the loop note round 8 note the pr
+/tmp/tmpo043m_sj/out/Proof.lean:111:0: error: no proof by rounds
+steps [(hyps, (2, 68))]
+note time hyps 50 ms
+note round 0
+note round 1
+note round 2
+note round 3
+note round 4
+note round 5
+note the precondition ends the loop
+note round 6
+note the precondition ends the loop
+note round 7
+note the precondition ends the loop
+note round 8
+note the precondition ends the loop
+note round 9
+note the precondition ends the loop
+note round 10
+note the precondition ends the loop
+note round 11
+note the precondition ends the loop
+note round 12
+note the precondition ends the loop
+note round 13
+note the precondition ends the loop
+note round 14
+note the precondition ends the loop
+note round 15
+note the precondition ends the loop
+note round 16
+note the precondition ends the loop
+note round 17
+note the precondition ends the loop
+note round 18
+note the precondition ends the loop
+note round 19
+note the precondition ends the loop
+note round 20
+note the precondition ends the loop
+note round 21
+note the precondition ends the loop
+note round 22
+note the precondition ends the loop
+note round 23
+note the precondition ends the loop
+note round 24
+note the precondition ends the loop
+note round 25
+note the precondition ends the loop
+note round 26
+note the precondition ends the loop
+note round 27
+note the precondition ends the loop
+note round 28
+note the precondition ends the loop
+note round 29
+note the precondition ends the loop
+note round 30
+note the precondition ends the loop
+note round 31
+note the precondition ends the loop
+note round 32
+note the precondition ends the loop
+note round 33
+note the precondition ends the loop
+note round 34
+note the precondition ends the loop
+note round 35
+note the precondition ends the loop
+note round 36
+note the precondition ends the loop
+note round 37
+note the precondition ends the loop
+note round 38
+note the precondition ends the loop
+note round 39
+note the precondition ends the loop
+note no proof by rounds: too many rounds of a loop without a summary
+/tmp/tmpo043m_sj/out/Proof.lean:113:0: error: P_Ticks is not proved
+
+
+----------------------------------------------------------------------
+Ran 3 tests in 161.371s
+
+FAILED (failures=3)

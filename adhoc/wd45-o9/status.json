@@ -1,0 +1,37 @@
+{
+ "name": "wd45-o9",
+ "tool": "wasm2lean",
+ "tool_commit": "86af5ddac13163ec2ca814fd90960d544dde0b61",
+ "script": "scratch/own.sh",
+ "stage": "script",
+ "args": [
+  "rounds",
+  "Rounds.test_account",
+  "Rounds.test_table_at_the_end",
+  "Rounds.test_clock_with_a_carry"
+ ],
+ "build": false,
+ "minutes": 20,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 1,
+ "timed_out": false,
+ "seconds": 255.0,
+ "lines_total": 9,
+ "output_bytes_total": 1279,
+ "memory_limit_mb": 6144,
+ "peak_mb": 1874,
+ "cgroup_peak_mb": 2246,
+ "oom_kills": 0,
+ "lines_left_out": 4,
+ "lines_published": 7,
+ "files": [
+  "log2.txt",
+  "test.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53053015876,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53053015876",
+ "runner_result": "success"
+}
