@@ -1,0 +1,225 @@
+817359 note time hyps 69 ms
+817588 note round 0
+817708 note round 1
+817831 note round 2
+817949 note round 3
+818049 note round 4
+818146 note round 5
+818224 note the precondition ends the loop
+818229 note a return
+818308 note regions done
+818700 note a return
+818749 note regions done
+818868 note a return
+818917 note regions done
+819032 note a return
+819081 note regions done
+819192 note a return
+819240 note regions done
+819340 note clock [(omega all, (55, 177186)),
+ (precondition, (6, 566841)),
+ (frame, (5, 22353)),
+ (tac, (1, 871)),
+ (postcondition, (5, 794555)),
+ (omega near, (101, 201454)),
+ (alone, (10, 0)),
+ (rule, (263, 36453)),
+ (omega no, (10, 0)),
+ (close, (10, 25631))]
+819340 note loops: 0 summaries, 0 trial runs, 6 rounds unrolled, 140 steps
+819340 note run done
+819361 note proof of 81176 terms
+819392 note ranges put in
+819392 note time rounds 2008 ms
+823548 note time hyps 368 ms
+823832 note time hyps 283 ms
+823990 note no proof by rounds: needs a start value: the data segments
+824447 note time hyps 288 ms
+824729 note time hyps 282 ms
+824852 note a table of 8 bytes
+824858 note a return
+824873 note regions done
+824970 note no proof by rounds: postcondition: w✝ 0 =
+  BitVec.ofNat 8
+    (if CC2Lean.le [w✝ 0, w✝ 1, w✝ 2, w✝ 3, w✝ 4, w✝ 5, w✝ 6, w✝ 7] < 2 ^ 45 - 1 then
+      CC2Lean.le [w✝ 0, w✝ 1, w✝ 2, w✝ 3, w✝ 4, w✝ 5, w✝ 6, w✝ 7]
+    else Tank.level (Tank.hour (CC2Lean.le [w✝ 0, w✝ 1, w✝ 2, w✝ 3, w✝ 4, w✝ 5, w✝ 6, w✝ 7])) 5)
+826469 note time hyps 70 ms
+826703 note round 0
+826822 note round 1
+826912 note round 2
+826995 note round 3
+827084 note round 4
+827169 note round 5
+827258 note round 6
+827347 note round 7
+827437 note round 8
+827534 note round 9
+827626 note round 10
+827719 note round 11
+827814 note round 12
+827909 note round 13
+828005 note round 14
+828103 note round 15
+828203 note round 16
+828310 note round 17
+828412 note round 18
+828517 note round 19
+828622 note round 20
+828728 note round 21
+828837 note round 22
+828947 note round 23
+829059 note round 24
+829171 note round 25
+829286 note round 26
+829401 note round 27
+829518 note round 28
+829636 note round 29
+829755 note round 30
+829877 note round 31
+830001 note round 32
+830126 note round 33
+830254 note round 34
+830395 note round 35
+830528 note round 36
+830662 note round 37
+830797 note round 38
+830934 note round 39
+831087 note no proof by rounds: too many rounds of a loop without a summary
+832644 note time hyps 76 ms
+833030 note round 0
+833243 note round 1
+833410 note round 2
+833575 note round 3
+833742 note round 4
+833902 note round 5
+834065 note round 6
+834234 note round 7
+834399 note round 8
+834564 note round 9
+834730 note round 10
+834898 note round 11
+835070 note round 12
+835241 note round 13
+835423 note round 14
+835600 note round 15
+835776 note round 16
+835955 note round 17
+836133 note round 18
+836313 note round 19
+836493 note round 20
+836672 note round 21
+836854 note round 22
+837038 note round 23
+837223 note round 24
+837410 note round 25
+837603 note round 26
+837797 note round 27
+837992 note round 28
+838200 note round 29
+838395 note round 30
+838595 note round 31
+838792 note round 32
+838990 note round 33
+839188 note round 34
+839389 note round 35
+839593 note round 36
+839799 note round 37
+840003 note round 38
+840210 note round 39
+840434 note no proof by rounds: too many rounds of a loop without a summary
+842029 note time hyps 75 ms
+842408 note round 0
+842616 note round 1
+842820 note round 2
+843023 note round 3
+843201 note round 4
+843380 note round 5
+843538 note the precondition ends the loop
+843545 note a return
+843884 note regions done
+844415 note a return
+844651 note regions done
+844895 note a return
+845130 note regions done
+845380 note a return
+845617 note regions done
+845858 note a return
+846084 note regions done
+846301 note clock [(omega all, (180, 916354)),
+ (precondition, (6, 1048283)),
+ (frame, (5, 45070)),
+ (tac, (1, 896)),
+ (postcondition, (5, 1380022)),
+ (omega near, (284, 503570)),
+ (alone, (10, 0)),
+ (rule, (345, 51260)),
+ (omega no, (10, 0)),
+ (close, (10, 74653))]
+846301 note loops: 0 summaries, 0 trial runs, 6 rounds unrolled, 181 steps
+846301 note run done
+846342 note proof of 138404 terms
+846398 note ranges put in
+846398 note time rounds 4337 ms
+851036 note time hyps 49 ms
+851248 note round 0
+851275 note round 1
+851293 note round 2
+851311 note round 3
+851335 note round 4
+851355 note round 5
+851377 note round 6
+851401 note round 7
+851425 note round 8
+851453 note round 9
+851480 note round 10
+851508 note round 11
+851538 note round 12
+851569 note round 13
+851600 note round 14
+851633 note round 15
+851667 note round 16
+851708 note round 17
+851745 note round 18
+851783 note round 19
+851824 note round 20
+851865 note round 21
+851908 note round 22
+851951 note round 23
+851996 note round 24
+852043 note round 25
+852090 note round 26
+852139 note round 27
+852191 note round 28
+852244 note round 29
+852298 note round 30
+852354 note round 31
+852412 note round 32
+852471 note round 33
+852531 note round 34
+852604 note round 35
+852667 note round 36
+852732 note round 37
+852799 note round 38
+852867 note round 39
+852951 note no proof by rounds: too many rounds of a loop without a summary
+854453 note time hyps 70 ms
+854683 note round 0
+854803 note round 1
+854930 note round 2
+855049 note round 3
+855148 note round 4
+855247 note round 5
+855327 note the precondition ends the loop
+855333 note a return
+855412 note regions done
+855511 note no proof by rounds: postcondition: False
+857312 note time hyps 358 ms
+857593 note time hyps 281 ms
+857748 note no proof by rounds: needs a start value: the data segments
+858193 note time hyps 279 ms
+858476 note time hyps 283 ms
+858596 note a table of 8 bytes
+858602 note a return
+858616 note regions done
+865920 note no proof by rounds: postcondition: w✝ 7 = BitVec.ofNat 8 (x✝² / 256 / 256 / 256 / 256 / 256 / 256 / 256)

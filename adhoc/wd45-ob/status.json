@@ -1,0 +1,34 @@
+{
+ "name": "wd45-ob",
+ "tool": "wasm2lean",
+ "tool_commit": "1e0d68438cc36e8f83801b89de0ff9dadfa73a16",
+ "script": "scratch/own.sh",
+ "stage": "script",
+ "args": [
+  "rounds"
+ ],
+ "build": false,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 1,
+ "timed_out": false,
+ "seconds": 179.2,
+ "lines_total": 12,
+ "output_bytes_total": 3062,
+ "memory_limit_mb": 6144,
+ "peak_mb": 921,
+ "cgroup_peak_mb": 1194,
+ "oom_kills": 0,
+ "lines_left_out": 9,
+ "lines_published": 5,
+ "files": [
+  "log2.txt",
+  "test.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53054528308,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53054528308",
+ "runner_result": "success"
+}
