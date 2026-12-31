@@ -1,0 +1,37 @@
+{
+ "name": "rw45b-ok-b",
+ "tool": "wasm2lean",
+ "tool_commit": "6acd6e2c2f764138c5a5a61c7c09102d9fd070a7",
+ "script": "scratch/run.sh",
+ "stage": "script",
+ "args": [
+  "ok_one",
+  "ok_two",
+  "ok_export"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V74 80-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 7.3,
+ "lines_total": 3,
+ "output_bytes_total": 132,
+ "memory_limit_mb": 6144,
+ "peak_mb": 96,
+ "cgroup_peak_mb": 149,
+ "oom_kills": 0,
+ "lines_left_out": 3,
+ "lines_published": 1,
+ "files": [
+  "ok_export.txt",
+  "ok_one.txt",
+  "ok_two.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53001948367,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53001948367",
+ "runner_result": "success"
+}
