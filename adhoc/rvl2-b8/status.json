@@ -1,0 +1,34 @@
+{
+ "name": "rvl2-b8",
+ "tool": "rv2lean",
+ "tool_commit": "7055cd13447354392d4dcee77ce708b7583f026c",
+ "script": "scratch/build.sh",
+ "stage": "script",
+ "args": [
+  "gate"
+ ],
+ "build": false,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 106.0,
+ "lines_total": 2,
+ "output_bytes_total": 20,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2496,
+ "cgroup_peak_mb": 2913,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 2,
+ "files": [
+  "build.txt",
+  "gate.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52955317979,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/52955317979",
+ "runner_result": "success"
+}

@@ -1,0 +1,210 @@
+Build completed successfully (22 jobs).
+{
+ "id": "gate",
+ "elf_sha256": "4950d4e7909eeae67e28291d8eeb03840afbcbaa403999b61c1647f8e27e0e6f",
+ "label": "inconclusive",
+ "cause": "proof: contract_arith: open case left v0\u271d v1\u271d : BitVec 64 r0\u271d r1\u271d : List (BitVec 8) p0\u271d p1\u271d : Nat s\u271d : Machine.RiscV.State f\u271d\u00b9\u00b2 : r0\u271d.length = v1\u271d.toNat f\u271d\u00b9\u00b9 : v1\u271d.toNat \u2264 r1\u271d.length f\u271d\u00b9\u2070 : look s\u271d 2 % 16 = 0 f\u271d\u2079 : look s\u271d 2 \u2264 s\u271d.memory.length f\u271d\u2078 : s\u271d.memory.length \u2264 4294967296 f\u271d\u2077 : p0\u271d + r0\u271d.length < 4294967296 f\u271d\u2076 : p1\u271d + r1\u271d.length < 4294967296 f\u271d\u2075 : 0 < p0\u271d f\u271d\u2074 : 0 < p1\u271d f\u271d\u00b3 : V.and p0\u271d (V.add (V.s",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 1,
+  "loops": 1,
+  "ms": 30084,
+  "omega": 87,
+  "omega_ms": 484,
+  "paths": 3,
+  "steps": 23,
+  "written": []
+ },
+ "run": {
+  "frame": 0,
+  "leaf_ms": 3271,
+  "loaded": [],
+  "loop_trials": 1,
+  "loops": 1,
+  "ms": 36242,
+  "omega": 97,
+  "omega_ms": 669,
+  "paths": 3,
+  "steps": 23,
+  "written": []
+ },
+ "seconds": 73.3
+}
+{
+ "id": "gate",
+ "elf_sha256": "4950d4e7909eeae67e28291d8eeb03840afbcbaa403999b61c1647f8e27e0e6f",
+ "label": "inconclusive",
+ "cause": "proof: contract_arith: open case left v0\u271d v1\u271d : BitVec 64 r0\u271d r1\u271d : List (BitVec 8) p0\u271d p1\u271d : Nat s\u271d : Machine.RiscV.State f\u271d\u00b9\u00b2 : r0\u271d.length = v1\u271d.toNat f\u271d\u00b9\u00b9 : v1\u271d.toNat \u2264 r1\u271d.length f\u271d\u00b9\u2070 : look s\u271d 2 % 16 = 0 f\u271d\u2079 : look s\u271d 2 \u2264 s\u271d.memory.length f\u271d\u2078 : s\u271d.memory.length \u2264 4294967296 f\u271d\u2077 : p0\u271d + r0\u271d.length < 4294967296 f\u271d\u2076 : p1\u271d + r1\u271d.length < 4294967296 f\u271d\u2075 : 0 < p0\u271d f\u271d\u2074 : 0 < p1\u271d f\u271d\u00b3 : V.and p0\u271d (V.add (V.s",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 1,
+  "loops": 1,
+  "ms": 30084,
+  "omega": 87,
+  "omega_ms": 484,
+  "paths": 3,
+  "steps": 23,
+  "written": []
+ },
+ "run": {
+  "frame": 0,
+  "leaf_ms": 3271,
+  "loaded": [],
+  "loop_trials": 1,
+  "loops": 1,
+  "ms": 36242,
+  "omega": 97,
+  "omega_ms": 669,
+  "paths": 3,
+  "steps": 23,
+  "written": []
+ },
+ "seconds": 73.3
+}
+-- build/loops/gate/out/gate.contract.log
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/build/loops/gate/out/Contractgate.lean:5:5: warning: Variable name `on` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _on
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/build/loops/gate/out/Contractgate.lean:8:9: warning: Variable name `n` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _n
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+-- build/loops/gate/out/gate.log
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/build/loops/gate/out/Meetsgate.lean:28:33: error: contract_arith: open
+case left
+v0✝ v1✝ : BitVec 64
+r0✝ r1✝ : List (BitVec 8)
+p0✝ p1✝ : Nat
+s✝ : Machine.RiscV.State
+f✝¹² : r0✝.length = v1✝.toNat
+f✝¹¹ : v1✝.toNat ≤ r1✝.length
+f✝¹⁰ : look s✝ 2 % 16 = 0
+f✝⁹ : look s✝ 2 ≤ s✝.memory.length
+f✝⁸ : s✝.memory.length ≤ 4294967296
+f✝⁷ : p0✝ + r0✝.length < 4294967296
+f✝⁶ : p1✝ + r1✝.length < 4294967296
+f✝⁵ : 0 < p0✝
+f✝⁴ : 0 < p1✝
+f✝³ : V.and p0✝ (V.add (V.sltu v0✝.toNat 1) 4294967295) = 0
+f✝² : True
+f✝¹ : r0✝ = [] ∨ p0✝ + r0✝.length ≤ s✝.memory.length
+f✝ : r1✝ = [] ∨ p1✝ + r1✝.length ≤ s✝.memory.length
+hpre✝ : r0✝.length = v1✝.toNat ∧ v1✝.toNat ≤ r1✝.length
+⊢ v0✝.toNat = 0
+omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  0 ≤ g ≤ 268435455
+  f ≥ 1
+  e ≥ 1
+  d ≥ 0
+  d + f ≤ 4294967295
+  0 ≤ c ≤ 18446744073709551615
+  c - d ≤ 0
+  c + e ≤ 4294967295
+  0 ≤ b ≤ 4294967296
+  b - 16*g ≥ 0
+  1 ≤ a ≤ 18446744073709551615
+where
+ a := ↑x0
+ b := ↑x7
+ c := ↑x6
+ d := ↑x10
+ e := ↑x5
+ f := ↑x9
+ g := ↑x17 / 16
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/build/loops/gate/out/Meetsgate.lean:28:33: error: contract_arith: open
+case right
+v0✝ v1✝ : BitVec 64
+r0✝ r1✝ : List (BitVec 8)
+p0✝ p1✝ : Nat
+s✝ : Machine.RiscV.State
+f✝¹² : r0✝.length = v1✝.toNat
+f✝¹¹ : v1✝.toNat ≤ r1✝.length
+f✝¹⁰ : look s✝ 2 % 16 = 0
+f✝⁹ : look s✝ 2 ≤ s✝.memory.length
+f✝⁸ : s✝.memory.length ≤ 4294967296
+f✝⁷ : p0✝ + r0✝.length < 4294967296
+f✝⁶ : p1✝ + r1✝.length < 4294967296
+f✝⁵ : 0 < p0✝
+f✝⁴ : 0 < p1✝
+f✝³ : V.and p0✝ (V.add (V.sltu v0✝.toNat 1) 4294967295) = 0
+f✝² : True
+f✝¹ : r0✝ = [] ∨ p0✝ + r0✝.length ≤ s✝.memory.length
+f✝ : r1✝ = [] ∨ p1✝ + r1✝.length ≤ s✝.memory.length
+hpre✝ : r0✝.length = v1✝.toNat ∧ v1✝.toNat ≤ r1✝.length
+⊢ ¬v0✝.toNat = 0 → r1✝ = r0✝ ++ List.drop r0✝.length r1✝
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/build/loops/gate/out/Meetsgate.lean:28:33: error: contract_arith: open
+v0✝ : BitVec 64
+r0✝ r1✝ : List (BitVec 8)
+p0✝ p1✝ : Nat
+s✝ : Machine.RiscV.State
+f✝¹⁴ : look s✝ 2 % 16 = 0
+f✝¹³ : look s✝ 2 ≤ s✝.memory.length
+f✝¹² : s✝.memory.length ≤ 4294967296
+f✝¹¹ : p0✝ + r0✝.length < 4294967296
+f✝¹⁰ : p1✝ + r1✝.length < 4294967296
+f✝⁹ : 0 < p0✝
+f✝⁸ : 0 < p1✝
+f✝⁷ : ¬V.and p0✝ (V.add (V.sltu v0✝.toNat 1) 4294967295) = 0
+f✝⁶ : True
+f✝⁵ : r0✝ = [] ∨ p0✝ + r0✝.length ≤ s✝.memory.length
+f✝⁴ : r1✝ = [] ∨ p1✝ + r1✝.length ≤ s✝.memory.length
+f✝³ f✝² : r0✝ = []
+f✝¹ f✝ hpre✝ : True
+⊢ ¬v0✝.toNat = 0
+omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  g ≥ 1
+  0 ≤ f ≤ 268435455
+  e ≥ 0
+  d ≥ 1
+  d + e ≤ 4294967295
+  c ≥ 0
+  b ≥ 1
+  b + c ≤ 4294967295
+  0 ≤ a ≤ 4294967296
+  a - 16*f ≥ 0
+where
+ a := ↑x7
+ b := ↑x5
+ c := ↑x6
+ d := ↑x9
+ e := ↑x10
+ f := ↑x14 / 16
+ g := ↑x2
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/build/loops/gate/out/Meetsgate.lean:28:33: error: contract_arith: open
+case right
+v0✝ v1✝ : BitVec 64
+r0✝ r1✝ : List (BitVec 8)
+p0✝ p1✝ : Nat
+s✝ : Machine.RiscV.State
+f✝¹² : r0✝.length = v1✝.toNat
+f✝¹¹ : v1✝.toNat ≤ r1✝.length
+f✝¹⁰ : look s✝ 2 % 16 = 0
+f✝⁹ : look s✝ 2 ≤ s✝.memory.length
+f✝⁸ : s✝.memory.length ≤ 4294967296
+f✝⁷ : p0✝ + r0✝.length < 4294967296
+f✝⁶ : p1✝ + r1✝.length < 4294967296
+f✝⁵ : 0 < p0✝
+f✝⁴ : 0 < p1✝
+f✝³ : V.sltu v0✝.toNat 1 = 1
+f✝² : True
+f✝¹ : r0✝ = [] ∨ p0✝ + r0✝.length ≤ s✝.memory.length
+f✝ : r1✝ = [] ∨ p1✝ + r1✝.length ≤ s✝.memory.length
+hpre✝ : r0✝.length = v1✝.toNat ∧ v1✝.toNat ≤ r1✝.length
+⊢ ¬v0✝.toNat = 0 → r1✝ = r0✝ ++ List.drop r0✝.length r1✝
+contract-run {"frame":0,"leaf_ms":3271,"loaded":[],"loop_trials":1,"loops":1,"ms":36242,"omega":97,"omega_ms":669,"paths":3,"steps":23,"written":[]}
+'RV2Lean.Meetsgate.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'RV2Lean.Meetsgate.inhabited' depends on axioms: [propext, Classical.choice, Quot.sound]
+-- build/loops/gate/out/gate.probe.log
+contract-run {"frame":0,"leaf_ms":0,"loaded":[],"loop_trials":1,"loops":1,"ms":30084,"omega":87,"omega_ms":484,"paths":3,"steps":23,"written":[]}
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/build/loops/gate/out/Probegate.lean:23:8: warning: declaration uses `sorry`
