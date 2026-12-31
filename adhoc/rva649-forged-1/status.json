@@ -1,0 +1,33 @@
+{
+ "name": "rva649-forged-1",
+ "tool": "arm2lean",
+ "tool_commit": "ccb859c4fa1fff8c823e546b977a5483fc545930",
+ "script": "scratch/review-a64-9/run.sh",
+ "stage": "script",
+ "args": [
+  "forged"
+ ],
+ "build": true,
+ "minutes": 30,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V74 80-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 143.7,
+ "lines_total": 26,
+ "output_bytes_total": 6172,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2309,
+ "cgroup_peak_mb": 2380,
+ "oom_kills": 0,
+ "lines_left_out": 25,
+ "lines_published": 3,
+ "files": [
+  "probes.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53005270469,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53005270469",
+ "runner_result": "success"
+}
