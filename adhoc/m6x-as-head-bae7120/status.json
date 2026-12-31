@@ -1,0 +1,36 @@
+{
+ "name": "m6x-as-head-bae7120",
+ "tool": "cortexm2lean",
+ "tool_commit": "bae71201df5ecda8e01bf0af185c904186d143e1",
+ "script": "scratch/m6x.sh",
+ "stage": "script",
+ "args": [
+  "all_short"
+ ],
+ "build": true,
+ "minutes": 14,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 47.6,
+ "lines_total": 2,
+ "output_bytes_total": 102,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2424,
+ "cgroup_peak_mb": 2531,
+ "oom_kills": 0,
+ "lines_left_out": 2,
+ "lines_published": 1,
+ "files": [
+  "all_short-armv6m-calls.txt",
+  "all_short-armv6m.txt",
+  "all_short-armv7m-calls.txt",
+  "all_short-armv7m.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52965282941,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/52965282941",
+ "runner_result": "success"
+}

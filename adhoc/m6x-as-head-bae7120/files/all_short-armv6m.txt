@@ -1,0 +1,16 @@
+diag call attempt starts at 1310638 ms after 5 steps
+diag call joined with 33 paths at 1316150 ms after 354 steps
+diag call attempt starts at 1316295 ms after 358 steps
+diag path number 1 ends at 1316425 ms after 360 steps and its goals took 120 ms
+diag call joined with 33 paths at 1322897 ms after 707 steps
+diag call attempt starts at 1323073 ms after 710 steps
+diag call joined with 33 paths at 1330040 ms after 1059 steps
+loops: 0 summaries, 0 trial runs, at most 1 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; Classical.choice, Quot.sound, propext
+callable; no data; Classical.choice, Quot.sound, propext
+
+{"seconds": 25.6, "peak_mb": 2040, "callable": true, "check_seconds": 4.4, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "660e0ce6fd5800404d2afe42cab2ba0b3cf1ddfb9e3d04266d92fff301dd8987", "bytes_checked": 122, "prover_sha256": "490e93315c2439bdceeca8d7c6f9d49975eec423a177716efb4097722e43be45", "prover_commit": "0acbdc4fcab1178a5f7edb1f7f25b8b5057a376c", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.VXkNJxuU71/Proof/Image_callable.lean
