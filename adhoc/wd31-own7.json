@@ -1,0 +1,13 @@
+{
+ "tool": "wasm2lean",
+ "commit": "018fb34e7f361b38cce9084312d37d7ea82fa557",
+ "script": "scratch/own.sh",
+ "args": [
+  "bench/contracts/example-runs",
+  "runs",
+  "core_drill",
+  "valve_frame"
+ ],
+ "build": true,
+ "minutes": 20
+}
