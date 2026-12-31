@@ -1,0 +1,34 @@
+{
+ "name": "rvd31-old2",
+ "tool": "rv2lean",
+ "tool_commit": "8db32d63519f1577d04224905ef4691de74ec8e8",
+ "script": "scratch/old.sh",
+ "stage": "script",
+ "args": [
+  "e8b8c578d7058ed12fcfdf362652acd5eeed22d8"
+ ],
+ "build": true,
+ "minutes": 30,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 47.3,
+ "lines_total": 4,
+ "output_bytes_total": 143,
+ "memory_limit_mb": 6144,
+ "peak_mb": 491,
+ "cgroup_peak_mb": 590,
+ "oom_kills": 0,
+ "lines_left_out": 1,
+ "lines_published": 4,
+ "files": [
+  "build.txt",
+  "old.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53036301374,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53036301374",
+ "runner_result": "success"
+}
