@@ -1,0 +1,12 @@
+example veil: exit status 1
+example veil: label conditional, cause start values of globals, claim meets, callable True, seconds 3.9, upgrade_seconds 1.2, peak_mb 1580, check_seconds 2.2
+[3 lines with terms left out]
+example veil_reset: exit status 0
+example veil_reset: label unconditional, claim meets any data, callable True, seconds 1.9, peak_mb 1589, check_seconds 2.3
+[3 lines with terms left out]
+example veil_wrong: exit status 1
+example veil_wrong: label contradicted, claim fails, seconds 4.1, upgrade_seconds 1.2, peak_mb 1567, check_seconds 2.1
+[2 lines with terms left out]
+example relay_bytes: exit status 0
+example relay_bytes: label unconditional, claim meets, callable True, seconds 3.9, peak_mb 1627, check_seconds 2.5
+[4 lines with terms left out]

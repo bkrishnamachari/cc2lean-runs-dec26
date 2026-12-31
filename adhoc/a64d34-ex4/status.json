@@ -1,0 +1,43 @@
+{
+ "name": "a64d34-ex4",
+ "tool": "arm2lean",
+ "tool_commit": "753d3d3c9a2d31d92b834e9343c70118f40e1fb8",
+ "script": "scratch/a64-d34/ex.sh",
+ "stage": "script",
+ "args": [
+  "veil",
+  "veil_reset",
+  "veil_wrong",
+  "relay"
+ ],
+ "build": true,
+ "minutes": 10,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 25.8,
+ "lines_total": 20,
+ "output_bytes_total": 1256,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2320,
+ "cgroup_peak_mb": 2387,
+ "oom_kills": 0,
+ "lines_left_out": 12,
+ "lines_published": 12,
+ "files": [
+  "relay_bytes.steps.txt",
+  "relay_bytes.txt",
+  "veil.steps.txt",
+  "veil.txt",
+  "veil_reset.steps.txt",
+  "veil_reset.txt",
+  "veil_wrong.steps.txt",
+  "veil_wrong.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52953321726,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/52953321726",
+ "runner_result": "success"
+}
