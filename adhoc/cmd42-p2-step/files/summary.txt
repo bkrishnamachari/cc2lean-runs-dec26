@@ -1,0 +1,53 @@
+model name	: AMD EPYC 9V45 96-Core Processor
+step build exit 0
+step armv6m D42 unconditional  168.5 s 2575 MB, check 26.0 s
+step steps splits omegas 119 2 41
+step seconds from first to last event 134.2 threads 2
+step path  wait for path  own   131.9 s  with inner   131.9 s  times 2
+step path  omegaProve     own    22.4 s  with inner    26.9 s  times 4045
+step path  next           own    19.0 s  with inner    19.0 s  times 14224
+step leaf  solveMout      own    13.8 s  with inner    42.5 s  times 66
+step leaf  omegaProve     own    11.4 s  with inner    15.0 s  times 1218
+step leaf  truthProve     own     7.8 s  with inner     7.8 s  times 2916
+step path  iso theorem    own     7.3 s  with inner     7.3 s  times 64
+step path  step           own     6.2 s  with inner    57.3 s  times 14013
+step leaf  solveValue     own     5.5 s  with inner    42.5 s  times 3265
+step path  natFacts       own     4.4 s  with inner     4.4 s  times 6431
+step path  truthProve     own     3.7 s  with inner     3.7 s  times 1390
+step leaf  natFacts       own     3.5 s  with inner     3.5 s  times 2402
+step path  resolve        own     3.1 s  with inner     3.1 s  times 3959
+step leaf  cm_post        own     2.7 s  with inner     3.1 s  times 33
+step path  adopt          own     1.6 s  with inner     1.6 s  times 29837
+step path  decideP        own     0.7 s  with inner     5.4 s  times 2255
+step leaf  leaf           own     0.5 s  with inner    46.1 s  times 33
+step leaf  prepare        own     0.3 s  with inner     2.0 s  times 3167
+step leaf  truth          own     0.3 s  with inner     3.9 s  times 1056
+step leaf  decideP        own     0.3 s  with inner     5.7 s  times 1022
+step path  renorm         own     0.2 s  with inner     0.2 s  times 65
+step path  run            own     0.1 s  with inner   134.2 s  times 1
+step path  evC            own     0.1 s  with inner     0.1 s  times 14224
+step leaf  cm_solve       own     0.0 s  with inner    42.6 s  times 33
+step path  absorb         own     0.0 s  with inner     0.2 s  times 96
+step path  symLoad        own     0.0 s  with inner     0.1 s  times 118
+step leaf  exponents      own     0.0 s  with inner     0.0 s  times 33
+step path  iso share      own     0.0 s  with inner     0.0 s  times 64
+step path  splitFor       own     0.0 s  with inner     0.2 s  times 2
+step leaf  outList        own     0.0 s  with inner     0.0 s  times 66
+step leaves 33 seconds largest [3.0, 2.7, 2.6, 2.6, 2.5, 2.4, 2.3, 2.2, 2.1, 2.0, 1.9, 1.8] median 1.42
+step D42_meets.out
+	.olean serialization 8.22s
+	attribute application 0.0218ms
+	congr simp thm 361ms
+	elaboration 1.35s
+	fix level params 1.13ms
+	import 324ms
+	initialization 25.4ms
+	instantiate metavars 9.27ms
+	interpretation 74.3s
+	linting 1.66ms
+	parsing 0.26ms
+	share common exprs 24.7ms
+	simp 26.5s
+	tactic execution 27s
+	type checking 26.6s
+	typeclass inference 6.23s
