@@ -1,0 +1,101 @@
+486642 note tree leaves 3 bad [2] fixed 0
+486643 note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 3)
+486702 note tree leaves 1 bad [] fixed 1
+486749 note any contents of the data segments: leaves 1, only steer: false
+486797 note data changes the end: the outcome has data in it
+487080 note tree leaves 3 bad [2] fixed 0
+487080 note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 3)
+487139 note tree leaves 1 bad [] fixed 1
+487139 note finish
+487185 note time leaf 44 ms
+487186 note time finish 47 ms
+487238 note tree leaves 1 bad [] fixed 1
+487238 note finish
+487327 note tree leaves 1 bad [] fixed 1
+487327 note finish
+487418 note tree leaves 1 bad [] fixed 1
+487418 note finish
+487508 note tree leaves 1 bad [] fixed 1
+487508 note finish
+487599 note tree leaves 1 bad [] fixed 1
+487599 note finish
+487691 note tree leaves 1 bad [] fixed 1
+487691 note finish
+487783 note tree leaves 1 bad [] fixed 1
+487783 note finish
+487876 note tree leaves 1 bad [] fixed 1
+487876 note finish
+487969 note tree leaves 1 bad [] fixed 1
+487969 note finish
+488010 note time finish 41 ms
+488066 note tree leaves 1 bad [] fixed 1
+488066 note finish
+488161 note tree leaves 1 bad [] fixed 1
+488161 note finish
+488257 note tree leaves 1 bad [] fixed 1
+488257 note finish
+488355 note tree leaves 1 bad [] fixed 1
+488355 note finish
+488452 note tree leaves 1 bad [] fixed 1
+488452 note finish
+488552 note tree leaves 1 bad [] fixed 1
+488552 note finish
+488651 note tree leaves 1 bad [] fixed 1
+488651 note finish
+488790 note tree leaves 3 bad [2] fixed 0
+488790 note finish
+488870 note time condNorm 65 ms
+489862 note branch: case isTrue
+501705 note branch: case isFalse
+510839 note time splitGoal 21969 ms
+510839 note time leaf 22048 ms
+510917 note not excluded: x0 : BitVec 64
+510917 note time absurdT 52 ms
+511145 note values at the upper end of x0.toNat
+511197 note tree leaves 1 bad [] fixed 1
+511197 note finish
+511256 note tree leaves 1 bad [] fixed 1
+511256 note finish
+511314 note tree leaves 1 bad [] fixed 1
+511314 note finish
+511373 note tree leaves 1 bad [] fixed 1
+511373 note finish
+511432 note tree leaves 1 bad [] fixed 1
+511432 note finish
+511493 note tree leaves 1 bad [] fixed 1
+511493 note finish
+511553 note tree leaves 1 bad [] fixed 1
+511553 note finish
+511614 note tree leaves 1 bad [] fixed 1
+511614 note finish
+511676 note tree leaves 1 bad [] fixed 1
+511676 note finish
+511738 note tree leaves 1 bad [] fixed 1
+511738 note finish
+511800 note tree leaves 1 bad [] fixed 1
+511800 note finish
+511863 note tree leaves 1 bad [] fixed 1
+511863 note finish
+511927 note tree leaves 1 bad [] fixed 1
+511927 note finish
+511995 note tree leaves 1 bad [] fixed 1
+511995 note finish
+512059 note tree leaves 1 bad [] fixed 1
+512059 note finish
+512124 note tree leaves 1 bad [] fixed 1
+512124 note finish
+512227 note tree leaves 3 bad [2] fixed 0
+512227 note finish
+512335 note time condNorm 90 ms
+513402 note branch: case isTrue
+530420 note branch: case isFalse
+543378 note time splitGoal 31043 ms
+543379 note time leaf 31151 ms
+543495 note not excluded: x0 : BitVec 64
+543495 note time absurdT 82 ms
+543495 note failed: now all lengths at once
+543581 note a return
+543582 note regions done
+544535 note simp done
+544756 note simp 2 done
+544804 note no proof with loops: postcondition: False

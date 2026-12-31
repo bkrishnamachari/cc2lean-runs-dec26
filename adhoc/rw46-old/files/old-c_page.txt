@@ -1,0 +1,91 @@
+578182 note tree leaves 2 bad [2] fixed 0
+578183 note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 2)
+578206 note tree leaves 1 bad [] fixed 1
+578218 note any contents of the data segments: leaves 1, only steer: false
+578229 note data changes the end: stops 2 at Wasm2Lean.Contract.T.o32
+578395 note tree leaves 2 bad [2] fixed 0
+578395 note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 2)
+578417 note tree leaves 1 bad [] fixed 1
+578417 note finish
+578460 note time leaf 41 ms
+578461 note time finish 44 ms
+578476 note tree leaves 1 bad [] fixed 1
+578476 note finish
+578527 note tree leaves 1 bad [] fixed 1
+578527 note finish
+578581 note tree leaves 1 bad [] fixed 1
+578581 note finish
+578634 note tree leaves 1 bad [] fixed 1
+578634 note finish
+578687 note tree leaves 1 bad [] fixed 1
+578687 note finish
+578741 note tree leaves 1 bad [] fixed 1
+578741 note finish
+578796 note tree leaves 1 bad [] fixed 1
+578796 note finish
+578850 note tree leaves 1 bad [] fixed 1
+578850 note finish
+578906 note tree leaves 1 bad [] fixed 1
+578906 note finish
+578963 note tree leaves 1 bad [] fixed 1
+578963 note finish
+579019 note tree leaves 1 bad [] fixed 1
+579019 note finish
+579077 note tree leaves 1 bad [] fixed 1
+579077 note finish
+579136 note tree leaves 1 bad [] fixed 1
+579136 note finish
+579196 note tree leaves 1 bad [] fixed 1
+579196 note finish
+579257 note tree leaves 1 bad [] fixed 1
+579257 note finish
+579316 note tree leaves 1 bad [] fixed 1
+579317 note finish
+579382 note tree leaves 2 bad [2] fixed 0
+579382 note finish
+579477 note not excluded: x0 : BitVec 64
+579477 note time absurdT 49 ms
+579479 note values at the upper end of x0.toNat
+579494 note tree leaves 1 bad [] fixed 1
+579494 note finish
+579514 note tree leaves 1 bad [] fixed 1
+579514 note finish
+579534 note tree leaves 1 bad [] fixed 1
+579534 note finish
+579555 note tree leaves 1 bad [] fixed 1
+579555 note finish
+579576 note tree leaves 1 bad [] fixed 1
+579576 note finish
+579597 note tree leaves 1 bad [] fixed 1
+579597 note finish
+579619 note tree leaves 1 bad [] fixed 1
+579619 note finish
+579641 note tree leaves 1 bad [] fixed 1
+579641 note finish
+579664 note tree leaves 1 bad [] fixed 1
+579664 note finish
+579687 note tree leaves 1 bad [] fixed 1
+579687 note finish
+579711 note tree leaves 1 bad [] fixed 1
+579711 note finish
+579735 note tree leaves 1 bad [] fixed 1
+579735 note finish
+579760 note tree leaves 1 bad [] fixed 1
+579760 note finish
+579785 note tree leaves 1 bad [] fixed 1
+579785 note finish
+579811 note tree leaves 1 bad [] fixed 1
+579811 note finish
+579837 note tree leaves 1 bad [] fixed 1
+579837 note finish
+579866 note tree leaves 2 bad [2] fixed 0
+579866 note finish
+579973 note not excluded: x0 : BitVec 64
+579973 note time absurdT 50 ms
+579973 note failed: now all lengths at once
+580005 note a return
+580005 note regions done
+580575 note simp done
+580799 note simp 2 done
+580805 note return done
+580851 note no proof with loops: load outside the memory: ((Wasm2Lean.Contract.bin32 Wasm2Lean.IBinOp.and

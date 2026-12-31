@@ -1,0 +1,16 @@
+555365 note tree leaves 2 bad [] fixed 0
+555366 note finish
+563005 note open:y : BitVec 64
+563027 note general open: ∀ (y : BitVec 64),
+567605 note open:x0 : BitVec 64
+572426 note open:x0 : BitVec 64
+572449 note slow 17041 ms false: ⊢ x0.toNat % 4294967296 / 128 % 4294967296 % 18446744073709551616 =
+572449 note time splitGoal 17047 ms
+573782 note not excluded: x0 : BitVec 64
+573798 note time leaf 18430 ms
+573799 note failed: now all lengths at once
+573846 note a return
+573847 note regions done
+574313 note simp done
+574498 note simp 2 done
+576886 note no proof with loops: postcondition: x0.toNat / 128 % 4294967296 % 18446744073709551616 = 245
