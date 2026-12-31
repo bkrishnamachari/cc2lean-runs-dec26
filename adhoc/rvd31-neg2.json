@@ -1,0 +1,12 @@
+{
+ "tool": "rv2lean",
+ "commit": "598267cc8fa0bdd6c90521adec5f10d173062ea2",
+ "script": "scratch/neg.sh",
+ "args": [
+  "tier_staged-value_changed",
+  "tier_staged-start_moved",
+  "tier_staged-outside_changed"
+ ],
+ "build": true,
+ "minutes": 30
+}
