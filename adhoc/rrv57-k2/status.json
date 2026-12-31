@@ -1,0 +1,34 @@
+{
+ "name": "rrv57-k2",
+ "tool": "rv2lean",
+ "tool_commit": "811bfd3dce4d772b20155f54f0547eed6f748dc3",
+ "script": "scratch/loops.sh",
+ "stage": "script",
+ "args": [
+  "knit",
+  "cross"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "Intel(R) Xeon(R) 6973P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 89.6,
+ "lines_total": 13,
+ "output_bytes_total": 886,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2132,
+ "cgroup_peak_mb": 2221,
+ "oom_kills": 0,
+ "lines_left_out": 8,
+ "lines_published": 5,
+ "files": [
+  "loops.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53003556484,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53003556484",
+ "runner_result": "success"
+}
