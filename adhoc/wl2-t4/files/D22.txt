@@ -1,0 +1,53 @@
+0.0 note time hyps 46 ms
+0.1 note no proof with loops: needs the start value of a global
+0.3 note no summary: a loop of 3 iterations is unrolled
+1.4 note plan: steps
+1.5 note loop: steps
+1.7 note plan: steps
+1.8 note loop: steps
+2.1 note no summary: a loop of 12 iterations is unrolled
+3.4 note plan: steps
+3.6 note loop: steps
+3.8 note plan: steps
+4.0 note loop: steps
+4.2 note a return
+4.3 note regions done
+4.4 note simp done
+4.4 note simp 2 done
+5.1 note return done
+5.3 note plan: steps
+5.5 note loop: steps
+5.7 note no summary: a loop of 3 iterations is unrolled
+5.8 note no proof with loops: needs a start value
+6.1 note no summary: a loop of 3 iterations is unrolled
+7.2 note plan: steps
+7.4 note loop: steps
+7.6 note plan: steps
+7.7 note loop: steps
+8.0 note no summary: a loop of 12 iterations is unrolled
+9.4 note plan: steps
+9.5 note loop: steps
+9.8 note plan: steps
+9.9 note loop: steps
+10.2 note a return
+10.3 note regions done
+10.4 note simp done
+10.4 note simp 2 done
+11.1 note return done
+11.3 note plan: steps
+11.5 note loop: steps
+11.8 note no summary: a loop of 3 iterations is unrolled
+11.9 note plan: steps
+12.3 note loop: steps
+12.7 note no summary: a loop of 1 iterations is unrolled
+12.8 note no summary: a loop of 12 iterations is unrolled
+13.6 note plan: steps
+14.1 note loop: steps
+14.7 note plan: steps
+15.0 note loop: steps
+15.3 note a return
+15.6 note regions done
+15.6 note simp done
+15.6 note simp 2 done
+17.8 note open after a part: 2, first (LT.lt.{0} Nat instLTNat _uniq.416232 (OfNat.ofNat.{0} Nat 92 (instOfNatNat 92))) -> (Eq.{1} (BitVec (OfNat.ofNat.{0} Nat 8 (instOfNatNat 8))) (List.getD.{0} (BitVec (OfNat.ofNat.{0} Nat 8 (instOfNatNat 8))) _uniq.367038 _uniq.416232 (OfNat.ofNat.{0} (BitVec (OfNat.ofNat.{0} Nat 8 (instOfNatNat 8))) 0 (BitVec.instOfNat (OfNat.ofNat.{0} Nat 8 (instOfNatNat 8)) 0))) 
+17.8 note no proof with loops: open part
