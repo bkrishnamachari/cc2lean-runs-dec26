@@ -1,0 +1,34 @@
+{
+ "name": "m6x-ex5-base-83e095d",
+ "tool": "cortexm2lean",
+ "tool_commit": "83e095d34a088b68f3dfb3d985c595f722983551",
+ "script": "scratch/m6x.sh",
+ "stage": "script",
+ "args": [
+  "scale_e19"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 68.3,
+ "lines_total": 2,
+ "output_bytes_total": 101,
+ "memory_limit_mb": 6144,
+ "peak_mb": 4672,
+ "cgroup_peak_mb": 4815,
+ "oom_kills": 0,
+ "lines_left_out": 2,
+ "lines_published": 1,
+ "files": [
+  "scale_e19-armv6m.txt",
+  "scale_e19-armv7m.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52940918531,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/52940918531",
+ "runner_result": "success"
+}
