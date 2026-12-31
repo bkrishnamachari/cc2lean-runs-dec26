@@ -1,0 +1,27 @@
+767682 note tree leaves 2 bad [2] fixed 0
+767686 note tree leaves 1 bad [] fixed 1
+767687 note any contents of the data segments: leaves 1, only steer: false
+767687 note data changes the end: the outcome has data in it
+767687 note the case 0 needs the data segments
+767851 note tree leaves 2 bad [2] fixed 0
+767852 note constant tables under conditions of the path: 3 leaves
+767852 note finish
+bounds: 5 facts, lower #[16384, 16384], upper #[18446744073709551615, 4294967295, 4294967295], of x0.toNat
+767864 note table index: at most 16383, table to 16383
+767867 note block rule: 14 bits
+tt: bits 14, nodes 20, facts 1
+tt: block: 20 nodes, stretches #[8], tables #[4]
+tt: block: 2^8, table 4: index 0 + 256 high + 1 low + 0 entry, shift 0
+767871 tt: block: start, table node 4
+767886 tt: block: first entries of 64 blocks
+767905 tt: block: values of 16384 entries
+767947 tt: block: tables
+767949 tt: block: planes checked
+767949 tt: block: blocks checked
+767951 tt: block: done
+tt: block rule, node 7: blocks of 2^8, 64 of them, 16384 entries, 4 planes
+767952 tt: runs: start, 2 stretches
+767963 tt: runs: checked
+767966 note time block rule 102 ms
+767966 note time leaf 102 ms
+767967 note time finish 115 ms

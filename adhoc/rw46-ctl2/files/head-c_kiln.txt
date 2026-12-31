@@ -1,0 +1,29 @@
+789533 note tree leaves 2 bad [2] fixed 0
+789537 note tree leaves 1 bad [] fixed 1
+789537 note any contents of the data segments: leaves 1, only steer: false
+789537 note data changes the end: the outcome has data in it
+789538 note the case 0 needs the data segments
+789721 note tree leaves 2 bad [2] fixed 0
+789721 note constant tables under conditions of the path: 3 leaves
+789721 note finish
+bounds: numbers of the contract [5]
+789739 note table index: at most 19999, table to 19999
+789746 note block rule: 15 bits
+cut: exposed for a read of values [2, 15, 5, 3, 14, 8, 15, 5]
+tt: bits 15, nodes 39, facts 1
+tt: block: 39 nodes, stretches #[8], tables #[4]
+tt: block: 2^8, table 4: index 0 + 256 high + 1 low + 0 entry, shift 0
+789944 tt: block: start, table node 4
+789961 tt: block: first entries of 79 blocks
+789982 tt: block: values of 20224 entries
+790038 tt: block: tables
+790040 tt: block: planes checked
+790040 tt: block: blocks checked
+790042 tt: block: done
+tt: block rule, node 5: blocks of 2^8, 79 of them, 20224 entries, 4 planes
+790044 tt: runs: start, 3 stretches
+790056 tt: runs: checked
+cut: one number below 16
+790059 note time one value 316 ms
+790059 note time leaf 320 ms
+790062 note time finish 341 ms

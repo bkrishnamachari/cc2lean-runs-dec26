@@ -1,0 +1,25 @@
+model name	: Intel(R) Xeon(R) 6975P-C
+head  c_255     start-data        5.0 s   1965 MB   | 1
+base  c_255     start-data        5.0 s   1963 MB   | 1
+head  c_256     start-data        3.6 s   1957 MB   | 1
+base  c_256     start-data        5.0 s   1967 MB   | 1
+head  c_jumble  start-data        5.5 s   1971 MB   | 1
+base  c_jumble  start-data        5.4 s   1966 MB   | 1
+head  c_kiln    start-data        4.7 s   1964 MB   | 1
+base  c_kiln    inconclusive     19.4 s   2036 MB  path not excluded (code 2, Wasm2Lean.Contract.T.o32 (Wasm2Lean.IBinOp.add) (Wasm2Lean.Cont | 0
+head  c_kite    start-data      103.7 s   3182 MB   | 1
+base  c_kite    inconclusive     80.2 s   2355 MB  path not excluded (code 2, Wasm2Lean.Contract.T.o32 (Wasm2Lean.IBinOp.add) (Wasm2Lean.Cont | 0
+head  c_late    start-data        4.8 s   1968 MB   | 1
+base  c_late    start-data        4.7 s   1961 MB   | 1
+head  c_nest    start-data        3.7 s   1957 MB   | 1
+base  c_nest    start-data        4.7 s   1968 MB   | 1
+head  c_nomem   inconclusive     22.4 s   1965 MB  leaf open: c_nomem.contract.post { scalars := [x0], regions := [] } { ret := BitVec.ofNat  | 0
+base  c_nomem   inconclusive     22.4 s   1964 MB  leaf open: c_nomem.contract.post { scalars := [x0], regions := [] } { ret := BitVec.ofNat  | 0
+head  c_page    start-data        3.3 s   1977 MB   | 1
+base  c_page    inconclusive      3.1 s   1950 MB  path not excluded (code 2, Wasm2Lean.Contract.T.o32 (Wasm2Lean.IBinOp.add) (Wasm2Lean.Cont | 0
+head  c_plain   start-data        3.7 s   1957 MB   | 1
+base  c_plain   start-data        5.4 s   1969 MB   | 1
+head  c_shift   start-data        5.4 s   1971 MB   | 1
+base  c_shift   start-data        5.3 s   1963 MB   | 1
+head  c_twice   start-data        3.5 s   1957 MB   | 1
+base  c_twice   start-data        5.3 s   1976 MB   | 1
