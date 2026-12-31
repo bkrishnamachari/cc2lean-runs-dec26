@@ -1,0 +1,36 @@
+219908 note tree leaves 2 bad [2] fixed 0
+219916 note tree leaves 1 bad [] fixed 1
+219916 note any contents of the data segments: leaves 1, only steer: false
+219916 note data changes the end: the outcome has data in it
+219917 note the case 0 needs the data segments
+221145 note tree leaves 2 bad [2] fixed 0
+221146 note constant tables under conditions of the path: 3 leaves
+221146 note finish
+bounds: number (tier_small.signed x0).toNat
+bounds: number (tier_small.signed x0).toNat
+bounds: number (tier_small.signed x0).toNat
+bounds: number (tier_small.signed x0).toNat
+cut: an input outside of numbers at some (Nat.beq)
+221218 note time leaf 70 ms
+221223 note table index: at most 82598, table to 315038
+221228 note block rule: 16 bits
+tt: order 0 ≤ tier_small.signed (BitVec.setWidth 64 y✝)
+221236 note block rule: 16 bits
+cut: not exposed for a read of values [16863, 29144, 35328, 20410, 721, 8660, 22500, 60832]: cut: an input outside of numbers at some (Nat.beq)
+cut: no value of a table equals a number of the contract
+221317 note time one value 85 ms
+221317 note time leaf 94 ms
+221324 note block rule: 16 bits
+tt: order 0 ≤ tier_small.signed (BitVec.setWidth 64 y✝)
+221332 note block rule: 16 bits
+cut: not exposed for a read of values [16863, 29144, 35328, 20410, 721, 8660, 22500, 60832]: cut: an input outside of numbers at some (Nat.beq)
+cut: no value of a table equals a number of the contract
+221413 note time one value 86 ms
+221413 note time leaf 96 ms
+481451 note tables: leaf open: tier_small.contract.post { scalars := [x0], regions := [] }
+481453 note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 2)
+481469 note tree leaves 1 bad [] fixed 1
+481469 note finish
+489833 note time splitGoal 8343 ms
+489833 note time leaf 8362 ms
+489845 note time finish 8376 ms

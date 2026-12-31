@@ -1,0 +1,120 @@
+493577 note tree leaves 2 bad [2] fixed 0
+493583 note tree leaves 1 bad [] fixed 1
+493583 note any contents of the data segments: leaves 1, only steer: false
+493584 note data changes the end: stops 2 at Wasm2Lean.Contract.T.o32
+493584 note the case 0 needs the data segments
+494821 note tree leaves 2 bad [2] fixed 0
+494823 note constant tables under conditions of the path: 4 leaves
+494823 note finish
+bounds: number (tier_staged.signed x0).toNat
+bounds: number (tier_staged.signed x0).toNat
+bounds: number (tier_staged.signed x0).toNat
+bounds: number (tier_staged.signed x0).toNat
+cut: an input outside of numbers at some (Nat.beq)
+494959 note time condNorm 97 ms
+494959 note time leaf 134 ms
+494964 note table index: at most 16008, table to 232430
+494987 note table index: at most 39871, table to 216415
+494992 note block rule: 19 bits
+tt: order 0 ≤ tier_staged.signed (BitVec.setWidth 64 y✝)
+495000 note block rule: 19 bits
+cut: exposed for a read of values [3, 10, 9, 2, 6, 8, 14, 7]
+tt: order 0 ≤ tier_staged.signed (BitVec.setWidth 64 y✝)
+cut: the values are not equal
+495910 note time one value 913 ms
+495910 note time leaf 922 ms
+495920 note block rule: 19 bits
+tt: order 0 ≤ tier_staged.signed (BitVec.setWidth 64 y✝)
+495932 note block rule: 19 bits
+cut: exposed for a read of values [3, 10, 9, 2, 6, 8, 14, 7]
+tt: order 0 ≤ tier_staged.signed (BitVec.setWidth 64 y✝)
+cut: the values are not equal
+496826 note time one value 902 ms
+496827 note time leaf 917 ms
+697322 note tables: leaf open: tier_staged.contract.post { scalars := [x0], regions := [] }
+697324 note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 2)
+697339 note tree leaves 1 bad [] fixed 1
+697339 note finish
+697405 note time condNorm 59 ms
+698293 note time splitGoal 888 ms
+698293 note time leaf 952 ms
+698298 note time finish 959 ms
+698304 note tree leaves 1 bad [] fixed 1
+698304 note finish
+698367 note time condNorm 57 ms
+699253 note time splitGoal 885 ms
+699253 note time leaf 948 ms
+699260 note time finish 956 ms
+699274 note tree leaves 1 bad [] fixed 1
+699274 note finish
+699338 note time condNorm 58 ms
+700225 note time splitGoal 887 ms
+700226 note time leaf 951 ms
+700233 note time finish 959 ms
+700247 note tree leaves 1 bad [] fixed 1
+700247 note finish
+700312 note time condNorm 59 ms
+701207 note time splitGoal 895 ms
+701208 note time leaf 960 ms
+701217 note time finish 970 ms
+701236 note tree leaves 1 bad [] fixed 1
+701236 note finish
+701302 note time condNorm 60 ms
+702190 note time splitGoal 888 ms
+702191 note time leaf 954 ms
+702197 note time finish 961 ms
+702212 note tree leaves 1 bad [] fixed 1
+702212 note finish
+702276 note time condNorm 57 ms
+703158 note time splitGoal 882 ms
+703158 note time leaf 945 ms
+703164 note time finish 952 ms
+703178 note tree leaves 1 bad [] fixed 1
+703178 note finish
+703242 note time condNorm 58 ms
+704134 note time splitGoal 892 ms
+704135 note time leaf 955 ms
+704142 note time finish 964 ms
+704158 note tree leaves 1 bad [] fixed 1
+704158 note finish
+704223 note time condNorm 58 ms
+705105 note time splitGoal 882 ms
+705106 note time leaf 946 ms
+705111 note time finish 953 ms
+705127 note tree leaves 1 bad [] fixed 1
+705128 note finish
+705191 note time condNorm 57 ms
+706086 note time splitGoal 895 ms
+706087 note time leaf 958 ms
+706094 note time finish 966 ms
+706112 note tree leaves 1 bad [] fixed 1
+706112 note finish
+706177 note time condNorm 59 ms
+707084 note time splitGoal 906 ms
+707085 note time leaf 972 ms
+707091 note time finish 979 ms
+707110 note tree leaves 1 bad [] fixed 1
+707110 note finish
+707175 note time condNorm 59 ms
+708068 note time splitGoal 893 ms
+708069 note time leaf 958 ms
+708076 note time finish 966 ms
+708096 note tree leaves 1 bad [] fixed 1
+708097 note finish
+708161 note time condNorm 58 ms
+709055 note time splitGoal 894 ms
+709056 note time leaf 958 ms
+709062 note time finish 965 ms
+709083 note tree leaves 1 bad [] fixed 1
+709083 note finish
+709147 note time condNorm 58 ms
+710046 note time splitGoal 899 ms
+710046 note time leaf 962 ms
+710052 note time finish 969 ms
+710073 note tree leaves 1 bad [] fixed 1
+710073 note finish
+710137 note time condNorm 57 ms
+711026 note time splitGoal 889 ms
+711027 note time leaf 952 ms
+711035 note time finish 962 ms
+711057 note tree leaves 1 bad [] fixed 1

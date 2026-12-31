@@ -1,0 +1,120 @@
+206509 note tree leaves 2 bad [2] fixed 0
+206510 note tables: the cases first (few values: true)
+206510 note tree leaves 2 bad [2] fixed 0
+206511 note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 2)
+206525 note tree leaves 1 bad [] fixed 1
+206525 note any contents of the data segments: leaves 1, only steer: false
+206525 note data changes the end: the outcome has data in it
+207761 note tree leaves 2 bad [2] fixed 0
+207762 note tables: the cases first (few values: true)
+207762 note tree leaves 2 bad [2] fixed 0
+207762 note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 2)
+207774 note tree leaves 1 bad [] fixed 1
+207774 note finish
+207790 note tree leaves 1 bad [] fixed 1
+207790 note finish
+207801 note tree leaves 1 bad [] fixed 1
+207801 note finish
+207813 note tree leaves 1 bad [] fixed 1
+207813 note finish
+207827 note tree leaves 1 bad [] fixed 1
+207827 note finish
+207840 note tree leaves 1 bad [] fixed 1
+207840 note finish
+207855 note tree leaves 1 bad [] fixed 1
+207855 note finish
+207871 note tree leaves 1 bad [] fixed 1
+207871 note finish
+207887 note tree leaves 1 bad [] fixed 1
+207887 note finish
+207904 note tree leaves 1 bad [] fixed 1
+207904 note finish
+207923 note tree leaves 1 bad [] fixed 1
+207923 note finish
+207942 note tree leaves 1 bad [] fixed 1
+207942 note finish
+207961 note tree leaves 1 bad [] fixed 1
+207961 note finish
+207982 note tree leaves 1 bad [] fixed 1
+207982 note finish
+208003 note tree leaves 1 bad [] fixed 1
+208003 note finish
+208026 note tree leaves 1 bad [] fixed 1
+208026 note finish
+208048 note tree leaves 1 bad [] fixed 1
+208048 note finish
+208059 note tree leaves 2 bad [2] fixed 0
+208059 note finish
+208169 note not excluded: x0 : BitVec 64
+208169 note time absurdT 62 ms
+208172 note values at the upper end of x0.toNat
+208176 note tree leaves 1 bad [] fixed 1
+208176 note finish
+208188 note tree leaves 1 bad [] fixed 1
+208189 note finish
+208200 note tree leaves 1 bad [] fixed 1
+208200 note finish
+208212 note tree leaves 1 bad [] fixed 1
+208212 note finish
+208224 note tree leaves 1 bad [] fixed 1
+208224 note finish
+208238 note tree leaves 1 bad [] fixed 1
+208238 note finish
+208251 note tree leaves 1 bad [] fixed 1
+208251 note finish
+208266 note tree leaves 1 bad [] fixed 1
+208266 note finish
+208281 note tree leaves 1 bad [] fixed 1
+208281 note finish
+208296 note tree leaves 1 bad [] fixed 1
+208296 note finish
+208313 note tree leaves 1 bad [] fixed 1
+208313 note finish
+208330 note tree leaves 1 bad [] fixed 1
+208330 note finish
+208347 note tree leaves 1 bad [] fixed 1
+208348 note finish
+208366 note tree leaves 1 bad [] fixed 1
+208366 note finish
+208385 note tree leaves 1 bad [] fixed 1
+208385 note finish
+208405 note tree leaves 1 bad [] fixed 1
+208405 note finish
+208413 note tree leaves 2 bad [2] fixed 0
+208413 note finish
+208535 note not excluded: x0 : BitVec 64
+208535 note time absurdT 66 ms
+208544 note tables: no proof by cases: path not excluded (code 2, Wasm2Lean.Contract.T.o32
+208552 note constant tables under conditions of the path: 3 leaves
+208552 note finish
+bounds: 5 facts, lower #[48, 48], upper #[18446744073709551615, 4294967295, 4294967295], of x0.toNat
+cut: an input outside of numbers at some (Bool.rec)
+208592 note table index: at most 94, table to 126
+208597 note block rule: 6 bits
+tt: bits 6, nodes 35, facts 1
+tt: block: 35 nodes, stretches #[], tables #[14]
+tt: no table at an index of many bits
+bounds: 5 facts, lower #[], upper #[18446744073709551615, 47, 47, 4294967295, 4294967295], of x0.toNat
+208611 note block rule: 6 bits
+cut: exposed for a read of values [0, 50, 176, 374, 644, 986, 1400, 1886]
+tt: bits 6, nodes 23, facts 1
+tt: block: 23 nodes, stretches #[], tables #[12]
+tt: no table at an index of many bits
+cut: the values are not equal
+208754 note time one value 150 ms
+208755 note time leaf 162 ms
+208763 note block rule: 6 bits
+tt: bits 6, nodes 35, facts 1
+tt: block: 35 nodes, stretches #[], tables #[14]
+tt: no table at an index of many bits
+bounds: 6 facts, lower #[], upper #[18446744073709551615, 47, 47, 126, 4294967295, 4294967295], of x0.toNat
+208778 note block rule: 6 bits
+cut: exposed for a read of values [0, 50, 176, 374, 644, 986, 1400, 1886]
+tt: bits 6, nodes 23, facts 1
+tt: block: 23 nodes, stretches #[], tables #[12]
+tt: no table at an index of many bits
+cut: the values are not equal
+208903 note time one value 134 ms
+208904 note time leaf 149 ms
+208906 note tables: leaf open: ctl_small.contract.post { scalars := [x0], regions := [] }
+208907 note failed: now all lengths at once
