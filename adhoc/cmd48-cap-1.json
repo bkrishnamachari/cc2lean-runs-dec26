@@ -1,0 +1,13 @@
+{
+ "tool": "cortexm2lean",
+ "commit": "fbd6d5526c3de66772808289ff37e738bf9a3dc9",
+ "script": "scratch/try.sh",
+ "args": [
+  "own",
+  "spare_lanes",
+  "two_gears",
+  "all_short"
+ ],
+ "build": true,
+ "minutes": 20
+}
