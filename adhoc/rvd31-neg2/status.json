@@ -1,0 +1,35 @@
+{
+ "name": "rvd31-neg2",
+ "tool": "rv2lean",
+ "tool_commit": "598267cc8fa0bdd6c90521adec5f10d173062ea2",
+ "script": "scratch/neg.sh",
+ "stage": "script",
+ "args": [
+  "tier_staged-value_changed",
+  "tier_staged-start_moved",
+  "tier_staged-outside_changed"
+ ],
+ "build": true,
+ "minutes": 30,
+ "cores": "0,2",
+ "cpu": "Intel(R) Xeon(R) 6973P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 692.2,
+ "lines_total": 3,
+ "output_bytes_total": 205,
+ "memory_limit_mb": 6144,
+ "peak_mb": 928,
+ "cgroup_peak_mb": 1058,
+ "oom_kills": 0,
+ "lines_left_out": 3,
+ "lines_published": 1,
+ "files": [
+  "neg.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53032584841,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53032584841",
+ "runner_result": "success"
+}
