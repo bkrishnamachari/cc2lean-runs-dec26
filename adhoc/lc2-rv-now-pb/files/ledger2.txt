@@ -1,0 +1,39 @@
+{
+ "id": "ledger2",
+ "elf_sha256": "b849a9d5de8c3e7b0a03746d37dcfd9faa582934d518d7a6d01d7336fdf14c65",
+ "label": "inconclusive",
+ "cause": "proof: contract_arith: open v0\u271d : BitVec 64 s\u271d : Machine.RiscV.State f\u271d\u2076 : v0\u271d.toNat < 4294967296 f\u271d\u2075 : look s\u271d 2 % 16 = 0 f\u271d\u2074 : look s\u271d 2 \u2264 s\u271d.memory.length f\u271d\u00b3 : s\u271d.memory.length \u2264 4294967296 f\u271d\u00b2 : \u00acV.ltu 1899 v0\u271d.toNat f\u271d\u00b9 : V.tab run.table_1_26 1 v0\u271d.toNat < 239 x0\u271d : Nat hx\u271d : x0\u271d = V.tab run.table_1_26 1 v0\u271d.toNat hpre\u271d : v0\u271d.toNat < 4294967296 f\u271d : True \u22a2 x0\u271d = (31 * v0\u271d.toNat + 5) % 239 omega cou",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [
+   1
+  ],
+  "loop_trials": 0,
+  "loops": 0,
+  "ms": 27,
+  "omega": 17,
+  "omega_ms": 18,
+  "paths": 2,
+  "steps": 11,
+  "tables": 1,
+  "written": []
+ },
+ "run": {
+  "frame": 0,
+  "leaf_ms": 195,
+  "loaded": [
+   0
+  ],
+  "loop_trials": 0,
+  "loops": 0,
+  "ms": 232,
+  "omega": 17,
+  "omega_ms": 19,
+  "paths": 2,
+  "steps": 11,
+  "tables": 1,
+  "written": []
+ },
+ "seconds": 2.8
+}
