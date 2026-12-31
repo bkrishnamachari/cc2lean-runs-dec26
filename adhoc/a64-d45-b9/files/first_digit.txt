@@ -1,0 +1,12 @@
+loops: 0 summaries, 4 trial runs, at most 6 open conditions at one branch of a path
+proved by rounds
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; unconditional; -; Classical.choice, Quot.sound, propext
+callable; no data; -; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 56.1, "peak_mb": 3013, "callable": true, "check_seconds": 6.8, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "e9fcc5fb6675529aa16084b6adec6897e76f69627ed9f0c38aaacff25294ab6b", "bytes_checked": 71, "prover_sha256": "dcfffb28d5a46ab4a39756f9aee26a025db90729fccfe6e3412f092a06838a84", "prover_commit": "ed94921487dbb6b92cf9e5033c33eb0e5ffad090", "runner_sha256": "a9fb11cdda9737b4c50251e6ae6a65795b507e0211c3b9ba87f902459ea31f28", "runner_commit": "b0bf45b351253aa762dbd73ca88d99527292d737", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/first_digit/Proof/Image_callable.lean
+loops: 0 summaries, 4 trial runs, at most 6 open conditions at one branch of a path
+proved by rounds
