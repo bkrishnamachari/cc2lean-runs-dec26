@@ -1,0 +1,41 @@
+{
+ "name": "review-a64-13-pumps-old",
+ "tool": "arm2lean",
+ "tool_commit": "f55f38ce8ba1435531cdbe5fd385413c1e4f9c3b",
+ "script": "scratch/run.sh",
+ "stage": "script",
+ "args": [
+  "300",
+  "pump_season",
+  "pump_yard",
+  "yard_pump",
+  "quot_start"
+ ],
+ "build": true,
+ "minutes": 30,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 244.6,
+ "lines_total": 4,
+ "output_bytes_total": 452,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2349,
+ "cgroup_peak_mb": 2467,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 4,
+ "files": [
+  "pump_season.out",
+  "pump_yard.out",
+  "quot_start.out",
+  "rows.txt",
+  "yard_pump.out"
+ ],
+ "files_skipped": [],
+ "run_id": 53054346807,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53054346807",
+ "runner_result": "success"
+}
