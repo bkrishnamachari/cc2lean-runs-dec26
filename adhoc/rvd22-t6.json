@@ -1,0 +1,12 @@
+{
+ "tool": "rv2lean",
+ "commit": "19ff11d3bdd2a0a1c7a22732e77b34be192b3040",
+ "script": "scratch/trace.sh",
+ "args": [
+  "D22",
+  "400000",
+  "30"
+ ],
+ "build": true,
+ "minutes": 20
+}
