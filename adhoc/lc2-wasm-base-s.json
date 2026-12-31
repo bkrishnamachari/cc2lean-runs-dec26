@@ -1,0 +1,18 @@
+{
+ "tool": "wasm2lean",
+ "commit": "bdbecf57a865c1f6c0271fd3e956d2b1ddd33bb3",
+ "script": "scratch/run.sh",
+ "args": [
+  "s_r_shift",
+  "s_r_count",
+  "s_q_turns",
+  "veil_g",
+  "veil_p",
+  "veil_bg",
+  "veil_b",
+  "guard12",
+  "ledger200"
+ ],
+ "build": true,
+ "minutes": 45
+}
