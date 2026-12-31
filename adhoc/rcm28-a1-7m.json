@@ -1,0 +1,20 @@
+{
+ "tool": "cortexm2lean",
+ "commit": "cf3d2d34843a26c4141c00f59f15ddc3465d7d1a",
+ "script": "scratch/cm28/run.sh",
+ "args": [
+  "armv7m",
+  "200",
+  "a_ok",
+  "a_entry_bad",
+  "a_short_bad",
+  "a_long_bad",
+  "a_top_bad",
+  "a_next_bad",
+  "a_next_ok",
+  "a_end_bad",
+  "a_wild_bad"
+ ],
+ "build": true,
+ "minutes": 40
+}
