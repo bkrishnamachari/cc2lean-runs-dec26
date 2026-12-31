@@ -1,0 +1,34 @@
+{
+ "name": "wd19-tr2",
+ "tool": "wasm2lean",
+ "tool_commit": "bd2086180b06f307346ffd9ac5194e95a083d427",
+ "script": "scratch/blocks_trace.sh",
+ "stage": "script",
+ "args": [
+  "default",
+  "overlap"
+ ],
+ "build": true,
+ "minutes": 10,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 145.0,
+ "lines_total": 1,
+ "output_bytes_total": 248,
+ "memory_limit_mb": 6144,
+ "peak_mb": 3949,
+ "cgroup_peak_mb": 4066,
+ "oom_kills": 0,
+ "lines_left_out": 1,
+ "lines_published": 1,
+ "files": [
+  "overlap.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52945075749,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/52945075749",
+ "runner_result": "success"
+}
