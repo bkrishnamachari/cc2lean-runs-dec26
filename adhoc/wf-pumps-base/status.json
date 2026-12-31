@@ -1,0 +1,39 @@
+{
+ "name": "wf-pumps-base",
+ "tool": "arm2lean",
+ "tool_commit": "b50cd42cbfe1a05022fbc6c6c5ce6f382e93cd38",
+ "script": "scratch/run.sh",
+ "stage": "script",
+ "args": [
+  "300",
+  "pump_season",
+  "pump_yard",
+  "yard_pump"
+ ],
+ "build": true,
+ "minutes": 30,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 214.9,
+ "lines_total": 3,
+ "output_bytes_total": 337,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2322,
+ "cgroup_peak_mb": 2748,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 3,
+ "files": [
+  "pump_season.out",
+  "pump_yard.out",
+  "rows.txt",
+  "yard_pump.out"
+ ],
+ "files_skipped": [],
+ "run_id": 53050533061,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53050533061",
+ "runner_result": "success"
+}
