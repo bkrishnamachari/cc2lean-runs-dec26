@@ -1,0 +1,29 @@
+/tmp/rv-upto_ok/Proof/Image_meets.lean:10:69: error: the contents after an iteration: Arm64.Prove.Mm.base
+  (Arm64.Prove.fill 0 (1 * (i + 1#64).toNat) (Arm64.Prove.gen 1 fun i => u2 ++ x1)
+    (Arm64.Prove.Mm.base fun j =>
+        B0.getD j
+          0#8).get), not Arm64.Prove.Mm.base
+  (Arm64.Prove.fill 0 (1 * (i + 1#64).toNat) (Arm64.Prove.gen 1 fun i => u2 ++ x1)
+    (Arm64.Prove.Mm.base fun j => B0.getD j 0).get)
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+/tmp/rv-upto_ok/Proof/Image_fails.lean:10:71: error: no counterexample at the edges of the types
+'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+{"seconds": 5.9, "peak_mb": 1632, "label": "inconclusive", "cause": "a proof step failed", "elf_sha256": "d535f96b889a30b7a0afb2e5ea7f22c22557122e624f3c69d458683eef776f2c", "bytes_checked": 32, "prover_sha256": "e1d55b210dd786c99132442d49f6de33ad8e2ae763d4d65fc7ef118391c3f5eb", "prover_commit": "dd76a3dfc663411198966b4cd71886f6eafe6458", "runner_sha256": "dcbc8b85146d232d291368c70eb79429cf56a610f79b8d3265543a43501f0be2", "runner_commit": "de2d93da7e9443ad076a342b12ebe3afe103d4e3", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/rv-upto_ok/Proof/Image_meets.lean
+fnf goal: 1 + ↑x0.toNat = ↑B0.length
+fnf of: ¬(0 ≤ j ∧ j < 0 + (1 + x0.toNat) % 4294967296)
+fnf goal: ¬(0 ≤ ↑j ∧ ↑j < 1 + ↑x0.toNat + -4294967296 * ((1 + ↑x0.toNat) / 4294967296))
+fnf of: 0 ≤ j ∧ j < 0 + (1 + x0.toNat) % 4294967296
+fnf goal: 0 ≤ ↑j ∧ ↑j < 1 + ↑x0.toNat + -4294967296 * ((1 + ↑x0.toNat) / 4294967296)
+fnf of: ¬j < x0.toNat + 1
+fnf goal: ¬↑j < 1 + ↑x0.toNat
+fnf of: j < x0.toNat + 1
+fnf goal: ↑j < 1 + ↑x0.toNat
+174192 value 1 True
+tt: bits 0, nodes 1, facts 0
+174194 tt: nodes done
+/tmp/rv-upto_ok/Proof/Image_fails.lean:10:71: error: no counterexample at the edges of the types
+'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+/tmp/rv-upto_ok/Proof/Image_meets.lean:10:69: error: the contents after an iteration: Arm64.Prove.Mm.base
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
