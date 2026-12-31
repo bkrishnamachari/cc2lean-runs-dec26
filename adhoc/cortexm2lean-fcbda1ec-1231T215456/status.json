@@ -1,0 +1,42 @@
+{
+ "name": "cortexm2lean-fcbda1ec-1231T215456",
+ "tool": "cortexm2lean",
+ "tool_commit": "fcbda1ec8d0ce1b3243b9c1ac37725aae0686d98",
+ "script": "scratch/build.sh",
+ "stage": "script",
+ "args": [
+  "tank_fill",
+  "armv7m",
+  "scratch/prove.tac",
+  "200",
+  "--name",
+  "cmd45-b1",
+  "--pool",
+  "b",
+  "--wait",
+  "9"
+ ],
+ "build": false,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 1,
+ "timed_out": false,
+ "seconds": 54.9,
+ "lines_total": 0,
+ "output_bytes_total": 0,
+ "memory_limit_mb": 6144,
+ "peak_mb": 457,
+ "cgroup_peak_mb": 840,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 0,
+ "files": [
+  "build.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53044452146,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53044452146",
+ "runner_result": "success"
+}
