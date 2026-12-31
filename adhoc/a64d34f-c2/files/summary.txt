@@ -1,0 +1,209 @@
+model name	: INTEL(R) XEON(R) PLATINUM 8573C
+base build exit 0 seconds 0
+base D34 start-data  232.5 s 4680 MB, check 56.8 s
+base attempt D34.lean seconds 0.2 end ['None', '0']
+base attempt D34.lean seconds 0.2 end ['None', '0']
+base attempt meets_any.lean seconds 10.4 end ['None', '1'] cpu seconds 19.3 seconds with one core 0.5 peak 1818 threads [3.36, 2.52, 2.38, 1.9, 1.58]
+base   cores per 10 s: 1.9
+base attempt meets.lean seconds 221.4 end ['None', '0'] cpu seconds 351.6 seconds with one core 87.4 peak 4680 threads [38.05, 35.97, 34.39, 28.39, 27.96]
+base   cores per 10 s: 1.9 2.0 2.0 2.0 2.0 2.0 2.0 2.0 2.0 2.0 2.0 2.0 2.0 1.2 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0
+base attempt start.lean seconds 0.5 end ['None', '0']
+base attempt callable.lean seconds 0.2 end ['None', '0']
+base attempt Cohort.A64.D34.callable seconds 56.8 end ['None', '0'] cpu seconds 56.6 seconds with one core 56.6 peak 3467 threads [56.52, 0.03, 0.0]
+base   cores per 10 s: 1.0 1.0 1.0 1.0 1.0 1.0
+base D34_meets_any.out
+start data was read as unknown bytes: the run with loop summaries is left to a later attempt
+base D34_meets.out
+loops: 28 summaries, 52 trial runs, at most 2 open conditions at one branch of a path
+the run with loop summaries started after 9702 ms
+base file MB 112
+base constants 3590 objects as stored 3326123
+base objects shared 1684172 in 2788 ms
+base largest [29962, 29489, 28711, 28499, 27495, 24675, 24599, 23922, 23691, 21377, 21366, 21265]
+cut2 build exit 0 seconds 34
+cut2 D34 start-data  191.7 s 4649 MB, check 57.3 s
+cut2 attempt D34.lean seconds 0.2 end ['None', '0']
+cut2 attempt D34.lean seconds 0.2 end ['None', '0']
+cut2 attempt meets_any.lean seconds 10.5 end ['None', '1'] cpu seconds 19.3 seconds with one core 0.5 peak 1809 threads [3.36, 2.49, 2.36, 1.9, 1.57]
+cut2   cores per 10 s: 1.9
+cut2 attempt meets.lean seconds 180.5 end ['None', '0'] cpu seconds 340.1 seconds with one core 17.2 peak 4649 threads [39.67, 37.29, 35.46, 31.1, 30.27]
+cut2   cores per 10 s: 1.9 2.0 2.0 2.0 2.0 2.0 2.0 2.0 2.0 2.0 2.0 2.0 2.0 2.0 2.0 2.0 1.1 1.0
+cut2 attempt start.lean seconds 0.5 end ['None', '0']
+cut2 attempt callable.lean seconds 0.2 end ['None', '0']
+cut2 attempt Cohort.A64.D34.callable seconds 57.3 end ['None', '0'] cpu seconds 57.1 seconds with one core 57.1 peak 3415 threads [57.03, 0.04, 0.0]
+cut2   cores per 10 s: 1.0 1.0 1.0 1.0 1.0 1.0
+cut2 D34_meets_any.out
+start data was read as unknown bytes: the run with loop summaries is left to a later attempt
+cut2 D34_meets.out
+loops: 28 summaries, 52 trial runs, at most 2 open conditions at one branch of a path
+the run with loop summaries started after 9824 ms
+cut2 file MB 68
+cut2 constants 3574 objects as stored 2053387
+cut2 objects shared 1677863 in 1924 ms
+cut2 largest [29962, 29489, 28711, 28499, 27495, 21372, 21260, 21170, 21037, 20047, 20013, 19925]
+cut2+clock build exit 0 seconds 53
+cut2+clock D34 start-data  264.6 s 4647 MB, check 57.5 s
+cut2+clock attempt D34.lean seconds 0.2 end ['None', '0']
+cut2+clock attempt D34.lean seconds 0.2 end ['None', '0']
+cut2+clock attempt meets_any.lean seconds 10.5 end ['None', '1'] cpu seconds 19.2 seconds with one core 0.5 peak 1818 threads [3.22, 2.54, 2.41, 1.92, 1.6]
+cut2+clock   cores per 10 s: 1.9
+cut2+clock attempt meets.lean seconds 180.1 end ['None', '0'] cpu seconds 341.1 seconds with one core 15.2 peak 4647 threads [56.85, 38.34, 31.33, 30.19, 25.88]
+cut2+clock   cores per 10 s: 1.9 2.0 2.0 2.0 2.0 2.0 2.0 2.0 2.0 2.0 2.0 2.0 2.0 2.0 2.0 2.0 1.2 1.0
+cut2+clock attempt start.lean seconds 0.5 end ['None', '0']
+cut2+clock attempt callable.lean seconds 0.2 end ['None', '0']
+cut2+clock attempt meets_any.lean seconds 73.2 end ['None', '1'] cpu seconds 144.5 seconds with one core 0.5 peak 3203 threads [29.47, 28.62, 22.43, 18.32, 15.17]
+cut2+clock   cores per 10 s: 1.9 2.0 2.0 2.0 2.0 2.0 2.0 2.0
+cut2+clock attempt Cohort.A64.D34.callable seconds 57.5 end ['None', '0'] cpu seconds 57.1 seconds with one core 57.1 peak 3419 threads [57.04, 0.03, 0.0]
+cut2+clock   cores per 10 s: 1.0 1.0 1.0 1.0 1.0 1.0
+cut2+clock leaf ends [4.0, 23.3, 29.0, 34.5, 42.5, 58.2, 61.2, 63.5, 64.4, 64.9, 68.4, 84.9, 88.2, 95.0, 109.4, 109.8, 110.3, 111.0, 111.8, 116.4, 117.6, 119.3, 135.1, 141.0, 141.5, 142.5, 143.6, 146.1, 174.7, 193.4, 199.1, 204.3, 212.0, 227.9, 230.4, 232.7, 233.7, 234.2, 237.5, 243.2]
+cut2+clock submitted at [4.0, 23.3, 29.0, 34.6, 42.5, 58.2, 61.2, 63.5, 64.4, 65.0, 65.1, 65.3, 68.4, 68.5, 68.5, 68.5, 85.0, 88.2, 89.1, 95.0, 100.2, 100.8, 101.5, 101.5, 101.6, 104.8, 104.9, 104.9, 109.5, 109.8, 110.3, 110.5, 111.0, 111.0, 111.0, 111.0, 111.8, 112.0, 115.7, 116.5, 116.9, 117.7, 117.7, 117.7, 117.7, 119.4, 121.5, 121.6, 121.6, 124.1, 135.1, 139.5, 140.1, 140.2, 140.2, 141.1, 141.5, 141.7, 142.5, 142.6, 142.6, 142.6, 142.6, 142.6, 142.8, 143.7, 143.8, 144.1, 144.4, 144.4, 144.4, 144.5, 144.5, 144.5, 144.8, 144.9, 145.0, 145.0, 145.0, 145.2, 145.6, 145.6, 145.6, 145.6, 145.6, 145.7, 145.7, 146.1, 146.2, 146.3, 146.3, 146.3, 146.3, 146.5, 147.3, 147.3, 147.4, 147.4, 147.4, 147.5, 147.6, 147.8, 147.9, 147.9, 147.9, 147.9, 147.9, 147.9, 147.9, 147.9, 147.9, 174.7, 193.5, 199.1, 204.4, 212.0, 227.9, 230.5, 232.7, 233.8, 234.3, 234.4, 234.6, 237.6, 237.6, 237.6, 237.6]
+cut2+clock chain from to [(23.3, 26.1), (34.6, 39.6), (58.2, 63.0), (63.0, 65.8), (66.0, 66.8), (85.0, 87.4), (88.2, 89.0), (95.0, 99.9), (101.8, 102.7), (102.7, 103.4), (104.8, 105.3), (105.3, 106.5), (106.5, 107.2), (109.5, 110.0), (110.0, 113.4), (114.6, 115.2), (119.4, 120.1), (121.5, 121.9), (121.9, 123.1), (123.1, 123.9), (135.1, 139.2), (140.1, 140.4), (140.4, 141.4), (141.4, 142.0), (142.0, 144.7), (144.7, 145.0), (145.4, 145.8), (146.0, 146.3), (146.3, 146.9), (147.1, 147.5), (147.7, 148.9), (148.9, 149.5), (149.5, 149.9), (150.2, 150.6), (150.6, 151.8), (151.8, 153.0), (153.6, 154.0), (154.0, 155.2), (155.2, 156.0), (156.0, 156.3), (156.7, 157.0), (157.8, 158.2), (158.2, 159.5), (159.5, 160.4), (160.4, 160.8), (161.1, 161.4), (161.7, 162.7), (162.7, 163.4), (193.5, 196.2), (204.4, 209.2), (227.9, 232.6), (232.6, 235.3), (235.5, 235.9), (237.8, 238.2)]
+cut2+clock run1 seconds 9.8 threads 12
+cut2+clock run1 leaf own total 2.7
+cut2+clock run1 plan own total 2.7
+cut2+clock run1 path own total 12.7
+cut2+clock run1 path  wait for path  own    46.2 s  with inner    46.2 s  times 10
+cut2+clock run1 path  omegaProve     own     5.8 s  with inner     6.3 s  times 182
+cut2+clock run1 path  next           own     2.4 s  with inner     3.3 s  times 1642
+cut2+clock run1 plan  omegaProve     own     2.3 s  with inner     2.5 s  times 57
+cut2+clock run1 path  step           own     1.8 s  with inner     9.4 s  times 1629
+cut2+clock run1 leaf  omegaProve     own     0.8 s  with inner     1.2 s  times 42
+cut2+clock run1 path  normRegs       own     0.8 s  with inner     0.8 s  times 2706
+cut2+clock run1 leaf  a64_post       own     0.7 s  with inner     1.1 s  times 12
+cut2+clock run1 path  natFacts       own     0.6 s  with inner     0.6 s  times 362
+cut2+clock run1 path  resolve        own     0.5 s  with inner     0.5 s  times 397
+cut2+clock run1 leaf  natFacts       own     0.4 s  with inner     0.4 s  times 77
+cut2+clock run1 leaf  truthProve     own     0.4 s  with inner     0.4 s  times 67
+cut2+clock run1 leaf  solveValue     own     0.3 s  with inner     0.8 s  times 63
+cut2+clock run1 path  absorb         own     0.3 s  with inner     0.3 s  times 76
+cut2+clock run1 path  truthProve     own     0.3 s  with inner     0.3 s  times 52
+cut2+clock run1 plan  natFacts       own     0.2 s  with inner     0.2 s  times 112
+cut2+clock run1 path  run            own     0.1 s  with inner     9.7 s  times 1
+cut2+clock run1 path  normC          own     0.1 s  with inner     0.1 s  times 1642
+cut2+clock run1 path  iso theorem    own     0.1 s  with inner     0.1 s  times 11
+cut2+clock run1 plan  next           own     0.1 s  with inner     0.1 s  times 54
+cut2+clock run1 plan  planLoop       own     0.1 s  with inner     1.8 s  times 4
+cut2+clock run1 path  summaryDue     own     0.0 s  with inner     2.0 s  times 1592
+cut2+clock run1 leaves 12 seconds largest [0.4, 0.3, 0.3, 0.3, 0.3, 0.3, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2] median 0.23
+cut2+clock run2 seconds 9.9 threads 12
+cut2+clock run2 leaf own total 2.5
+cut2+clock run2 plan own total 3.3
+cut2+clock run2 path own total 12.5
+cut2+clock run2 path  wait for path  own    47.5 s  with inner    47.5 s  times 10
+cut2+clock run2 path  omegaProve     own     5.5 s  with inner     6.0 s  times 177
+cut2+clock run2 plan  omegaProve     own     2.8 s  with inner     3.0 s  times 78
+cut2+clock run2 path  next           own     2.4 s  with inner     3.3 s  times 1737
+cut2+clock run2 path  step           own     1.8 s  with inner     9.3 s  times 1727
+cut2+clock run2 path  normRegs       own     0.8 s  with inner     0.8 s  times 2858
+cut2+clock run2 leaf  omegaProve     own     0.7 s  with inner     1.0 s  times 42
+cut2+clock run2 leaf  a64_post       own     0.7 s  with inner     1.0 s  times 12
+cut2+clock run2 path  resolve        own     0.5 s  with inner     0.5 s  times 414
+cut2+clock run2 path  natFacts       own     0.5 s  with inner     0.5 s  times 354
+cut2+clock run2 leaf  truthProve     own     0.4 s  with inner     0.4 s  times 60
+cut2+clock run2 leaf  natFacts       own     0.3 s  with inner     0.3 s  times 78
+cut2+clock run2 leaf  solveValue     own     0.3 s  with inner     0.6 s  times 65
+cut2+clock run2 path  truthProve     own     0.3 s  with inner     0.3 s  times 52
+cut2+clock run2 path  absorb         own     0.2 s  with inner     0.3 s  times 71
+cut2+clock run2 plan  natFacts       own     0.2 s  with inner     0.2 s  times 154
+cut2+clock run2 path  iso theorem    own     0.1 s  with inner     0.1 s  times 12
+cut2+clock run2 path  normC          own     0.1 s  with inner     0.1 s  times 1737
+cut2+clock run2 plan  next           own     0.1 s  with inner     0.2 s  times 68
+cut2+clock run2 plan  planLoop       own     0.1 s  with inner     3.3 s  times 5
+cut2+clock run2 plan  normRegs       own     0.1 s  with inner     0.1 s  times 112
+cut2+clock run2 path  evalFacts      own     0.1 s  with inner     0.1 s  times 22
+cut2+clock run2 leaves 12 seconds largest [0.3, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2] median 0.21
+cut2+clock mark with loop summaries
+cut2+clock steps splits omegas 141 7 45
+cut2+clock run3 seconds 147.9 threads 15
+cut2+clock run3 leaf own total 96.6
+cut2+clock run3 plan own total 74.0
+cut2+clock run3 path own total 66.9
+cut2+clock run3 path  wait for path  own  1027.0 s  with inner  1027.0 s  times 55
+cut2+clock run3 leaf  omegaProve     own    85.7 s  with inner    89.6 s  times 870
+cut2+clock run3 plan  omegaProve     own    66.3 s  with inner    69.0 s  times 1066
+cut2+clock run3 path  omegaProve     own    48.1 s  with inner    51.2 s  times 877
+cut2+clock run3 path  next           own     5.6 s  with inner     8.0 s  times 3064
+cut2+clock run3 leaf  natFacts       own     3.9 s  with inner     3.9 s  times 1726
+cut2+clock run3 leaf  solveValue     own     3.5 s  with inner    91.0 s  times 159
+cut2+clock run3 path  step           own     3.4 s  with inner    44.2 s  times 3050
+cut2+clock run3 path  natFacts       own     3.1 s  with inner     3.1 s  times 1754
+cut2+clock run3 plan  natFacts       own     2.7 s  with inner     2.7 s  times 1769
+cut2+clock run3 path  normRegs       own     2.1 s  with inner     2.1 s  times 5129
+cut2+clock run3 leaf  a64_post       own     1.9 s  with inner     3.0 s  times 28
+cut2+clock run3 path  absorb         own     1.6 s  with inner     1.6 s  times 166
+cut2+clock run3 plan  next           own     1.5 s  with inner     2.8 s  times 760
+cut2+clock run3 plan  planLoop       own     1.5 s  with inner    74.0 s  times 47
+cut2+clock run3 leaf  truthProve     own     1.2 s  with inner     1.2 s  times 200
+cut2+clock run3 path  resolve        own     1.1 s  with inner     1.1 s  times 757
+cut2+clock run3 plan  normRegs       own     1.0 s  with inner     1.0 s  times 1230
+cut2+clock run3 path  iso theorem    own     0.6 s  with inner     0.6 s  times 110
+cut2+clock run3 path  truthProve     own     0.6 s  with inner     0.6 s  times 80
+cut2+clock run3 plan  resolve        own     0.4 s  with inner     0.4 s  times 260
+cut2+clock run3 plan  normC          own     0.3 s  with inner     0.3 s  times 760
+cut2+clock run3 leaves 28 seconds largest [14.4, 14.0, 12.2, 10.7, 9.4, 9.0, 8.2, 7.7, 6.8, 0.3, 0.3, 0.2] median 0.24
+cut2+clock run4 seconds 72.5 threads 11
+cut2+clock run4 leaf own total 48.4
+cut2+clock run4 plan own total 40.6
+cut2+clock run4 path own total 36.4
+cut2+clock run4 path  wait for path  own   280.8 s  with inner   280.8 s  times 12
+cut2+clock run4 leaf  omegaProve     own    43.2 s  with inner    45.1 s  times 400
+cut2+clock run4 plan  omegaProve     own    36.3 s  with inner    37.8 s  times 588
+cut2+clock run4 path  omegaProve     own    24.2 s  with inner    25.9 s  times 508
+cut2+clock run4 path  next           own     3.3 s  with inner     4.7 s  times 1755
+cut2+clock run4 path  step           own     1.9 s  with inner    25.8 s  times 1730
+cut2+clock run4 leaf  natFacts       own     1.9 s  with inner     1.9 s  times 791
+cut2+clock run4 path  natFacts       own     1.7 s  with inner     1.7 s  times 1004
+cut2+clock run4 leaf  solveValue     own     1.6 s  with inner    45.7 s  times 71
+cut2+clock run4 plan  natFacts       own     1.5 s  with inner     1.5 s  times 985
+cut2+clock run4 path  absorb         own     1.3 s  with inner     1.8 s  times 161
+cut2+clock run4 path  normRegs       own     1.2 s  with inner     1.2 s  times 2864
+cut2+clock run4 path  truthProve     own     1.1 s  with inner     1.1 s  times 133
+cut2+clock run4 leaf  a64_post       own     1.0 s  with inner     1.5 s  times 12
+cut2+clock run4 plan  next           own     0.8 s  with inner     1.5 s  times 446
+cut2+clock run4 plan  planLoop       own     0.8 s  with inner    36.1 s  times 26
+cut2+clock run4 path  resolve        own     0.6 s  with inner     0.6 s  times 432
+cut2+clock run4 leaf  truthProve     own     0.6 s  with inner     0.6 s  times 99
+cut2+clock run4 plan  normRegs       own     0.5 s  with inner     0.5 s  times 720
+cut2+clock run4 path  evalFacts      own     0.4 s  with inner     0.4 s  times 57
+cut2+clock run4 plan  resolve        own     0.2 s  with inner     0.2 s  times 152
+cut2+clock run4 path  normC          own     0.2 s  with inner     0.2 s  times 1755
+cut2+clock run4 leaves 12 seconds largest [14.4, 14.2, 9.6, 8.0, 0.5, 0.3, 0.3, 0.2, 0.2, 0.2, 0.2, 0.2] median 0.26
+cut2+clock D34_meets_any.out
+	attribute application 0.0191ms
+	congr simp thm 254ms
+	elaboration 43.8ms
+	fix level params 0.0265ms
+	import 341ms
+	initialization 35.1ms
+	instantiate metavars 0.00904ms
+	interpretation 74.4s
+	linting 1.64ms
+	parsing 0.343ms
+	share common exprs 0.182ms
+	simp 15.3s
+	tactic execution 40.8s
+	type checking 4.35ms
+	typeclass inference 8.29s
+cut2+clock D34_meets.out
+	.olean serialization 4.12s
+	attribute application 0.0173ms
+	congr simp thm 526ms
+	elaboration 912ms
+	fix level params 0.759ms
+	import 341ms
+	initialization 43.8ms
+	instantiate metavars 5.33ms
+	interpretation 201s
+	linting 4.98ms
+	parsing 2.3ms
+	share common exprs 7.45ms
+	simp 31.6s
+	tactic execution 81.1s
+	type checking 2.2s
+	typeclass inference 17.8s
+loops: 28 summaries, 52 trial runs, at most 2 open conditions at one branch of a path
+the run with loop summaries started after 9890 ms
+cut2+clock file MB 68
+cut2+clock constants 3574 objects as stored 2053387
+cut2+clock objects shared 1677863 in 1953 ms
+cut2+clock largest [29962, 29489, 28711, 28499, 27495, 21372, 21260, 21170, 21037, 20047, 20013, 19925]
