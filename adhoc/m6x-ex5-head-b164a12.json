@@ -1,0 +1,10 @@
+{
+ "tool": "cortexm2lean",
+ "commit": "b164a12b535a88148f146bcd14ed32b70209f5a3",
+ "script": "scratch/m6x.sh",
+ "args": [
+  "scale_e19"
+ ],
+ "build": true,
+ "minutes": 20
+}
