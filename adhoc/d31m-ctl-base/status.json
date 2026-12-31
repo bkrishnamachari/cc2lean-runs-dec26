@@ -1,0 +1,31 @@
+{
+ "name": "d31m-ctl-base",
+ "tool": "arm2lean",
+ "tool_commit": "278253382855dbd883ec20b6aa6e3e58dc434576",
+ "script": "scratch/all.sh",
+ "stage": "script",
+ "args": [],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 171.4,
+ "lines_total": 11,
+ "output_bytes_total": 733,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2491,
+ "cgroup_peak_mb": 2605,
+ "oom_kills": 0,
+ "lines_left_out": 1,
+ "lines_published": 11,
+ "files": [
+  "rows.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53057617864,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53057617864",
+ "runner_result": "success"
+}
