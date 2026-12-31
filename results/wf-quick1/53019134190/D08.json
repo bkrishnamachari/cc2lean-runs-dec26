@@ -1,0 +1,103 @@
+{
+ "label": "unconditional",
+ "sha256": "c4fc9e88f0e0c8c3a161f2dfac689f85c3e156b4cb461fc0a47eab5237509c3b",
+ "seconds": 11.0,
+ "cpu": 12.2,
+ "rss_mb": 2205.2109375,
+ "premises": [
+  "global 0 (the stack pointer) has its start value 67104; every function of the module puts it back before it returns, but a call that traps may not"
+ ],
+ "written": [
+  [
+   1032,
+   1044
+  ],
+  [
+   1048,
+   1568
+  ],
+  [
+   67096,
+   67104
+  ]
+ ],
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "all_lengths": false,
+ "stages": {
+  "prove": 9.0,
+  "check": 2.1,
+  "prepare": 0.2
+ },
+ "together": 11.3,
+ "peak_mb": 2205.2109375,
+ "check_clock": "inside the limit",
+ "id": "D08",
+ "cause": "",
+ "commit": "679e5e3c8824c3077ed7dfb4de62d68169d5e3e7",
+ "limit": 300,
+ "hosted": {
+  "id": "D08",
+  "tool": "wasm2lean",
+  "profile": "wasm",
+  "tool_commit": "679e5e3c8824c3077ed7dfb4de62d68169d5e3e7",
+  "label": "unconditional",
+  "judge": "accepted",
+  "seconds": 11.0,
+  "judge_seconds": null,
+  "peak_mb": 2205,
+  "image_sha256": "c4fc9e88f0e0c8c3a161f2dfac689f85c3e156b4cb461fc0a47eab5237509c3b",
+  "wall_seconds": 11.6,
+  "cpu": "Intel(R) Xeon(R) 6975P-C",
+  "cores": "0,1",
+  "log_tail": [
+   "-- check.log",
+   "[1 lines with terms left out]",
+   "-- lean.log",
+   "[1 lines with terms left out]",
+   "assumes the start values of globals [0], data segments: false",
+   "[2 lines with terms left out]",
+   "note any contents of the data segments: leaves 8, only steer: true",
+   "note time condNorm 64 ms",
+   "note list: whnf 0 ms, 16 fast bytes 242 ms of 19",
+   "note time splitGoal 309 ms",
+   "note time leaf 412 ms",
+   "note list: whnf 0 ms, 16 fast bytes 225 ms of 19",
+   "note time splitGoal 262 ms",
+   "note time leaf 336 ms",
+   "note time exfalso 202 ms",
+   "note time condNorm 1202 ms",
+   "note list: whnf 0 ms, 16 fast bytes 252 ms of 19",
+   "note time splitGoal 665 ms",
+   "note time leaf 2101 ms",
+   "note time exfalso 191 ms",
+   "note time condNorm 1003 ms",
+   "note list: whnf 0 ms, 16 fast bytes 235 ms of 19",
+   "note time splitGoal 238 ms",
+   "note time leaf 1466 ms",
+   "note time condNorm 75 ms",
+   "note list: whnf 0 ms, 17 fast bytes 249 ms of 19",
+   "note time splitGoal 253 ms",
+   "note time leaf 362 ms",
+   "note time condNorm 75 ms",
+   "note list: whnf 0 ms, 17 fast bytes 241 ms of 19",
+   "note time splitGoal 244 ms",
+   "note time leaf 356 ms",
+   "note time exfalso 155 ms",
+   "note time condNorm 864 ms",
+   "note list: whnf 0 ms, 17 fast bytes 263 ms of 19",
+   "note time splitGoal 267 ms",
+   "note time leaf 1321 ms",
+   "note time exfalso 156 ms",
+   "note time condNorm 712 ms",
+   "note list: whnf 0 ms, 17 fast bytes 252 ms of 19",
+   "note time splitGoal 255 ms",
+   "note time leaf 1158 ms",
+   "note time kernel case 51 ms",
+   "note time finish 7589 ms"
+  ]
+ }
+}
