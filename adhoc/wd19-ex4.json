@@ -1,0 +1,11 @@
+{
+ "tool": "wasm2lean",
+ "commit": "c9f4e0deb504209614a6280c3b65bbeccbf07b41",
+ "script": "scratch/blocks.sh",
+ "args": [
+  "Blocks.test_length_kept_in_memory",
+  "Blocks.test_wrong_length_bytes"
+ ],
+ "build": true,
+ "minutes": 15
+}
