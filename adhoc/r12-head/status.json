@@ -1,0 +1,34 @@
+{
+ "name": "r12-head",
+ "tool": "arm2lean",
+ "tool_commit": "3769c6f8291d5b311df3c153dbb258aa5b4aa76d",
+ "script": "scratch/r12/run.sh",
+ "stage": "script",
+ "args": [
+  "head",
+  "-"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,2",
+ "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 286.1,
+ "lines_total": 14,
+ "output_bytes_total": 469,
+ "memory_limit_mb": 6144,
+ "peak_mb": 3269,
+ "cgroup_peak_mb": 3355,
+ "oom_kills": 0,
+ "lines_left_out": 6,
+ "lines_published": 9,
+ "files": [
+  "head.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53053139533,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53053139533",
+ "runner_result": "success"
+}
