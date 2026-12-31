@@ -1,0 +1,17 @@
+Lean refuses the contract: /tmp/rv-le64_short/Proof/Contract.lean:5:8: warning: Variable name `v` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _v
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/tmp/rv-le64_short/Proof/Contract.lean:8:13: warning: Variable name `d` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _d
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/tmp/rv-le64_short/Proof/Contract.lean:11:72: error: Tactic `decide` proved that the proposition
+  contract.pre { scalars := [1, 1], regions := [[3, 4]] } = true
+is false
+
+/tmp/rv-le64_short/Proof/Contract.lean:11:72: error: Tactic `decide` proved that the proposition

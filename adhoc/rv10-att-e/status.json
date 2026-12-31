@@ -1,0 +1,43 @@
+{
+ "name": "rv10-att-e",
+ "tool": "arm2lean",
+ "tool_commit": "822e09a066eefb59c42204e957ab54037a617a25",
+ "script": "scratch/rv10/run.sh",
+ "stage": "script",
+ "args": [
+  "pad8_ok",
+  "pad8_wrap",
+  "le8_ok",
+  "le8_endless",
+  "le64_ok",
+  "le64_short"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V74 80-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 244.7,
+ "lines_total": 7,
+ "output_bytes_total": 306,
+ "memory_limit_mb": 6144,
+ "peak_mb": 4655,
+ "cgroup_peak_mb": 4980,
+ "oom_kills": 0,
+ "lines_left_out": 4,
+ "lines_published": 6,
+ "files": [
+  "le64_ok.out",
+  "le64_short.out",
+  "le8_endless.out",
+  "le8_ok.out",
+  "pad8_ok.out",
+  "pad8_wrap.out"
+ ],
+ "files_skipped": [],
+ "run_id": 52975411712,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/52975411712",
+ "runner_result": "success"
+}

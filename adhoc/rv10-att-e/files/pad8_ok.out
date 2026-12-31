@@ -1,0 +1,24 @@
+loops: 1 summaries, 2 trial runs, at most 1 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; Classical.choice, Quot.sound, propext
+callable; no data; Classical.choice, Quot.sound, propext
+
+{"seconds": 5.0, "peak_mb": 1595, "callable": true, "check_seconds": 2.8, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "2375e15c0f2e20f67ebe7fb32e91fed999e5c4651bb9a10cf02e0e7bbe37102d", "bytes_checked": 32, "prover_sha256": "e1d55b210dd786c99132442d49f6de33ad8e2ae763d4d65fc7ef118391c3f5eb", "prover_commit": "dd76a3dfc663411198966b4cd71886f6eafe6458", "runner_sha256": "dcbc8b85146d232d291368c70eb79429cf56a610f79b8d3265543a43501f0be2", "runner_commit": "de2d93da7e9443ad076a342b12ebe3afe103d4e3", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/rv-pad8_ok/Proof/Image_callable.lean
+⊢ pad8_ok.contract.post { scalars := [BitVec.setWidth 64 x0, BitVec.setWidth 64 x1], regions := [B0] }
+      { ret := 0,
+        regions :=
+          [Arm64.Prove.mout B0.length
+              (Arm64.Prove.Mm.base
+                (Arm64.Prove.fill 0 (1 * (BitVec.setWidth 8 (BitVec.setWidth 24 u1 ++ x0 + 3#32)).toNat)
+                  (Arm64.Prove.gen 1 fun i => u2 ++ x1) (Arm64.Prove.Mm.base fun j => B0.getD j 0#8).get))] } =
+    true
+144074 value 0 Arm64.Prove.mout B0.length     (Arm64.Prove.Mm.base       (Arm64.Prove.fill 0 (BitVec.setWidth 8 (BitVec.setWidth 24 u1 ++ x0 + 3#32)).toNat         (Arm64.Prov
+144265 value 0 True
+tt: bits 0, nodes 1, facts 0
+144266 tt: nodes done
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+loops: 1 summaries, 2 trial runs, at most 1 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
