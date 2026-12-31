@@ -1,0 +1,36 @@
+{
+ "name": "cmd48-span-5",
+ "tool": "cortexm2lean",
+ "tool_commit": "247a7a34e7cce0e3731b19a09e8be35d7c3570ad",
+ "script": "scratch/span.sh",
+ "stage": "script",
+ "args": [
+  "armv6m/D48",
+  "armv6m/D26",
+  "armv6m/D12",
+  "armv6m/D14"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 635.1,
+ "lines_total": 18,
+ "output_bytes_total": 563,
+ "memory_limit_mb": 6144,
+ "peak_mb": 3208,
+ "cgroup_peak_mb": 3501,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 18,
+ "files": [
+  "span.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53013686587,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53013686587",
+ "runner_result": "success"
+}
