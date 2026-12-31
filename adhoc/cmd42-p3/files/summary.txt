@@ -1,0 +1,53 @@
+model name	: AMD EPYC 9V74 80-Core Processor
+long build exit 0
+long armv6m D42 unconditional  181.0 s 2950 MB, check 45.1 s
+long steps splits omegas 9243 32 2603
+long seconds from first to last event 159.7 threads 2
+long path  omegaProve     own    40.1 s  with inner    48.3 s  times 4045
+long path  next           own    32.4 s  with inner    32.6 s  times 14224
+long path  run            own    25.7 s  with inner   159.7 s  times 1
+long leaf  solveMout      own    24.8 s  with inner    79.4 s  times 66
+long leaf  omegaProve     own    20.7 s  with inner    27.7 s  times 1218
+long leaf  truthProve     own    14.2 s  with inner    14.2 s  times 2916
+long path  step           own    11.6 s  with inner   101.5 s  times 14013
+long leaf  solveValue     own     9.6 s  with inner    79.5 s  times 3265
+long path  natFacts       own     8.2 s  with inner     8.2 s  times 6431
+long path  iso theorem    own     7.5 s  with inner     7.5 s  times 64
+long leaf  natFacts       own     7.0 s  with inner     7.0 s  times 2402
+long path  truthProve     own     6.8 s  with inner     6.8 s  times 1388
+long path  resolve        own     5.3 s  with inner     5.3 s  times 3959
+long leaf  cm_post        own     4.5 s  with inner     5.3 s  times 33
+long leaf  truth          own     2.7 s  with inner     9.1 s  times 1056
+long path  decideP        own     1.3 s  with inner     9.9 s  times 2255
+long path  adopt          own     1.0 s  with inner     1.0 s  times 12130
+long leaf  prepare        own     0.7 s  with inner     4.0 s  times 3167
+long leaf  leaf           own     0.6 s  with inner    85.4 s  times 33
+long leaf  decideP        own     0.5 s  with inner    11.0 s  times 1022
+long path  renorm         own     0.3 s  with inner     0.3 s  times 65
+long path  evC            own     0.1 s  with inner     0.1 s  times 14224
+long leaf  cm_solve       own     0.0 s  with inner    79.5 s  times 33
+long path  absorb         own     0.0 s  with inner     0.3 s  times 96
+long path  symLoad        own     0.0 s  with inner     0.2 s  times 118
+long leaf  exponents      own     0.0 s  with inner     0.0 s  times 33
+long path  splitFor       own     0.0 s  with inner     0.4 s  times 2
+long path  iso share      own     0.0 s  with inner     0.0 s  times 64
+long leaf  outList        own     0.0 s  with inner     0.0 s  times 66
+long path  wait for path  own     0.0 s  with inner     0.0 s  times 15
+long leaves 33 seconds largest [6.2, 5.2, 4.9, 4.9, 4.5, 4.5, 4.2, 3.8, 3.8, 3.6, 3.4, 3.3] median 2.59
+long D42_meets.out
+	.olean serialization 10.6s
+	attribute application 0.0203ms
+	congr simp thm 719ms
+	elaboration 2.33s
+	fix level params 3.16ms
+	import 393ms
+	initialization 33.2ms
+	instantiate metavars 13.5ms
+	interpretation 128s
+	linting 1.77ms
+	parsing 0.289ms
+	share common exprs 59.4ms
+	simp 46.6s
+	tactic execution 50.1s
+	type checking 56.7s
+	typeclass inference 13.2s
