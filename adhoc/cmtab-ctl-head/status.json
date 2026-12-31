@@ -1,0 +1,32 @@
+{
+ "name": "cmtab-ctl-head",
+ "tool": "cortexm2lean",
+ "tool_commit": "5c690c62bd30420aff7aafc0eef3fb3021c27cc3",
+ "script": "scratch/ctl.sh",
+ "stage": "script",
+ "args": [],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 174.0,
+ "lines_total": 19,
+ "output_bytes_total": 2217,
+ "memory_limit_mb": 6144,
+ "peak_mb": 4800,
+ "cgroup_peak_mb": 5030,
+ "oom_kills": 0,
+ "lines_left_out": 12,
+ "lines_published": 8,
+ "files": [
+  "controls.txt",
+  "examples.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53028265920,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53028265920",
+ "runner_result": "success"
+}
