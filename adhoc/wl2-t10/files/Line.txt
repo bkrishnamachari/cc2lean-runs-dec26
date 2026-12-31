@@ -1,0 +1,5 @@
+cause no proof with loops steps [(hyps, (1, 18))] note plan: steps [some (0), some (1), none, none], bounds [List.idxOf (10#8) l0 + 1], filled from [] note loop: steps [some (0), some (1), none, none], at most List.idxOf (10#8) l0 + 1 times, filled from [] note refused other note no proof with loops: the 
+0.0 note plan: steps [some (0), some (1), none, none], bounds [List.idxOf (10#8) l0 + 1], filled from []
+0.1 note loop: steps [some (0), some (1), none, none], at most List.idxOf (10#8) l0 + 1 times, filled from []
+0.1 note refused other
+0.1 note no proof with loops: the kernel refuses a part

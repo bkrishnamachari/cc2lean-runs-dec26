@@ -1,0 +1,10 @@
+cause no proof with loops steps [(hyps, (1, 32))] note a return note regions done note simp done note simp 2 done note return done note plan: steps [some (0), some (0), some (0), some (0), some (0), some (1)], bounds [x0.toNat], filled from [1056] note loop: steps [some (0), some (0), some (0), some (0), 
+0.0 note a return
+0.0 note regions done
+0.0 note simp done
+0.0 note simp 2 done
+0.0 note return done
+0.1 note plan: steps [some (0), some (0), some (0), some (0), some (0), some (1)], bounds [x0.toNat], filled from [1056]
+0.2 note loop: steps [some (0), some (0), some (0), some (0), some (0), some (1)], at most x0.toNat times, filled from [1056]
+0.3 note refused other
+0.3 note no proof with loops: the kernel refuses a part
