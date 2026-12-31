@@ -1,0 +1,11 @@
+{
+ "tool": "wasm2lean",
+ "commit": "8e2366362ccc7cf55b5f4e5ec3ce690bf73db535",
+ "script": "scratch/blocks_trace.sh",
+ "args": [
+  "default",
+  "overlap"
+ ],
+ "build": true,
+ "minutes": 12
+}
