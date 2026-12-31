@@ -1,0 +1,38 @@
+{
+ "name": "rcm28n-ab-6",
+ "tool": "cortexm2lean",
+ "tool_commit": "e7ee074620ea9cdf3492bc573f5ae5e5867ae419",
+ "script": "scratch/cm28/ab.sh",
+ "stage": "script",
+ "args": [
+  "armv6m",
+  "2",
+  "D48",
+  "D01",
+  "D19",
+  "D22"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V74 80-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 1643.4,
+ "lines_total": 18,
+ "output_bytes_total": 1417,
+ "memory_limit_mb": 6144,
+ "peak_mb": 3155,
+ "cgroup_peak_mb": 4345,
+ "oom_kills": 0,
+ "lines_left_out": 2,
+ "lines_published": 17,
+ "files": [
+  "ab.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53036048833,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53036048833",
+ "runner_result": "success"
+}
