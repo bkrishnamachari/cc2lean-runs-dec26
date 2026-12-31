@@ -1,0 +1,33 @@
+{
+ "name": "wd31-test4",
+ "tool": "wasm2lean",
+ "tool_commit": "6fff00a84f42596791a5b636cf63a50a5aecf5ea",
+ "script": "scratch/tst.sh",
+ "stage": "script",
+ "args": [
+  "bench/test_runs.py"
+ ],
+ "build": true,
+ "minutes": 40,
+ "cores": "0,2",
+ "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+ "exit_code": 1,
+ "timed_out": false,
+ "seconds": 321.3,
+ "lines_total": 20,
+ "output_bytes_total": 2184,
+ "memory_limit_mb": 6144,
+ "peak_mb": 1302,
+ "cgroup_peak_mb": 1386,
+ "oom_kills": 0,
+ "lines_left_out": 16,
+ "lines_published": 9,
+ "files": [
+  "test.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53040077896,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53040077896",
+ "runner_result": "success"
+}
