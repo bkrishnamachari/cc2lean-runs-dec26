@@ -1,0 +1,36 @@
+{
+ "name": "wd19-tl1",
+ "tool": "wasm2lean",
+ "tool_commit": "fcc3e88c1048412867117c75b3923a77d0e0af2a",
+ "script": "scratch/tests.sh",
+ "stage": "script",
+ "args": [
+  "bench/test_loops.py",
+  "Loops.test_scan_wrong_mark",
+  "Loops.test_scan_without_a_mark",
+  "Loops.test_scan_wrong_result"
+ ],
+ "build": true,
+ "minutes": 15,
+ "cores": "0,2",
+ "cpu": "Intel(R) Xeon(R) 6973P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 4.4,
+ "lines_total": 8,
+ "output_bytes_total": 2137,
+ "memory_limit_mb": 6144,
+ "peak_mb": 109,
+ "cgroup_peak_mb": 162,
+ "oom_kills": 0,
+ "lines_left_out": 6,
+ "lines_published": 3,
+ "files": [
+  "tests.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52954226202,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/52954226202",
+ "runner_result": "success"
+}

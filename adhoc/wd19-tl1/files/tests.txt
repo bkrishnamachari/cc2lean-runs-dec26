@@ -1,0 +1,74 @@
+test_scan_wrong_mark (__main__.Loops.test_scan_wrong_mark) ... /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/bench/test_loops.py:71: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpctop5tl5/c/Contract.lean' mode='w' encoding='UTF-8'>
+  open(os.path.join(d, 'Contract.lean'), 'w').write(TEXT.format(**f))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/bench/test_loops.py:73: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpctop5tl5/c/contract.json' mode='w' encoding='UTF-8'>
+  json.dump({'id': i, 'params': ps, 'returns': RETURNS.get(i, 'void')}, open(os.path.join(d, 'contract.json'), 'w'))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/wasm2lean/contract.py:118: ResourceWarning: unclosed file <_io.BufferedReader name='/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/bench/contracts/example-lengths/scans.wasm'>
+  data = open(wasm, 'rb').read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/wasm2lean/contract.py:119: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpctop5tl5/c/contract.json' mode='r' encoding='UTF-8'>
+  c = json.load(open(os.path.join(cdir, 'contract.json')))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/wasm2lean/contract.py:165: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpctop5tl5/out/Proof.lean' mode='w' encoding='UTF-8'>
+  open(lf, 'w').write(src)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/wasm2lean/contract.py:171: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpctop5tl5/out/lean.log' mode='w' encoding='UTF-8'>
+  open(os.path.join(out, 'lean.log'), 'w').write(r['out'])
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/bench/test_loops.py:86: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpctop5tl5/out/lean.log' mode='r' encoding='UTF-8'>
+  r['log'] = open(os.path.join(out, 'lean.log')).read() if os.path.exists(os.path.join(out, 'lean.log')) else ''
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+Line {'id': 'Line', 'label': 'inconclusive', 'cause': "no bound for the length of a region: case cons.nil l0 : Bs H : List.idxOf (9#8) l0 < List.length l0 ⊢ Contract.Res M_Line.module 0 69600 { glo := [], dat := false } ?m.11 [PK.reg] (some 32) (fun xs rs r rs' => Line.contract.post { scalars := xs, regions := rs } { ret := r, regions := rs' }) [] [l0] ", 'seconds': 1.0, 'cpu': 1.1, 'rss_mb': 1954.2109375, 'all_lengths': False}
+ok
+test_scan_without_a_mark (__main__.Loops.test_scan_without_a_mark) ... /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/bench/test_loops.py:71: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp4dfo93yx/c/Contract.lean' mode='w' encoding='UTF-8'>
+  open(os.path.join(d, 'Contract.lean'), 'w').write(TEXT.format(**f))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/bench/test_loops.py:73: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp4dfo93yx/c/contract.json' mode='w' encoding='UTF-8'>
+  json.dump({'id': i, 'params': ps, 'returns': RETURNS.get(i, 'void')}, open(os.path.join(d, 'contract.json'), 'w'))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/wasm2lean/contract.py:118: ResourceWarning: unclosed file <_io.BufferedReader name='/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/bench/contracts/example-lengths/scans.wasm'>
+  data = open(wasm, 'rb').read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/wasm2lean/contract.py:119: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp4dfo93yx/c/contract.json' mode='r' encoding='UTF-8'>
+  c = json.load(open(os.path.join(cdir, 'contract.json')))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/wasm2lean/contract.py:165: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp4dfo93yx/out/Proof.lean' mode='w' encoding='UTF-8'>
+  open(lf, 'w').write(src)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/wasm2lean/contract.py:171: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp4dfo93yx/out/lean.log' mode='w' encoding='UTF-8'>
+  open(os.path.join(out, 'lean.log'), 'w').write(r['out'])
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/bench/test_loops.py:86: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp4dfo93yx/out/lean.log' mode='r' encoding='UTF-8'>
+  r['log'] = open(os.path.join(out, 'lean.log')).read() if os.path.exists(os.path.join(out, 'lean.log')) else ''
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+Line {'id': 'Line', 'label': 'inconclusive', 'cause': "no bound for the length of a region: case cons.nil l0 : Bs H : 1 ≤ List.length l0 ⊢ Contract.Res M_Line.module 0 69600 { glo := [], dat := false } ?m.11 [PK.reg] (some 32) (fun xs rs r rs' => Line.contract.post { scalars := xs, regions := rs } { ret := r, regions := rs' }) [] [l0] steps [(bounds, (1", 'seconds': 1.0, 'cpu': 1.2, 'rss_mb': 1956.2890625, 'all_lengths': False}
+ok
+test_scan_wrong_result (__main__.Loops.test_scan_wrong_result) ... /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/bench/test_loops.py:71: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpte4u2i3f/c/Contract.lean' mode='w' encoding='UTF-8'>
+  open(os.path.join(d, 'Contract.lean'), 'w').write(TEXT.format(**f))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/bench/test_loops.py:73: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpte4u2i3f/c/contract.json' mode='w' encoding='UTF-8'>
+  json.dump({'id': i, 'params': ps, 'returns': RETURNS.get(i, 'void')}, open(os.path.join(d, 'contract.json'), 'w'))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/wasm2lean/contract.py:118: ResourceWarning: unclosed file <_io.BufferedReader name='/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/bench/contracts/example-lengths/scans.wasm'>
+  data = open(wasm, 'rb').read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/wasm2lean/contract.py:119: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpte4u2i3f/c/contract.json' mode='r' encoding='UTF-8'>
+  c = json.load(open(os.path.join(cdir, 'contract.json')))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/wasm2lean/contract.py:165: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpte4u2i3f/out/Proof.lean' mode='w' encoding='UTF-8'>
+  open(lf, 'w').write(src)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/wasm2lean/contract.py:171: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpte4u2i3f/out/lean.log' mode='w' encoding='UTF-8'>
+  open(os.path.join(out, 'lean.log'), 'w').write(r['out'])
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/bench/test_loops.py:86: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpte4u2i3f/out/lean.log' mode='r' encoding='UTF-8'>
+  r['log'] = open(os.path.join(out, 'lean.log')).read() if os.path.exists(os.path.join(out, 'lean.log')) else ''
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+Line {'id': 'Line', 'label': 'inconclusive', 'cause': "no bound for the length of a region: case cons.nil l0 : Bs H : List.idxOf (10#8) l0 < List.length l0 ⊢ Contract.Res M_Line.module 0 69600 { glo := [], dat := false } ?m.11 [PK.reg] (some 32) (fun xs rs r rs' => Line.contract.post { scalars := xs, regions := rs } { ret := r, regions := rs' }) [] [l0]", 'seconds': 1.2, 'cpu': 1.4, 'rss_mb': 1956.80859375, 'all_lengths': False}
+ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 4.320s
+
+OK
