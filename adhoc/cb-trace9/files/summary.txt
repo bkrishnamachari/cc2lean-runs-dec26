@@ -1,0 +1,139 @@
+['armv7m', 'D01'] tables by input bits [(1, 32), (8, 56), (9, 16)]
+  pause ms 15094 at 193766 : 193766 value 0 | tt: bits 8, nodes 40, facts 7 | iso start 193787 | iso instantiated 193789 | iso size 19786 type 769 193810 | iso theorem 193820 | iso start 193827 | iso instantiated 193828 | iso size 4839 type 751 193832 | iso theorem 193833 | iso start 193834 | iso instantiated 193834 | iso size 3028 type 736 193837 | iso theorem 193839 | 208860 pc steps
+  pause ms 2825 at 178133 : 178133 pc steps | plan | loop | loop | loop | 180958 pc steps
+  pause ms 2786 at 223185 : 223185 pc steps | plan | loop | loop | loop | 225971 pc steps
+  pause ms 1789 at 236514 : 236514 pc steps | plan | loop | loop | loop | 238303 pc steps
+  pause ms 1786 at 191728 : 191728 pc steps | plan | loop | loop | loop | 193514 pc steps
+  pause ms 1412 at 189741 : 189741 pc steps | tt: bits 8, nodes 9, facts 1 | tt: bits 8, nodes 8, facts 1 | tt: bits 8, nodes 9, facts 1 | tt: bits 8, nodes 8, facts 1 | loop | plan | tt: bits 8, nodes 9, facts 1 | tt: bits 8, nodes 8, facts 1 | loop | tt: bits 8, nodes 9, facts 1 | tt: bits 8, nodes 8, facts 1 | loop | loop | 191153 pc steps
+  end: loop | 238562 value 0 | tt: bits 8, nodes 40, facts 7 | iso start 238583 | iso instantiated 238586 | iso size 19794 type 777 238606 | iso theorem 238617 | iso start 238624 | iso instantiated 238625 | iso size 4845 type 759 238629 | iso theorem 238631 | iso start 238631 | iso instantiated 238632 | iso size 3034 type 744 238634 | iso theorem 238635
+second run because: a loop with a summary
+second run because: a loop with a summary
+armv7m D01 steps 3392
+  mark ms 164248 run 1 steps 150 returns 0
+  mark ms 165520 run 1 steps 300 returns 2
+  mark ms 166066 run 1 steps 450 returns 2
+  mark ms 168704 run 1 steps 600 returns 5
+  mark ms 170000 run 1 steps 750 returns 6
+  mark ms 172107 run 1 steps 900 returns 8
+  mark ms 174357 run 2 steps 109 returns 0
+  mark ms 177525 run 2 steps 259 returns 2
+  mark ms 180963 run 2 steps 409 returns 2
+  mark ms 184153 run 2 steps 559 returns 4
+  mark ms 191727 run 2 steps 709 returns 6
+  mark ms 209368 run 2 steps 859 returns 7
+  mark ms 210647 run 2 steps 1009 returns 9
+  mark ms 211206 run 2 steps 1159 returns 9
+  mark ms 212327 run 2 steps 1309 returns 11
+  mark ms 214893 run 2 steps 1459 returns 13
+  mark ms 216281 run 2 steps 1609 returns 14
+  mark ms 219022 run 3 steps 63 returns 0
+  mark ms 222198 run 3 steps 213 returns 2
+  mark ms 222910 run 3 steps 363 returns 2
+  mark ms 227833 run 3 steps 513 returns 4
+  mark ms 232148 run 3 steps 663 returns 5
+  run 1 steps 941 returns 9
+  run 2 steps 1696 returns 16
+  run 3 steps 755 returns 7
+  run 2 kind tt seconds 19.0 times 39
+  run 2 kind step seconds 9.1 times 1659
+  run 2 kind loop+plan seconds 7.3 times 7
+  run 3 kind loop+plan seconds 7.2 times 7
+  run 3 kind step seconds 5.1 times 729
+  run 1 kind step seconds 4.0 times 928
+  run 1 kind tt seconds 2.0 times 20
+  run 3 kind tt seconds 1.9 times 20
+  run 2 kind value seconds 1.8 times 47
+  run 2 kind loop+plan+tt seconds 1.7 times 3
+  run 3 kind loop+plan+tt seconds 1.6 times 3
+  run 2 kind loop+tt seconds 1.5 times 3
+  run 2 kind open+tt seconds 1.4 times 12
+  run 2 kind loop seconds 1.2 times 2
+  loop 1 steps times 6 first at second 3
+  loop 1 a way through times 8 first at second 3
+  loop 1 no summary with a counter in memory: stores differ times 4 first at second 3
+  loop 2 no summary: stores are not next to each other times 4 first at second 8
+  loop 2 a way through times 8 first at second 8
+  loop 2 counter in memory, steps times 4 first at second 8
+  loop 0 second run starts times 2 first at second 53
+  loop 3 a way through times 4 first at second 9
+  loop 3 no summary with a counter in memory: stores differ times 2 first at second 9
+  loop 4 no summary with a counter in memory: no way back times 2 first at second 10
+  loop 5 a way through times 28 first at second 10
+  loop 5 no summary with a counter in memory: stores differ times 14 first at second 10
+  loop 6 no summary: table load from i times 2 first at second 13
+  loop 6 a way through times 4 first at second 13
+  loop 6 no summary with a counter in memory: no store times 2 first at second 13
+  loop 7 a way through times 4 first at second 20
+  loop 7 no summary with a counter in memory: no store times 2 first at second 20
+['armv6m', 'D01'] tables by input bits [(0, 8), (1, 48), (8, 46), (9, 16)]
+  pause ms 18851 at 284947 : 284947 pc steps | close start 284949 | close premise 284949 | close premise 284977 | close premise 284977 | close contents 285020 | close registers 285020 | close end 285020 | iso start 285021 | iso instantiated 285021 | iso size 5172 type 790 285032 | iso theorem 285034 | iso start 285038 | iso instantiated 285038 | iso size 4419 type 780 285042 | iso theorem 285043 | iso start 285044 | iso instantiated 285044 | iso size 4805 type 766 285048 | iso theorem 285050 | 303798 pc steps
+  pause ms 1196 at 330857 : 330857 pc steps | tt: bits 8, nodes 10, facts 1 | tt: bits 8, nodes 9, facts 1 | loop | plan | tt: bits 8, nodes 10, facts 1 | tt: bits 8, nodes 9, facts 1 | loop | tt: bits 8, nodes 10, facts 1 | tt: bits 8, nodes 9, facts 1 | loop | loop | 332053 pc steps
+  pause ms 1193 at 282205 : 282205 pc steps | tt: bits 8, nodes 10, facts 1 | tt: bits 8, nodes 9, facts 1 | loop | plan | tt: bits 8, nodes 10, facts 1 | tt: bits 8, nodes 9, facts 1 | loop | tt: bits 8, nodes 10, facts 1 | tt: bits 8, nodes 9, facts 1 | loop | loop | 283398 pc steps
+  pause ms 1172 at 327475 : 327475 pc steps | plan | plan | loop | loop | loop | loop | 328647 pc steps
+  pause ms 1162 at 278830 : 278830 pc steps | plan | plan | loop | loop | loop | 279992 pc steps
+  pause ms 1144 at 269696 : 269696 pc steps | plan | loop | plan | loop | loop | 270840 pc steps
+  end: iso start 333547 | iso instantiated 333548 | iso size 18783 type 798 333565 | iso theorem 333576 | close start 333607 | close premise 333607 | close premise 333638 | close premise 333638 | close contents 333681 | close registers 333682 | close end 333682 | iso start 333682 | iso instantiated 333682 | iso size 5180 type 798 333693 | iso theorem 333695 | iso start 333700 | iso instantiated 333700 | iso size 4425 type 788 333704 | iso theorem 333705 | iso start 333705 | iso instantiated 333706 | iso size 4811 type 774 333710 | iso theorem 333712
+second run because: a loop with a summary
+second run because: a loop with a summary
+armv6m D01 steps 4286
+  mark ms 256208 run 1 steps 150 returns 0
+  mark ms 257521 run 1 steps 300 returns 2
+  mark ms 258310 run 1 steps 450 returns 4
+  mark ms 260283 run 1 steps 600 returns 6
+  mark ms 261107 run 1 steps 750 returns 7
+  mark ms 262127 run 1 steps 900 returns 10
+  mark ms 263344 run 1 steps 1050 returns 12
+  mark ms 264166 run 1 steps 1200 returns 14
+  mark ms 267357 run 2 steps 137 returns 0
+  mark ms 269091 run 2 steps 287 returns 2
+  mark ms 271004 run 2 steps 437 returns 3
+  mark ms 273807 run 2 steps 587 returns 6
+  mark ms 277304 run 2 steps 737 returns 7
+  mark ms 284659 run 2 steps 887 returns 10
+  mark ms 304691 run 2 steps 1037 returns 11
+  mark ms 306031 run 2 steps 1187 returns 13
+  mark ms 306603 run 2 steps 1337 returns 13
+  mark ms 307813 run 2 steps 1487 returns 16
+  mark ms 309518 run 2 steps 1637 returns 17
+  mark ms 310188 run 2 steps 1787 returns 20
+  mark ms 311382 run 2 steps 1937 returns 22
+  mark ms 312605 run 2 steps 2087 returns 25
+  mark ms 314840 run 3 steps 94 returns 0
+  mark ms 317488 run 3 steps 244 returns 2
+  mark ms 319345 run 3 steps 394 returns 2
+  mark ms 321403 run 3 steps 544 returns 5
+  mark ms 325221 run 3 steps 694 returns 6
+  mark ms 328855 run 3 steps 844 returns 8
+  run 1 steps 1213 returns 15
+  run 2 steps 2143 returns 26
+  run 3 steps 930 returns 11
+  run 2 kind step seconds 29.9 times 2074
+  run 2 kind loop+plan seconds 6.5 times 9
+  run 3 kind loop+plan seconds 5.9 times 8
+  run 3 kind step seconds 5.8 times 895
+  run 1 kind step seconds 5.5 times 1179
+  run 2 kind tt seconds 2.8 times 74
+  run 2 kind value seconds 2.1 times 86
+  run 2 kind loop+tt seconds 1.9 times 4
+  run 2 kind open+tt seconds 1.4 times 12
+  run 3 kind tt seconds 1.4 times 26
+  run 1 kind tt seconds 1.3 times 48
+  run 3 kind plan seconds 1.2 times 4
+  run 3 kind loop+plan+tt seconds 1.2 times 1
+  run 2 kind loop+plan+tt seconds 1.2 times 1
+  loop 1 steps times 6 first at second 3
+  loop 1 a way through times 8 first at second 3
+  loop 1 no summary with a counter in memory: stores differ times 4 first at second 4
+  loop 2 no summary: stores are not next to each other times 4 first at second 9
+  loop 2 a way through times 8 first at second 9
+  loop 2 counter in memory, steps times 4 first at second 9
+  loop 0 second run starts times 2 first at second 57
+  loop 3 a way through times 4 first at second 10
+  loop 3 no summary with a counter in memory: stores differ times 2 first at second 10
+  loop 4 a way through times 44 first at second 11
+  loop 4 no summary with a counter in memory: stores differ times 22 first at second 11
+  loop 5 no summary: table load from i times 2 first at second 13
+  loop 5 a way through times 4 first at second 13
+  loop 5 no summary with a counter in memory: no store times 2 first at second 13
+  loop 6 a way through times 4 first at second 19
+  loop 6 no summary with a counter in memory: no store times 2 first at second 19
