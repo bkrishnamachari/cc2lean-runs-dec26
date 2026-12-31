@@ -1,0 +1,31 @@
+{
+ "name": "wd45-b9",
+ "tool": "wasm2lean",
+ "tool_commit": "636f7fb336bdd7738d62c04675fc700e5be0e13f",
+ "script": "scratch/build.sh",
+ "stage": "script",
+ "args": [],
+ "build": false,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 1,
+ "timed_out": false,
+ "seconds": 63.9,
+ "lines_total": 0,
+ "output_bytes_total": 0,
+ "memory_limit_mb": 6144,
+ "peak_mb": 936,
+ "cgroup_peak_mb": 1203,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 0,
+ "files": [
+  "errors.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53057107255,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53057107255",
+ "runner_result": "success"
+}
