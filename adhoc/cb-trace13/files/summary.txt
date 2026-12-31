@@ -1,0 +1,130 @@
+['armv7m', 'D01'] tables by input bits [(1, 32), (8, 38), (9, 16)]
+  pause ms 19580 at 190977 : 190977 value 0 | tt: too many input bits | goal kernel 191008 sides other size 115842 uses [xor_narrow, eq, xor, atom, trunc, xor, atom, trunc, sameB, toNat_ite, toNat_add_flip, xor_low, app, app] | 210557 pc steps
+  pause ms 2652 at 187072 : 187072 pc steps | plan | loop | loop | loop | 189724 pc steps
+  pause ms 2642 at 230107 : 230107 pc steps | plan | loop | loop | loop | 232749 pc steps
+  pause ms 2356 at 181831 : 181831 pc steps | plan | loop | loop | loop | 184187 pc steps
+  pause ms 2178 at 224984 : 224984 pc steps | plan | loop | loop | loop | 227162 pc steps
+  pause ms 1162 at 175248 : 175248 value 0 | tt: too many input bits | goal kernel 175268 sides other size 54800 uses [xor_narrow, eq, xor, atom, trunc, xor, atom, trunc, sameB, toNat_ite, xor_low, app, app, ite_cases] | goal done 1 | iso start 175362 | iso instantiated 175367 | iso size 23931 type 787 175390 | iso theorem 175405 | iso kernel 175409 uses #[3] | iso checked 1 | iso after 175573 | iso start 175582 | iso instantiated 175582 | iso size 2414 type 774 175584 | iso theorem 175585 | iso kernel 175585 uses #[] | is
+  end: 233725 value 0 | 233730 value 0 | tt: too many input bits | fnf | fnf | 233998 value 0 | 234000 value 0 | tt: too many input bits | 234008 value 0 | tt: too many input bits | goal kernel 234035 sides other size 115842 uses [xor_narrow, eq, xor, atom, trunc, xor, atom, trunc, sameB, toNat_ite, toNat_add_flip, xor_low, app, app]
+second run because: a loop with a summary
+second run because: a loop with a summary
+armv7m D01 steps 3062
+  mark ms 167802 run 1 steps 150 returns 0
+  mark ms 169195 run 1 steps 300 returns 2
+  mark ms 169604 run 1 steps 450 returns 2
+  mark ms 172281 run 1 steps 600 returns 5
+  mark ms 173600 run 1 steps 750 returns 6
+  mark ms 176572 run 1 steps 900 returns 8
+  mark ms 178499 run 2 steps 109 returns 0
+  mark ms 181327 run 2 steps 259 returns 2
+  mark ms 184190 run 2 steps 409 returns 2
+  mark ms 189750 run 2 steps 559 returns 4
+  mark ms 211008 run 2 steps 709 returns 5
+  mark ms 212380 run 2 steps 859 returns 7
+  mark ms 212779 run 2 steps 1009 returns 7
+  mark ms 214314 run 2 steps 1159 returns 9
+  mark ms 216657 run 2 steps 1309 returns 11
+  mark ms 219581 run 2 steps 1459 returns 13
+  mark ms 221349 run 3 steps 78 returns 0
+  mark ms 224445 run 3 steps 228 returns 2
+  mark ms 224811 run 3 steps 378 returns 2
+  mark ms 229478 run 3 steps 528 returns 4
+  run 1 steps 941 returns 9
+  run 2 steps 1531 returns 14
+  run 3 steps 590 returns 5
+  run 2 kind tt seconds 25.2 times 39
+  run 2 kind step seconds 6.5 times 1500
+  run 2 kind loop+plan seconds 6.2 times 6
+  run 3 kind loop+plan seconds 6.0 times 6
+  run 1 kind tt seconds 4.2 times 21
+  run 3 kind step seconds 3.3 times 574
+  run 1 kind step seconds 3.1 times 929
+  run 3 kind tt seconds 1.5 times 13
+  run 2 kind open+tt seconds 1.3 times 11
+  run 2 kind loop+tt seconds 1.3 times 3
+  run 2 kind value seconds 1.1 times 41
+  run 3 kind loop+tt seconds 1.1 times 2
+  run 3 kind open+tt seconds 0.9 times 5
+  run 2 kind loop seconds 0.8 times 1
+  loop 1 steps times 6 first at second 3
+  loop 1 a way through times 8 first at second 3
+  loop 1 no summary with a counter in memory: stores differ times 4 first at second 3
+  loop 2 no summary: stores are not next to each other times 2 first at second 9
+  loop 2 a way through times 4 first at second 9
+  loop 2 counter in memory, steps times 2 first at second 9
+  loop 0 second run starts times 2 first at second 52
+  loop 3 a way through times 4 first at second 10
+  loop 3 no summary with a counter in memory: stores differ times 2 first at second 10
+  loop 4 no summary with a counter in memory: no way back times 2 first at second 11
+  loop 5 a way through times 20 first at second 11
+  loop 5 no summary with a counter in memory: stores differ times 10 first at second 11
+  loop 6 no summary: table load from i times 2 first at second 13
+  loop 6 a way through times 4 first at second 13
+  loop 6 no summary with a counter in memory: no store times 2 first at second 13
+['armv6m', 'D01'] tables by input bits [(0, 8), (1, 48), (8, 34), (9, 16)]
+  pause ms 19371 at 283034 : 283034 value 0 | tt: too many input bits | goal kernel 283060 sides other size 81067 uses [toNat_add_flip, xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB, nat_eq_int, nat_le_int] | 302405 pc steps
+  pause ms 1686 at 313154 : 313154 value 0 | tt: too many input bits | goal kernel 313163 sides other size 11327 uses [xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB, xor_narrow] | goal done 1 | iso start 313238 | iso instantiated 313239 | iso size 18261 type 865 313251 | iso theorem 313260 | iso kernel 313262 uses #[3] | iso checked 1 | iso after 313413 | iso start 313418 | iso instantiated 313418 | iso size 6814 type 845 313424 | iso theorem 313426 | iso kernel 313428 uses #[] | iso checked 1 | iso afte
+  pause ms 1502 at 265687 : 265687 value 0 | tt: too many input bits | goal kernel 265697 sides other size 11327 uses [xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB, xor_narrow] | goal done 1 | iso start 265779 | iso instantiated 265780 | iso size 18253 type 857 265795 | iso theorem 265805 | iso kernel 265808 uses #[3] | iso checked 1 | iso after 265954 | iso start 265959 | iso instantiated 265959 | iso size 6808 type 837 265966 | iso theorem 265968 | iso kernel 265969 uses #[] | iso checked 1 | iso afte
+  pause ms 1112 at 281109 : 281109 pc steps | plan | loop | loop | loop | 282221 pc steps
+  pause ms 1112 at 328859 : 328859 pc steps | plan | loop | loop | loop | 329971 pc steps
+  pause ms 1107 at 277758 : 277758 pc steps | plan | loop | loop | loop | 278865 pc steps
+  end: loop | 330657 value 0 | 330662 value 0 | 330708 value 0 | tt: too many input bits | fnf | fnf | 330788 value 0 | 330790 value 0 | tt: too many input bits | 330798 value 0 | tt: too many input bits | goal kernel 330826 sides other size 81067 uses [toNat_add_flip, xor_low, eq, trunc, xor, app, atom, trunc, xor, app, atom, sameB, nat_eq_int, nat_le_int]
+second run because: a loop with a summary
+second run because: a loop with a summary
+armv6m D01 steps 3862
+  mark ms 255745 run 1 steps 150 returns 0
+  mark ms 257160 run 1 steps 300 returns 2
+  mark ms 257669 run 1 steps 450 returns 3
+  mark ms 259695 run 1 steps 600 returns 6
+  mark ms 261583 run 1 steps 750 returns 8
+  mark ms 263013 run 1 steps 900 returns 10
+  mark ms 264828 run 1 steps 1050 returns 12
+  mark ms 267412 run 1 steps 1200 returns 14
+  mark ms 269949 run 2 steps 137 returns 0
+  mark ms 271745 run 2 steps 287 returns 2
+  mark ms 273303 run 2 steps 437 returns 3
+  mark ms 276778 run 2 steps 587 returns 6
+  mark ms 302640 run 2 steps 737 returns 8
+  mark ms 303291 run 2 steps 887 returns 9
+  mark ms 304695 run 2 steps 1037 returns 10
+  mark ms 305183 run 2 steps 1187 returns 11
+  mark ms 307429 run 2 steps 1337 returns 14
+  mark ms 309125 run 2 steps 1487 returns 16
+  mark ms 310690 run 2 steps 1637 returns 18
+  mark ms 312339 run 2 steps 1787 returns 20
+  mark ms 316021 run 3 steps 6 returns 0
+  mark ms 317628 run 3 steps 156 returns 0
+  mark ms 319443 run 3 steps 306 returns 2
+  mark ms 321022 run 3 steps 456 returns 3
+  mark ms 324861 run 3 steps 606 returns 6
+  run 1 steps 1213 returns 15
+  run 2 steps 1931 returns 23
+  run 3 steps 718 returns 8
+  run 2 kind tt seconds 26.7 times 56
+  run 2 kind step seconds 10.2 times 1891
+  run 3 kind step seconds 5.2 times 695
+  run 1 kind step seconds 5.1 times 1197
+  run 2 kind loop+plan seconds 4.8 times 8
+  run 3 kind loop+plan seconds 4.7 times 8
+  run 1 kind tt seconds 4.7 times 35
+  run 3 kind tt seconds 2.5 times 21
+  run 2 kind value seconds 2.4 times 77
+  run 2 kind open+tt seconds 1.6 times 16
+  run 1 kind value seconds 1.5 times 44
+  run 2 kind loop+tt seconds 1.2 times 4
+  run 3 kind value seconds 0.8 times 32
+  run 1 kind open+tt seconds 0.8 times 7
+  loop 1 steps times 6 first at second 5
+  loop 1 a way through times 8 first at second 5
+  loop 1 no summary with a counter in memory: stores differ times 4 first at second 5
+  loop 2 no summary: stores are not next to each other times 2 first at second 12
+  loop 2 a way through times 4 first at second 12
+  loop 2 counter in memory, steps times 2 first at second 12
+  loop 0 second run starts times 2 first at second 60
+  loop 3 a way through times 4 first at second 13
+  loop 3 no summary with a counter in memory: stores differ times 2 first at second 13
+  loop 4 a way through times 32 first at second 14
+  loop 4 no summary with a counter in memory: stores differ times 16 first at second 14
+  loop 5 no summary: table load from i times 2 first at second 16
+  loop 5 a way through times 4 first at second 16
+  loop 5 no summary with a counter in memory: no store times 2 first at second 16
