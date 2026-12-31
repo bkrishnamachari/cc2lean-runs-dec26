@@ -1,0 +1,890 @@
+716067 value 0 20 = 20 * (255 - x0.toNat) ∧ BitVec.extractLsb' 0 8 (BitVec.setWidth 32 level✝ + 4294967295#32) = x0
+716069 value 0 20 = 20 * (255 - x0.toNat)
+tt: bits 8, nodes 7, facts 1
+716135 value 0 BitVec.extractLsb' 0 8 (BitVec.setWidth 32 level✝ + 4294967295#32) = x0
+tt: bits 16, nodes 24, facts 3
+loop 134217732: no summary: stores are not next to each other
+loop 134217732: a way through: #[¬BitVec.setWidth 32
+      (BitVec.setWidth 8
+        (BitVec.setWidth 32 (BitVec.setWidth 8 (BitVec.setWidth 32 level✝ + 4294967295#32)) + 4294967295#32)) =
+    BitVec.setWidth 32 x0], contents [CortexM.Prove.Mm.base fS,
+  CortexM.Prove.Mm.wr 2 Size.b
+    (BitVec.setWidth 32 (BitVec.setWidth 8 (BitVec.setWidth 32 level✝ + 4294967295#32)) + 4294967295#32)
+    (CortexM.Prove.Mm.wr 2 Size.b (BitVec.setWidth 32 level✝ + 4294967295#32)
+      (CortexM.Prove.Mm.base fun j => [head✝², head✝¹, level✝, head✝].getD j 0))]
+loop 134217732: a way through: #[¬BitVec.setWidth 32
+      (BitVec.setWidth 8
+        (BitVec.setWidth 32
+            (BitVec.setWidth 8
+              (BitVec.setWidth 32 (BitVec.setWidth 8 (BitVec.setWidth 32 level✝ + 4294967295#32)) + 4294967295#32)) +
+          4294967295#32)) =
+    BitVec.setWidth 32 x0], contents [CortexM.Prove.Mm.base fS,
+  CortexM.Prove.Mm.wr 2 Size.b
+    (BitVec.setWidth 32
+        (BitVec.setWidth 8
+          (BitVec.setWidth 32 (BitVec.setWidth 8 (BitVec.setWidth 32 level✝ + 4294967295#32)) + 4294967295#32)) +
+      4294967295#32)
+    (CortexM.Prove.Mm.wr 2 Size.b
+      (BitVec.setWidth 32 (BitVec.setWidth 8 (BitVec.setWidth 32 level✝ + 4294967295#32)) + 4294967295#32)
+      (CortexM.Prove.Mm.wr 2 Size.b (BitVec.setWidth 32 level✝ + 4294967295#32)
+        (CortexM.Prove.Mm.base fun j => [head✝², head✝¹, level✝, head✝].getD j 0)))]
+loop 134217732: no summary with a counter in memory: a bound that is not kept: (i + 1#32).toNat ≤ (level✝ - BitVec.setWidth 32 x0 + 4294967294#32).toNat
+omega 1491 ms ¬¬BitVec.setWidth 32
+        (BitVec.setWidth 8
+          (BitVec.setWidth 32
+              (BitVec.setWidth 8
+                (BitVec.setWidth 32 (BitVec.setWidth 8 (BitVec.setWidth 32 level✝ + 4294967295#32)) + 4294967295#32)) +
+            4294967295#32)) =
+      BitVec.setWidth 32 x0
+omega 1538 ms ¬¬BitVec.setWidth 32
+        (BitVec.setWidth 8
+          (BitVec.setWidth 32
+              (BitVec.setWidth 8
+                (BitVec.setWidth 32 (BitVec.setWidth 8 (BitVec.setWidth 32 level✝ + 4294967295#32)) + 4294967295#32)) +
+            4294967295#32)) =
+      BitVec.setWidth 32 x0
+loop 134217732: no summary: stores are not next to each other
+omega 1539 ms ¬¬BitVec.setWidth 32
+        (BitVec.setWidth 8
+          (BitVec.setWidth 32
+              (BitVec.setWidth 8
+                (BitVec.setWidth 32 (BitVec.setWidth 8 (BitVec.setWidth 32 level✝ + 4294967295#32)) + 4294967295#32)) +
+            4294967295#32)) =
+      BitVec.setWidth 32 x0
+omega 1499 ms False
+loop 134217732: a way through: #[¬BitVec.setWidth 32
+      (BitVec.setWidth 8
+        (BitVec.setWidth 32
+            (BitVec.setWidth 8
+              (BitVec.setWidth 32 (BitVec.setWidth 8 (BitVec.setWidth 32 level✝ + 4294967295#32)) + 4294967295#32)) +
+          4294967295#32)) =
+    BitVec.setWidth 32 x0], contents [CortexM.Prove.Mm.base fS,
+  CortexM.Prove.Mm.wr 2 Size.b
+    (BitVec.setWidth 32
+        (BitVec.setWidth 8
+          (BitVec.setWidth 32 (BitVec.setWidth 8 (BitVec.setWidth 32 level✝ + 4294967295#32)) + 4294967295#32)) +
+      4294967295#32)
+    (CortexM.Prove.Mm.wr 2 Size.b
+      (BitVec.setWidth 32 (BitVec.setWidth 8 (BitVec.setWidth 32 level✝ + 4294967295#32)) + 4294967295#32)
+      (CortexM.Prove.Mm.wr 2 Size.b (BitVec.setWidth 32 level✝ + 4294967295#32)
+        (CortexM.Prove.Mm.base fun j => [head✝², head✝¹, level✝, head✝].getD j 0)))]
+omega 391 ms ¬¬BitVec.setWidth 32
+        (BitVec.setWidth 8
+          (BitVec.setWidth 32
+              (BitVec.setWidth 8
+                (BitVec.setWidth 32
+                    (BitVec.setWidth 8
+                      (BitVec.setWidth 32 (BitVec.setWidth 8 (BitVec.setWidth 32 level✝ + 4294967295#32)) +
+                        4294967295#32)) +
+                  4294967295#32)) +
+            4294967295#32)) =
+      BitVec.setWidth 32 x0
+omega 304 ms ¬BitVec.setWidth 32
+      (BitVec.setWidth 8
+        (BitVec.setWidth 32
+            (BitVec.setWidth 8
+              (BitVec.setWidth 32
+                  (BitVec.setWidth 8
+                    (BitVec.setWidth 32 (BitVec.setWidth 8 (BitVec.setWidth 32 level✝ + 4294967295#32)) +
+                      4294967295#32)) +
+                4294967295#32)) +
+          4294967295#32)) =
+    BitVec.setWidth 32 x0
+loop 134217732: a way through: #[¬BitVec.setWidth 32
+      (BitVec.setWidth 8
+        (BitVec.setWidth 32
+            (BitVec.setWidth 8
+              (BitVec.setWidth 32
+                  (BitVec.setWidth 8
+                    (BitVec.setWidth 32 (BitVec.setWidth 8 (BitVec.setWidth 32 level✝ + 4294967295#32)) +
+                      4294967295#32)) +
+                4294967295#32)) +
+          4294967295#32)) =
+    BitVec.setWidth 32 x0], contents [CortexM.Prove.Mm.base fS,
+  CortexM.Prove.Mm.wr 2 Size.b
+    (BitVec.setWidth 32
+        (BitVec.setWidth 8
+          (BitVec.setWidth 32
+              (BitVec.setWidth 8
+                (BitVec.setWidth 32 (BitVec.setWidth 8 (BitVec.setWidth 32 level✝ + 4294967295#32)) + 4294967295#32)) +
+            4294967295#32)) +
+      4294967295#32)
+    (CortexM.Prove.Mm.wr 2 Size.b
+      (BitVec.setWidth 32
+          (BitVec.setWidth 8
+            (BitVec.setWidth 32 (BitVec.setWidth 8 (BitVec.setWidth 32 level✝ + 4294967295#32)) + 4294967295#32)) +
+        4294967295#32)
+      (CortexM.Prove.Mm.wr 2 Size.b
+        (BitVec.setWidth 32 (BitVec.setWidth 8 (BitVec.setWidth 32 level✝ + 4294967295#32)) + 4294967295#32)
+        (CortexM.Prove.Mm.wr 2 Size.b (BitVec.setWidth 32 level✝ + 4294967295#32)
+          (CortexM.Prove.Mm.base fun j => [head✝², head✝¹, level✝, head✝].getD j 0))))]
+omega 334 ms ¬¬BitVec.setWidth 32
+        (BitVec.setWidth 8 (BitVec.setWidth 32 (BitVec.setWidth 8 (level✝ - i + 4294967294#32)) + 4294967295#32)) =
+      BitVec.setWidth 32 x0
+omega 352 ms (i + 1#32).toNat ≤ (level✝ - BitVec.setWidth 32 x0 + 4294967293#32).toNat
+loop 134217732: no summary with a counter in memory: a bound that is not kept: (i + 1#32).toNat ≤ (level✝ - BitVec.setWidth 32 x0 + 4294967293#32).toNat
+omega 1568 ms ¬¬BitVec.setWidth 32
+        (BitVec.setWidth 8
+          (BitVec.setWidth 32
+              (BitVec.setWidth 8
+                (BitVec.setWidth 32 (BitVec.setWidth 8 (BitVec.setWidth 32 level✝ + 4294967295#32)) + 4294967295#32)) +
+            4294967295#32)) =
+      BitVec.setWidth 32 x0
+omega 2377 ms ¬¬BitVec.setWidth 32
+        (BitVec.setWidth 8
+          (BitVec.setWidth 32
+              (BitVec.setWidth 8
+                (BitVec.setWidth 32
+                    (BitVec.setWidth 8
+                      (BitVec.setWidth 32 (BitVec.setWidth 8 (BitVec.setWidth 32 level✝ + 4294967295#32)) +
+                        4294967295#32)) +
+                  4294967295#32)) +
+            4294967295#32)) =
+      BitVec.setWidth 32 x0
+omega 366 ms ¬BitVec.setWidth 32
+      (BitVec.setWidth 8
+        (BitVec.setWidth 32
+            (BitVec.setWidth 8
+              (BitVec.setWidth 32
+                  (BitVec.setWidth 8
+                    (BitVec.setWidth 32 (BitVec.setWidth 8 (BitVec.setWidth 32 level✝ + 4294967295#32)) +
+                      4294967295#32)) +
+                4294967295#32)) +
+          4294967295#32)) =
+    BitVec.setWidth 32 x0
+omega 1522 ms 3 ≤ 2 ∨ 3 ≤ 2
+omega 1525 ms 3 ≤ 2 ∨ 3 ≤ 2
+omega 2429 ms ¬¬BitVec.setWidth 32
+        (BitVec.setWidth 8
+          (BitVec.setWidth 32
+              (BitVec.setWidth 8
+                (BitVec.setWidth 32
+                    (BitVec.setWidth 8
+                      (BitVec.setWidth 32 (BitVec.setWidth 8 (BitVec.setWidth 32 level✝ + 4294967295#32)) +
+                        4294967295#32)) +
+                  4294967295#32)) +
+            4294967295#32)) =
+      BitVec.setWidth 32 x0
+omega 376 ms ¬BitVec.setWidth 32
+      (BitVec.setWidth 8
+        (BitVec.setWidth 32
+            (BitVec.setWidth 8
+              (BitVec.setWidth 32
+                  (BitVec.setWidth 8
+                    (BitVec.setWidth 32 (BitVec.setWidth 8 (BitVec.setWidth 32 level✝ + 4294967295#32)) +
+                      4294967295#32)) +
+                4294967295#32)) +
+          4294967295#32)) =
+    BitVec.setWidth 32 x0
+loop 134217732: no summary: stores are not next to each other
+omega 2436 ms ¬¬BitVec.setWidth 32
+        (BitVec.setWidth 8
+          (BitVec.setWidth 32
+              (BitVec.setWidth 8
+                (BitVec.setWidth 32
+                    (BitVec.setWidth 8
+                      (BitVec.setWidth 32 (BitVec.setWidth 8 (BitVec.setWidth 32 level✝ + 4294967295#32)) +
+                        4294967295#32)) +
+                  4294967295#32)) +
+            4294967295#32)) =
+      BitVec.setWidth 32 x0
+omega 370 ms ¬BitVec.setWidth 32
+      (BitVec.setWidth 8
+        (BitVec.setWidth 32
+            (BitVec.setWidth 8
+              (BitVec.setWidth 32
+                  (BitVec.setWidth 8
+                    (BitVec.setWidth 32 (BitVec.setWidth 8 (BitVec.setWidth 32 level✝ + 4294967295#32)) +
+                      4294967295#32)) +
+                4294967295#32)) +
+          4294967295#32)) =
+    BitVec.setWidth 32 x0
+omega 2513 ms ¬¬BitVec.setWidth 32
+        (BitVec.setWidth 8
+          (BitVec.setWidth 32
+              (BitVec.setWidth 8
+                (BitVec.setWidth 32
+                    (BitVec.setWidth 8
+                      (BitVec.setWidth 32
+                          (BitVec.setWidth 8
+                            (BitVec.setWidth 32 (BitVec.setWidth 8 (BitVec.setWidth 32 level✝ + 4294967295#32)) +
+                              4294967295#32)) +
+                        4294967295#32)) +
+                  4294967295#32)) +
+            4294967295#32)) =
+      BitVec.setWidth 32 x0
+omega 1071 ms ¬BitVec.setWidth 32
+      (BitVec.setWidth 8
+        (BitVec.setWidth 32
+            (BitVec.setWidth 8
+              (BitVec.setWidth 32
+                  (BitVec.setWidth 8
+                    (BitVec.setWidth 32
+                        (BitVec.setWidth 8
+                          (BitVec.setWidth 32 (BitVec.setWidth 8 (BitVec.setWidth 32 level✝ + 4294967295#32)) +
+                            4294967295#32)) +
+                      4294967295#32)) +
+                4294967295#32)) +
+          4294967295#32)) =
+    BitVec.setWidth 32 x0
+omega 2268 ms 3 ≤ 2 ∨ 3 ≤ 2
+omega 2282 ms 3 ≤ 2 ∨ 3 ≤ 2
+omega 2503 ms ¬¬BitVec.setWidth 32
+        (BitVec.setWidth 8
+          (BitVec.setWidth 32
+              (BitVec.setWidth 8
+                (BitVec.setWidth 32
+                    (BitVec.setWidth 8
+                      (BitVec.setWidth 32
+                          (BitVec.setWidth 8
+                            (BitVec.setWidth 32 (BitVec.setWidth 8 (BitVec.setWidth 32 level✝ + 4294967295#32)) +
+                              4294967295#32)) +
+                        4294967295#32)) +
+                  4294967295#32)) +
+            4294967295#32)) =
+      BitVec.setWidth 32 x0
+omega 1035 ms ¬BitVec.setWidth 32
+      (BitVec.setWidth 8
+        (BitVec.setWidth 32
+            (BitVec.setWidth 8
+              (BitVec.setWidth 32
+                  (BitVec.setWidth 8
+                    (BitVec.setWidth 32
+                        (BitVec.setWidth 8
+                          (BitVec.setWidth 32 (BitVec.setWidth 8 (BitVec.setWidth 32 level✝ + 4294967295#32)) +
+                            4294967295#32)) +
+                      4294967295#32)) +
+                4294967295#32)) +
+          4294967295#32)) =
+    BitVec.setWidth 32 x0
+loop 134217732: no summary: stores are not next to each other
+omega 2479 ms ¬¬BitVec.setWidth 32
+        (BitVec.setWidth 8
+          (BitVec.setWidth 32
+              (BitVec.setWidth 8
+                (BitVec.setWidth 32
+                    (BitVec.setWidth 8
+                      (BitVec.setWidth 32
+                          (BitVec.setWidth 8
+                            (BitVec.setWidth 32 (BitVec.setWidth 8 (BitVec.setWidth 32 level✝ + 4294967295#32)) +
+                              4294967295#32)) +
+                        4294967295#32)) +
+                  4294967295#32)) +
+            4294967295#32)) =
+      BitVec.setWidth 32 x0
+omega 1042 ms ¬BitVec.setWidth 32
+      (BitVec.setWidth 8
+        (BitVec.setWidth 32
+            (BitVec.setWidth 8
+              (BitVec.setWidth 32
+                  (BitVec.setWidth 8
+                    (BitVec.setWidth 32
+                        (BitVec.setWidth 8
+                          (BitVec.setWidth 32 (BitVec.setWidth 8 (BitVec.setWidth 32 level✝ + 4294967295#32)) +
+                            4294967295#32)) +
+                      4294967295#32)) +
+                4294967295#32)) +
+          4294967295#32)) =
+    BitVec.setWidth 32 x0
+omega 2464 ms ¬¬BitVec.setWidth 32
+        (BitVec.setWidth 8
+          (BitVec.setWidth 32
+              (BitVec.setWidth 8
+                (BitVec.setWidth 32
+                    (BitVec.setWidth 8
+                      (BitVec.setWidth 32
+                          (BitVec.setWidth 8
+                            (BitVec.setWidth 32
+                                (BitVec.setWidth 8
+                                  (BitVec.setWidth 32 (BitVec.setWidth 8 (BitVec.setWidth 32 level✝ + 4294967295#32)) +
+                                    4294967295#32)) +
+                              4294967295#32)) +
+                        4294967295#32)) +
+                  4294967295#32)) +
+            4294967295#32)) =
+      BitVec.setWidth 32 x0
+omega 1263 ms ¬BitVec.setWidth 32
+      (BitVec.setWidth 8
+        (BitVec.setWidth 32
+            (BitVec.setWidth 8
+              (BitVec.setWidth 32
+                  (BitVec.setWidth 8
+                    (BitVec.setWidth 32
+                        (BitVec.setWidth 8
+                          (BitVec.setWidth 32
+                              (BitVec.setWidth 8
+                                (BitVec.setWidth 32 (BitVec.setWidth 8 (BitVec.setWidth 32 level✝ + 4294967295#32)) +
+                                  4294967295#32)) +
+                            4294967295#32)) +
+                      4294967295#32)) +
+                4294967295#32)) +
+          4294967295#32)) =
+    BitVec.setWidth 32 x0
+omega 2513 ms ¬¬BitVec.setWidth 32
+        (BitVec.setWidth 8
+          (BitVec.setWidth 32
+              (BitVec.setWidth 8
+                (BitVec.setWidth 32
+                    (BitVec.setWidth 8
+                      (BitVec.setWidth 32
+                          (BitVec.setWidth 8
+                            (BitVec.setWidth 32
+                                (BitVec.setWidth 8
+                                  (BitVec.setWidth 32
+                                      (BitVec.setWidth 8
+                                        (BitVec.setWidth 32
+                                            (BitVec.setWidth 8 (BitVec.setWidth 32 level✝ + 4294967295#32)) +
+                                          4294967295#32)) +
+                                    4294967295#32)) +
+                              4294967295#32)) +
+                        4294967295#32)) +
+                  4294967295#32)) +
+            4294967295#32)) =
+      BitVec.setWidth 32 x0
+omega 1879 ms ¬BitVec.setWidth 32
+      (BitVec.setWidth 8
+        (BitVec.setWidth 32
+            (BitVec.setWidth 8
+              (BitVec.setWidth 32
+                  (BitVec.setWidth 8
+                    (BitVec.setWidth 32
+                        (BitVec.setWidth 8
+                          (BitVec.setWidth 32
+                              (BitVec.setWidth 8
+                                (BitVec.setWidth 32
+                                    (BitVec.setWidth 8
+                                      (BitVec.setWidth 32
+                                          (BitVec.setWidth 8 (BitVec.setWidth 32 level✝ + 4294967295#32)) +
+                                        4294967295#32)) +
+                                  4294967295#32)) +
+                            4294967295#32)) +
+                      4294967295#32)) +
+                4294967295#32)) +
+          4294967295#32)) =
+    BitVec.setWidth 32 x0
+omega 2554 ms ¬¬BitVec.setWidth 32
+        (BitVec.setWidth 8
+          (BitVec.setWidth 32
+              (BitVec.setWidth 8
+                (BitVec.setWidth 32
+                    (BitVec.setWidth 8
+                      (BitVec.setWidth 32
+                          (BitVec.setWidth 8
+                            (BitVec.setWidth 32
+                                (BitVec.setWidth 8
+                                  (BitVec.setWidth 32
+                                      (BitVec.setWidth 8
+                                        (BitVec.setWidth 32
+                                            (BitVec.setWidth 8
+                                              (BitVec.setWidth 32
+                                                  (BitVec.setWidth 8 (BitVec.setWidth 32 level✝ + 4294967295#32)) +
+                                                4294967295#32)) +
+                                          4294967295#32)) +
+                                    4294967295#32)) +
+                              4294967295#32)) +
+                        4294967295#32)) +
+                  4294967295#32)) +
+            4294967295#32)) =
+      BitVec.setWidth 32 x0
+omega 2330 ms ¬BitVec.setWidth 32
+      (BitVec.setWidth 8
+        (BitVec.setWidth 32
+            (BitVec.setWidth 8
+              (BitVec.setWidth 32
+                  (BitVec.setWidth 8
+                    (BitVec.setWidth 32
+                        (BitVec.setWidth 8
+                          (BitVec.setWidth 32
+                              (BitVec.setWidth 8
+                                (BitVec.setWidth 32
+                                    (BitVec.setWidth 8
+                                      (BitVec.setWidth 32
+                                          (BitVec.setWidth 8
+                                            (BitVec.setWidth 32
+                                                (BitVec.setWidth 8 (BitVec.setWidth 32 level✝ + 4294967295#32)) +
+                                              4294967295#32)) +
+                                        4294967295#32)) +
+                                  4294967295#32)) +
+                            4294967295#32)) +
+                      4294967295#32)) +
+                4294967295#32)) +
+          4294967295#32)) =
+    BitVec.setWidth 32 x0
+omega 2650 ms ¬¬BitVec.setWidth 32
+        (BitVec.setWidth 8
+          (BitVec.setWidth 32
+              (BitVec.setWidth 8
+                (BitVec.setWidth 32
+                    (BitVec.setWidth 8
+                      (BitVec.setWidth 32
+                          (BitVec.setWidth 8
+                            (BitVec.setWidth 32
+                                (BitVec.setWidth 8
+                                  (BitVec.setWidth 32
+                                      (BitVec.setWidth 8
+                                        (BitVec.setWidth 32
+                                            (BitVec.setWidth 8
+                                              (BitVec.setWidth 32
+                                                  (BitVec.setWidth 8
+                                                    (BitVec.setWidth 32
+                                                        (BitVec.setWidth 8
+                                                          (BitVec.setWidth 32 level✝ + 4294967295#32)) +
+                                                      4294967295#32)) +
+                                                4294967295#32)) +
+                                          4294967295#32)) +
+                                    4294967295#32)) +
+                              4294967295#32)) +
+                        4294967295#32)) +
+                  4294967295#32)) +
+            4294967295#32)) =
+      BitVec.setWidth 32 x0
+omega 2409 ms ¬BitVec.setWidth 32
+      (BitVec.setWidth 8
+        (BitVec.setWidth 32
+            (BitVec.setWidth 8
+              (BitVec.setWidth 32
+                  (BitVec.setWidth 8
+                    (BitVec.setWidth 32
+                        (BitVec.setWidth 8
+                          (BitVec.setWidth 32
+                              (BitVec.setWidth 8
+                                (BitVec.setWidth 32
+                                    (BitVec.setWidth 8
+                                      (BitVec.setWidth 32
+                                          (BitVec.setWidth 8
+                                            (BitVec.setWidth 32
+                                                (BitVec.setWidth 8
+                                                  (BitVec.setWidth 32
+                                                      (BitVec.setWidth 8 (BitVec.setWidth 32 level✝ + 4294967295#32)) +
+                                                    4294967295#32)) +
+                                              4294967295#32)) +
+                                        4294967295#32)) +
+                                  4294967295#32)) +
+                            4294967295#32)) +
+                      4294967295#32)) +
+                4294967295#32)) +
+          4294967295#32)) =
+    BitVec.setWidth 32 x0
+omega 2748 ms ¬¬BitVec.setWidth 32
+        (BitVec.setWidth 8
+          (BitVec.setWidth 32
+              (BitVec.setWidth 8
+                (BitVec.setWidth 32
+                    (BitVec.setWidth 8
+                      (BitVec.setWidth 32
+                          (BitVec.setWidth 8
+                            (BitVec.setWidth 32
+                                (BitVec.setWidth 8
+                                  (BitVec.setWidth 32
+                                      (BitVec.setWidth 8
+                                        (BitVec.setWidth 32
+                                            (BitVec.setWidth 8
+                                              (BitVec.setWidth 32
+                                                  (BitVec.setWidth 8
+                                                    (BitVec.setWidth 32
+                                                        (BitVec.setWidth 8
+                                                          (BitVec.setWidth 32
+                                                              (BitVec.setWidth 8
+                                                                (BitVec.setWidth 32 level✝ + 4294967295#32)) +
+                                                            4294967295#32)) +
+                                                      4294967295#32)) +
+                                                4294967295#32)) +
+                                          4294967295#32)) +
+                                    4294967295#32)) +
+                              4294967295#32)) +
+                        4294967295#32)) +
+                  4294967295#32)) +
+            4294967295#32)) =
+      BitVec.setWidth 32 x0
+omega 2516 ms ¬BitVec.setWidth 32
+      (BitVec.setWidth 8
+        (BitVec.setWidth 32
+            (BitVec.setWidth 8
+              (BitVec.setWidth 32
+                  (BitVec.setWidth 8
+                    (BitVec.setWidth 32
+                        (BitVec.setWidth 8
+                          (BitVec.setWidth 32
+                              (BitVec.setWidth 8
+                                (BitVec.setWidth 32
+                                    (BitVec.setWidth 8
+                                      (BitVec.setWidth 32
+                                          (BitVec.setWidth 8
+                                            (BitVec.setWidth 32
+                                                (BitVec.setWidth 8
+                                                  (BitVec.setWidth 32
+                                                      (BitVec.setWidth 8
+                                                        (BitVec.setWidth 32
+                                                            (BitVec.setWidth 8
+                                                              (BitVec.setWidth 32 level✝ + 4294967295#32)) +
+                                                          4294967295#32)) +
+                                                    4294967295#32)) +
+                                              4294967295#32)) +
+                                        4294967295#32)) +
+                                  4294967295#32)) +
+                            4294967295#32)) +
+                      4294967295#32)) +
+                4294967295#32)) +
+          4294967295#32)) =
+    BitVec.setWidth 32 x0
+omega 2833 ms ¬¬BitVec.setWidth 32
+        (BitVec.setWidth 8
+          (BitVec.setWidth 32
+              (BitVec.setWidth 8
+                (BitVec.setWidth 32
+                    (BitVec.setWidth 8
+                      (BitVec.setWidth 32
+                          (BitVec.setWidth 8
+                            (BitVec.setWidth 32
+                                (BitVec.setWidth 8
+                                  (BitVec.setWidth 32
+                                      (BitVec.setWidth 8
+                                        (BitVec.setWidth 32
+                                            (BitVec.setWidth 8
+                                              (BitVec.setWidth 32
+                                                  (BitVec.setWidth 8
+                                                    (BitVec.setWidth 32
+                                                        (BitVec.setWidth 8
+                                                          (BitVec.setWidth 32
+                                                              (BitVec.setWidth 8
+                                                                (BitVec.setWidth 32
+                                                                    (BitVec.setWidth 8
+                                                                      (BitVec.setWidth 32 level✝ + 4294967295#32)) +
+                                                                  4294967295#32)) +
+                                                            4294967295#32)) +
+                                                      4294967295#32)) +
+                                                4294967295#32)) +
+                                          4294967295#32)) +
+                                    4294967295#32)) +
+                              4294967295#32)) +
+                        4294967295#32)) +
+                  4294967295#32)) +
+            4294967295#32)) =
+      BitVec.setWidth 32 x0
+omega 2690 ms ¬BitVec.setWidth 32
+      (BitVec.setWidth 8
+        (BitVec.setWidth 32
+            (BitVec.setWidth 8
+              (BitVec.setWidth 32
+                  (BitVec.setWidth 8
+                    (BitVec.setWidth 32
+                        (BitVec.setWidth 8
+                          (BitVec.setWidth 32
+                              (BitVec.setWidth 8
+                                (BitVec.setWidth 32
+                                    (BitVec.setWidth 8
+                                      (BitVec.setWidth 32
+                                          (BitVec.setWidth 8
+                                            (BitVec.setWidth 32
+                                                (BitVec.setWidth 8
+                                                  (BitVec.setWidth 32
+                                                      (BitVec.setWidth 8
+                                                        (BitVec.setWidth 32
+                                                            (BitVec.setWidth 8
+                                                              (BitVec.setWidth 32
+                                                                  (BitVec.setWidth 8
+                                                                    (BitVec.setWidth 32 level✝ + 4294967295#32)) +
+                                                                4294967295#32)) +
+                                                          4294967295#32)) +
+                                                    4294967295#32)) +
+                                              4294967295#32)) +
+                                        4294967295#32)) +
+                                  4294967295#32)) +
+                            4294967295#32)) +
+                      4294967295#32)) +
+                4294967295#32)) +
+          4294967295#32)) =
+    BitVec.setWidth 32 x0
+omega 3046 ms ¬¬BitVec.setWidth 32
+        (BitVec.setWidth 8
+          (BitVec.setWidth 32
+              (BitVec.setWidth 8
+                (BitVec.setWidth 32
+                    (BitVec.setWidth 8
+                      (BitVec.setWidth 32
+                          (BitVec.setWidth 8
+                            (BitVec.setWidth 32
+                                (BitVec.setWidth 8
+                                  (BitVec.setWidth 32
+                                      (BitVec.setWidth 8
+                                        (BitVec.setWidth 32
+                                            (BitVec.setWidth 8
+                                              (BitVec.setWidth 32
+                                                  (BitVec.setWidth 8
+                                                    (BitVec.setWidth 32
+                                                        (BitVec.setWidth 8
+                                                          (BitVec.setWidth 32
+                                                              (BitVec.setWidth 8
+                                                                (BitVec.setWidth 32
+                                                                    (BitVec.setWidth 8
+                                                                      (BitVec.setWidth 32
+                                                                          (BitVec.setWidth 8
+                                                                            (BitVec.setWidth 32 level✝ +
+                                                                              4294967295#32)) +
+                                                                        4294967295#32)) +
+                                                                  4294967295#32)) +
+                                                            4294967295#32)) +
+                                                      4294967295#32)) +
+                                                4294967295#32)) +
+                                          4294967295#32)) +
+                                    4294967295#32)) +
+                              4294967295#32)) +
+                        4294967295#32)) +
+                  4294967295#32)) +
+            4294967295#32)) =
+      BitVec.setWidth 32 x0
+omega 2765 ms ¬BitVec.setWidth 32
+      (BitVec.setWidth 8
+        (BitVec.setWidth 32
+            (BitVec.setWidth 8
+              (BitVec.setWidth 32
+                  (BitVec.setWidth 8
+                    (BitVec.setWidth 32
+                        (BitVec.setWidth 8
+                          (BitVec.setWidth 32
+                              (BitVec.setWidth 8
+                                (BitVec.setWidth 32
+                                    (BitVec.setWidth 8
+                                      (BitVec.setWidth 32
+                                          (BitVec.setWidth 8
+                                            (BitVec.setWidth 32
+                                                (BitVec.setWidth 8
+                                                  (BitVec.setWidth 32
+                                                      (BitVec.setWidth 8
+                                                        (BitVec.setWidth 32
+                                                            (BitVec.setWidth 8
+                                                              (BitVec.setWidth 32
+                                                                  (BitVec.setWidth 8
+                                                                    (BitVec.setWidth 32
+                                                                        (BitVec.setWidth 8
+                                                                          (BitVec.setWidth 32 level✝ + 4294967295#32)) +
+                                                                      4294967295#32)) +
+                                                                4294967295#32)) +
+                                                          4294967295#32)) +
+                                                    4294967295#32)) +
+                                              4294967295#32)) +
+                                        4294967295#32)) +
+                                  4294967295#32)) +
+                            4294967295#32)) +
+                      4294967295#32)) +
+                4294967295#32)) +
+          4294967295#32)) =
+    BitVec.setWidth 32 x0
+omega 3154 ms ¬¬BitVec.setWidth 32
+        (BitVec.setWidth 8
+          (BitVec.setWidth 32
+              (BitVec.setWidth 8
+                (BitVec.setWidth 32
+                    (BitVec.setWidth 8
+                      (BitVec.setWidth 32
+                          (BitVec.setWidth 8
+                            (BitVec.setWidth 32
+                                (BitVec.setWidth 8
+                                  (BitVec.setWidth 32
+                                      (BitVec.setWidth 8
+                                        (BitVec.setWidth 32
+                                            (BitVec.setWidth 8
+                                              (BitVec.setWidth 32
+                                                  (BitVec.setWidth 8
+                                                    (BitVec.setWidth 32
+                                                        (BitVec.setWidth 8
+                                                          (BitVec.setWidth 32
+                                                              (BitVec.setWidth 8
+                                                                (BitVec.setWidth 32
+                                                                    (BitVec.setWidth 8
+                                                                      (BitVec.setWidth 32
+                                                                          (BitVec.setWidth 8
+                                                                            (BitVec.setWidth 32
+                                                                                (BitVec.setWidth 8
+                                                                                  (BitVec.setWidth 32 level✝ +
+                                                                                    4294967295#32)) +
+                                                                              4294967295#32)) +
+                                                                        4294967295#32)) +
+                                                                  4294967295#32)) +
+                                                            4294967295#32)) +
+                                                      4294967295#32)) +
+                                                4294967295#32)) +
+                                          4294967295#32)) +
+                                    4294967295#32)) +
+                              4294967295#32)) +
+                        4294967295#32)) +
+                  4294967295#32)) +
+            4294967295#32)) =
+      BitVec.setWidth 32 x0
+omega 2868 ms ¬BitVec.setWidth 32
+      (BitVec.setWidth 8
+        (BitVec.setWidth 32
+            (BitVec.setWidth 8
+              (BitVec.setWidth 32
+                  (BitVec.setWidth 8
+                    (BitVec.setWidth 32
+                        (BitVec.setWidth 8
+                          (BitVec.setWidth 32
+                              (BitVec.setWidth 8
+                                (BitVec.setWidth 32
+                                    (BitVec.setWidth 8
+                                      (BitVec.setWidth 32
+                                          (BitVec.setWidth 8
+                                            (BitVec.setWidth 32
+                                                (BitVec.setWidth 8
+                                                  (BitVec.setWidth 32
+                                                      (BitVec.setWidth 8
+                                                        (BitVec.setWidth 32
+                                                            (BitVec.setWidth 8
+                                                              (BitVec.setWidth 32
+                                                                  (BitVec.setWidth 8
+                                                                    (BitVec.setWidth 32
+                                                                        (BitVec.setWidth 8
+                                                                          (BitVec.setWidth 32
+                                                                              (BitVec.setWidth 8
+                                                                                (BitVec.setWidth 32 level✝ +
+                                                                                  4294967295#32)) +
+                                                                            4294967295#32)) +
+                                                                      4294967295#32)) +
+                                                                4294967295#32)) +
+                                                          4294967295#32)) +
+                                                    4294967295#32)) +
+                                              4294967295#32)) +
+                                        4294967295#32)) +
+                                  4294967295#32)) +
+                            4294967295#32)) +
+                      4294967295#32)) +
+                4294967295#32)) +
+          4294967295#32)) =
+    BitVec.setWidth 32 x0
+omega 3234 ms ¬¬BitVec.setWidth 32
+        (BitVec.setWidth 8
+          (BitVec.setWidth 32
+              (BitVec.setWidth 8
+                (BitVec.setWidth 32
+                    (BitVec.setWidth 8
+                      (BitVec.setWidth 32
+                          (BitVec.setWidth 8
+                            (BitVec.setWidth 32
+                                (BitVec.setWidth 8
+                                  (BitVec.setWidth 32
+                                      (BitVec.setWidth 8
+                                        (BitVec.setWidth 32
+                                            (BitVec.setWidth 8
+                                              (BitVec.setWidth 32
+                                                  (BitVec.setWidth 8
+                                                    (BitVec.setWidth 32
+                                                        (BitVec.setWidth 8
+                                                          (BitVec.setWidth 32
+                                                              (BitVec.setWidth 8
+                                                                (BitVec.setWidth 32
+                                                                    (BitVec.setWidth 8
+                                                                      (BitVec.setWidth 32
+                                                                          (BitVec.setWidth 8
+                                                                            (BitVec.setWidth 32
+                                                                                (BitVec.setWidth 8
+                                                                                  (BitVec.setWidth 32
+                                                                                      (BitVec.setWidth 8
+                                                                                        (BitVec.setWidth 32 level✝ +
+                                                                                          4294967295#32)) +
+                                                                                    4294967295#32)) +
+                                                                              4294967295#32)) +
+                                                                        4294967295#32)) +
+                                                                  4294967295#32)) +
+                                                            4294967295#32)) +
+                                                      4294967295#32)) +
+                                                4294967295#32)) +
+                                          4294967295#32)) +
+                                    4294967295#32)) +
+                              4294967295#32)) +
+                        4294967295#32)) +
+                  4294967295#32)) +
+            4294967295#32)) =
+      BitVec.setWidth 32 x0
+omega 2924 ms ¬BitVec.setWidth 32
+      (BitVec.setWidth 8
+        (BitVec.setWidth 32
+            (BitVec.setWidth 8
+              (BitVec.setWidth 32
+                  (BitVec.setWidth 8
+                    (BitVec.setWidth 32
+                        (BitVec.setWidth 8
+                          (BitVec.setWidth 32
+                              (BitVec.setWidth 8
+                                (BitVec.setWidth 32
+                                    (BitVec.setWidth 8
+                                      (BitVec.setWidth 32
+                                          (BitVec.setWidth 8
+                                            (BitVec.setWidth 32
+                                                (BitVec.setWidth 8
+                                                  (BitVec.setWidth 32
+                                                      (BitVec.setWidth 8
+                                                        (BitVec.setWidth 32
+                                                            (BitVec.setWidth 8
+                                                              (BitVec.setWidth 32
+                                                                  (BitVec.setWidth 8
+                                                                    (BitVec.setWidth 32
+                                                                        (BitVec.setWidth 8
+                                                                          (BitVec.setWidth 32
+                                                                              (BitVec.setWidth 8
+                                                                                (BitVec.setWidth 32
+                                                                                    (BitVec.setWidth 8
+                                                                                      (BitVec.setWidth 32 level✝ +
+                                                                                        4294967295#32)) +
+                                                                                  4294967295#32)) +
+                                                                            4294967295#32)) +
+                                                                      4294967295#32)) +
+                                                                4294967295#32)) +
+                                                          4294967295#32)) +
+                                                    4294967295#32)) +
+                                              4294967295#32)) +
+                                        4294967295#32)) +
+                                  4294967295#32)) +
+                            4294967295#32)) +
+                      4294967295#32)) +
+                4294967295#32)) +
+          4294967295#32)) =
+    BitVec.setWidth 32 x0
+omega 3372 ms ¬¬BitVec.setWidth 32
+        (BitVec.setWidth 8
+          (BitVec.setWidth 32
+              (BitVec.setWidth 8
+                (BitVec.setWidth 32
+                    (BitVec.setWidth 8
+                      (BitVec.setWidth 32
+                          (BitVec.setWidth 8
+                            (BitVec.setWidth 32
+                                (BitVec.setWidth 8
+                                  (BitVec.setWidth 32
+                                      (BitVec.setWidth 8
+                                        (BitVec.setWidth 32
+                                            (BitVec.setWidth 8
+                                              (BitVec.setWidth 32
+                                                  (BitVec.setWidth 8
+                                                    (BitVec.setWidth 32
+                                                        (BitVec.setWidth 8
+                                                          (BitVec.setWidth 32
+                                                              (BitVec.setWidth 8
+                                                                (BitVec.setWidth 32
+                                                                    (BitVec.setWidth 8
+                                                                      (BitVec.setWidth 32
+                                                                          (BitVec.setWidth 8
+                                                                            (BitVec.setWidth 32
+                                                                                (BitVec.setWidth 8
+                                                                                  (BitVec.setWidth 32
+                                                                                      (BitVec.setWidth 8
+                                                                                        (BitVec.setWidth 32
+                                                                                            (BitVec.setWidth 8
+                                                                                              (BitVec.setWidth 32
+                                                                                                  level✝ +
+                                                                                                4294967295#32)) +
+                                                                                          4294967295#32)) +
+                                                                                    4294967295#32)) +
+                                                                              4294967295#32)) +
+                                                                        4294967295#32)) +
+                                                                  4294967295#32)) +
+                                                            4294967295#32)) +
+                                                      4294967295#32)) +
+                                                4294967295#32)) +
+                                          4294967295#32)) +
+                                    4294967295#32)) +
+                              4294967295#32)) +
+                        4294967295#32)) +
+                  4294967295#32)) +
+            4294967295#32)) =
+      BitVec.setWidth 32 x0
