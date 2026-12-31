@@ -1,0 +1,6 @@
+== row
+{"id": "D22", "label": "inconclusive", "seconds": 30.3, "probe": null, "run": null} peak_mb 2817
+== trace Probe
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/scratch/trace.sh: line 27:  4166 Aborted                 LEAN_PATH=$OLDPWD/.lake/build/lib/lean:. RV2LEAN_LOG=1 LEAN_NUM_THREADS=2 timeout 280 lean -M 5500 T$m$id.lean 2>&1
+the Lean process ended at its memory limit  (x2)
+0 other lines not shown
