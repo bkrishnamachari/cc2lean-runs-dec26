@@ -1,0 +1,20 @@
+libc++abi: terminating due to uncaught exception of type lean::memory_exception: excessive memory consumption detected at 'interpreter' (potential solution: increase memory consumption threshold)
+
+/tmp/rv-rails_ok/Proof/Image_fails.lean:10:72: error: no counterexample at the edges of the types
+'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+{"seconds": 115.6, "peak_mb": 6147, "label": "inconclusive", "cause": "memory limit", "elf_sha256": "7a83b8fb8709e52ac07860381c8935464fd01734522da4cdf727714cb131bb6e", "bytes_checked": 36, "prover_sha256": "e1d55b210dd786c99132442d49f6de33ad8e2ae763d4d65fc7ef118391c3f5eb", "prover_commit": "dd76a3dfc663411198966b4cd71886f6eafe6458", "runner_sha256": "dcbc8b85146d232d291368c70eb79429cf56a610f79b8d3265543a43501f0be2", "runner_commit": "de2d93da7e9443ad076a342b12ebe3afe103d4e3", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/rv-rails_ok/Proof/Image_meets.lean
+284407 pc 268435476 steps 781
+284408 pc 268435480 steps 782
+284410 pc 268435484 steps 783
+284448 pc 268435488 steps 784
+284450 pc 0 steps 785
+tt: bits 0, nodes 2, facts 2
+284452 tt: nodes done
+tt: bits 0, nodes 2, facts 2
+284452 tt: nodes done
+tt: bits 0, nodes 2, facts 2
+284453 tt: nodes done
+tt: number B0.length
+/tmp/rv-rails_ok/Proof/Image_fails.lean:10:72: error: no counterexample at the edges of the types
+'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
