@@ -1,0 +1,49 @@
+{
+ "label": "contradicted",
+ "sha256": "5583e51d5e25964a41e2341735b4b0da196bff002e70e72286c0741d3803339c",
+ "seconds": 10.9,
+ "cpu": 3.8,
+ "rss_mb": 2089.203125,
+ "all_lengths": false,
+ "tested": 20000,
+ "intended": 20000,
+ "confirmed_by": [
+  "node",
+  "Lean model",
+  "Lean proof"
+ ],
+ "input": "search",
+ "lean_refuted": true,
+ "refute_seconds": 1.9,
+ "refute_rss_mb": 1795.296875,
+ "stages": {
+  "prove": 3.6,
+  "search": 4.8,
+  "refute": 0.6,
+  "check": 1.4,
+  "prepare": 0.5
+ },
+ "together": 10.9,
+ "peak_mb": 2089.203125,
+ "check_clock": "inside the limit",
+ "id": "D35",
+ "cause": "",
+ "commit": "0e1578f01f1fadaa5daba3bcafffc46c424bf03f",
+ "limit": 300,
+ "hosted": {
+  "id": "D35",
+  "tool": "wasm2lean",
+  "profile": "wasm",
+  "tool_commit": "0e1578f01f1fadaa5daba3bcafffc46c424bf03f",
+  "label": "contradicted",
+  "judge": "accepted",
+  "seconds": 10.9,
+  "judge_seconds": null,
+  "peak_mb": 2089,
+  "image_sha256": "5583e51d5e25964a41e2341735b4b0da196bff002e70e72286c0741d3803339c",
+  "wall_seconds": 11.1,
+  "cpu": "Intel(R) Xeon(R) 6975P-C",
+  "cores": "0,1",
+  "log_tail": []
+ }
+}
