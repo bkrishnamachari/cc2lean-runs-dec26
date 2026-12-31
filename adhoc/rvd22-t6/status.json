@@ -1,0 +1,35 @@
+{
+ "name": "rvd22-t6",
+ "tool": "rv2lean",
+ "tool_commit": "19ff11d3bdd2a0a1c7a22732e77b34be192b3040",
+ "script": "scratch/trace.sh",
+ "stage": "script",
+ "args": [
+  "D22",
+  "400000",
+  "30"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 310.4,
+ "lines_total": 2,
+ "output_bytes_total": 17,
+ "memory_limit_mb": 6144,
+ "peak_mb": 1441,
+ "cgroup_peak_mb": 1594,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 2,
+ "files": [
+  "D22.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52959588558,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/52959588558",
+ "runner_result": "success"
+}
