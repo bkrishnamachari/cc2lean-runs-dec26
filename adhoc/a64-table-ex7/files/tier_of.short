@@ -1,0 +1,41 @@
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b
+kernel 8 ms path
+kernel 0 ms packed
+kernel 22 ms largest entry
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b
+tt: bits 16, nodes 54, facts 2
+tt: table index of 13 bits
+tt: bits 16, nodes 53, facts 1
+199385 tt: block: start, table node 22
+kernel 0 ms packed
+tt: block rule not used: block: index
+tt: no table at an index of many bits
+tt: bits 16, nodes 42, facts 2
+tt: table index of 13 bits
+tt: bits 16, nodes 41, facts 1
+199821 tt: block: start, table node 22
+kernel 0 ms packed
+tt: block rule not used: block: index
+tt: no table at an index of many bits
+open: case refine_2
+tt: bits 16, nodes 40, facts 3
+tt: table index of 13 bits
+tt: bits 16, nodes 39, facts 2
+200375 tt: block: start, table node 22
+kernel 1 ms packed
+tt: block rule not used: block: index
+tt: no table at an index of many bits
+open: case refine_2.isTrue
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
