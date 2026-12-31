@@ -1,0 +1,11 @@
+{
+ "tool": "arm2lean",
+ "commit": "434264f3c910ea08f71735e5f9148d308615e555",
+ "script": "scratch/a64-d34/ex.sh",
+ "args": [
+  "relay",
+  "relay_wrong"
+ ],
+ "build": true,
+ "minutes": 10
+}
