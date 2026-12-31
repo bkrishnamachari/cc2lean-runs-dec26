@@ -1,0 +1,12 @@
+{
+ "tool": "arm2lean",
+ "commit": "f3438d28e8036ddedd2ddae05d5e546d3e87db28",
+ "script": "scratch/a64-v11b/tests.sh",
+ "args": [
+  "tests.test_prove.Prove.test_start_data_with_a_given_witness",
+  "tests.test_prove.Prove.test_start_data_in_a_row",
+  "tests.test_prove.Prove.test_start_values_of_globals"
+ ],
+ "build": true,
+ "minutes": 15
+}
