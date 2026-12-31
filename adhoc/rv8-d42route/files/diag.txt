@@ -1,0 +1,12 @@
+D42 MeetsContract: proved (not judged), 72.5 s, 3001 MB, loops message: 2 summaries, 10 trial runs, 31 open conditions
+  error lines 0, general cause of the first: none
+  MeetsContract: steps logged 662, path ends (contract goals) 74, splits logged 0
+  path ends at seconds: first 0.2, last 47.4; by 30 s: 56 18 0 0 0 0 0 0 0 0
+  loop 1: plan with 2 bounds: 5 times
+  loop 2: plan with 1 bounds: 2 times
+  loop 3: no summary: several stores to a segment: 1 times
+  loop 1: 1 trial plans, 0.9 s together, longest 0.9 s
+  loop 2: 1 trial plans, 0.9 s together, longest 0.9 s
+  loop 3: 1 trial plans, 0.2 s together, longest 0.2 s
+  restart at 3.5 s: with loop summaries, since: a loop with a summary is due
+  open goals logged: 0, kinds: 0

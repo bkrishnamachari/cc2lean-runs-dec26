@@ -1,0 +1,35 @@
+{
+ "name": "rv8-d42route",
+ "tool": "arm2lean",
+ "tool_commit": "094ebd120d5d60f6222d08d1bfa4d16d586a5dbb",
+ "script": "scratch/review-a64-8/diag.sh",
+ "stage": "script",
+ "args": [
+  "D42",
+  "280",
+  "MeetsContract"
+ ],
+ "build": true,
+ "minutes": 10,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 73.3,
+ "lines_total": 12,
+ "output_bytes_total": 738,
+ "memory_limit_mb": 6144,
+ "peak_mb": 1518,
+ "cgroup_peak_mb": 2037,
+ "oom_kills": 0,
+ "lines_left_out": 11,
+ "lines_published": 2,
+ "files": [
+  "diag.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52970272704,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/52970272704",
+ "runner_result": "success"
+}
