@@ -1,0 +1,35 @@
+{
+ "name": "wd19-t2",
+ "tool": "wasm2lean",
+ "tool_commit": "fcd1be0313ee6d050827701a4173117fd788efa6",
+ "script": "scratch/run.sh",
+ "stage": "script",
+ "args": [
+  "default",
+  "D19"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 72.6,
+ "lines_total": 1,
+ "output_bytes_total": 53,
+ "memory_limit_mb": 6144,
+ "peak_mb": 1069,
+ "cgroup_peak_mb": 1330,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 1,
+ "files": [
+  "D19.txt",
+  "build.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52942281022,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/52942281022",
+ "runner_result": "success"
+}
