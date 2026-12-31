@@ -1,0 +1,15 @@
+{
+ "tool": "wasm2lean",
+ "commit": "6acd6e2c2f764138c5a5a61c7c09102d9fd070a7",
+ "script": "scratch/run.sh",
+ "args": [
+  "lab_drop_2100",
+  "lab_drop_2600",
+  "lab_drop_1900",
+  "lab_bound",
+  "lab_steer",
+  "lab_drop_any"
+ ],
+ "build": true,
+ "minutes": 45
+}
