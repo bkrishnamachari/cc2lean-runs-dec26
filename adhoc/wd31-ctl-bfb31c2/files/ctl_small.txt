@@ -1,0 +1,106 @@
+203356 note tree leaves 2 bad [2] fixed 0
+203356 note tables: the cases first (few values: true)
+203356 note tree leaves 2 bad [2] fixed 0
+203357 note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 2)
+203366 note tree leaves 1 bad [] fixed 1
+203366 note any contents of the data segments: leaves 1, only steer: false
+203366 note data changes the end: the outcome has data in it
+204417 note tree leaves 2 bad [2] fixed 0
+204417 note tables: the cases first (few values: true)
+204417 note tree leaves 2 bad [2] fixed 0
+204417 note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 2)
+204425 note tree leaves 1 bad [] fixed 1
+204426 note finish
+204440 note tree leaves 1 bad [] fixed 1
+204440 note finish
+204450 note tree leaves 1 bad [] fixed 1
+204450 note finish
+204460 note tree leaves 1 bad [] fixed 1
+204460 note finish
+204470 note tree leaves 1 bad [] fixed 1
+204470 note finish
+204481 note tree leaves 1 bad [] fixed 1
+204481 note finish
+204492 note tree leaves 1 bad [] fixed 1
+204492 note finish
+204504 note tree leaves 1 bad [] fixed 1
+204504 note finish
+204516 note tree leaves 1 bad [] fixed 1
+204516 note finish
+204528 note tree leaves 1 bad [] fixed 1
+204528 note finish
+204541 note tree leaves 1 bad [] fixed 1
+204541 note finish
+204554 note tree leaves 1 bad [] fixed 1
+204554 note finish
+204568 note tree leaves 1 bad [] fixed 1
+204568 note finish
+204582 note tree leaves 1 bad [] fixed 1
+204582 note finish
+204597 note tree leaves 1 bad [] fixed 1
+204597 note finish
+204612 note tree leaves 1 bad [] fixed 1
+204612 note finish
+204627 note tree leaves 1 bad [] fixed 1
+204627 note finish
+204637 note tree leaves 2 bad [2] fixed 0
+204637 note finish
+204661 note branch: case isTrue
+204671 note branch: case isFalse
+204719 note not excluded: x0 : BitVec 64
+204721 note values at the upper end of x0.toNat
+204723 note tree leaves 1 bad [] fixed 1
+204723 note finish
+204736 note tree leaves 1 bad [] fixed 1
+204736 note finish
+204745 note tree leaves 1 bad [] fixed 1
+204745 note finish
+204755 note tree leaves 1 bad [] fixed 1
+204755 note finish
+204766 note tree leaves 1 bad [] fixed 1
+204766 note finish
+204777 note tree leaves 1 bad [] fixed 1
+204777 note finish
+204788 note tree leaves 1 bad [] fixed 1
+204788 note finish
+204801 note tree leaves 1 bad [] fixed 1
+204801 note finish
+204813 note tree leaves 1 bad [] fixed 1
+204813 note finish
+204825 note tree leaves 1 bad [] fixed 1
+204825 note finish
+204838 note tree leaves 1 bad [] fixed 1
+204838 note finish
+204850 note tree leaves 1 bad [] fixed 1
+204850 note finish
+204864 note tree leaves 1 bad [] fixed 1
+204864 note finish
+204877 note tree leaves 1 bad [] fixed 1
+204877 note finish
+204891 note tree leaves 1 bad [] fixed 1
+204891 note finish
+204906 note tree leaves 1 bad [] fixed 1
+204906 note finish
+204913 note tree leaves 2 bad [2] fixed 0
+204913 note finish
+204942 note branch: case isTrue
+204955 note branch: case isFalse
+204958 note time leaf 44 ms
+205008 note not excluded: x0 : BitVec 64
+205013 note tables: no proof by cases: path not excluded (code 2, Wasm2Lean.Contract.T.o32
+205017 note constant tables under conditions of the path: 3 leaves
+205017 note finish
+205039 note branch: case isTrue
+205047 note branch: case isFalse
+205051 note table index: at most 94, table to 126
+205054 note block rule: 6 bits
+tt: order 0 ≤ ctl_small.signed (BitVec.setWidth 64 y✝)
+205058 note block rule: 6 bits
+tt: order 0 ≤ ctl_small.signed (BitVec.setWidth 64 y✝)
+205060 note tables: leaf open: ctl_small.contract.post { scalars := [x0], regions := [] }
+205060 note failed: now all lengths at once
+205231 note a return
+205232 note regions done
+205239 note simp done
+205240 note simp 2 done
+205257 note no proof with loops: postcondition: ((↑x0.toNat).bmod 4294967296 < 0 ∨ 47 < (↑x0.toNat).bmod 4294967296) ∨

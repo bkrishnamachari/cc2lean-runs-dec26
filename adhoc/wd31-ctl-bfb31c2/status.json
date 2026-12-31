@@ -1,0 +1,42 @@
+{
+ "name": "wd31-ctl-bfb31c2",
+ "tool": "wasm2lean",
+ "tool_commit": "76f922fbb8745992ee7267d88485078696276322",
+ "script": "scratch/own.sh",
+ "stage": "script",
+ "args": [
+  "bench/contracts/example-runs",
+  "runs",
+  "ctl_small",
+  "ctl_mask",
+  "tier_small",
+  "tier_staged"
+ ],
+ "build": true,
+ "minutes": 40,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 519.9,
+ "lines_total": 4,
+ "output_bytes_total": 988,
+ "memory_limit_mb": 6144,
+ "peak_mb": 518,
+ "cgroup_peak_mb": 606,
+ "oom_kills": 0,
+ "lines_left_out": 4,
+ "lines_published": 1,
+ "files": [
+  "ctl_mask.txt",
+  "ctl_small.txt",
+  "rows.txt",
+  "tier_small.txt",
+  "tier_staged.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53032066081,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53032066081",
+ "runner_result": "success"
+}
