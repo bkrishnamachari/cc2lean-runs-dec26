@@ -1,0 +1,19 @@
+348452 note tree leaves 2 bad [2] fixed 0
+348458 note tree leaves 1 bad [] fixed 1
+348458 note any contents of the data segments: leaves 1, only steer: false
+348458 note data changes the end: stops 2 at Wasm2Lean.Contract.T.o32
+348459 note the case 0 needs the data segments
+349483 note tree leaves 2 bad [2] fixed 0
+349484 note constant tables under conditions of the path: 4 leaves
+349484 note finish
+bounds: number (tier_staged.signed x0).toNat
+bounds: number (tier_staged.signed x0).toNat
+bounds: number (tier_staged.signed x0).toNat
+bounds: number (tier_staged.signed x0).toNat
+cut: an input outside of numbers at some (Nat.beq)
+349581 note time condNorm 68 ms
+349581 note time leaf 95 ms
+349585 note table index: at most 16008, table to 232430
+349602 note no bound of a table index
+462756 note not excluded: x0 : BitVec 64
+462759 note time absurdT 113137 ms

@@ -1,0 +1,113 @@
+929548 note tree leaves 2 bad [2] fixed 0
+929549 note tables: the cases first (few values: true)
+929549 note tree leaves 2 bad [2] fixed 0
+929549 note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 2)
+929560 note tree leaves 1 bad [] fixed 1
+929560 note any contents of the data segments: leaves 1, only steer: false
+929560 note data changes the end: the outcome has data in it
+930622 note tree leaves 2 bad [2] fixed 0
+930622 note tables: the cases first (few values: true)
+930622 note tree leaves 2 bad [2] fixed 0
+930622 note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 2)
+930630 note tree leaves 1 bad [] fixed 1
+930631 note finish
+930647 note tree leaves 1 bad [] fixed 1
+930647 note finish
+930658 note tree leaves 1 bad [] fixed 1
+930658 note finish
+930669 note tree leaves 1 bad [] fixed 1
+930669 note finish
+930681 note tree leaves 1 bad [] fixed 1
+930681 note finish
+930694 note tree leaves 1 bad [] fixed 1
+930694 note finish
+930707 note tree leaves 1 bad [] fixed 1
+930707 note finish
+930721 note tree leaves 1 bad [] fixed 1
+930721 note finish
+930736 note tree leaves 1 bad [] fixed 1
+930736 note finish
+930751 note tree leaves 1 bad [] fixed 1
+930751 note finish
+930768 note tree leaves 1 bad [] fixed 1
+930768 note finish
+930783 note tree leaves 1 bad [] fixed 1
+930783 note finish
+930800 note tree leaves 1 bad [] fixed 1
+930800 note finish
+930818 note tree leaves 1 bad [] fixed 1
+930818 note finish
+930835 note tree leaves 1 bad [] fixed 1
+930835 note finish
+930854 note tree leaves 1 bad [] fixed 1
+930854 note finish
+930871 note tree leaves 1 bad [] fixed 1
+930871 note finish
+930883 note tree leaves 2 bad [2] fixed 0
+930883 note finish
+930913 note branch: case isTrue
+930925 note branch: case isFalse
+930927 note time leaf 43 ms
+930982 note not excluded: x0 : BitVec 64
+930982 note time absurdT 44 ms
+930984 note values at the upper end of x0.toNat
+930987 note tree leaves 1 bad [] fixed 1
+930987 note finish
+931002 note tree leaves 1 bad [] fixed 1
+931002 note finish
+931015 note tree leaves 1 bad [] fixed 1
+931015 note finish
+931027 note tree leaves 1 bad [] fixed 1
+931027 note finish
+931040 note tree leaves 1 bad [] fixed 1
+931040 note finish
+931054 note tree leaves 1 bad [] fixed 1
+931054 note finish
+931068 note tree leaves 1 bad [] fixed 1
+931068 note finish
+931082 note tree leaves 1 bad [] fixed 1
+931082 note finish
+931096 note tree leaves 1 bad [] fixed 1
+931096 note finish
+931112 note tree leaves 1 bad [] fixed 1
+931113 note finish
+931130 note tree leaves 1 bad [] fixed 1
+931130 note finish
+931147 note tree leaves 1 bad [] fixed 1
+931147 note finish
+931164 note tree leaves 1 bad [] fixed 1
+931165 note finish
+931182 note tree leaves 1 bad [] fixed 1
+931182 note finish
+931199 note tree leaves 1 bad [] fixed 1
+931200 note finish
+931217 note tree leaves 1 bad [] fixed 1
+931217 note finish
+931227 note tree leaves 2 bad [2] fixed 0
+931227 note finish
+931262 note branch: case isTrue
+931277 note branch: case isFalse
+931280 note time leaf 52 ms
+931339 note not excluded: x0 : BitVec 64
+931340 note time absurdT 43 ms
+931345 note tables: no proof by cases: path not excluded (code 2, Wasm2Lean.Contract.T.o32
+931354 note constant tables under conditions of the path: 3 leaves
+931354 note finish
+cut: an input outside of numbers at some (Bool.rec)
+931385 note branch: case isTrue
+931394 note branch: case isFalse
+931397 note time leaf 42 ms
+931400 note table index: at most 94, table to 126
+931403 note block rule: 6 bits
+tt: order 0 ≤ ctl_small.signed (BitVec.setWidth 64 y✝)
+931405 note one value: cut: an input outside of numbers at some (Bool.rec)
+931409 note block rule: 6 bits
+tt: order 0 ≤ ctl_small.signed (BitVec.setWidth 64 y✝)
+931410 note one value: cut: an input outside of numbers at some (Bool.rec)
+931412 note tables: leaf open: ctl_small.contract.post { scalars := [x0], regions := [] }
+931412 note failed: now all lengths at once
+931601 note a return
+931602 note regions done
+931611 note simp done
+931612 note simp 2 done
+931631 note no proof with loops: postcondition: ((↑x0.toNat).bmod 4294967296 < 0 ∨ 47 < (↑x0.toNat).bmod 4294967296) ∨
