@@ -1,0 +1,15 @@
+== long_plain
+loops: 0 summaries, 8 trial runs, at most 43 open conditions at one branch of a path
+the run with loop summaries started after 1592 ms
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; unconditional; -; Classical.choice, Quot.sound, propext
+callable; no data; -; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 51.5, "peak_mb": 2924, "callable": true, "check_seconds": 16.5, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "8c045429ca2dff9bc1d0e0d83008dc8d8f0ecfe5d6c0f3edc3cb5daff6b449a9", "bytes_checked": 80, "prover_sha256": "43d3ef3730635c27d1534268a83bf8f9906b5e200ed303a8e0151422648611a9", "prover_commit": "468001c00e776c79da0833d8df8884f371b089d0", "runner_sha256": "a9fb11cdda9737b4c50251e6ae6a65795b507e0211c3b9ba87f902459ea31f28", "runner_commit": "b0bf45b351253aa762dbd73ca88d99527292d737", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.IgvOs0uhPr/Proof/Image_callable.lean
+-- log
+later loop 268435508: a summary is due after 64 paths and 2 turns
+with loop summaries, since: a loop with a summary, after one that was unrolled
+without loop summaries and without the rule for later loops, since: not solved: case left.h.isTrue

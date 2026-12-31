@@ -1,0 +1,35 @@
+{
+ "name": "rev8b-h3",
+ "tool": "arm2lean",
+ "tool_commit": "8227e2aa75be01ab022dc237463c0fb70b3a8e51",
+ "script": "scratch/review-a64-8b/run.sh",
+ "stage": "script",
+ "args": [
+  "long_plain",
+  "long_lamp"
+ ],
+ "build": true,
+ "minutes": 35,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 134.7,
+ "lines_total": 4,
+ "output_bytes_total": 1406,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2433,
+ "cgroup_peak_mb": 2662,
+ "oom_kills": 0,
+ "lines_left_out": 2,
+ "lines_published": 4,
+ "files": [
+  "long_lamp.txt",
+  "long_plain.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53014174770,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53014174770",
+ "runner_result": "success"
+}
