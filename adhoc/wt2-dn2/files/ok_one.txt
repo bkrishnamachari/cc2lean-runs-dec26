@@ -1,0 +1,13 @@
+{"id": "K", "sha256": "874a12b8c9a1f4ce3370f760c9c6ee0df921b6f2878465aa3e643e517e17cd46", "label": "start-data", "cause": "", "seconds": 5.9, "cpu": 7.8, "rss_mb": 2276.17578125, "all_lengths": false, "axioms": ["Classical.choice", "Quot.sound", "propext"], "premises": ["the data segments are in memory as in the file, which an earlier call or the host can change"], "written": []}
+proved P_K: 1 cases, 826 ms before the kernel is done
+assumes the start values of globals [], data segments: true
+steps [(bounds, (2, 1)), (facts, (2, 0)), (hyps, (2, 19)), (absurdQ, (1, 0)), (search, (4, 0))]
+note any contents of the data segments: leaves 1, only steer: false
+note the case 0 needs the data segments
+steps [(table bound, (1, 1)), (bounds, (1, 1)), (facts, (1, 0)), (leaf, (2, 64)), (bounds of the input, (1, 8)), (hyps, (1, 3)), (kernel case, (1, 0)), (finish, (1, 70)), (kernel run, (1, 0)), (block rule, (1, 56)), (search, (3, 0))]
+note constant tables under conditions of the path: 3 leaves
+note table index: at most 5999, table to 5999
+note block rule: 13 bits
+note time block rule 56 ms
+note time leaf 56 ms
+note time finish 70 ms
