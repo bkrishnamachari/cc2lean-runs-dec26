@@ -1,0 +1,39 @@
+k_small armv7m unconditional |  | 2.0 1557 meets ['Classical.choice', 'Quot.sound', 'propext']
+    blocks 0 values 3 loopsum 0
+k_unused armv7m inconclusive | memory limit | 20.0 6146  
+    blocks 0 values 0 loopsum 0
+     end:  /tmp/tmp.6wp5dbxUKB/k_unused/Proof/Image_fails.lean:10:72: error: no counterexample at the edges of the types 'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound] {"seconds": 20.0, "peak_mb": 6146, "label": "inconclusive", "cause": "memory limit", "elf_sha256": "da7ab13130d9c8ac1b91045e6304587c5e147c0029d94c215f17ee8de494f545", "bytes_checked": 8216, "prover_sha256": "69698b00479050b5e364659fedfb2aec38ff4e3d7cf4c6a2cefe09915af09105", "prover_commit": "b799db5e
+k_either armv7m inconclusive | memory limit | 19.4 6145  
+    blocks 0 values 1 loopsum 0
+     end:  /tmp/tmp.6wp5dbxUKB/k_either/Proof/Image_fails.lean:10:72: error: no counterexample at the edges of the types 'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound] {"seconds": 19.4, "peak_mb": 6145, "label": "inconclusive", "cause": "memory limit", "elf_sha256": "e7b8dfc2925764d5607cb11a975bdaa41d76927f8a78d8f1e7fb4695af3b4098", "bytes_checked": 8226, "prover_sha256": "69698b00479050b5e364659fedfb2aec38ff4e3d7cf4c6a2cefe09915af09105", "prover_commit": "b799db5e
+k_loop armv7m unconditional |  | 3.3 1575 meets ['Classical.choice', 'Quot.sound', 'propext']
+    blocks 0 values 21 loopsum 0
+k_prod armv7m unconditional |  | 11.1 1602 meets ['Classical.choice', 'Quot.sound', 'propext']
+    blocks 0 values 2 loopsum 0
+k_turns armv7m unconditional |  | 9.1 1664 meets ['Classical.choice', 'Quot.sound', 'propext']
+    blocks 0 values 49 loopsum 0
+k_4096 armv7m inconclusive | contract goal not solved | 1.7 1545  
+    blocks 0 values 3 loopsum 0
+     end: /tmp/tmp.6wp5dbxUKB/k_4096/Proof/Image_meets.lean:10:68: error: not solved: case refine_3 b : Word E : CortexM.Prove.Env r : Reg → Word f : Flags fS : Nat → Byte hb : (BitVec.toNat b + 8192) % 8 = 0 x0 : BitVec 32 hE : E.Ok image [(b, 8192)] hbd : BitVec.toNat b + 8192 < 2 ^ 32 halign : ∀ (k : Nat), (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧ (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧ (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 
+k_chain armv7m unconditional |  | 1.6 1552 meets ['Classical.choice', 'Quot.sound', 'propext']
+    blocks 0 values 1 loopsum 0
+q_square armv7m unconditional |  | 4.3 1600 meets ['Classical.choice', 'Quot.sound', 'propext']
+    blocks 0 values 1 loopsum 0
+q_small armv7m unconditional |  | 4.5 1610 meets ['Classical.choice', 'Quot.sound', 'propext']
+    blocks 0 values 1 loopsum 0
+q_turns armv7m unconditional |  | 5.0 1608 meets ['Classical.choice', 'Quot.sound', 'propext']
+    blocks 0 values 29 loopsum 0
+q_drop armv7m unconditional |  | 5.4 1583 meets ['Classical.choice', 'Quot.sound', 'propext']
+    blocks 0 values 40 loopsum 0
+r_count armv7m unconditional |  | 8.9 1682 meets ['Classical.choice', 'Quot.sound', 'propext']
+    blocks 0 values 61 loopsum 0
+r_scale armv7m unconditional |  | 6.0 1626 meets ['Classical.choice', 'Quot.sound', 'propext']
+    blocks 0 values 61 loopsum 0
+r_shift armv7m unconditional |  | 6.5 1611 meets ['Classical.choice', 'Quot.sound', 'propext']
+    blocks 0 values 61 loopsum 0
+r_odd armv7m unconditional |  | 5.2 1619 meets ['Classical.choice', 'Quot.sound', 'propext']
+    blocks 0 values 1 loopsum 0
+r_chain armv7m unconditional |  | 5.8 1636 meets ['Classical.choice', 'Quot.sound', 'propext']
+    blocks 0 values 1 loopsum 0
+r_cube armv7m unconditional |  | 2.0 1589 meets ['Classical.choice', 'Quot.sound', 'propext']
+    blocks 0 values 1 loopsum 0
