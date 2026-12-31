@@ -1,0 +1,32 @@
+{
+ "name": "wd45-s2",
+ "tool": "wasm2lean",
+ "tool_commit": "33c799118c9d0749506b8187752672bd046a3e89",
+ "script": "scratch/s.sh",
+ "stage": "script",
+ "args": [],
+ "build": false,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 114.0,
+ "lines_total": 0,
+ "output_bytes_total": 0,
+ "memory_limit_mb": 6144,
+ "peak_mb": 936,
+ "cgroup_peak_mb": 1266,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 0,
+ "files": [
+  "errors.txt",
+  "s.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53058544318,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53058544318",
+ "runner_result": "success"
+}
