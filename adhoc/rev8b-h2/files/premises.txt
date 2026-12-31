@@ -1,0 +1,11 @@
+row {'seconds': 12.4, 'peak_mb': 1687, 'upgrade_seconds': 3.9, 'upgrade_needs': 0, 'callable': True, 'check_seconds': 3.7, 'label': 'conditional', 'cause': 'start values of globals', 'claim': 'meets', 'axioms': ['Classical.choice', 'Quot.sound', 'propext'], 'not_start_data': 'premise: start values of the ranges that this function reaches, not of every writable section', 'any_data': 'contract goal not solved', 'start': 'a reached range holds bytes outside the writable sections'}
+start with witness ('the separate check refuses the proof', "refused: object file '/tmp/tmpndk2xucn/Proof/Image_start.olean' of module Proof.Image_start does not exist\n")
+start without witness ('the separate check refuses the proof', "refused: object file '/tmp/tmpndk2xucn/Proof/Image_start.olean' of module Proof.Image_start does not exist\n")
+extra NOT compiled error /tmp/tmpndk2xucn/Proof/Image_extra.lean:1:0: error: object file '/tmp/tmpndk2xucn/Proof/Image_start.olean' of module Proof.Image_start does not exist
+
+extra2 NOT compiled error /tmp/tmpndk2xucn/Proof/Image_extra2.lean:1:0: error: object file '/tmp/tmpndk2xucn/Proof/Image_start.olean' of module Proof.Image_start does not exist
+
+longer NOT compiled error /tmp/tmpndk2xucn/Proof/Image_longer.lean:1:0: error: object file '/tmp/tmpndk2xucn/Proof/Image_start.olean' of module Proof.Image_start does not exist
+
+alias NOT compiled error /tmp/tmpndk2xucn/Proof/Image_alias.lean:1:0: error: object file '/tmp/tmpndk2xucn/Proof/Image_start.olean' of module Proof.Image_start does not exist
+

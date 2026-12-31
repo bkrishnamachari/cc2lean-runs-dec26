@@ -1,0 +1,41 @@
+{
+ "name": "rev8b-h2",
+ "tool": "arm2lean",
+ "tool_commit": "8227e2aa75be01ab022dc237463c0fb70b3a8e51",
+ "script": "scratch/review-a64-8b/run.sh",
+ "stage": "script",
+ "args": [
+  "lamp_halves_bad",
+  "lamp_cancel_bad",
+  "lamp_fold_bad",
+  "knob_add_bad",
+  "premises"
+ ],
+ "build": true,
+ "minutes": 35,
+ "cores": "0,2",
+ "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 74.2,
+ "lines_total": 19,
+ "output_bytes_total": 4504,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2334,
+ "cgroup_peak_mb": 2394,
+ "oom_kills": 0,
+ "lines_left_out": 15,
+ "lines_published": 1,
+ "files": [
+  "knob_add_bad.txt",
+  "lamp_cancel_bad.txt",
+  "lamp_fold_bad.txt",
+  "lamp_halves_bad.txt",
+  "premises.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53014162799,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53014162799",
+ "runner_result": "success"
+}
