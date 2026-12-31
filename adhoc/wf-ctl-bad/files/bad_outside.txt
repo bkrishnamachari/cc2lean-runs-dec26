@@ -1,0 +1,87 @@
+{"id": "K", "sha256": "874a12b8c9a1f4ce3370f760c9c6ee0df921b6f2878465aa3e643e517e17cd46", "label": "inconclusive", "cause": "leaf open: K.contract.post { scalars := [4294967295#64], regions := [] } { ret := BitVec.ofNat 64 (9 % 4294967296), regions := [] } = true steps [(bounds, (2, 1)), (facts, (2, 0)), (hyps, (2, 16)), (absurdQ, (1, 1)), (search, (4, 0))] note any contents of the data segments: leaves 1, only steer: fal", "seconds": 1.6, "cpu": 1.7, "rss_mb": 1950.9296875, "all_lengths": false}
+/tmp/o-bad_outside/Proof.lean:155:0: error: leaf open: K.contract.post { scalars := [4294967295#64], regions := [] }
+    { ret := BitVec.ofNat 64 (9 % 4294967296), regions := [] } =
+  true
+steps [(bounds, (2, 1)), (facts, (2, 0)), (hyps, (2, 16)), (absurdQ, (1, 1)), (search, (4, 0))]
+note any contents of the data segments: leaves 1, only steer: false
+note the case 0 needs the data segments
+steps [(bounds, (20, 0)), (kernel case, (17, 2)), (absurdQ, (19, 6)), (splitGoal, (3, 73)), (condNorm, (3, 21)), (facts, (20, 3)), (simpTarget, (20, 45)), (hyps, (42, 158)), (bounds of the input, (1, 8)), (exfalso, (3, 5)), (leaf, (20, 277)), (finish, (17, 92)), (kernel run, (20, 1)), (normalize, (20, 41)), (simpHyps, (20, 10)), (search, (23, 0))]
+note constant tables under conditions of the path: 3 leaves
+note branch: case isTrue
+x0 : BitVec 64
+ht0 H : x0.toNat < 4294967296
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 72560 ≤ (ps.getD k 0#32).toNat
+hpc : 5999 < x0.toNat % 4294967296
+h✝ : x0.toNat = 4294967295
+⊢ False
+note open:case isTrue
+x0 : BitVec 64
+ht0 H : x0.toNat < 4294967296
+ps : List (BitVec 32)
+m0 : Nat → Nat
+h✝ : x0.toNat = 4294967295
+hp : True
+hpc : 5999 < x0.toNat
+⊢ False
+note time splitGoal 44 ms
+note not excluded: x0 : BitVec 64
+ht0 H : x0.toNat < 4294967296
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : True
+hpc : 5999 < x0.toNat
+⊢ ¬x0.toNat = 4294967295
+note time leaf 104 ms
+note tables: leaf open: K.contract.post { scalars := [x0], regions := [] }
+    { ret := BitVec.ofNat 64 (9 % 4294967296), regions := [] } =
+  true
+note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 2)
+note branch: case isTrue
+x0 : BitVec 64
+ht0 H : x0.toNat < 4294967296
+hgt : ¬x0.toNat ≤ 16
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 72560 ≤ (ps.getD k 0#32).toNat
+hpc : 5999 < x0.toNat % 4294967296
+h✝ : x0.toNat = 4294967295
+⊢ False
+note open:case isTrue
+x0 : BitVec 64
+ht0 H : x0.toNat < 4294967296
+ps : List (BitVec 32)
+m0 : Nat → Nat
+h✝ : x0.toNat = 4294967295
+hgt : 16 < x0.toNat
+hp : True
+hpc : 5999 < x0.toNat
+⊢ False
+note not excluded: x0 : BitVec 64
+ht0 H : x0.toNat < 4294967296
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hgt : 16 < x0.toNat
+hp : True
+hpc : 5999 < x0.toNat
+⊢ ¬x0.toNat = 4294967295
+note time leaf 73 ms
+note values at the upper end of x0.toNat
+note open:ht0 H hgt : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : True
+⊢ False
+note not excluded: ht0 H hgt : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : True
+⊢ False
+note failed: now all lengths at once
+note a return
+note regions done
+note simp done
+note simp 2 done
+note no proof with loops: postcondition: ¬x0.toNat = 4294967295
+/tmp/o-bad_outside/Proof.lean:157:0: error: P_K is not proved
