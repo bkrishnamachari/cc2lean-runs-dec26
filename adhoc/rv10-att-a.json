@@ -1,0 +1,16 @@
+{
+ "tool": "arm2lean",
+ "commit": "0fec6dcd42c5959b4cc850781c9bea2e8a58a569",
+ "script": "scratch/rv10/run.sh",
+ "args": [
+  "swirl_ok",
+  "swirl_last",
+  "pad_ok",
+  "pad_wrap",
+  "before_ok",
+  "before_open",
+  "before_last"
+ ],
+ "build": true,
+ "minutes": 45
+}
