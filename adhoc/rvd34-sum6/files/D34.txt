@@ -1,0 +1,220 @@
+D34 ['RVSUMM=1', 'RVADMIT=1', 'RVDATA=1'] start-data 208.4
+stages [('D34.contract.log', 0.4, 0), ('D34.probe.log', 29.0, 0), ('D34.log', 95.3, 'time limit'), ('D34.log', 83.7, 0)]
+probe {'frame': 60, 'leaf_ms': 0, 'loaded': [0, 1], 'loop_trials': 37, 'loops': 28, 'ms': 26301, 'omega': 5904, 'omega_ms': 24141, 'paths': 28, 'steps': 3487, 'tables': 0, 'written': [0]}
+run {'frame': 60, 'leaf_ms': 20662, 'loaded': [0, 1], 'loop_trials': 37, 'loops': 28, 'ms': 52419, 'omega': 6025, 'omega_ms': 28027, 'paths': 28, 'steps': 3487, 'tables': 0, 'written': [0]}
+writable segments 1 data segments 2
+D34.probe.log bytes 301 open leaves 0 leaves 0 leaf ms 0 longest []
+D34.log bytes 1067 open leaves 0 leaves 28 leaf ms 19093 longest [(12, 2701, 2040), (9, 2027, 1536), (6, 1978, 1044), (4, 1876, 714), (13, 1738, 2176), (2, 1666, 372), (10, 1601, 1672), (7, 1567, 1180), (5, 1508, 850), (15, 302, 2462), (16, 153, 2546), (25, 149, 3239)]
+events 202 paths 59 loops 57 picks 5
+0 pick L0
+0 plan L1 21 ms: several stores
+0 plan L2 11 ms: nothing
+0 PATH steps 199 index 0 facts 3
+0 plan L3 288 ms: plan short true small false
+0 START L3
+1 plan L4 393 ms: plan short true small false
+1 START L4
+1 plan L1 20 ms: several stores
+2 plan L2 1009 ms: plan short true small false
+2 START L2
+2 PATH steps 372 index 3 facts 6
+3 plan L1 20 ms: several stores
+3 plan L2 11 ms: nothing
+3 PATH steps 538 index 0 facts 3
+3 plan L3 337 ms: plan short true small false
+3 START L3
+4 plan L4 345 ms: plan short true small false
+4 START L4
+4 plan L1 20 ms: several stores
+5 plan L2 1009 ms: plan short true small false
+5 START L2
+5 PATH steps 714 index 3 facts 6
+6 plan L4 321 ms: plan short true small false
+6 START L4
+7 plan L2 783 ms: plan short true small false
+7 START L2
+7 PATH steps 850 index 3 facts 7
+7 plan L3 327 ms: plan short true small false
+7 START L3
+8 plan L4 350 ms: plan short true small false
+8 START L4
+9 plan L2 1025 ms: plan short true small false
+9 START L2
+10 PATH steps 1044 index 3 facts 6
+10 plan L4 332 ms: plan short true small false
+10 START L4
+11 plan L2 827 ms: plan short true small false
+11 START L2
+12 PATH steps 1180 index 3 facts 7
+12 plan L2 13 ms: nothing
+12 PATH steps 1338 index 0 facts 3
+12 plan L3 359 ms: plan short true small false
+12 START L3
+13 plan L4 374 ms: plan short true small false
+13 START L4
+14 plan L2 1058 ms: plan short true small false
+14 START L2
+15 PATH steps 1536 index 3 facts 6
+15 plan L4 331 ms: plan short true small false
+15 START L4
+16 plan L2 811 ms: plan short true small false
+16 START L2
+17 PATH steps 1672 index 3 facts 7
+17 plan L2 13 ms: nothing
+17 PATH steps 1836 index 0 facts 3
+17 plan L3 360 ms: plan short true small false
+17 START L3
+18 plan L4 364 ms: plan short true small false
+18 START L4
+19 plan L2 1053 ms: plan short true small false
+19 START L2
+20 PATH steps 2040 index 3 facts 6
+20 plan L4 343 ms: plan short true small false
+20 START L4
+21 plan L2 836 ms: plan short true small false
+21 START L2
+22 PATH steps 2176 index 3 facts 7
+22 plan L2 13 ms: nothing
+22 PATH steps 2341 index 0 facts 3
+22 pick L0
+22 PATH steps 2462 index 0 facts 3
+22 plan L3 347 ms: plan short true small false
+22 START L3
+22 PATH steps 2546 index 1 facts 4
+23 PATH steps 2635 index 0 facts 3
+23 plan L3 370 ms: plan short true small false
+23 START L3
+23 PATH steps 2720 index 1 facts 4
+23 PATH steps 2767 index 1 facts 5
+24 plan L3 367 ms: plan short true small false
+24 START L3
+24 PATH steps 2870 index 1 facts 4
+24 PATH steps 2917 index 1 facts 5
+24 PATH steps 2998 index 0 facts 3
+24 plan L3 363 ms: plan short true small false
+24 START L3
+25 PATH steps 3105 index 1 facts 4
+25 PATH steps 3152 index 1 facts 5
+25 PATH steps 3239 index 0 facts 3
+25 plan L3 373 ms: plan short true small false
+25 START L3
+26 PATH steps 3352 index 1 facts 4
+26 PATH steps 3399 index 1 facts 5
+26 PATH steps 3487 index 0 facts 3
+29 pick L0
+29 plan L1 28 ms: several stores
+29 plan L2 25 ms: nothing
+29 PATH steps 199 index 0 facts 4
+29 plan L1 22 ms: several stores
+29 plan L2 12 ms: nothing
+29 PATH steps 288 index 0 facts 4
+29 plan L3 312 ms: plan short true small false
+29 START L3
+30 plan L1 22 ms: several stores
+30 plan L2 282 ms: a read at an unknown place
+36 PATH steps 603 index 1 facts 7
+124 pick L0
+124 plan L1 44 ms: several stores
+124 plan L2 16 ms: nothing
+124 PATH steps 199 index 0 facts 3
+125 plan L3 327 ms: plan short true small false
+125 START L3
+125 plan L4 431 ms: plan short true small false
+125 START L4
+126 plan L1 21 ms: several stores
+127 plan L2 1054 ms: plan short true small false
+127 START L2
+127 PATH steps 372 index 3 facts 6
+129 plan L1 23 ms: several stores
+129 plan L2 13 ms: nothing
+129 PATH steps 538 index 0 facts 3
+130 plan L3 400 ms: plan short true small false
+130 START L3
+130 plan L4 386 ms: plan short true small false
+130 START L4
+131 plan L1 25 ms: several stores
+132 plan L2 1112 ms: plan short true small false
+132 START L2
+132 PATH steps 714 index 3 facts 6
+135 plan L4 378 ms: plan short true small false
+135 START L4
+136 plan L2 942 ms: plan short true small false
+136 START L2
+137 PATH steps 850 index 3 facts 7
+139 plan L3 381 ms: plan short true small false
+139 START L3
+139 plan L4 425 ms: plan short true small false
+139 START L4
+141 plan L2 1275 ms: plan short true small false
+141 START L2
+141 PATH steps 1044 index 3 facts 6
+144 plan L4 387 ms: plan short true small false
+144 START L4
+145 plan L2 961 ms: plan short true small false
+145 START L2
+146 PATH steps 1180 index 3 facts 7
+148 plan L2 14 ms: nothing
+148 PATH steps 1338 index 0 facts 3
+148 plan L3 397 ms: plan short true small false
+148 START L3
+149 plan L4 426 ms: plan short true small false
+149 START L4
+150 plan L2 1139 ms: plan short true small false
+150 START L2
+151 PATH steps 1536 index 3 facts 6
+154 plan L4 387 ms: plan short true small false
+154 START L4
+155 plan L2 946 ms: plan short true small false
+155 START L2
+155 PATH steps 1672 index 3 facts 7
+157 plan L2 14 ms: nothing
+157 PATH steps 1836 index 0 facts 3
+158 plan L3 411 ms: plan short true small false
+158 START L3
+159 plan L4 432 ms: plan short true small false
+159 START L4
+160 plan L2 1180 ms: plan short true small false
+160 START L2
+161 PATH steps 2040 index 3 facts 6
+...
+157 PATH steps 1836 index 0 facts 3
+158 plan L3 411 ms: plan short true small false
+158 START L3
+159 plan L4 432 ms: plan short true small false
+159 START L4
+160 plan L2 1180 ms: plan short true small false
+160 START L2
+161 PATH steps 2040 index 3 facts 6
+164 plan L4 407 ms: plan short true small false
+164 START L4
+165 plan L2 1053 ms: plan short true small false
+165 START L2
+166 PATH steps 2176 index 3 facts 7
+168 plan L2 16 ms: nothing
+168 PATH steps 2341 index 0 facts 3
+168 pick L0
+168 PATH steps 2462 index 0 facts 3
+169 plan L3 448 ms: plan short true small false
+169 START L3
+169 PATH steps 2546 index 1 facts 4
+170 PATH steps 2635 index 0 facts 3
+170 plan L3 467 ms: plan short true small false
+170 START L3
+171 PATH steps 2720 index 1 facts 4
+171 PATH steps 2767 index 1 facts 5
+172 plan L3 470 ms: plan short true small false
+172 START L3
+172 PATH steps 2870 index 1 facts 4
+172 PATH steps 2917 index 1 facts 5
+173 PATH steps 2998 index 0 facts 3
+173 plan L3 490 ms: plan short true small false
+173 START L3
+174 PATH steps 3105 index 1 facts 4
+174 PATH steps 3152 index 1 facts 5
+174 PATH steps 3239 index 0 facts 3
+175 plan L3 471 ms: plan short true small false
+175 START L3
+176 PATH steps 3352 index 1 facts 4
+176 PATH steps 3399 index 1 facts 5
+176 PATH steps 3487 index 0 facts 3
+slow questions 0 ms
