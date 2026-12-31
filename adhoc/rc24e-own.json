@@ -1,0 +1,10 @@
+{
+ "tool": "cortexm2lean",
+ "commit": "84a726dd5ba27ad411c190e4a1ee8c42b8c892dc",
+ "script": "scratch/try.sh",
+ "args": [
+  "spare_pair"
+ ],
+ "build": true,
+ "minutes": 45
+}
