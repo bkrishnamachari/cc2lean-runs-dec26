@@ -1,0 +1,16 @@
+/tmp/tmp.m1iKvhrEeo/pump_yard/Proof/Image_meets.lean:10:71: error: a loop with a summary
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+/tmp/tmp.m1iKvhrEeo/pump_yard/Proof/Image_fails.lean:10:73: error: no counterexample at the edges of the types
+'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+{"seconds": 5.8, "peak_mb": 1592, "label": "inconclusive", "cause": "a proof step failed", "elf_sha256": "e67f03e3fb12b902d64cecebeb125504d16e7fe1792b15d254b3b48620a4375c", "bytes_checked": 76, "prover_sha256": "f78ee03d67b08e2a81b7221d71b7903583b827034427be9e280c2722cfab0574", "prover_commit": "9ba3dce9ce873e3ad39f1677c66a4dc6b96bc6a5", "runner_sha256": "a9fb11cdda9737b4c50251e6ae6a65795b507e0211c3b9ba87f902459ea31f28", "runner_commit": "b0bf45b351253aa762dbd73ca88d99527292d737", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.m1iKvhrEeo/pump_yard/Proof/Image_meets.lean
+---- trace
+loop 268435464: no summary: a loop reads what it stores
+loop 268435464: a way through: #[¬2#32 = BitVec.setWidth 32 x1], contents [Arm64.Prove.Mm.base fS,
+loop 268435464: a way through: #[¬3#32 = BitVec.setWidth 32 x1], contents [Arm64.Prove.Mm.base fS,
+loop 268435508: steps #[some { width := 64, by_ := 0, free := false }, some { width := 64, by_ := 1, free := false },
+loop 268435464: counter in memory, steps #[some { width := 64, by_ := 0, free := false }, some { width := 64, by_ := 0, free := false },
+with loop summaries, since: a loop with a summary
+loop 268435464: a way through: #[¬1#32 = BitVec.setWidth 32 x1], contents [Arm64.Prove.Mm.base fS, Arm64.Prove.Mm.wr 0 Size.b (1#64) (Arm64.Prove.Mm.base fun j => [0#8].getD j 0),
+without loop summaries and without the rule for later loops, since: not solved: case refine_2.left
