@@ -1,0 +1,45 @@
+{
+ "label": "inconclusive",
+ "sha256": "435136764799bd5387e2d0aa96850926e96c05f90649a3580201bf5f73fbf053",
+ "seconds": 264.5,
+ "cpu": 264.5,
+ "rss_mb": 3832.57421875,
+ "all_lengths": false,
+ "stages": {
+  "prove": 264.5,
+  "search": 30.3,
+  "prepare": 0.3
+ },
+ "together": 295.1,
+ "peak_mb": 3832.57421875,
+ "check_clock": "inside the limit",
+ "id": "D33",
+ "cause": "the proof fails",
+ "commit": "ba55056c4788797b4ef39869c55e30d2ae826e4e",
+ "limit": 300,
+ "search": {
+  "tested": 400000,
+  "intended": 83502,
+  "cause": "no counterexample"
+ },
+ "hosted": {
+  "id": "D33",
+  "tool": "wasm2lean",
+  "profile": "wasm",
+  "tool_commit": "ba55056c4788797b4ef39869c55e30d2ae826e4e",
+  "label": "inconclusive",
+  "judge": "-",
+  "seconds": 264.5,
+  "judge_seconds": null,
+  "peak_mb": 3833,
+  "image_sha256": "435136764799bd5387e2d0aa96850926e96c05f90649a3580201bf5f73fbf053",
+  "wall_seconds": 295.3,
+  "cpu": "Intel(R) Xeon(R) 6975P-C",
+  "cores": "0,1",
+  "log_tail": [
+   "-- lean.log",
+   "Proof.lean:110: error: `simp` failed: maximum number of steps exceeded",
+   "Proof.lean:112: error: [text left out]"
+  ]
+ }
+}
