@@ -1,0 +1,37 @@
+{
+ "name": "cmd48-cap-1",
+ "tool": "cortexm2lean",
+ "tool_commit": "fbd6d5526c3de66772808289ff37e738bf9a3dc9",
+ "script": "scratch/try.sh",
+ "stage": "script",
+ "args": [
+  "own",
+  "spare_lanes",
+  "two_gears",
+  "all_short"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V74 80-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 326.3,
+ "lines_total": 6,
+ "output_bytes_total": 236,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2332,
+ "cgroup_peak_mb": 2402,
+ "oom_kills": 0,
+ "lines_left_out": 5,
+ "lines_published": 2,
+ "files": [
+  "all.txt",
+  "build.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53009311335,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53009311335",
+ "runner_result": "success"
+}
