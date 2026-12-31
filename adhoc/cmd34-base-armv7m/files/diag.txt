@@ -1,0 +1,31 @@
+  memory of lean in MB every 10 s: 1706 1859
+D34 MeetsContractAnyData: error / contract goal not solved, 21.6 s, 1883 MB
+  error lines 1, general cause of the first: contract goal not solved
+  MeetsContractAnyData: steps logged 1840, path ends (contract goals) 16, splits logged 0
+  path ends at seconds: first 0.5, last 20.5; by 30 s: 16 0 0 0 0 0 0 0 0 0
+  loop 1: a way through: 4 times
+  loop 1: no summary with a counter in memory: 2 times
+  loop 1: plan with 1 bounds: 6 times
+  loop 2: a way through: 6 times
+  loop 2: no summary with a counter in memory: 3 times
+  loop 2: no summary: several stores to a segment: 3 times
+  loop 3: a way through: 1 times
+  loop 3: no summary with a counter in memory: 3 times
+  loop 1: 2 trial plans, 0.4 s together, longest 0.2 s
+  loop 2: 3 trial plans, 0.1 s together, longest 0.0 s
+  loop 3: 3 trial plans, 0.2 s together, longest 0.1 s
+  restart at 3.5 s: with loop summaries, since: contract goal not solved
+  slow linear arithmetic calls logged: 30, 22.1 s together, longest 1.3 s
+  contract goals closed: 14, 1.5 s together, longest 0.2 s, median 0.1 s
+  open goals logged: 2, kinds: 1
+    2 x (first at 3.4 s): equation | size 0+ | words getD:1 | index hypothesis yes | loop index left no
+  memory of lean in MB every 10 s: 1914 2274 2713 3278 3861 4299 4845 5349 5755
+D34 MeetsContract: memory limit / no output, 99.1 s, 6147 MB
+  error lines 0, general cause of the first: none
+  MeetsContract: steps logged 27485, path ends (contract goals) 240, splits logged 0
+  path ends at seconds: first 0.5, last 97.9; by 30 s: 87 75 58 20 0 0 0 0 0 0
+  loop 1: a way through: 4 times
+  loop 1: no summary with a counter in memory: 2 times
+  loop 1: plan with 1 bounds: 4 times
+  contract goals closed: 240, 58.3 s together, longest 3.2 s, median 0.1 s
+  open goals logged: 0, kinds: 0
