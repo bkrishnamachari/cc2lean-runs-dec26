@@ -1,0 +1,31 @@
+{
+ "name": "rv10-tamper",
+ "tool": "arm2lean",
+ "tool_commit": "740b5af5674962abbfa0b4902d50ab499e13dc3f",
+ "script": "scratch/rv10/tamper.sh",
+ "stage": "script",
+ "args": [],
+ "build": true,
+ "minutes": 40,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 365.3,
+ "lines_total": 19,
+ "output_bytes_total": 1076,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2339,
+ "cgroup_peak_mb": 2648,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 19,
+ "files": [
+  "tamper.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52973588424,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/52973588424",
+ "runner_result": "success"
+}

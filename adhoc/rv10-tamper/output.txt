@@ -1,0 +1,19 @@
+proved exit 0
+row label unconditional seconds 63.7 peak_mb 2905
+judge original exit 0
+tamper same exit 0 constants 1498 used 1448 arithmetic lemmas 396 without other lemmas 381 changed same 
+judge same exit 0
+tamper false exit 0 constants 1498 used 1448 arithmetic lemmas 396 without other lemmas 381 changed false 
+judge false exit 1
+tamper swap exit 0 constants 1498 used 1448 arithmetic lemmas 396 without other lemmas 381 changed swap 
+judge swap exit 1
+tamper sorry exit 0 constants 1498 used 1448 arithmetic lemmas 396 without other lemmas 381 changed sorry 
+judge sorry exit 1
+tamper axiom exit 0 constants 1498 used 1448 arithmetic lemmas 396 without other lemmas 381 changed axiom 
+judge axiom exit 1
+tamper hyp exit 0 constants 1498 used 1448 arithmetic lemmas 396 without other lemmas 381 changed hyp 
+judge hyp exit 1
+tamper bump exit 0 constants 1498 used 1448 arithmetic lemmas 396 without other lemmas 381 changed bump 
+judge bump exit 1
+tamper drop exit 0 constants 1498 used 1448 arithmetic lemmas 396 without other lemmas 381 changed drop 
+judge drop exit 1

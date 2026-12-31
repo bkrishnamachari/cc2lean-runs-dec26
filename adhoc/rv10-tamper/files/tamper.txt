@@ -1,0 +1,39 @@
+== original
+meets any data; data; Classical.choice, Quot.sound, propext
+
+== same
+meets any data; data; Classical.choice, Quot.sound, propext
+
+== false
+refused: while replaying declaration 'Cohort.A64.D19.meets._proof_1_557_77':
+(kernel) declaration type mismatch, 'Cohort.A64.D19.meets._proof_1_557_77' has type
+      1 declaration type mismatch
+== swap
+refused: while replaying declaration 'Cohort.A64.D19.meets._proof_1_557_77':
+(kernel) declaration type mismatch, 'Cohort.A64.D19.meets._proof_1_557_77' has type
+      1 declaration type mismatch
+== sorry
+refused: Cohort.A64.D19.meets uses the axiom sorryAx
+
+      1 uses the axiom sorryAx
+== axiom
+refused: Cohort.A64.D19.meets uses the axiom Cohort.A64.D19.meets._proof_1_557_77
+
+      1 uses the axiom Cohort
+== hyp
+refused: while replaying declaration 'Cohort.A64.D19.meets._proof_1_557_83':
+(kernel) application type mismatch
+  Cohort.A64.D19.meets._proof_1_557_77 x4
+
+      1 application type mismatch
+== bump
+refused: while replaying declaration 'Cohort.A64.D19.meets._proof_1_557_77':
+(kernel) application type mismatch
+  33
+
+      1 application type mismatch
+== drop
+refused: while replaying declaration 'Cohort.A64.D19.meets._proof_1_557_83':
+(kernel) unknown constant 'Cohort.A64.D19.meets._proof_1_557_77'
+
+      1 unknown constant
