@@ -1,0 +1,11 @@
+{
+ "tool": "cortexm2lean",
+ "commit": "587dd7f01e950f087fe1d17747b6854d4d729bf8",
+ "script": "scratch/run.sh",
+ "args": [
+  "ma_lecarry",
+  "ma_edge"
+ ],
+ "build": true,
+ "minutes": 40
+}
