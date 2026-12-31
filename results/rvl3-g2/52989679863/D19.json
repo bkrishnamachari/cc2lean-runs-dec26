@@ -1,0 +1,50 @@
+{
+ "import": true,
+ "agree": 200,
+ "admitted": 200,
+ "label": "unconditional",
+ "cause": "",
+ "seconds": {
+  "build": 0.0,
+  "import": 2.3,
+  "contract": 0.4,
+  "load": 1.7,
+  "compare": 1.1,
+  "prove": 137.8,
+  "together": 137.8,
+  "judge": 26.4,
+  "admit": 0.3
+ },
+ "elf_sha256": "74e62ad81398d2bca75bc88662b245295377b00ecb6619e3238fb04d7078cb0a",
+ "theorem": "RV2Lean.MeetsD19.meets",
+ "module_sha256": "117cb45571db42616188b297e42219cf78b8611e8c700720afdc2b8a94a8b128",
+ "frame": 80,
+ "hosted": {
+  "id": "D19",
+  "tool": "rv2lean",
+  "profile": "rv32imc",
+  "tool_commit": "99a01075d914f70f8452e6d1f280832ff999debc",
+  "label": "unconditional",
+  "judge": "accepted",
+  "seconds": 137.8,
+  "judge_seconds": 26.4,
+  "peak_mb": 3795,
+  "image_sha256": "74e62ad81398d2bca75bc88662b245295377b00ecb6619e3238fb04d7078cb0a",
+  "wall_seconds": 170.3,
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "cores": "0,2",
+  "log_tail": [
+   "-- D19.log",
+   "contract-run frame 68 leaf_ms 26303 loop_trials 36 loops 13 ms 86936 omega 3951 omega_ms 21552 paths 22 steps 1708",
+   "[2 lines with terms left out]",
+   "-- D19.probe.log",
+   "contract-run frame 68 leaf_ms 0 loop_trials 36 loops 13 ms 26092 omega 3858 omega_ms 18509 paths 22 steps 1708",
+   "ProbeD19.lean:23: warning: declaration uses `sorry`",
+   "-- import.log",
+   "Build completed successfully (14 jobs).",
+   "[1 lines with terms left out]",
+   "-- judge.log",
+   "accepted"
+  ]
+ }
+}
