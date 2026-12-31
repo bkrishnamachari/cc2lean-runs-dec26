@@ -1,0 +1,20 @@
+Build completed successfully (23 jobs).
+{
+ "id": "seek",
+ "elf_sha256": "b3672c7069b37e2f3a907cb6af19e5f5e5ffc1da7e8a255169badaaea93a1fc2",
+ "label": "inconclusive",
+ "cause": "symbolic run: memory limit of 6 GB",
+ "seconds": 152.4
+}
+
+== json
+{
+ "id": "seek",
+ "elf_sha256": "b3672c7069b37e2f3a907cb6af19e5f5e5ffc1da7e8a255169badaaea93a1fc2",
+ "label": "inconclusive",
+ "cause": "symbolic run: memory limit of 6 GB",
+ "seconds": 152.4
+}
+== trace Probe
+libc++abi: terminating due to uncaught exception of type lean::memory_exception: excessive memory consumption detected at 'interpreter' (potential solution: increase memory consumption threshold)
+timeout: the monitored command dumped core

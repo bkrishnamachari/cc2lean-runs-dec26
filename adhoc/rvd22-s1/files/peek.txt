@@ -1,0 +1,16 @@
+Build completed successfully (23 jobs).
+peek refused: symbolic run: region 0 may be shorter than 2 bytes at pc 131164
+
+== json
+{
+ "id": "peek",
+ "elf_sha256": "40973228e1ac37a4935dbcd1481c814ac82e089d44eac8af669736f6e33dd70e",
+ "label": "inconclusive",
+ "cause": "symbolic run: region 0 may be shorter than 2 bytes at pc 131164",
+ "seconds": 1.1
+}
+== trace Probe
+TProbepeek.lean:29:12: error: region 0 may be shorter than 2 bytes at pc 131164
+[RV2Lean.loop] loop at 131160: no plan: not shown at pc 131164: V.add (V.add p0 i) 1 = p0 + (i + 1)
+[RV2Lean.loop] loop at 131160: no plan: not shown at pc 131164: V.add (V.add p0 i) 1 = p0 + (i + 1)
+[RV2Lean.loop] the run with summaries first: region 0 may be shorter than 2 bytes at pc 131164

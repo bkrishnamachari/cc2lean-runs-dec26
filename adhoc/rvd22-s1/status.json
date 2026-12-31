@@ -1,0 +1,42 @@
+{
+ "name": "rvd22-s1",
+ "tool": "rv2lean",
+ "tool_commit": "b47f808d882d4bdc5b7a17c8173806cac6dccdb2",
+ "script": "scratch/scan.sh",
+ "stage": "script",
+ "args": [
+  "seek",
+  "line",
+  "blank",
+  "bare",
+  "peek"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 246.9,
+ "lines_total": 6,
+ "output_bytes_total": 69,
+ "memory_limit_mb": 6144,
+ "peak_mb": 4643,
+ "cgroup_peak_mb": 4844,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 6,
+ "files": [
+  "bare.txt",
+  "blank.txt",
+  "build.txt",
+  "line.txt",
+  "peek.txt",
+  "seek.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52944786363,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/52944786363",
+ "runner_result": "success"
+}
