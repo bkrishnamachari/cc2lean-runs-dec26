@@ -1,0 +1,101 @@
+{"id": "K", "sha256": "81a69dbde5daec1f578d4d0dbc30f74df057d7473f6533131cbec1e0914c9c43", "label": "inconclusive", "cause": "leaf open: K.contract.post { scalars := [x0], regions := [] } { ret := BitVec.ofNat 64 (Nat.shiftRight 292187947487717804269126420342497203311798648832 (8 * (x0.toNat % 4294967296)) % 256 % 4294967296), regions := [] } = true steps [(bounds, (3, 1)), (facts, (3, 0)), (hyps, (2, 24)), (absurdQ, (1, 1", "seconds": 2.4, "cpu": 2.6, "rss_mb": 1948.734375, "all_lengths": false}
+/tmp/o-sg_two/Proof.lean:101:0: error: leaf open: K.contract.post { scalars := [x0], regions := [] }
+    {
+      ret :=
+        BitVec.ofNat 64
+          (Nat.shiftRight 292187947487717804269126420342497203311798648832 (8 * (x0.toNat % 4294967296)) % 256 %
+            4294967296),
+      regions := [] } =
+  true
+steps [(bounds, (3, 1)), (facts, (3, 0)), (hyps, (2, 24)), (absurdQ, (1, 1)), (search, (6, 0))]
+note tables: the cases first (few values: true)
+note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 2)
+note any contents of the data segments: leaves 1, only steer: false
+steps [(bounds, (37, 3)), (absurdQ, (34, 15)), (kernel case, (33, 8)), (address, (2, 3)), (splitGoal, (2, 17)), (allExcluded, (2, 0)), (condNorm, (2, 5)), (table bound, (1, 2)), (facts, (37, 4)), (simpTarget, (35, 254)), (bounds of the input, (1, 10)), (hyps, (75, 410)), (leaf, (38, 445)), (exfalso, (2, 14)), (kernel run, (36, 2)), (finish, (33, 390)), (block rule, (2, 13)), (normalize, (35, 97)), (simpHyps, (35, 14)), (lastAbsurd, (2, 48)), (absurdT, (2, 165)), (search, (42, 2))]
+note tables: the cases first (few values: true)
+note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 2)
+note time leaf 46 ms
+note not excluded: x0 : BitVec 64
+ht0 H : x0.toNat < 4294967296
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hgt : 16 < x0.toNat
+hp : True
+hpc : x0.toNat ≤ 19
+⊢ False
+note time absurdT 78 ms
+note values at the upper end of x0.toNat
+note time leaf 44 ms
+note not excluded: x0 : BitVec 64
+ht0 H : x0.toNat < 4294967296
+hne✝¹⁴ : ¬x0.toNat = 4294967295
+hne✝¹³ : ¬x0.toNat = 4294967294
+hne✝¹² : ¬x0.toNat = 4294967293
+hne✝¹¹ : ¬x0.toNat = 4294967292
+hne✝¹⁰ : ¬x0.toNat = 4294967291
+hne✝⁹ : ¬x0.toNat = 4294967290
+hne✝⁸ : ¬x0.toNat = 4294967289
+hne✝⁷ : ¬x0.toNat = 4294967288
+hne✝⁶ : ¬x0.toNat = 4294967287
+hne✝⁵ : ¬x0.toNat = 4294967286
+hne✝⁴ : ¬x0.toNat = 4294967285
+hne✝³ : ¬x0.toNat = 4294967284
+hne✝² : ¬x0.toNat = 4294967283
+hne✝¹ : ¬x0.toNat = 4294967282
+hne✝ : ¬x0.toNat = 4294967281
+hne : ¬x0.toNat = 4294967280
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hgt : 16 < x0.toNat
+hp : True
+hpc : x0.toNat ≤ 19
+⊢ False
+note time absurdT 87 ms
+note tables: no proof by cases: path not excluded (code 2, Wasm2Lean.Contract.T.o32
+  (Wasm2Lean.IBinOp.add)
+  (Wasm2Lean.Contract.T.v 32 1)
+  (Wasm2Lean.Contract.T.c 1024)): x0 : BitVec 64
+ht0 H : x0.toNat < 4294967296
+hgt : ¬x0.toNat ≤ 16
+hne✝¹⁴ : ¬x0.toNat = 4294967295
+hne✝¹³ : ¬x0.toNat = 4294967294
+hne✝¹² : ¬x0.toNat = 4294967293
+hne✝¹¹ : ¬x0.toNat = 4294967292
+hne✝¹⁰ : ¬x0.toNat = 4294967291
+hne✝⁹ : ¬x0.toNat = 4294967290
+hne✝⁸ : ¬x0.toNat = 4294967289
+hne✝⁷ : ¬x0.toNat = 4294967288
+hne✝⁶ : ¬x0.toNat = 4294967287
+hne✝⁵ : ¬x0.toNat = 4294967286
+hne✝⁴ : ¬x0.toNat = 4294967285
+hne✝³ : ¬x0.toNat = 4294967284
+hne✝² : ¬x0.toNat = 4294967283
+hne✝¹ : ¬x0.toNat = 4294967282
+hne✝ : ¬x0.toNat = 4294967281
+hne : ¬x0.toNat = 4294967280
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66624 ≤ (ps.getD k 0#32).toNat
+hpc :
+  Wasm2Lean.Contract.b2n (Wasm2Lean.I32.rel Wasm2Lean.IRelOp.gtU (BitVec.ofNat 32 (x0.toNat % 4294967296)) 19#32) = 0
+⊢ False
+note constant tables under conditions of the path: 3 leaves
+note table index: at most 19, table to 19
+note block rule: 5 bits
+note block rule: 5 bits
+note tables: leaf open: K.contract.post { scalars := [x0], regions := [] }
+    {
+      ret :=
+        BitVec.ofNat 64
+          (Nat.shiftRight 292187947487717804269126420342497203311798648832 (8 * (x0.toNat % 4294967296)) % 256 %
+            4294967296),
+      regions := [] } =
+  true
+note failed: now all lengths at once
+note a return
+note regions done
+note simp done
+note simp 2 done
+note return done
+note no proof with loops: a data segment at a place that is not known
+/tmp/o-sg_two/Proof.lean:103:0: error: P_K is not proved
