@@ -1,0 +1,40 @@
+{
+ "label": "contradicted",
+ "sha256": "8204e3f246de7c6811a391cadd8d546191cec8077eb8bb82f8fb1748d7ecb689",
+ "seconds": 5.7,
+ "confirmed_by": [
+  "Lean proof"
+ ],
+ "input": "given",
+ "lean_refuted": true,
+ "refute_seconds": 5.1,
+ "refute_rss_mb": 2018.2734375,
+ "stages": {
+  "refute": 2.5,
+  "check": 2.7,
+  "prepare": 0.5
+ },
+ "together": 5.7,
+ "peak_mb": 2018.2734375,
+ "check_clock": "inside the limit",
+ "id": "D13",
+ "cause": "",
+ "commit": "72e07091d3bb8cb8f9ff1f131143ceb50160db69",
+ "limit": 300,
+ "hosted": {
+  "id": "D13",
+  "tool": "wasm2lean",
+  "profile": "wasm",
+  "tool_commit": "72e07091d3bb8cb8f9ff1f131143ceb50160db69",
+  "label": "contradicted",
+  "judge": "accepted",
+  "seconds": 5.7,
+  "judge_seconds": null,
+  "peak_mb": 2018,
+  "image_sha256": "8204e3f246de7c6811a391cadd8d546191cec8077eb8bb82f8fb1748d7ecb689",
+  "wall_seconds": 5.9,
+  "cpu": "Intel(R) Xeon(R) 6975P-C",
+  "cores": "0,1",
+  "log_tail": []
+ }
+}
