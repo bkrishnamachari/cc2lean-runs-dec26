@@ -1,0 +1,8 @@
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b
+bounds: 5 facts, lower #[16384], upper #[4294967295], of (BitVec.setWidth 64 x0).toNat
+tt: bits 14, nodes 7, facts 0
+236826 tt: nodes done
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b

@@ -1,0 +1,60 @@
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b
+bounds: 6 facts, lower #[8192], upper #[4294967295], of (BitVec.setWidth 64 x0).toNat
+tt: bits 13, nodes 7, facts 0
+214143 tt: nodes done
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b
+tt: bits 13, nodes 36, facts 1
+tt: table index of 14 bits
+tt: bits 13, nodes 36, facts 1
+214192 tt: block: start, table node 7
+214211 tt: block: first entries of 4 blocks
+214591 tt: block: values of 8192 entries
+214640 tt: block: tables
+214642 tt: block: planes checked
+214642 tt: block: blocks checked
+214644 tt: block: done
+tt: block rule, node 13: blocks of 2^11, 4 of them, 8192 entries, 13 planes
+214646 tt: nodes done
+tt: bits 13, nodes 9, facts 1
+214672 tt: nodes done
+tt: bits 13, nodes 8, facts 1
+214675 tt: nodes done
+tt: bits 13, nodes 29, facts 1
+tt: table index of 14 bits
+tt: bits 13, nodes 29, facts 1
+214684 tt: block: start, table node 7
+214697 tt: block: first entries of 4 blocks
+215065 tt: block: values of 8192 entries
+215130 tt: block: tables
+215132 tt: block: planes checked
+215132 tt: block: blocks checked
+215134 tt: block: done
+tt: block rule, node 10: blocks of 2^11, 4 of them, 8192 entries, 13 planes
+215135 tt: nodes done
+tt: bits 13, nodes 20, facts 2
+tt: table index of 14 bits
+tt: bits 13, nodes 20, facts 2
+215306 tt: block: start, table node 7
+215321 tt: block: first entries of 32 blocks
+215698 tt: block: values of 8192 entries
+215748 tt: block: tables
+215748 tt: block: planes checked
+215751 tt: block: blocks checked
+215752 tt: block: done
+tt: block rule, node 10: blocks of 2^8, 32 of them, 8192 entries, 13 planes
+215754 tt: nodes done
+tt: bits 13, nodes 9, facts 1
+215788 tt: nodes done
+tt: bits 13, nodes 9, facts 1
+215791 tt: nodes done
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b
+tt: bits 13, nodes 9, facts 1
+215831 tt: nodes done
+tt: bits 13, nodes 9, facts 1
+215835 tt: nodes done
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b

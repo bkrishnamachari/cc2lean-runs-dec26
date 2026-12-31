@@ -1,0 +1,44 @@
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b
+bounds: 5 facts, lower #[16384], upper #[4294967295], of (BitVec.setWidth 64 x0).toNat
+tt: bits 14, nodes 15, facts 1
+239668 tt: nodes done
+tt: bits 14, nodes 15, facts 1
+239825 tt: nodes done
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b
+tt: bits 14, nodes 48, facts 2
+240527 tt: nodes done
+tt: bits 14, nodes 46, facts 1
+240533 tt: block: start, table node 15
+240582 tt: block: first entries of 512 blocks
+240634 tt: block: values of 1088 entries
+240641 tt: block: tables
+240641 tt: block: planes checked
+240642 tt: block: blocks checked
+240645 tt: block: done
+tt: block rule, node 21: blocks of 2^5, 512 of them, 1088 entries, 8 planes
+240646 tt: nodes done
+tt: bits 14, nodes 17, facts 2
+240836 tt: nodes done
+tt: bits 14, nodes 16, facts 2
+240992 tt: nodes done
+tt: bits 14, nodes 35, facts 2
+241662 tt: nodes done
+tt: bits 14, nodes 33, facts 1
+241667 tt: block: start, table node 15
+241718 tt: block: first entries of 512 blocks
+241765 tt: block: values of 1088 entries
+241772 tt: block: tables
+241773 tt: block: planes checked
+241773 tt: block: blocks checked
+241776 tt: block: done
+tt: block rule, node 18: blocks of 2^5, 512 of them, 1088 entries, 8 planes
+241777 tt: nodes done
+tt: bits 14, nodes 15, facts 1
+242004 tt: nodes done
+tt: bits 14, nodes 15, facts 1
+242157 tt: nodes done
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b
