@@ -1,0 +1,10 @@
+diag path number 1 ends at 644005 ms after 20 steps and its goals took 46 ms
+loops: 0 summaries, 0 trial runs, at most 2 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; Classical.choice, Quot.sound, propext
+callable; no data; Classical.choice, Quot.sound, propext
+
+{"seconds": 26.9, "peak_mb": 1817, "callable": true, "check_seconds": 5.1, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "5b85b727b7c0685a714bab5db7503e223dde54ff379a0ab6b4349e860a68762b", "bytes_checked": 96, "prover_sha256": "84dbcaa418e32d207a8c08b225507f8337d59ca972957452f3d26002702d85eb", "prover_commit": "7f40e88970c22809a0435799b4b713085be3cb3c", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.i4STu6Mear/Proof/Image_callable.lean

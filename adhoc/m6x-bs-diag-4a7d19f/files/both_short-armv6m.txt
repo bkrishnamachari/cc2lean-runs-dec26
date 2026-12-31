@@ -1,0 +1,15 @@
+
+diag path number 451 ends at 614093 ms after 4361 steps and its goals took 166 ms
+diag path number 456 ends at 618418 ms after 4386 steps and its goals took 184 ms
+diag path number 461 ends at 619911 ms after 4418 steps and its goals took 164 ms
+diag path number 466 ends at 622191 ms after 4476 steps and its goals took 169 ms
+diag path number 471 ends at 625017 ms after 4507 steps and its goals took 173 ms
+diag path number 476 ends at 627661 ms after 4537 steps and its goals took 224 ms
+diag path number 481 ends at 631212 ms after 4588 steps and its goals took 141 ms
+diag path number 486 ends at 634897 ms after 4640 steps and its goals took 146 ms
+diag path number 491 ends at 639684 ms after 4679 steps and its goals took 150 ms
+
+/tmp/tmp.3z6tzSlcu5/Proof/Image_fails.lean:10:74: error: no counterexample at the edges of the types
+'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+{"seconds": 285.8, "peak_mb": 2225, "label": "inconclusive", "cause": "time limit", "elf_sha256": "bd4a5086ae00d88eb5cf28d46477ee5d42dad41b6ce7171a72a5d489e09c4ba1", "bytes_checked": 102, "prover_sha256": "84dbcaa418e32d207a8c08b225507f8337d59ca972957452f3d26002702d85eb", "prover_commit": "7f40e88970c22809a0435799b4b713085be3cb3c", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.3z6tzSlcu5/Proof/Image_meets.lean
