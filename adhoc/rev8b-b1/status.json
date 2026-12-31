@@ -1,0 +1,43 @@
+{
+ "name": "rev8b-b1",
+ "tool": "arm2lean",
+ "tool_commit": "9b83e7fa0433e855536b749267ae3c2692d67e0c",
+ "script": "scratch/review-a64-8b/run.sh",
+ "stage": "script",
+ "args": [
+  "pad_words",
+  "lamp_halves",
+  "lamp_cancel",
+  "lamp_fold",
+  "lamp_after",
+  "knob_add"
+ ],
+ "build": true,
+ "minutes": 35,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 52.8,
+ "lines_total": 12,
+ "output_bytes_total": 4397,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2333,
+ "cgroup_peak_mb": 2415,
+ "oom_kills": 0,
+ "lines_left_out": 7,
+ "lines_published": 11,
+ "files": [
+  "knob_add.txt",
+  "lamp_after.txt",
+  "lamp_cancel.txt",
+  "lamp_fold.txt",
+  "lamp_halves.txt",
+  "pad_words.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53014148980,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53014148980",
+ "runner_result": "success"
+}
