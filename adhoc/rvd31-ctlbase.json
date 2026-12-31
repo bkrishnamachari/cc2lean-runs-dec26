@@ -1,0 +1,11 @@
+{
+ "tool": "rv2lean",
+ "commit": "cfbf0fbd9364ab1a43aaf91f2b89c2cd09ed735b",
+ "script": "scratch/run.sh",
+ "args": [
+  "ctl_small",
+  "ctl_mask"
+ ],
+ "build": true,
+ "minutes": 45
+}
