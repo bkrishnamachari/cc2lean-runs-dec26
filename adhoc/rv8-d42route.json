@@ -1,0 +1,12 @@
+{
+ "tool": "arm2lean",
+ "commit": "094ebd120d5d60f6222d08d1bfa4d16d586a5dbb",
+ "script": "scratch/review-a64-8/diag.sh",
+ "args": [
+  "D42",
+  "280",
+  "MeetsContract"
+ ],
+ "build": true,
+ "minutes": 10
+}
