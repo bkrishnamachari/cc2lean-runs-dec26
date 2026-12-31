@@ -1,0 +1,36 @@
+{
+ "name": "a64d31-mem3",
+ "tool": "arm2lean",
+ "tool_commit": "aabf68a81d215822cb4750204ab869ba75fd6571",
+ "script": "scratch/mem.sh",
+ "stage": "script",
+ "args": [
+  "D31",
+  "sync"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V74 80-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 290.4,
+ "lines_total": 2,
+ "output_bytes_total": 11,
+ "memory_limit_mb": 6144,
+ "peak_mb": 910,
+ "cgroup_peak_mb": 1061,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 2,
+ "files": [
+  "mem.txt",
+  "row.txt",
+  "steps.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53011645422,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53011645422",
+ "runner_result": "success"
+}
