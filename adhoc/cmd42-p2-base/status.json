@@ -1,0 +1,36 @@
+{
+ "name": "cmd42-p2-base",
+ "tool": "cortexm2lean",
+ "tool_commit": "fca6c3874b511845c33a1e6096bc6f917ebedab2",
+ "script": "scratch/run.sh",
+ "stage": "script",
+ "args": [
+  "armv6m",
+  "D42",
+  "base"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 263.5,
+ "lines_total": 3,
+ "output_bytes_total": 124,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2656,
+ "cgroup_peak_mb": 3309,
+ "oom_kills": 0,
+ "lines_left_out": 1,
+ "lines_published": 3,
+ "files": [
+  "build-base.txt",
+  "summary.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53013120426,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53013120426",
+ "runner_result": "success"
+}
