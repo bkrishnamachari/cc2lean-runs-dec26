@@ -1,0 +1,26 @@
+[1 lines with terms left out]
+head bands_ok armv6m exit 1 "seconds": 2.2 "peak_mb": 1582 "label": "inconclusive" "cause": "contract goal not solved" "seconds": 300  starts 0 proof 0 fails 0 summaries 0 joined after its end 0
+head bands_ok armv7m exit 0 "seconds": 7.1 "peak_mb": 1615 "label": "unconditional" "seconds": 300  starts 0 proof 0 fails 0 summaries 0 joined after its end 0
+head bands_bad armv6m exit 1 "seconds": 2.0 "peak_mb": 1566 "label": "inconclusive" "cause": "contract goal not solved" "seconds": 300  starts 0 proof 0 fails 0 summaries 0 joined after its end 0
+head bands_bad armv7m exit 1 "seconds": 2.2 "peak_mb": 1564 "label": "inconclusive" "cause": "contract goal not solved" "seconds": 300  starts 0 proof 0 fails 0 summaries 0 joined after its end 0
+head cnt_ok armv6m exit 0 "seconds": 3.8 "peak_mb": 1600 "label": "unconditional" "seconds": 300  starts 1 proof 0 fails 1 summaries 0 joined after its end 0
+head cnt_ok armv7m exit 0 "seconds": 3.7 "peak_mb": 1602 "label": "unconditional" "seconds": 300  starts 1 proof 0 fails 1 summaries 0 joined after its end 0
+head cnt_bad armv6m exit 1 "seconds": 2.0 "peak_mb": 1563 "label": "contradicted" "seconds": 300  starts 0 proof 0 fails 0 summaries 0 joined after its end 0
+head cnt_bad armv7m exit 1 "seconds": 2.0 "peak_mb": 1556 "label": "contradicted" "seconds": 300  starts 0 proof 0 fails 0 summaries 0 joined after its end 0
+head many_ok armv6m exit 0 "seconds": 10.9 "peak_mb": 1622 "label": "unconditional" "seconds": 300  starts 1 proof 0 fails 1 summaries 0 joined after its end 0
+head many_ok armv7m exit 0 "seconds": 6.4 "peak_mb": 1612 "label": "unconditional" "seconds": 300  starts 0 proof 0 fails 0 summaries 0 joined after its end 0
+head many_bad armv6m exit 1 "seconds": 2.2 "peak_mb": 1565 "label": "inconclusive" "cause": "contract goal not solved" "seconds": 300  starts 0 proof 0 fails 0 summaries 0 joined after its end 0
+head many_bad armv7m exit 1 "seconds": 2.2 "peak_mb": 1564 "label": "inconclusive" "cause": "contract goal not solved" "seconds": 300  starts 0 proof 0 fails 0 summaries 0 joined after its end 0
+base build 0
+base bands_ok armv6m exit 1 "seconds": 2.2 "peak_mb": 1580 "label": "inconclusive" "cause": "contract goal not solved" "seconds": 300  starts 0 proof 0 fails 0 summaries 0 joined after its end 0
+base bands_ok armv7m exit 0 "seconds": 7.0 "peak_mb": 1619 "label": "unconditional" "seconds": 300  starts 0 proof 0 fails 0 summaries 0 joined after its end 0
+base bands_bad armv6m exit 1 "seconds": 1.9 "peak_mb": 1566 "label": "inconclusive" "cause": "contract goal not solved" "seconds": 300  starts 0 proof 0 fails 0 summaries 0 joined after its end 0
+base bands_bad armv7m exit 1 "seconds": 2.2 "peak_mb": 1566 "label": "inconclusive" "cause": "contract goal not solved" "seconds": 300  starts 0 proof 0 fails 0 summaries 0 joined after its end 0
+base cnt_ok armv6m exit 0 "seconds": 3.8 "peak_mb": 1588 "label": "unconditional" "seconds": 300  starts 1 proof 0 fails 1 summaries 0 joined after its end 0
+base cnt_ok armv7m exit 0 "seconds": 3.7 "peak_mb": 1601 "label": "unconditional" "seconds": 300  starts 1 proof 0 fails 1 summaries 0 joined after its end 0
+base cnt_bad armv6m exit 1 "seconds": 2.0 "peak_mb": 1558 "label": "contradicted" "seconds": 300  starts 0 proof 0 fails 0 summaries 0 joined after its end 0
+base cnt_bad armv7m exit 1 "seconds": 2.0 "peak_mb": 1556 "label": "contradicted" "seconds": 300  starts 0 proof 0 fails 0 summaries 0 joined after its end 0
+base many_ok armv6m exit 0 "seconds": 10.9 "peak_mb": 1621 "label": "unconditional" "seconds": 300  starts 1 proof 0 fails 1 summaries 0 joined after its end 0
+base many_ok armv7m exit 0 "seconds": 6.5 "peak_mb": 1615 "label": "unconditional" "seconds": 300  starts 0 proof 0 fails 0 summaries 0 joined after its end 0
+base many_bad armv6m exit 1 "seconds": 2.2 "peak_mb": 1567 "label": "inconclusive" "cause": "contract goal not solved" "seconds": 300  starts 0 proof 0 fails 0 summaries 0 joined after its end 0
+base many_bad armv7m exit 1 "seconds": 2.2 "peak_mb": 1559 "label": "inconclusive" "cause": "contract goal not solved" "seconds": 300  starts 0 proof 0 fails 0 summaries 0 joined after its end 0
