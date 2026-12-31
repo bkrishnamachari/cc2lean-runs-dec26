@@ -1,0 +1,11 @@
+{
+ "tool": "wasm2lean",
+ "commit": "2871612f12c3cca852f82d0ffa0af9954a730bef",
+ "script": "scratch/own.sh",
+ "args": [
+  "example-runs/dial",
+  "example-runs/Dial"
+ ],
+ "build": true,
+ "minutes": 20
+}
