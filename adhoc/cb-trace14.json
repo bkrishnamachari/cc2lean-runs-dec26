@@ -1,0 +1,10 @@
+{
+ "tool": "cortexm2lean",
+ "commit": "51600c0641a66f3c573c72925840bfd8ce72f22c",
+ "script": "scratch/trace.sh",
+ "args": [
+  "D01"
+ ],
+ "build": true,
+ "minutes": 20
+}
