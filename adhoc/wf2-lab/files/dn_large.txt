@@ -1,0 +1,24 @@
+{"id": "K", "sha256": "02b19691fb57e21b66ddce2d5e1ba3c431044bf283bc00bf5f5870ab6770034b", "label": "unconditional", "cause": "", "seconds": 4.3, "cpu": 4.7, "rss_mb": 2276.19140625, "all_lengths": false, "axioms": ["Classical.choice", "Quot.sound", "propext"], "premises": [], "written": []}
+proved P_K: 20 cases, 395 ms before the kernel is done
+assumes the start values of globals [], data segments: false
+steps [(bounds, (20, 1)), (absurdQ, (18, 2)), (kernel case, (18, 4)), (splitGoal, (1, 12)), (allExcluded, (1, 0)), (condNorm, (1, 1)), (facts, (20, 1)), (simpTarget, (18, 14)), (hyps, (37, 98)), (leaf, (18, 57)), (exfalso, (1, 1)), (kernel run, (18, 1)), (finish, (18, 85)), (normalize, (18, 22)), (simpHyps, (18, 1)), (lastAbsurd, (1, 9)), (search, (23, 1))]
+note tables: the cases first (few values: true)
+note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 2)
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
