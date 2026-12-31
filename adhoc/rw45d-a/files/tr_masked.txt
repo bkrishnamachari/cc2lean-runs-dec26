@@ -1,0 +1,38 @@
+{"id": "K", "sha256": "e1b890f2677d8cc5131e51106048d728137f7f053d525a3fbefd019c5b81332f", "label": "start-data", "cause": "", "seconds": 8.9, "cpu": 11.7, "rss_mb": 2279.5078125, "all_lengths": false, "axioms": ["Classical.choice", "Quot.sound", "propext"], "premises": ["the data segments are in memory as in the file, which an earlier call or the host can change"], "written": []}
+proved P_K: 2 cases, 2405 ms before the kernel is done
+assumes the start values of globals [], data segments: true
+steps [(bounds, (17, 9)), (absurdQ, (15, 8)), (kernel case, (12, 0)), (address, (1, 1)), (allExcluded, (1, 0)), (facts, (17, 1)), (simpTarget, (12, 22)), (hyps, (48, 146)), (leaf, (12, 59)), (kernel run, (13, 1)), (finish, (12, 82)), (normalize, (12, 30)), (simpHyps, (12, 0)), (lastAbsurd, (1, 0)), (absurdT, (1, 56)), (search, (22, 2))]
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note tables: the cases first (few values: false)
+note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 1)
+note two ranges of x0
+note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 1)
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 1)
+note any contents of the data segments: leaves 1, only steer: true
+note not excluded: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+h✝ : 5000 ≤ x0.toNat ∧ x0.toNat < 5010
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hgt : 16 < x0.toNat
+hp : True
+⊢ False
+note time absurdT 56 ms
+steps [(table bound, (1, 2)), (bounds, (1, 3)), (facts, (1, 0)), (leaf, (2, 90)), (hyps, (2, 14)), (kernel case, (1, 0)), (finish, (1, 116)), (kernel run, (1, 0)), (block rule, (2, 90)), (lastAbsurd, (1, 21)), (allExcluded, (1, 1)), (search, (3, 0))]
+note constant tables under conditions of the path: 2 leaves
+note table index: at most 4294967295, table to 5999
+note block rule: 13 bits
+note time block rule 89 ms
+note time leaf 89 ms
+note time finish 116 ms

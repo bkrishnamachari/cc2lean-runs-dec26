@@ -1,0 +1,25 @@
+{"id": "K", "sha256": "aa34b63de32453071ce9035ae010a80858283cd2bd0dee635d52af109e456f2d", "label": "unconditional", "cause": "", "seconds": 4.5, "cpu": 4.8, "rss_mb": 1956.66015625, "all_lengths": false, "axioms": ["Classical.choice", "Quot.sound", "propext"], "premises": [], "written": []}
+proved P_K: 20 cases, 2545 ms before the kernel is done
+assumes the start values of globals [], data segments: false
+steps [(bounds, (20, 3)), (absurdQ, (18, 9)), (kernel case, (18, 2)), (splitGoal, (1, 21)), (allExcluded, (1, 0)), (condNorm, (1, 2)), (facts, (20, 3)), (simpTarget, (28, 51)), (hyps, (47, 262)), (leaf, (28, 260)), (exfalso, (1, 2)), (kernel run, (18, 0)), (finish, (18, 312)), (normalize, (28, 86)), (simpHyps, (28, 88)), (lastAbsurd, (1, 14)), (search, (23, 1))]
+note tables: the cases first (few values: true)
+note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 2)
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note time finish 51 ms
