@@ -1,0 +1,21 @@
+<< 8
+                else if x1 < 65536#32 then x1 <<< 16 else x1) <
+                268435456#32 then
+            (if (if x1 < 65536#32 then x1 <<< 16 else x1) < 16777216#32 then
+                (if x1 < 65536#32 then 1#32 else 0#32) <<< 4 + 8#32
+              else (if x1 < 65536#32 then 1#32 else 0#32) <<< 4) +
+              4#32
+          else
+            if (if x1 < 65536#32 then x1 <<< 16 else x1) < 16777216#32 then
+              (if x1 < 65536#32 then 1#32 else 0#32) <<< 4 + 8#32
+            else (if x1 < 65536#32 then 1#32 else 0#32) <<< 4) ≤
+    15
+a✝¹ : x0.toNat < 65536
+a✝ : x1.toNat < 65536
+⊢ 65536 ≤ x2.toNat
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+/tmp/tmp.zTiurDVe7q/Proof/Image_fails.lean:10:73: error: no counterexample at the edges of the types
+'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+{"seconds": 17.1, "peak_mb": 2148, "label": "inconclusive", "cause": "contract goal not solved", "elf_sha256": "5f798ad953eb0ccbd0e0a0ec69957104706a4afd03da1cb8396628c26b4d1f79", "bytes_checked": 112, "prover_sha256": "42ebb955ca2a69b628b71ce61ff45e2c6d8613e97d1b8b6a5d7430e48380ff7e", "prover_commit": "b492b26f6a3fc02863382507a5e6b6597c1a4488", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.zTiurDVe7q/Proof/Image_meets.lean
