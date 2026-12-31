@@ -1,0 +1,52 @@
+Build completed successfully (22 jobs).
+accepted {"frame": 0, "conditional": false, "elf_sha256": "ca03308b8c05b22e0603609163371c24915dfa0f05ed1f5909d53a6e9263a70d"}
+{
+ "id": "clip",
+ "elf_sha256": "ca03308b8c05b22e0603609163371c24915dfa0f05ed1f5909d53a6e9263a70d",
+ "label": "unconditional",
+ "cause": "",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 2,
+  "loops": 2,
+  "ms": 5918,
+  "omega": 174,
+  "omega_ms": 1032,
+  "paths": 4,
+  "steps": 38,
+  "written": []
+ },
+ "run": {
+  "frame": 0,
+  "leaf_ms": 2233,
+  "loaded": [],
+  "loop_trials": 2,
+  "loops": 2,
+  "ms": 19304,
+  "omega": 185,
+  "omega_ms": 1249,
+  "paths": 4,
+  "steps": 38,
+  "written": []
+ },
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "module_sha256": "dbd05879089b7004ae5be93899bf868869627f8e4dd8cbb928579aa2746ec370",
+ "seconds": 33.5
+}
+-- build/loops/clip/out/clip.contract.log
+-- build/loops/clip/out/clip.log
+contract-run {"frame":0,"leaf_ms":2233,"loaded":[],"loop_trials":2,"loops":2,"ms":19304,"omega":185,"omega_ms":1249,"paths":4,"steps":38,"written":[]}
+'RV2Lean.Meetsclip.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RV2Lean.Meetsclip.inhabited' depends on axioms: [propext, Classical.choice, Quot.sound]
+-- build/loops/clip/out/clip.probe.log
+contract-run {"frame":0,"leaf_ms":0,"loaded":[],"loop_trials":2,"loops":2,"ms":5918,"omega":174,"omega_ms":1032,"paths":4,"steps":38,"written":[]}
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/build/loops/clip/out/Probeclip.lean:23:8: warning: declaration uses `sorry`
+-- build/loops/clip/out/expected.log
+-- build/loops/clip/out/judge.log
+accepted

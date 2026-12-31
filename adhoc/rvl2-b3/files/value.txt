@@ -1,0 +1,85 @@
+Build completed successfully (22 jobs).
+value refused: proof: contract_arith: open case refine_2.isTrue.isFalse v0✝ v1✝ v2✝ : BitVec 64 r0✝ : List (BitVec 8) p0✝ : Nat s✝ : Machine.RiscV.State i✝ : Nat f✝¹² : r0✝.length = v0✝.toNat f✝¹¹ : v1✝.toNat ≤ v0✝.
+{
+ "id": "tail",
+ "elf_sha256": "8d9c3aa263c82e1c6217801c0d57d409d97ed57d8ad9883558d54fad244f7110",
+ "label": "inconclusive",
+ "cause": "proof: contract_arith: open case refine_2.isTrue.isFalse v0\u271d v1\u271d v2\u271d : BitVec 64 r0\u271d : List (BitVec 8) p0\u271d : Nat s\u271d : Machine.RiscV.State i\u271d : Nat f\u271d\u00b9\u00b2 : r0\u271d.length = v0\u271d.toNat f\u271d\u00b9\u00b9 : v1\u271d.toNat \u2264 v0\u271d.toNat f\u271d\u00b9\u2070 : look s\u271d 2 % 16 = 0 f\u271d\u2079 : look s\u271d 2 \u2264 s\u271d.memory.length f\u271d\u2078 : s\u271d.memory.length \u2264 4294967296 f\u271d\u2077 : p0\u271d + r0\u271d.length < 4294967296 f\u271d\u2076 : 0 < p0\u271d f\u271d\u2075 : i\u271d < 4294967296 f\u271d\u2074 : i\u271d \u2264 V.add (V.sub (V.add p",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 1,
+  "loops": 1,
+  "ms": 664,
+  "omega": 37,
+  "omega_ms": 643,
+  "paths": 2,
+  "steps": 9,
+  "written": []
+ },
+ "run": {
+  "frame": 0,
+  "leaf_ms": 465,
+  "loaded": [],
+  "loop_trials": 1,
+  "loops": 1,
+  "ms": 1185,
+  "omega": 40,
+  "omega_ms": 686,
+  "paths": 2,
+  "steps": 9,
+  "written": []
+ },
+ "seconds": 4.2
+}
+-- build/loops/value/out/tail.contract.log
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/build/loops/value/out/Contracttail.lean:5:11: warning: Variable name `v` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _v
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+-- build/loops/value/out/tail.log
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/build/loops/value/out/Meetstail.lean:28:33: error: contract_arith: open
+case refine_2.isTrue.isFalse
+v0✝ v1✝ v2✝ : BitVec 64
+r0✝ : List (BitVec 8)
+p0✝ : Nat
+s✝ : Machine.RiscV.State
+i✝ : Nat
+f✝¹² : r0✝.length = v0✝.toNat
+f✝¹¹ : v1✝.toNat ≤ v0✝.toNat
+f✝¹⁰ : look s✝ 2 % 16 = 0
+f✝⁹ : look s✝ 2 ≤ s✝.memory.length
+f✝⁸ : s✝.memory.length ≤ 4294967296
+f✝⁷ : p0✝ + r0✝.length < 4294967296
+f✝⁶ : 0 < p0✝
+f✝⁵ : i✝ < 4294967296
+f✝⁴ : i✝ ≤ V.add (V.sub (V.add p0✝ v0✝.toNat) (V.add p0✝ v1✝.toNat)) 4294967295
+f✝³ : V.ltu v1✝.toNat v0✝.toNat
+f✝² : V.add (V.add (V.add p0✝ v1✝.toNat) i✝) 1 = V.add p0✝ v0✝.toNat
+f✝¹ : True
+f✝ : r0✝ = [] ∨ p0✝ + r0✝.length ≤ s✝.memory.length
+hpre✝ : r0✝.length = v0✝.toNat ∧ v1✝.toNat ≤ v0✝.toNat
+j : Nat
+hj : j < r0✝.length
+h✝¹ : v1✝.toNat ≤ j ∧ j < v1✝.toNat + (i✝ + 1)
+h✝ : ¬j < min v1✝.toNat r0✝.length
+⊢ v2✝.toNat % 2 ^ 8 = (v2✝.toNat % 2 ^ 8 + 1 % 2 ^ 8) % 2 ^ 8
+omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≤ 0
+  0 ≤ a ≤ 18446744073709551615
+  0 ≤ a - 256*b ≤ 255
+  -1 ≤ a - 256*b - 256*c ≤ 254
+where
+ a := ↑x0
+ b := ↑x0 / 256
+ c := ↑(x0 % 256 + x2) / 256
+contract-run {"frame":0,"leaf_ms":465,"loaded":[],"loop_trials":1,"loops":1,"ms":1185,"omega":40,"omega_ms":686,"paths":2,"steps":9,"written":[]}
+'RV2Lean.Meetstail.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'RV2Lean.Meetstail.inhabited' depends on axioms: [propext, Classical.choice, Quot.sound]
+-- build/loops/value/out/tail.probe.log
+contract-run {"frame":0,"leaf_ms":0,"loaded":[],"loop_trials":1,"loops":1,"ms":664,"omega":37,"omega_ms":643,"paths":2,"steps":9,"written":[]}
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/build/loops/value/out/Probetail.lean:23:8: warning: declaration uses `sorry`
