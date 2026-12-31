@@ -1,0 +1,24 @@
+high2_ok armv6m exit 0 seconds 6
+loops: 0 summaries, 0 trial runs, at most 1 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; Classical.choice, Quot.sound, propext
+callable; no data; Classical.choice, Quot.sound, propext
+
+{"seconds": 1.7, "peak_mb": 1552, "callable": true, "check_seconds": 3.9, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "a2c0eb03654fc92798eb3fa2c7f7f5eb07f16f770df5754b016645a84812935e", "bytes_checked": 26, "prover_sha256": "42ebb955ca2a69b628b71ce61ff45e2c6d8613e97d1b8b6a5d7430e48380ff7e", "prover_commit": "b492b26f6a3fc02863382507a5e6b6597c1a4488", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.oesF59eRMG/Proof/Image_callable.lean
+
+----
+high2_ok armv7m exit 0 seconds 6
+loops: 0 summaries, 0 trial runs, at most 0 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; Classical.choice, Quot.sound, propext
+callable; no data; Classical.choice, Quot.sound, propext
+
+{"seconds": 1.7, "peak_mb": 1552, "callable": true, "check_seconds": 3.6, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "40e4b6a3cb428411b527b31efd04e6c71708920abf582e3d55e9dd1305d01a5e", "bytes_checked": 26, "prover_sha256": "42ebb955ca2a69b628b71ce61ff45e2c6d8613e97d1b8b6a5d7430e48380ff7e", "prover_commit": "b492b26f6a3fc02863382507a5e6b6597c1a4488", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.PkEY8lVnyc/Proof/Image_callable.lean
+
+----
