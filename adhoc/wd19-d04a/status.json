@@ -1,0 +1,35 @@
+{
+ "name": "wd19-d04a",
+ "tool": "wasm2lean",
+ "tool_commit": "fcd1be0313ee6d050827701a4173117fd788efa6",
+ "script": "scratch/run.sh",
+ "stage": "script",
+ "args": [
+  "only",
+  "D04"
+ ],
+ "build": true,
+ "minutes": 8,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V74 80-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 4.8,
+ "lines_total": 1,
+ "output_bytes_total": 49,
+ "memory_limit_mb": 6144,
+ "peak_mb": 196,
+ "cgroup_peak_mb": 273,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 1,
+ "files": [
+  "D04.txt",
+  "build.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52945483247,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/52945483247",
+ "runner_result": "success"
+}
