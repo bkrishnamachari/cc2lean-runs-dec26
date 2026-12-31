@@ -1,0 +1,34 @@
+{
+ "name": "a64d34-ex5",
+ "tool": "arm2lean",
+ "tool_commit": "69f74449273fe05c8000010a687e3696cb68d235",
+ "script": "scratch/a64-d34/ex.sh",
+ "stage": "script",
+ "args": [
+  "spread"
+ ],
+ "build": true,
+ "minutes": 10,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 16.2,
+ "lines_total": 8,
+ "output_bytes_total": 527,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2320,
+ "cgroup_peak_mb": 2392,
+ "oom_kills": 0,
+ "lines_left_out": 6,
+ "lines_published": 3,
+ "files": [
+  "spread.steps.txt",
+  "spread.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52954796663,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/52954796663",
+ "runner_result": "success"
+}
