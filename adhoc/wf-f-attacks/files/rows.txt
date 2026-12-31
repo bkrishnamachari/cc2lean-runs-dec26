@@ -1,0 +1,7 @@
+w_grow_bad wanted refused label inconclusive claim None seconds 7.8 peak_mb 1653 cause contract goal not solved loops []
+w_full_bad wanted refused label inconclusive claim None seconds 75.8 peak_mb 4858 cause time limit loops []
+w_full_one wanted refused label inconclusive claim None seconds 75.8 peak_mb 4847 cause time limit loops []
+m_end_bad wanted refused label inconclusive claim None seconds 75.7 peak_mb 1576 cause time limit loops []
+m_end_ok wanted proved label unconditional claim meets seconds 4.2 peak_mb 1588 cause  loops [('0', '2')]
+w_other_bad wanted refused label inconclusive claim None seconds 75.7 peak_mb 2100 cause time limit loops []
+w_hit_bad wanted refused label inconclusive claim None seconds 75.7 peak_mb 4451 cause time limit loops []
