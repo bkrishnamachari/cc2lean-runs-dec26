@@ -1,0 +1,32 @@
+991805 note time hyps 41 ms
+991816 note tree leaves 2 bad [2] fixed 0
+991822 note tree leaves 1 bad [] fixed 1
+991822 note any contents of the data segments: leaves 1, only steer: false
+991822 note data changes the end: stops 2 at Wasm2Lean.Contract.T.o32
+991823 note the case 0 needs the data segments
+992825 note tree leaves 2 bad [2] fixed 0
+992826 note constant tables under conditions of the path: 4 leaves
+992826 note finish
+bounds: numbers of the contract [3]
+992848 note table index: at most 16008, table to 232430
+992869 note table index: at most 39871, table to 216415
+992879 note block rule: 19 bits
+cut: exposed for a read of values [3, 10, 9, 2, 6, 8, 14, 7]
+tt: bits 19, nodes 72, facts 1
+tt: block: 72 nodes, stretches #[5, 1, 6, 8], tables #[19, 39]
+tt: block: 2^6, table 19: index 0 + 2 high + 0 low + 0 entry, shift 0
+tt: block: 2^6, table 39: index 0 + 0 high + 1 low + 64 entry, shift 0
+994003 tt: block: start, table node 39
+994342 tt: block: first entries of 8005 blocks
+994384 tt: block: values of 39872 entries
+994883 tt: block: tables
+994890 tt: block: planes checked
+994893 tt: block: blocks checked
+994923 tt: block: done
+tt: block rule, node 40: blocks of 2^6, 8005 of them, 39872 entries, 4 planes
+994973 tt: runs: start, 12 stretches
+995040 tt: runs: checked
+cut: one number below 16
+995047 note time one value 2170 ms
+995047 note time leaf 2176 ms
+995050 note time finish 2224 ms

@@ -1,0 +1,38 @@
+{
+ "name": "wd31-own7",
+ "tool": "wasm2lean",
+ "tool_commit": "018fb34e7f361b38cce9084312d37d7ea82fa557",
+ "script": "scratch/own.sh",
+ "stage": "script",
+ "args": [
+  "bench/contracts/example-runs",
+  "runs",
+  "core_drill",
+  "valve_frame"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 305.1,
+ "lines_total": 2,
+ "output_bytes_total": 485,
+ "memory_limit_mb": 6144,
+ "peak_mb": 1254,
+ "cgroup_peak_mb": 1348,
+ "oom_kills": 0,
+ "lines_left_out": 2,
+ "lines_published": 1,
+ "files": [
+  "core_drill.txt",
+  "rows.txt",
+  "valve_frame.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53034519980,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53034519980",
+ "runner_result": "success"
+}

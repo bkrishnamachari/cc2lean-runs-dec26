@@ -1,0 +1,26 @@
+1007368 note time hyps 62 ms
+1007379 note tree leaves 2 bad [2] fixed 0
+1007383 note tree leaves 1 bad [] fixed 1
+1007383 note any contents of the data segments: leaves 1, only steer: false
+1007383 note data changes the end: the outcome has data in it
+1007384 note the case 0 needs the data segments
+1008377 note tree leaves 2 bad [2] fixed 0
+1008378 note constant tables under conditions of the path: 3 leaves
+1008378 note finish
+bounds: 5 facts, lower #[1411204, 1411204], upper #[18446744073709551615, 4294967295, 4294967295], of x0.toNat
+cut: an input outside of numbers at some (Bool.rec)
+1012669 note time bounds of the input 4287 ms
+1012803 note time condNorm 106 ms
+1012893 note time splitGoal 89 ms
+1012893 note time leaf 4511 ms
+1012896 note table index: at most 176400, table to 176543
+1012905 note block rule: 21 bits
+cut: not exposed for a read of values [11, 0, 24, 8, 20, 22, 21, 12]: cut: the contract is too large to evaluate
+cut: no value of a table equals a number of the contract
+1015560 note time one value 2659 ms
+1015560 note time leaf 2663 ms
+1015572 note block rule: 21 bits
+cut: not exposed for a read of values [11, 0, 24, 8, 20, 22, 21, 12]: cut: the contract is too large to evaluate
+cut: no value of a table equals a number of the contract
+1018267 note time one value 2700 ms
+1018267 note time leaf 2707 ms
