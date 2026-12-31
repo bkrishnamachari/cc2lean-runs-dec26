@@ -1,0 +1,13 @@
+{
+ "tool": "arm2lean",
+ "commit": "049164e0d6f4a2ec1bcdf298bf3bf3bc934fdbba",
+ "script": "scratch/a64-d34/diag.sh",
+ "args": [
+  "D34",
+  "285",
+  "MeetsContractAnyData",
+  "MeetsContract"
+ ],
+ "build": true,
+ "minutes": 15
+}
