@@ -1,0 +1,10 @@
+{
+ "tool": "wasm2lean",
+ "commit": "2e957e61dab3b4cb40f1d5edf99342e1af3e27d7",
+ "script": "scratch/f.sh",
+ "args": [
+  "Om2.lean"
+ ],
+ "build": false,
+ "minutes": 20
+}
