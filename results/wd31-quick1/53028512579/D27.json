@@ -1,0 +1,87 @@
+{
+ "label": "unconditional",
+ "sha256": "6e26fbe00a003ff6c131949fd2e71d007171e46f29ca7c08f7cc6d8949a37697",
+ "seconds": 4.2,
+ "cpu": 4.4,
+ "rss_mb": 1944.2109375,
+ "premises": [],
+ "written": [
+  [
+   1024,
+   1028
+  ],
+  [
+   1040,
+   1048
+  ],
+  [
+   1132,
+   1136
+  ]
+ ],
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "all_lengths": false,
+ "stages": {
+  "prove": 2.4,
+  "check": 1.8,
+  "prepare": 0.4
+ },
+ "together": 4.6,
+ "peak_mb": 1944.2109375,
+ "check_clock": "inside the limit",
+ "id": "D27",
+ "cause": "",
+ "commit": "bf5f7d378e6edd0c549cd43b3bf6f6347cd13a47",
+ "limit": 300,
+ "hosted": {
+  "id": "D27",
+  "tool": "wasm2lean",
+  "profile": "wasm",
+  "tool_commit": "bf5f7d378e6edd0c549cd43b3bf6f6347cd13a47",
+  "label": "unconditional",
+  "judge": "accepted",
+  "seconds": 4.2,
+  "judge_seconds": null,
+  "peak_mb": 1944,
+  "image_sha256": "6e26fbe00a003ff6c131949fd2e71d007171e46f29ca7c08f7cc6d8949a37697",
+  "wall_seconds": 4.8,
+  "cpu": "AMD EPYC 7763 64-Core Processor",
+  "cores": "0,2",
+  "log_tail": [
+   "-- check.log",
+   "[1 lines with terms left out]",
+   "-- lean.log",
+   "[1 lines with terms left out]",
+   "assumes the start values of globals [], data segments: false",
+   "[1 lines with terms left out]",
+   "note time condNorm 158 ms",
+   "note time splitGoal 85 ms",
+   "note time leaf 287 ms",
+   "note time condNorm 73 ms",
+   "note time splitGoal 59 ms",
+   "note time leaf 159 ms",
+   "note time condNorm 73 ms",
+   "note time splitGoal 64 ms",
+   "note time leaf 163 ms",
+   "note time condNorm 55 ms",
+   "note time splitGoal 48 ms",
+   "note time leaf 124 ms",
+   "note time condNorm 74 ms",
+   "note time splitGoal 59 ms",
+   "note time leaf 158 ms",
+   "note time condNorm 54 ms",
+   "note time splitGoal 47 ms",
+   "note time leaf 124 ms",
+   "note time condNorm 54 ms",
+   "note time splitGoal 47 ms",
+   "note time leaf 122 ms",
+   "note time splitGoal 42 ms",
+   "note time leaf 97 ms",
+   "note time finish 1248 ms"
+  ]
+ }
+}
