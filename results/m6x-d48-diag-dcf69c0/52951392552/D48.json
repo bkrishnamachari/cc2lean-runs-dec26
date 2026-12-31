@@ -1,0 +1,47 @@
+{
+ "bytes_checked": 968,
+ "cause": "time limit",
+ "contract_sha256": "de849d737b867fc4f8285272fbe06f885751fe6f0fd8f140a588d112dd3296ab",
+ "elf_sha256": "068699d8c0a1b136fb54dc6d84a018ca77f7872bd05fc169f6cdd4f7ca7dd804",
+ "label": "inconclusive",
+ "limits": {
+  "memory_mb": 6144,
+  "seconds": 300
+ },
+ "peak_mb": 2994,
+ "prover_commit": "dcf69c001aa2f9d2c2b34f5d7d4d30cf39d0ff75",
+ "prover_sha256": "b00181ace671f622bcfa68935f2d5fc3bf5917bf81d89c7da8773ecd29b0ce65",
+ "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b",
+ "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0",
+ "seconds": 285.9,
+ "signature_sha256": "fc98dd4f94aec793463ca896831940369b10811f1c1986431eb2542fb830679a",
+ "writable_data": false,
+ "hosted": {
+  "id": "D48",
+  "tool": "cortexm2lean",
+  "profile": "armv6m",
+  "tool_commit": "dcf69c001aa2f9d2c2b34f5d7d4d30cf39d0ff75",
+  "label": "inconclusive",
+  "judge": "-",
+  "seconds": 285.9,
+  "judge_seconds": null,
+  "peak_mb": 2994,
+  "image_sha256": "068699d8c0a1b136fb54dc6d84a018ca77f7872bd05fc169f6cdd4f7ca7dd804",
+  "wall_seconds": 286.8,
+  "cpu": "AMD EPYC 7763 64-Core Processor",
+  "cores": "0,2",
+  "log_tail": [
+   "-- messages.txt",
+   "diag path number 1 ends at 589676 ms after 177 steps and its goals took 559 ms",
+   "diag path number 11 ends at 624404 ms after 387 steps and its goals took 563 ms",
+   "diag path number 21 ends at 672516 ms after 649 steps and its goals took 531 ms",
+   "diag path number 31 ends at 712551 ms after 968 steps and its goals took 540 ms",
+   "diag path number 41 ends at 728616 ms after 1181 steps and its goals took 447 ms",
+   "diag path number 51 ends at 788614 ms after 1487 steps and its goals took 521 ms",
+   "diag path number 61 ends at 800306 ms after 1544 steps and its goals took 189 ms",
+   "diag path number 71 ends at 817276 ms after 1874 steps and its goals took 449 ms",
+   "D48_fails.lean:10: error: no counterexample at the edges of the types",
+   "'Cohort.Armv6m.D48.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ]
+ }
+}
