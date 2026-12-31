@@ -1,0 +1,41 @@
+{
+ "name": "rw45b-past",
+ "tool": "wasm2lean",
+ "tool_commit": "3ead617789cc9479a0990b905f292d1298667b74",
+ "script": "scratch/run.sh",
+ "stage": "script",
+ "args": [
+  "bad_outside",
+  "past_wrong",
+  "past_silent",
+  "past_far",
+  "stage_past"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 27.4,
+ "lines_total": 5,
+ "output_bytes_total": 231,
+ "memory_limit_mb": 6144,
+ "peak_mb": 99,
+ "cgroup_peak_mb": 153,
+ "oom_kills": 0,
+ "lines_left_out": 5,
+ "lines_published": 1,
+ "files": [
+  "bad_outside.txt",
+  "past_far.txt",
+  "past_silent.txt",
+  "past_wrong.txt",
+  "stage_past.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53001906030,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53001906030",
+ "runner_result": "success"
+}
