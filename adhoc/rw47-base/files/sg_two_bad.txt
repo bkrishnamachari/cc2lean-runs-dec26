@@ -1,0 +1,50 @@
+{"id": "K", "sha256": "9a20feee5a3d948c807b088bb78f9d0942eae2d3015e42a894b564e76b93b45e", "label": "inconclusive", "cause": "leaf open: K.contract.post { scalars := [x0], regions := [] } { ret := BitVec.ofNat 64 (Nat.shiftRight 286501170691423371182699565064026777577131671809 (8 * (x0.toNat % 4294967296)) % 256 % 4294967296), regions := [] } = true steps [(bounds, (3, 1)), (facts, (3, 0)), (hyps, (2, 17)), (absurdQ, (1, 0", "seconds": 1.5, "cpu": 1.6, "rss_mb": 1944.2734375, "all_lengths": false}
+/tmp/o-sg_two_bad/Proof.lean:101:0: error: leaf open: K.contract.post { scalars := [x0], regions := [] }
+    {
+      ret :=
+        BitVec.ofNat 64
+          (Nat.shiftRight 286501170691423371182699565064026777577131671809 (8 * (x0.toNat % 4294967296)) % 256 %
+            4294967296),
+      regions := [] } =
+  true
+steps [(bounds, (3, 1)), (facts, (3, 0)), (hyps, (2, 17)), (absurdQ, (1, 0)), (search, (6, 0))]
+note tables: the cases first (few values: true)
+note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 2)
+note any contents of the data segments: leaves 1, only steer: false
+steps [(bounds, (3, 0)), (absurdQ, (1, 0)), (splitGoal, (1, 29)), (condNorm, (1, 1)), (table bound, (1, 1)), (facts, (3, 0)), (simpTarget, (1, 9)), (bounds of the input, (1, 7)), (hyps, (4, 9)), (exfalso, (1, 1)), (leaf, (4, 75)), (kernel run, (2, 0)), (block rule, (2, 10)), (normalize, (1, 3)), (simpHyps, (1, 0)), (search, (6, 0))]
+note tables: the cases first (few values: true)
+note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 2)
+note open:ht0 H hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : True
+⊢ False
+note not excluded: ht0 H hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : True
+⊢ False
+note time leaf 58 ms
+note tables: no proof by cases: leaf open: K.contract.post { scalars := [16#64], regions := [] }
+    { ret := BitVec.ofNat 64 (37 % 4294967296), regions := [] } =
+  true
+note constant tables under conditions of the path: 3 leaves
+note table index: at most 19, table to 19
+note block rule: 5 bits
+note block rule: 5 bits
+note tables: leaf open: K.contract.post { scalars := [x0], regions := [] }
+    {
+      ret :=
+        BitVec.ofNat 64
+          (Nat.shiftRight 286501170691423371182699565064026777577131671809 (8 * (x0.toNat % 4294967296)) % 256 %
+            4294967296),
+      regions := [] } =
+  true
+note failed: now all lengths at once
+note a return
+note regions done
+note simp done
+note simp 2 done
+note return done
+note no proof with loops: a data segment at a place that is not known
+/tmp/o-sg_two_bad/Proof.lean:103:0: error: P_K is not proved
