@@ -1,0 +1,33 @@
+{
+ "name": "rvl3-m1",
+ "tool": "rv2lean",
+ "tool_commit": "3e42f5be6a541270962f47911d12868f81ba964e",
+ "script": "scratch/marks.sh",
+ "stage": "script",
+ "args": [
+  "D22"
+ ],
+ "build": true,
+ "minutes": 30,
+ "cores": "0,2",
+ "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 730.7,
+ "lines_total": 2,
+ "output_bytes_total": 17,
+ "memory_limit_mb": 6144,
+ "peak_mb": 5093,
+ "cgroup_peak_mb": 5414,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 2,
+ "files": [
+  "D22.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52980084675,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/52980084675",
+ "runner_result": "success"
+}

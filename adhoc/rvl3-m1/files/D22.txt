@@ -1,0 +1,428 @@
+0 2592796 first run
+0.094 2592890 steps 100 pc 268435920 eager false trial false
+0.1 2592896 steps 200 pc 268435920 eager false trial false
+0.105 2592901 steps 300 pc 268435920 eager false trial false
+0.11 2592906 steps 400 pc 268435920 eager false trial false
+0.121 2592917 steps 500 pc 268435920 eager false trial false
+0.135 2592931 steps 600 pc 268435920 eager false trial false
+0.145 2592941 steps 700 pc 268435920 eager false trial false
+0.156 2592952 steps 800 pc 268435920 eager false trial false
+0.168 2592964 steps 900 pc 268435920 eager false trial false
+0.175 2592971 steps 1000 pc 268435920 eager false trial false
+0.181 2592977 steps 1100 pc 268435920 eager false trial false
+0.186 2592982 steps 1200 pc 268435920 eager false trial false
+0.204 2593000 steps 1300 pc 268435830 eager false trial false
+0.213 2593009 steps 1400 pc 268435830 eager false trial false
+0.219 2593015 steps 1500 pc 268435924 eager false trial false
+0.225 2593021 steps 1600 pc 268435924 eager false trial false
+0.23 2593026 steps 1700 pc 268435924 eager false trial false
+0.237 2593033 steps 1800 pc 268435924 eager false trial false
+0.247 2593043 steps 1900 pc 268435930 eager false trial false
+0.251 2593047 steps 2000 pc 268435930 eager false trial false
+0.256 2593052 steps 2100 pc 268435930 eager false trial false
+0.261 2593057 steps 2200 pc 268435930 eager false trial false
+0.266 2593062 steps 2300 pc 268435930 eager false trial false
+0.271 2593067 steps 2400 pc 268435930 eager false trial false
+0.276 2593072 steps 2500 pc 268435930 eager false trial false
+0.28 2593076 steps 2600 pc 268435930 eager false trial false
+0.732 2593528 leaf path 1 eager false facts 18 size 4481
+0.919 2593715 leaf simp goals 0 size 0
+0.919 2593715 leaf ite goals 0 size 0
+0.919 2593715 leaf each goals 0 size 0
+0.919 2593715 leaf before filled goals 0 size 0
+0.919 2593715 leaf after filled goals 0 size 0
+0.923 2593719 leaf tactic ok
+1.012 2593808 steps 2700 pc 268435842 eager false trial false
+1.016 2593812 steps 2800 pc 268435932 eager false trial false
+1.021 2593817 steps 2900 pc 268435932 eager false trial false
+1.026 2593822 steps 3000 pc 268435932 eager false trial false
+1.031 2593827 steps 3100 pc 268435932 eager false trial false
+1.036 2593832 steps 3200 pc 268435924 eager false trial false
+1.041 2593837 steps 3300 pc 268435924 eager false trial false
+1.045 2593841 steps 3400 pc 268435924 eager false trial false
+1.05 2593846 steps 3500 pc 268435924 eager false trial false
+1.055 2593851 steps 3600 pc 268435924 eager false trial false
+1.06 2593856 steps 3700 pc 268435924 eager false trial false
+1.064 2593860 steps 3800 pc 268435924 eager false trial false
+1.069 2593865 steps 3900 pc 268435924 eager false trial false
+1.074 2593870 steps 4000 pc 268435874 eager false trial false
+1.582 2594378 leaf path 2 eager false facts 19 size 4538
+1.809 2594605 leaf simp goals 1 size 1598
+1.855 2594651 leaf ite goals 1 size 1538
+1.864 2594660 leaf each goals 1 size 1538
+1.883 2594679 leaf before filled goals 1 size 1538
+1.884 2594680 leaf after filled goals 1 size 1538
+11.001 2603797 byte simp goals 1 size 10503
+23.413 2616209 byte ite goals 1 size 10503
+28.089 2620885 byte split goals 1 size 10503
+29.262 2622058 byte power goals 1 size 10503
+30.617 2623413 byte index goals 1 size 10503
+49.871 2642667 byte simp goals 1 size 16732
+191.974 2784770 byte ite goals 1 size 15299
+197.437 2790233 byte split goals 1 size 15299
+199.177 2791973 byte power goals 1 size 15299
+200.839 2793635 byte index goals 1 size 15299
+223.735 2816531 byte simp goals 1 size 16833
+483.353 3076149 byte ite goals 1 size 14383
+488.779 3081575 byte split goals 1 size 14383
+490.439 3083235 byte power goals 1 size 14383
+492.116 3084912 byte index goals 1 size 14383
+500.81 3093606 first run ended error
+500.81 3093606 second run
+503.096 3095892 steps 100 pc 268435920 eager true trial true
+503.525 3096321 steps 100 pc 268435808 eager true trial false
+504.17 3096966 steps 200 pc 268435830 eager true trial false
+505.754 3098550 leaf path 1 eager true facts 25 size 1033
+505.882 3098678 leaf simp goals 1 size 438
+505.882 3098678 leaf ite goals 1 size 438
+505.884 3098680 leaf each goals 1 size 438
+505.897 3098693 leaf before filled goals 1 size 438
+505.899 3098695 filled one
+505.908 3098704 byte simp goals 1 size 66
+505.908 3098704 byte ite goals 1 size 66
+505.909 3098705 byte split goals 1 size 66
+505.91 3098706 byte power goals 0 size 0
+505.91 3098706 byte index goals 0 size 0
+505.91 3098706 place 1 done
+505.929 3098725 byte simp goals 1 size 70
+505.929 3098725 byte ite goals 1 size 70
+505.93 3098726 byte split goals 1 size 70
+505.932 3098728 byte power goals 0 size 0
+505.932 3098728 byte index goals 0 size 0
+505.932 3098728 place 2 done
+505.949 3098745 byte simp goals 1 size 70
+505.95 3098746 byte ite goals 1 size 70
+505.951 3098747 byte split goals 1 size 70
+505.952 3098748 byte power goals 0 size 0
+505.952 3098748 byte index goals 0 size 0
+505.952 3098748 place 3 done
+505.969 3098765 byte simp goals 1 size 70
+505.969 3098765 byte ite goals 1 size 70
+505.97 3098766 byte split goals 1 size 70
+505.971 3098767 byte power goals 0 size 0
+505.971 3098767 byte index goals 0 size 0
+505.971 3098767 place 4 done
+505.987 3098783 byte simp goals 1 size 70
+505.987 3098783 byte ite goals 1 size 70
+505.988 3098784 byte split goals 1 size 70
+505.989 3098785 byte power goals 0 size 0
+505.989 3098785 byte index goals 0 size 0
+505.989 3098785 place 5 done
+506.004 3098800 byte simp goals 1 size 70
+506.004 3098800 byte ite goals 1 size 70
+506.005 3098801 byte split goals 1 size 70
+506.006 3098802 byte power goals 0 size 0
+506.006 3098802 byte index goals 0 size 0
+506.006 3098802 place 6 done
+506.02 3098816 byte simp goals 1 size 70
+506.02 3098816 byte ite goals 1 size 70
+506.021 3098817 byte split goals 1 size 70
+506.023 3098819 byte power goals 0 size 0
+506.023 3098819 byte index goals 0 size 0
+506.023 3098819 place 7 done
+506.036 3098832 byte simp goals 1 size 70
+506.036 3098832 byte ite goals 1 size 70
+506.037 3098833 byte split goals 1 size 70
+506.038 3098834 byte power goals 0 size 0
+506.038 3098834 byte index goals 0 size 0
+506.038 3098834 place 8 done
+506.051 3098847 byte simp goals 1 size 70
+506.051 3098847 byte ite goals 1 size 70
+506.052 3098848 byte split goals 1 size 70
+506.053 3098849 byte power goals 0 size 0
+506.053 3098849 byte index goals 0 size 0
+506.053 3098849 place 9 done
+506.064 3098860 byte simp goals 1 size 66
+506.064 3098860 byte ite goals 1 size 66
+506.066 3098862 byte split goals 1 size 66
+506.067 3098863 byte power goals 0 size 0
+506.067 3098863 byte index goals 0 size 0
+506.067 3098863 place 10 done
+506.078 3098874 byte simp goals 1 size 70
+506.078 3098874 byte ite goals 1 size 70
+506.079 3098875 byte split goals 1 size 70
+506.08 3098876 byte power goals 0 size 0
+506.08 3098876 byte index goals 0 size 0
+506.081 3098877 place 11 done
+506.09 3098886 byte simp goals 1 size 70
+506.091 3098887 byte ite goals 1 size 70
+506.091 3098887 byte split goals 1 size 70
+506.093 3098889 byte power goals 0 size 0
+506.093 3098889 byte index goals 0 size 0
+506.093 3098889 place 12 done
+506.172 3098968 byte simp goals 1 size 227
+506.192 3098988 byte ite goals 1 size 227
+506.209 3099005 byte split goals 3 size 277
+506.214 3099010 byte power goals 2 size 200
+506.229 3099025 byte index goals 2 size 176
+506.232 3099028 filled one done
+506.235 3099031 leaf after filled goals 0 size 0
+507.802 3100598 leaf tactic ok
+508.311 3101107 steps 300 pc 268435546 eager true trial false
+511.284 3104080 steps 400 pc 268435842 eager true trial false
+512.084 3104880 steps 500 pc 268435932 eager true trial true
+512.679 3105475 steps 500 pc 268435924 eager true trial true
+513.358 3106154 steps 500 pc 268435874 eager true trial false
+513.606 3106402 leaf path 2 eager true facts 32 size 1264
+513.786 3106582 leaf simp goals 1 size 646
+513.836 3106632 leaf ite goals 1 size 590
+513.839 3106635 leaf each goals 1 size 590
+513.854 3106650 leaf before filled goals 1 size 590
+513.855 3106651 filled one
+514.078 3106874 byte simp goals 1 size 1309
+515.063 3107859 byte ite goals 1 size 38
+515.064 3107860 byte split goals 1 size 38
+515.095 3107891 byte power goals 0 size 0
+515.095 3107891 byte index goals 0 size 0
+515.096 3107892 place 1 done
+515.22 3108016 byte simp goals 1 size 1312
+516.239 3109035 byte ite goals 1 size 38
+516.24 3109036 byte split goals 1 size 38
+516.242 3109038 byte power goals 0 size 0
+516.242 3109038 byte index goals 0 size 0
+516.242 3109038 place 2 done
+516.368 3109164 byte simp goals 1 size 1326
+517.463 3110259 byte ite goals 1 size 38
+517.464 3110260 byte split goals 1 size 38
+517.466 3110262 byte power goals 0 size 0
+517.466 3110262 byte index goals 0 size 0
+517.468 3110264 place 3 done
+517.597 3110393 byte simp goals 1 size 1346
+518.76 3111556 byte ite goals 1 size 38
+518.761 3111557 byte split goals 1 size 38
+518.762 3111558 byte power goals 0 size 0
+518.762 3111558 byte index goals 0 size 0
+518.767 3111563 place 4 done
+518.9 3111696 byte simp goals 1 size 1366
+520.139 3112935 byte ite goals 1 size 32
+520.14 3112936 byte split goals 1 size 32
+520.141 3112937 byte power goals 0 size 0
+520.141 3112937 byte index goals 0 size 0
+520.148 3112944 place 5 done
+520.28 3113076 byte simp goals 1 size 1336
+521.453 3114249 byte ite goals 1 size 38
+521.454 3114250 byte split goals 1 size 38
+521.456 3114252 byte power goals 0 size 0
+521.456 3114252 byte index goals 0 size 0
+521.464 3114260 place 6 done
+521.595 3114391 byte simp goals 1 size 1356
+522.886 3115682 byte ite goals 1 size 32
+522.887 3115683 byte split goals 1 size 32
+522.888 3115684 byte power goals 0 size 0
+522.889 3115685 byte index goals 0 size 0
+522.898 3115694 place 7 done
+523.028 3115824 byte simp goals 1 size 1321
+524.202 3116998 byte ite goals 1 size 38
+524.203 3116999 byte split goals 1 size 38
+524.204 3117000 byte power goals 0 size 0
+524.204 3117000 byte index goals 0 size 0
+524.214 3117010 place 8 done
+524.345 3117141 byte simp goals 1 size 1331
+525.58 3118376 byte ite goals 1 size 38
+525.581 3118377 byte split goals 1 size 38
+525.582 3118378 byte power goals 0 size 0
+525.582 3118378 byte index goals 0 size 0
+525.592 3118388 place 9 done
+525.724 3118520 byte simp goals 1 size 1351
+527.068 3119864 byte ite goals 1 size 32
+527.069 3119865 byte split goals 1 size 32
+527.071 3119867 byte power goals 0 size 0
+527.071 3119867 byte index goals 0 size 0
+527.082 3119878 place 10 done
+527.217 3120013 byte simp goals 1 size 1341
+528.534 3121330 byte ite goals 1 size 38
+528.535 3121331 byte split goals 1 size 38
+528.536 3121332 byte power goals 0 size 0
+528.536 3121332 byte index goals 0 size 0
+528.548 3121344 place 11 done
+528.682 3121478 byte simp goals 1 size 1361
+530.193 3122989 byte ite goals 1 size 32
+530.194 3122990 byte split goals 1 size 32
+530.196 3122992 byte power goals 0 size 0
+530.196 3122992 byte index goals 0 size 0
+530.208 3123004 place 12 done
+530.446 3123242 byte simp goals 1 size 1777
+532.111 3124907 byte ite goals 1 size 1266
+572.775 3165571 byte split goals 90 size 14169
+572.94 3165736 byte power goals 73 size 12907
+577.588 3170384 byte index goals 73 size 9900
+584.626 3177422 leaf tactic ok
+588.211 3181007 steps 600 pc 268435830 eager true trial false
+589.713 3182509 steps 700 pc 268435930 eager true trial true
+590.298 3183094 steps 700 pc 268435902 eager true trial false
+590.358 3183154 leaf path 3 eager true facts 31 size 1129
+590.537 3183333 leaf simp goals 1 size 600
+590.596 3183392 leaf ite goals 1 size 497
+590.598 3183394 leaf each goals 1 size 497
+590.615 3183411 leaf before filled goals 1 size 497
+590.616 3183412 filled one
+590.772 3183568 byte simp goals 1 size 1129
+591.536 3184332 byte ite goals 1 size 38
+591.537 3184333 byte split goals 1 size 38
+591.565 3184361 byte power goals 0 size 0
+591.565 3184361 byte index goals 0 size 0
+591.567 3184363 place 1 done
+591.663 3184459 byte simp goals 1 size 1132
+592.441 3185237 byte ite goals 1 size 38
+592.442 3185238 byte split goals 1 size 38
+592.443 3185239 byte power goals 0 size 0
+592.443 3185239 byte index goals 0 size 0
+592.443 3185239 place 2 done
+592.541 3185337 byte simp goals 1 size 1146
+593.364 3186160 byte ite goals 1 size 38
+593.365 3186161 byte split goals 1 size 38
+593.367 3186163 byte power goals 0 size 0
+593.367 3186163 byte index goals 0 size 0
+593.368 3186164 place 3 done
+593.469 3186265 byte simp goals 1 size 1166
+594.343 3187139 byte ite goals 1 size 38
+594.344 3187140 byte split goals 1 size 38
+594.346 3187142 byte power goals 0 size 0
+594.346 3187142 byte index goals 0 size 0
+594.349 3187145 place 4 done
+594.45 3187246 byte simp goals 1 size 1186
+595.388 3188184 byte ite goals 1 size 32
+595.389 3188185 byte split goals 1 size 32
+595.39 3188186 byte power goals 0 size 0
+595.39 3188186 byte index goals 0 size 0
+595.395 3188191 place 5 done
+595.495 3188291 byte simp goals 1 size 1156
+596.383 3189179 byte ite goals 1 size 38
+596.384 3189180 byte split goals 1 size 38
+596.385 3189181 byte power goals 0 size 0
+596.385 3189181 byte index goals 0 size 0
+596.391 3189187 place 6 done
+596.492 3189288 byte simp goals 1 size 1176
+597.46 3190256 byte ite goals 1 size 32
+597.461 3190257 byte split goals 1 size 32
+597.462 3190258 byte power goals 0 size 0
+597.462 3190258 byte index goals 0 size 0
+597.469 3190265 place 7 done
+597.569 3190365 byte simp goals 1 size 1141
+598.455 3191251 byte ite goals 1 size 38
+598.456 3191252 byte split goals 1 size 38
+598.457 3191253 byte power goals 0 size 0
+598.457 3191253 byte index goals 0 size 0
+598.464 3191260 place 8 done
+598.564 3191360 byte simp goals 1 size 1151
+599.516 3192312 byte ite goals 1 size 38
+599.517 3192313 byte split goals 1 size 38
+599.518 3192314 byte power goals 0 size 0
+599.518 3192314 byte index goals 0 size 0
+599.526 3192322 place 9 done
+599.629 3192425 byte simp goals 1 size 1171
+600.681 3193477 byte ite goals 1 size 32
+600.681 3193477 byte split goals 1 size 32
+600.683 3193479 byte power goals 0 size 0
+600.683 3193479 byte index goals 0 size 0
+600.691 3193487 place 10 done
+600.793 3193589 byte simp goals 1 size 1161
+601.811 3194607 byte ite goals 1 size 38
+601.811 3194607 byte split goals 1 size 38
+601.813 3194609 byte power goals 0 size 0
+601.813 3194609 byte index goals 0 size 0
+601.821 3194617 place 11 done
+601.922 3194718 byte simp goals 1 size 1181
+603.037 3195833 byte ite goals 1 size 32
+603.037 3195833 byte split goals 1 size 32
+603.039 3195835 byte power goals 0 size 0
+603.039 3195835 byte index goals 0 size 0
+603.048 3195844 place 12 done
+603.223 3196019 byte simp goals 1 size 1475
+604.333 3197129 byte ite goals 1 size 993
+607.019 3199815 byte split goals 36 size 6896
+607.083 3199879 byte power goals 30 size 6352
+610.152 3202948 byte index goals 30 size 4759
+612.196 3204992 filled one done
+612.201 3204997 leaf after filled goals 0 size 0
+612.942 3205738 leaf tactic ok
+614.845 3207641 steps 800 pc 268435822 eager true trial false
+616.718 3209514 leaf path 4 eager true facts 26 size 1021
+616.883 3209679 leaf simp goals 1 size 579
+616.925 3209721 leaf ite goals 1 size 474
+616.927 3209723 leaf each goals 1 size 474
+616.941 3209737 leaf before filled goals 1 size 474
+616.942 3209738 filled one
+617.08 3209876 byte simp goals 1 size 986
+617.489 3210285 byte ite goals 1 size 38
+617.49 3210286 byte split goals 1 size 38
+617.491 3210287 byte power goals 0 size 0
+617.491 3210287 byte index goals 0 size 0
+617.492 3210288 place 1 done
+617.594 3210390 byte simp goals 1 size 1076
+618.058 3210854 byte ite goals 1 size 38
+618.059 3210855 byte split goals 1 size 38
+618.06 3210856 byte power goals 0 size 0
+618.061 3210857 byte index goals 0 size 0
+618.062 3210858 place 2 done
+618.162 3210958 byte simp goals 1 size 1094
+618.628 3211424 byte ite goals 1 size 38
+618.629 3211425 byte split goals 1 size 38
+618.63 3211426 byte power goals 0 size 0
+618.63 3211426 byte index goals 0 size 0
+618.633 3211429 place 3 done
+618.731 3211527 byte simp goals 1 size 1114
+619.252 3212048 byte ite goals 1 size 38
+619.253 3212049 byte split goals 1 size 38
+619.254 3212050 byte power goals 0 size 0
+619.254 3212050 byte index goals 0 size 0
+619.258 3212054 place 4 done
+619.356 3212152 byte simp goals 1 size 1134
+619.918 3212714 byte ite goals 1 size 32
+619.919 3212715 byte split goals 1 size 32
+619.92 3212716 byte power goals 0 size 0
+619.92 3212716 byte index goals 0 size 0
+619.924 3212720 place 5 done
+620.026 3212822 byte simp goals 1 size 1104
+620.538 3213334 byte ite goals 1 size 38
+620.538 3213334 byte split goals 1 size 38
+620.54 3213336 byte power goals 0 size 0
+620.54 3213336 byte index goals 0 size 0
+620.545 3213341 place 6 done
+620.643 3213439 byte simp goals 1 size 1124
+621.229 3214025 byte ite goals 1 size 32
+621.23 3214026 byte split goals 1 size 32
+621.231 3214027 byte power goals 0 size 0
+621.231 3214027 byte index goals 0 size 0
+621.237 3214033 place 7 done
+621.338 3214134 byte simp goals 1 size 1089
+621.826 3214622 byte ite goals 1 size 38
+621.827 3214623 byte split goals 1 size 38
+621.829 3214625 byte power goals 0 size 0
+621.829 3214625 byte index goals 0 size 0
+621.834 3214630 place 8 done
+621.93 3214726 byte simp goals 1 size 1099
+622.484 3215280 byte ite goals 1 size 38
+622.485 3215281 byte split goals 1 size 38
+622.487 3215283 byte power goals 0 size 0
+622.487 3215283 byte index goals 0 size 0
+622.493 3215289 place 9 done
+622.59 3215386 byte simp goals 1 size 1119
+623.21 3216006 byte ite goals 1 size 32
+623.211 3216007 byte split goals 1 size 32
+623.212 3216008 byte power goals 0 size 0
+623.212 3216008 byte index goals 0 size 0
+623.219 3216015 place 10 done
+623.318 3216114 byte simp goals 1 size 1109
+623.927 3216723 byte ite goals 1 size 38
+623.928 3216724 byte split goals 1 size 38
+623.93 3216726 byte power goals 0 size 0
+623.93 3216726 byte index goals 0 size 0
+623.936 3216732 place 11 done
+624.035 3216831 byte simp goals 1 size 1129
+624.789 3217585 byte ite goals 1 size 32
+624.789 3217585 byte split goals 1 size 32
+624.791 3217587 byte power goals 0 size 0
+624.791 3217587 byte index goals 0 size 0
+624.798 3217594 place 12 done
+625.006 3217802 byte simp goals 1 size 1276
+625.924 3218720 byte ite goals 1 size 833
+626.797 3219593 byte split goals 25 size 4605
+626.849 3219645 byte power goals 19 size 4210
+627.571 3220367 byte index goals 19 size 3866
+628.589 3221385 filled one done
+628.591 3221387 leaf after filled goals 0 size 0
+628.658 3221454 leaf tactic ok
+629.145 3221941 second run ended ok
+669.489 1 3262285
+contract-run {"frame":320,"leaf_ms":109519,"loaded":[0],"loop_trials":21,"loops":13,"ms":629146,"omega":3217,"omega_ms":15902,"paths":4,"steps":876,"written":[]}
