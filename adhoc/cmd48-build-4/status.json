@@ -1,0 +1,31 @@
+{
+ "name": "cmd48-build-4",
+ "tool": "cortexm2lean",
+ "tool_commit": "79adaab02cbc406f08cbaf0bec6b3db1b17a8e98",
+ "script": "scratch/build.sh",
+ "stage": "script",
+ "args": [],
+ "build": false,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 37.9,
+ "lines_total": 2,
+ "output_bytes_total": 22,
+ "memory_limit_mb": 6144,
+ "peak_mb": 424,
+ "cgroup_peak_mb": 798,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 2,
+ "files": [
+  "build.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53011282162,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53011282162",
+ "runner_result": "success"
+}
