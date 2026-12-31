@@ -1,0 +1,40 @@
+row beacon rule exit 0
+      1 'RV2Lean.Meetsbeacon.inhabited' depends on axioms: [propext, Classical.choice, Quot.sound]
+      1 'RV2Lean.Meetsbeacon.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+      1 [RV2Lean.contract] 231717 closed by a truth table
+      1 [RV2Lean.contract] 232461 closed by a truth table
+      1 [RV2Lean.contract] bounds: numbers of the contract [9]
+      1 [RV2Lean.contract] cut: one number below 13
+row beacon-within rule exit 1
+      1 'RV2Lean.Meetsbeacon.inhabited' depends on axioms: [propext, Classical.choice, Quot.sound]
+      1 'RV2Lean.Meetsbeacon.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+      1 build/r61/beacon-within/out/Rule.lean:29:12: error: leaf at end of path 1 open:
+      1 contract_truth: open, 48 input bits
+row beacon-below rule exit 1
+      1 'RV2Lean.Meetsbeacon.inhabited' depends on axioms: [propext, Classical.choice, Quot.sound]
+      1 'RV2Lean.Meetsbeacon.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+      1 [RV2Lean.contract] 311060 closed by a truth table
+      1 [RV2Lean.contract] bounds: numbers of the contract [9]
+      1 [RV2Lean.contract] cut: no value of a table equals a number of the contract
+      1 build/r61/beacon-below/out/Rule.lean:29:12: error: leaf at end of path 2 open:
+      1 contract_truth: open, 29 input bits
+row beacon-undecided rule exit 1
+      1 'RV2Lean.Meetsbeacon.inhabited' depends on axioms: [propext, Classical.choice, Quot.sound]
+      1 'RV2Lean.Meetsbeacon.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+      1 [RV2Lean.contract] bounds: false
+      1 build/r61/beacon-undecided/out/Rule.lean:29:12: error: leaf at end of path 1 open:
+      1 contract_truth: open, 48 input bits
+row beacon-last rule exit 1
+      1 'RV2Lean.Meetsbeacon.inhabited' depends on axioms: [propext, Classical.choice, Quot.sound]
+      1 'RV2Lean.Meetsbeacon.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+      1 [RV2Lean.contract] 440947 closed by a truth table
+      1 [RV2Lean.contract] bounds: numbers of the contract [9]
+      1 [RV2Lean.contract] cut: the values are not equal
+      1 [RV2Lean.contract] tt: false for v0✝.toNat = 6926
+      1 build/r61/beacon-last/out/Rule.lean:29:12: error: leaf at end of path 2 open:
+      1 contract_truth: open, 29 input bits
+row beacon-high rule exit 1
+      1 'RV2Lean.Meetsbeacon.inhabited' depends on axioms: [propext, Classical.choice, Quot.sound]
+      1 'RV2Lean.Meetsbeacon.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+      1 build/r61/beacon-high/out/Rule.lean:29:12: error: leaf at end of path 1 open:
+      1 contract_truth: open, 48 input bits

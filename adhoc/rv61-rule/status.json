@@ -1,0 +1,33 @@
+{
+ "name": "rv61-rule",
+ "tool": "rv2lean",
+ "tool_commit": "acd999fd79d636929b87eb502977193f46a5515b",
+ "script": "scratch/rule61.sh",
+ "stage": "script",
+ "args": [
+  "beacon,beacon-within,beacon-below,beacon-undecided,beacon-last,beacon-high"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V74 80-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 232.0,
+ "lines_total": 46,
+ "output_bytes_total": 2765,
+ "memory_limit_mb": 6144,
+ "peak_mb": 4592,
+ "cgroup_peak_mb": 4800,
+ "oom_kills": 0,
+ "lines_left_out": 34,
+ "lines_published": 18,
+ "files": [
+  "rows.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53044291719,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53044291719",
+ "runner_result": "success"
+}
