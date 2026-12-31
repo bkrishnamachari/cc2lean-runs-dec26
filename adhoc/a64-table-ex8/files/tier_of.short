@@ -1,0 +1,57 @@
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b
+bounds: 5 facts, lower #[65536], upper #[4294967295], of (BitVec.setWidth 64 x0).toNat
+bounds fact: (BitVec.setWidth 64 x0).toNat = x0.toNat % 2 ^ 64
+bounds fact: x0.toNat < 2 ^ 32
+bounds fact: (BitVec.toNat b + 8192) % 16 = 0
+bounds fact: BitVec.toNat b + 8192 < 2 ^ 64
+bounds fact: 1 ≤ x0.toNat / 2 ^ 16
+kernel 10 ms path
+kernel 0 ms packed
+kernel 17 ms largest entry
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b
+tt: bits 16, nodes 54, facts 2
+tt: table index of 13 bits
+tt: bits 16, nodes 53, facts 1
+290937 tt: block: start, table node 22
+kernel 0 ms packed
+omega over facts: omega could not prove the goal: a possible counterexample may satisfy the constraints   0 ≤ k ≤ 18446744073709551615   0 ≤ k ≤ 18446744073709551615   0 ≤ g ≤ 18446744073709551615   0 ≤ g ≤ 18446744073709551615   g ≥ 0   0 ≤ g + 18446744073709551616*i ≤ 4294967
+tt: block rule not used: block: index
+tt: no table at an index of many bits
+bounds: 5 facts, lower #[0], upper #[4294967295, 65535, 100], of x0.toNat / 64 % 128
+bounds fact: x0.toNat < 2 ^ 32
+bounds fact: (BitVec.toNat b + 8192) % 16 = 0
+bounds fact: BitVec.toNat b + 8192 < 2 ^ 64
+bounds fact: x0.toNat / 2 ^ 16 = 0
+bounds fact: BitVec.toNat (image.rom.read Size.b (BitVec.setWidth 64 (x0 >>> 6) + 268435520#64)) ≤ 100
+omega over facts: omega could not prove the goal: a possible counterexample may satisfy the constraints   512 ≤ g ≤ 1152921504606846975   0 ≤ e ≤ 100   0 ≤ d ≤ 4294967295   0 ≤ d ≤ 65535   101 ≤ a - 128*c ≤ 127   -63 ≤ 64*a - d ≤ 0 where  a := ↑x0.toNat / 64  c := ↑(x0.to
+tt: bits 16, nodes 42, facts 2
+tt: table index of 13 bits
+tt: bits 16, nodes 41, facts 1
+291260 tt: block: start, table node 22
+kernel 0 ms packed
+omega over facts: omega could not prove the goal: a possible counterexample may satisfy the constraints   0 ≤ k ≤ 18446744073709551615   0 ≤ k ≤ 18446744073709551615   0 ≤ g ≤ 18446744073709551615   0 ≤ g ≤ 18446744073709551615   g ≥ 0   0 ≤ g + 18446744073709551616*i ≤ 4294967
+tt: block rule not used: block: index
+tt: no table at an index of many bits
+open: case refine_2
+tt: bits 16, nodes 40, facts 3
+tt: table index of 13 bits
+tt: bits 16, nodes 39, facts 2
+291654 tt: block: start, table node 22
+kernel 0 ms packed
+omega over facts: omega could not prove the goal: a possible counterexample may satisfy the constraints   0 ≤ k ≤ 18446744073709551615   0 ≤ k ≤ 18446744073709551615   0 ≤ g ≤ 18446744073709551615   0 ≤ g ≤ 18446744073709551615   g ≥ 0   0 ≤ g + 18446744073709551616*i ≤ 4294967
+tt: block rule not used: block: index
+tt: no table at an index of many bits
+open: case refine_2.isTrue
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
