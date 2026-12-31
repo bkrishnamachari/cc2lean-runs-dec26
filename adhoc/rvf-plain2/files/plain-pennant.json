@@ -1,0 +1,39 @@
+{
+ "id": "pennant",
+ "elf_sha256": "706e9c5de18b6c34858244135cdb3e1f758618e091f603f22216a84037466dc6",
+ "label": "unconditional",
+ "cause": "",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 6,
+  "loops": 6,
+  "ms": 7531,
+  "omega": 238,
+  "omega_ms": 7353,
+  "paths": 8,
+  "steps": 63,
+  "written": []
+ },
+ "run": {
+  "frame": 0,
+  "leaf_ms": 8772,
+  "loaded": [],
+  "loop_trials": 6,
+  "loops": 6,
+  "ms": 16168,
+  "omega": 248,
+  "omega_ms": 7172,
+  "paths": 8,
+  "steps": 63,
+  "written": []
+ },
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "module_sha256": "568e93621fadbc237595bd0b0c29d8b1881bd8260ba2f9698651de0eab7617c5",
+ "seconds": 84.2
+}
