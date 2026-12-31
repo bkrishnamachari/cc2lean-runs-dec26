@@ -1,0 +1,39 @@
+{
+ "name": "rcm28-v-6m",
+ "tool": "cortexm2lean",
+ "tool_commit": "f1ddb662a013b42ba19551291a7e7f943d66c72e",
+ "script": "scratch/cm28/run.sh",
+ "stage": "script",
+ "args": [
+  "armv6m",
+  "250",
+  "v_ok",
+  "v_point_bad",
+  "v_first_bad",
+  "v_second_bad",
+  "v_out_bad"
+ ],
+ "build": true,
+ "minutes": 30,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 22.5,
+ "lines_total": 1,
+ "output_bytes_total": 39,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2350,
+ "cgroup_peak_mb": 2425,
+ "oom_kills": 0,
+ "lines_left_out": 1,
+ "lines_published": 1,
+ "files": [
+  "rows.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53025224964,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53025224964",
+ "runner_result": "success"
+}
