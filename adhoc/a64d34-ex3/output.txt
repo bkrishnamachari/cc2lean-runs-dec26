@@ -1,0 +1,6 @@
+example relay_bytes: exit status 0
+example relay_bytes: label unconditional, claim meets, callable True, seconds 5.2, peak_mb 1633, check_seconds 2.8
+[4 lines with terms left out]
+example relay_wrong: exit status 1
+example relay_wrong: label contradicted, claim fails, seconds 5.8, peak_mb 1614, check_seconds 2.3
+[2 lines with terms left out]
