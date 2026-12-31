@@ -1,0 +1,95 @@
+447281 note tree leaves 2 bad [2] fixed 0
+447285 note tree leaves 1 bad [] fixed 1
+447285 note any contents of the data segments: leaves 1, only steer: false
+447285 note data changes the end: stops 2 at Wasm2Lean.Contract.T.o32
+447285 note the case 0 needs the data segments
+447425 note tree leaves 2 bad [2] fixed 0
+447426 note constant tables under conditions of the path: 4 leaves
+447426 note finish
+bounds: 5 facts, lower #[20000, 20000], upper #[18446744073709551615, 4294967295, 4294967295], of x0.toNat
+447437 note table index: at most 1248, table to 1248
+447441 note no bound of a table index
+447571 note not excluded: x0 : BitVec 64
+447572 note time absurdT 112 ms
+447585 note tables: path not excluded (code 12, Wasm2Lean.Contract.T.o32
+447586 note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 2)
+447593 note tree leaves 1 bad [] fixed 1
+447593 note finish
+447626 note tree leaves 1 bad [] fixed 1
+447626 note finish
+447655 note tree leaves 1 bad [] fixed 1
+447655 note finish
+447686 note tree leaves 1 bad [] fixed 1
+447686 note finish
+447716 note tree leaves 1 bad [] fixed 1
+447717 note finish
+447747 note tree leaves 1 bad [] fixed 1
+447747 note finish
+447778 note tree leaves 1 bad [] fixed 1
+447778 note finish
+447810 note tree leaves 1 bad [] fixed 1
+447810 note finish
+447842 note tree leaves 1 bad [] fixed 1
+447842 note finish
+447875 note tree leaves 1 bad [] fixed 1
+447875 note finish
+447908 note tree leaves 1 bad [] fixed 1
+447908 note finish
+447942 note tree leaves 1 bad [] fixed 1
+447942 note finish
+447976 note tree leaves 1 bad [] fixed 1
+447976 note finish
+448011 note tree leaves 1 bad [] fixed 1
+448011 note finish
+448046 note tree leaves 1 bad [] fixed 1
+448046 note finish
+448082 note tree leaves 1 bad [] fixed 1
+448082 note finish
+448117 note tree leaves 1 bad [] fixed 1
+448117 note finish
+448147 note tree leaves 2 bad [2] fixed 0
+448147 note finish
+448197 note not excluded: x0 : BitVec 64
+448199 note values at the upper end of x0.toNat
+448201 note tree leaves 1 bad [] fixed 1
+448201 note finish
+448206 note tree leaves 1 bad [] fixed 1
+448206 note finish
+448212 note tree leaves 1 bad [] fixed 1
+448212 note finish
+448218 note tree leaves 1 bad [] fixed 1
+448218 note finish
+448225 note tree leaves 1 bad [] fixed 1
+448225 note finish
+448232 note tree leaves 1 bad [] fixed 1
+448232 note finish
+448239 note tree leaves 1 bad [] fixed 1
+448240 note finish
+448247 note tree leaves 1 bad [] fixed 1
+448247 note finish
+448255 note tree leaves 1 bad [] fixed 1
+448255 note finish
+448263 note tree leaves 1 bad [] fixed 1
+448263 note finish
+448272 note tree leaves 1 bad [] fixed 1
+448272 note finish
+448281 note tree leaves 1 bad [] fixed 1
+448281 note finish
+448290 note tree leaves 1 bad [] fixed 1
+448290 note finish
+448300 note tree leaves 1 bad [] fixed 1
+448300 note finish
+448310 note tree leaves 1 bad [] fixed 1
+448310 note finish
+448320 note tree leaves 1 bad [] fixed 1
+448320 note finish
+448324 note tree leaves 2 bad [2] fixed 0
+448324 note finish
+448399 note not excluded: x0 : BitVec 64
+448399 note failed: now all lengths at once
+448418 note a return
+448418 note regions done
+448788 note simp done
+448926 note simp 2 done
+448929 note return done
+448961 note no proof with loops: load outside the memory: ((Wasm2Lean.Contract.bin32 Wasm2Lean.IBinOp.and
