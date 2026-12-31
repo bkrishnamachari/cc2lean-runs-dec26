@@ -1,0 +1,43 @@
+{
+ "id": "ledger",
+ "elf_sha256": "cd60ae382546b864dcf527a692bc8c26384ce734320f294419bc0c04f319c327",
+ "label": "unconditional",
+ "cause": "",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [
+   1
+  ],
+  "loop_trials": 0,
+  "loops": 0,
+  "ms": 440,
+  "omega": 913,
+  "omega_ms": 111,
+  "paths": 901,
+  "steps": 2709,
+  "written": []
+ },
+ "run": {
+  "frame": 0,
+  "leaf_ms": 9692,
+  "loaded": [
+   0
+  ],
+  "loop_trials": 0,
+  "loops": 0,
+  "ms": 11324,
+  "omega": 913,
+  "omega_ms": 219,
+  "paths": 901,
+  "steps": 2709,
+  "written": []
+ },
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "module_sha256": "31dc9199212c2353393d5b795c20b0ec3560fdbc6a6665a5b33f189fa643b230",
+ "seconds": 16.1
+}

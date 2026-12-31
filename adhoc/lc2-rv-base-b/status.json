@@ -1,0 +1,42 @@
+{
+ "name": "lc2-rv-base-b",
+ "tool": "rv2lean",
+ "tool_commit": "05d530cd23fd3954b378271e8a8219d5261b6326",
+ "script": "scratch/run.sh",
+ "stage": "script",
+ "args": [
+  "r_count",
+  "q_turns",
+  "ghost",
+  "relay",
+  "ledger"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 29.2,
+ "lines_total": 5,
+ "output_bytes_total": 394,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2165,
+ "cgroup_peak_mb": 2242,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 5,
+ "files": [
+  "build.txt",
+  "ghost.txt",
+  "ledger.txt",
+  "q_turns.txt",
+  "r_count.txt",
+  "relay.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53028659086,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53028659086",
+ "runner_result": "success"
+}
