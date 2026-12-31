@@ -1,0 +1,38 @@
+{
+ "name": "wd19-chk2",
+ "tool": "wasm2lean",
+ "tool_commit": "024d70da2e85d8ad78b6d141519a0c12c9a95dd6",
+ "script": "scratch/run.sh",
+ "stage": "script",
+ "args": [
+  "check",
+  "only",
+  "D19",
+  "D22"
+ ],
+ "build": true,
+ "minutes": 12,
+ "cores": "0,2",
+ "cpu": "Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 6.4,
+ "lines_total": 2,
+ "output_bytes_total": 99,
+ "memory_limit_mb": 6144,
+ "peak_mb": 147,
+ "cgroup_peak_mb": 221,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 2,
+ "files": [
+  "D19.txt",
+  "D22.txt",
+  "build.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52948140951,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/52948140951",
+ "runner_result": "success"
+}
