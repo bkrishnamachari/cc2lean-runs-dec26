@@ -1,0 +1,46 @@
+{
+ "import": true,
+ "agree": 200,
+ "admitted": 0,
+ "label": "inconclusive",
+ "cause": "proof: Lean stops with an error",
+ "seconds": {
+  "build": 0.0,
+  "import": 1.9,
+  "contract": 0.4,
+  "load": 1.5,
+  "compare": 1.1,
+  "prove": 26.2,
+  "together": 113.7,
+  "search": 87.5
+ },
+ "elf_sha256": "74e62ad81398d2bca75bc88662b245295377b00ecb6619e3238fb04d7078cb0a",
+ "searched": 25789,
+ "hosted": {
+  "id": "D19",
+  "tool": "rv2lean",
+  "profile": "rv32imc",
+  "tool_commit": "5f82900cf6032bd40f7185748a463efd3fee39cf",
+  "label": "inconclusive",
+  "judge": "-",
+  "seconds": 113.7,
+  "judge_seconds": null,
+  "peak_mb": 2351,
+  "image_sha256": "74e62ad81398d2bca75bc88662b245295377b00ecb6619e3238fb04d7078cb0a",
+  "wall_seconds": 118.9,
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "cores": "0,2",
+  "log_tail": [
+   "-- D19.log",
+   "MeetsD19.lean:28: error: leaf at end of path 1 open:",
+   "No goals to be solved",
+   "[2 lines with terms left out]",
+   "-- D19.probe.log",
+   "contract-run cut 0 frame 68 joined 0 leaf_ms 0 loop_trials 36 loops 13 ms 21337 named 0 omega 3858 omega_ms 14977 paths 22 steps 1708 tables 0",
+   "ProbeD19.lean:23: warning: declaration uses `sorry`",
+   "-- import.log",
+   "Build completed successfully (14 jobs).",
+   "[1 lines with terms left out]"
+  ]
+ }
+}
