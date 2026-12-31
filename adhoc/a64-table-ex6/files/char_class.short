@@ -1,0 +1,17 @@
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b
+kernel 28 ms path
+kernel 0 ms packed
+kernel 1 ms largest entry
+kernel 9 ms bound fact
+tt: bits 7, nodes 12, facts 1
+629604 tt: nodes done
+tt: bits 7, nodes 12, facts 1
+629611 tt: nodes done
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b
+tt: bits 7, nodes 63, facts 2
+629665 tt: nodes done
+kernel 61 ms goal by truth table
+kernel 38 ms path
