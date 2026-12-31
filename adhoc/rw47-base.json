@@ -1,0 +1,19 @@
+{
+ "tool": "wasm2lean",
+ "commit": "a89af937a14b71885853096fa10f3b5e2d5ba626",
+ "script": "scratch/run.sh",
+ "args": [
+  "sg_1024",
+  "sg_1025",
+  "sg_1025_bad",
+  "sg_two",
+  "sg_two_bad",
+  "sq_2100",
+  "sq_mask",
+  "sq_bad",
+  "dn_small",
+  "dn_value"
+ ],
+ "build": true,
+ "minutes": 20
+}
