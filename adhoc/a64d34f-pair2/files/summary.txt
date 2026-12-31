@@ -1,0 +1,64 @@
+model name	: AMD EPYC 7763 64-Core Processor
+base.1 build exit 0 seconds 1
+base.1 D34 start-data  240.7 s 4644 MB, check 53.8 s
+base.1 attempt D34.lean seconds 0.2 end ['None', '0']
+base.1 attempt D34.lean seconds 0.2 end ['None', '0']
+base.1 attempt meets_any.lean seconds 11.4 end ['None', '1'] cpu seconds 21.2 seconds with one core 0.5 peak 1816 threads [3.76, 2.73, 2.6, 2.09, 1.72]
+base.1   cores per 10 s: 1.9 1.9
+base.1 attempt meets.lean seconds 228.5 end ['None', '0'] cpu seconds 371.7 seconds with one core 81.5 peak 4644 threads [44.46, 38.14, 37.38, 34.32, 28.81]
+base.1   cores per 10 s: 1.9 2.0 2.0 2.0 2.0 2.0 2.0 2.0 2.0 2.0 2.0 2.0 2.0 2.0 1.4 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0
+base.1 attempt start.lean seconds 0.6 end ['None', '0']
+base.1 attempt callable.lean seconds 0.2 end ['None', '0']
+base.1 attempt Cohort.A64.D34.callable seconds 53.8 end ['None', '0'] cpu seconds 0.2 seconds with one core 53.6 peak 3456 threads [0.16, 0.02]
+base.1   cores per 10 s: 1.0 1.0 1.0 1.0 1.0 -16.6
+base.1 D34_meets_any.out
+start data was read as unknown bytes: the run with loop summaries is left to a later attempt
+base.1 D34_meets.out
+loops: 28 summaries, 52 trial runs, at most 2 open conditions at one branch of a path
+the run with loop summaries started after 10560 ms
+cut1.1 build exit 0 seconds 35
+cut1.1 D34 start-data  235.5 s 4535 MB, check 53.9 s
+cut1.1 attempt D34.lean seconds 0.2 end ['None', '0']
+cut1.1 attempt D34.lean seconds 0.2 end ['None', '0']
+cut1.1 attempt meets_any.lean seconds 11.4 end ['None', '1'] cpu seconds 21.2 seconds with one core 0.5 peak 1813 threads [3.83, 2.71, 2.62, 2.07, 1.71]
+cut1.1   cores per 10 s: 1.9 2.0
+cut1.1 attempt meets.lean seconds 223.3 end ['None', '0'] cpu seconds 7.1 seconds with one core 74.9 peak 4535 threads [7.09, 0.04]
+cut1.1   cores per 10 s: 1.9 2.0 2.0 2.0 2.0 2.0 2.0 2.0 2.0 2.0 2.0 2.0 2.0 2.0 1.6 1.0 1.0 1.0 1.0 1.0 1.0 -36.5
+cut1.1 attempt start.lean seconds 0.6 end ['None', '0']
+cut1.1 attempt callable.lean seconds 0.2 end ['None', '0']
+cut1.1 attempt Cohort.A64.D34.callable seconds 53.9 end ['None', '0'] cpu seconds 0.1 seconds with one core 53.7 peak 3469 threads [0.07, 0.03]
+cut1.1   cores per 10 s: 1.0 1.0 1.0 1.0 1.0 -16.7
+cut1.1 D34_meets_any.out
+start data was read as unknown bytes: the run with loop summaries is left to a later attempt
+cut1.1 D34_meets.out
+loops: 28 summaries, 52 trial runs, at most 2 open conditions at one branch of a path
+the run with loop summaries started after 10528 ms
+base.2 build exit 0 seconds 0
+base.2 D34 start-data  276.5 s 4661 MB, check 70.8 s
+base.2 attempt D34.lean seconds 0.2 end ['None', '0']
+base.2 attempt D34.lean seconds 0.2 end ['None', '0']
+base.2 attempt meets_any.lean seconds 11.3 end ['None', '1'] cpu seconds 21.2 seconds with one core 0.5 peak 1821 threads [3.83, 2.7, 2.6, 2.07, 1.72]
+base.2   cores per 10 s: 1.9 2.0
+base.2 attempt meets.lean seconds 264.2 end ['None', '0'] cpu seconds 417.6 seconds with one core 106.7 peak 4661 threads [42.22, 37.79, 36.18, 36.18, 35.43]
+base.2   cores per 10 s: 1.9 2.0 2.0 2.0 2.0 2.0 2.0 2.0 2.0 2.0 2.0 2.0 2.0 2.0 2.0 1.5 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0
+base.2 attempt start.lean seconds 0.7 end ['None', '0']
+base.2 attempt callable.lean seconds 0.3 end ['None', '0']
+base.2 attempt Cohort.A64.D34.callable seconds 70.8 end ['None', '0'] cpu seconds 70.5 seconds with one core 70.5 peak 3467 threads [70.43, 0.04, 0.0]
+base.2   cores per 10 s: 1.0 1.0 1.0 1.0 1.0 1.0 1.0
+base.2 D34_meets_any.out
+start data was read as unknown bytes: the run with loop summaries is left to a later attempt
+base.2 D34_meets.out
+loops: 28 summaries, 52 trial runs, at most 2 open conditions at one branch of a path
+the run with loop summaries started after 10515 ms
+cut1.2 build exit 0 seconds 45
+cut1.2 D34 inconclusive time limit 286.0 s 4529 MB, check 0 s
+cut1.2 attempt D34.lean seconds 0.3 end ['None', '0']
+cut1.2 attempt D34.lean seconds 0.3 end ['None', '0']
+cut1.2 attempt meets_any.lean seconds 15.0 end ['None', '1'] cpu seconds 28.2 seconds with one core 1.0 peak 1812 threads [5.01, 3.57, 3.46, 2.75, 2.28]
+cut1.2   cores per 10 s: 1.9 2.0
+cut1.2 attempt meets.lean seconds 270.1 end ['time', 'limit -9'] cpu seconds 461.8 seconds with one core 73.2 peak 4529 threads [110.79, 52.84, 42.62, 41.76, 35.7]
+cut1.2   cores per 10 s: 1.9 2.0 2.0 2.0 2.0 2.0 2.0 2.0 2.0 2.0 2.0 2.0 2.0 2.0 2.0 2.0 2.0 2.0 2.0 1.3 1.0 1.0 1.0 1.0 1.0 1.0 1.0
+cut1.2 attempt fails.lean seconds 0.8 end ['None', '1']
+cut1.2 D34_meets_any.out
+start data was read as unknown bytes: the run with loop summaries is left to a later attempt
+cut1.2 D34_meets.out

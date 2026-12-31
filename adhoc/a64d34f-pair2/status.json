@@ -1,0 +1,41 @@
+{
+ "name": "a64d34f-pair2",
+ "tool": "arm2lean",
+ "tool_commit": "fddabaaecd7ebd4bb13b37697e64f3008bc4a799",
+ "script": "scratch/run.sh",
+ "stage": "script",
+ "args": [
+  "D34",
+  "base.1",
+  "cut1.1",
+  "base.2",
+  "cut1.2"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 1303.0,
+ "lines_total": 46,
+ "output_bytes_total": 3661,
+ "memory_limit_mb": 6144,
+ "peak_mb": 3184,
+ "cgroup_peak_mb": 5425,
+ "oom_kills": 0,
+ "lines_left_out": 28,
+ "lines_published": 31,
+ "files": [
+  "build-base.1.txt",
+  "build-base.2.txt",
+  "build-cut1.1.txt",
+  "build-cut1.2.txt",
+  "summary.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53041126924,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53041126924",
+ "runner_result": "success"
+}
