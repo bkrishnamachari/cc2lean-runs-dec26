@@ -1,0 +1,31 @@
+{
+ "name": "m6x-build-f583712",
+ "tool": "cortexm2lean",
+ "tool_commit": "f583712b3d09c3881fb2b127b5fc4f0c9753f2b8",
+ "script": "scratch/build.sh",
+ "stage": "script",
+ "args": [],
+ "build": false,
+ "minutes": 20,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 39.7,
+ "lines_total": 2,
+ "output_bytes_total": 22,
+ "memory_limit_mb": 6144,
+ "peak_mb": 445,
+ "cgroup_peak_mb": 813,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 2,
+ "files": [
+  "build.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52963857271,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/52963857271",
+ "runner_result": "success"
+}
