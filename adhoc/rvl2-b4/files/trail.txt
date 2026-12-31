@@ -1,0 +1,196 @@
+Build completed successfully (22 jobs).
+{
+ "id": "trail",
+ "elf_sha256": "4b2fed3905ded525a7bf37d827daf7edecbac2554cd9658b02bb42948b355cdd",
+ "label": "inconclusive",
+ "cause": "proof: contract_arith: open case refine_2.isTrue.isFalse.isFalse.isTrue v0\u271d : BitVec 64 r0\u271d r1\u271d : List (BitVec 8) p0\u271d p1\u271d : Nat s\u271d : Machine.RiscV.State i\u271d : Nat f\u271d\u00b9\u2076 : v0\u271d.toNat \u2264 100 f\u271d\u00b9\u2075 : r0\u271d.length = v0\u271d.toNat f\u271d\u00b9\u2074 : r1\u271d.length = 102 f\u271d\u00b9\u00b3 : look s\u271d 2 % 16 = 0 f\u271d\u00b9\u00b2 : look s\u271d 2 \u2264 s\u271d.memory.length f\u271d\u00b9\u00b9 : s\u271d.memory.length \u2264 4294967296 f\u271d\u00b9\u2070 : p0\u271d + r0\u271d.length < 4294967296 f\u271d\u2079 : p1\u271d + r1\u271d.length < 4294967",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 1,
+  "loops": 1,
+  "ms": 631,
+  "omega": 84,
+  "omega_ms": 612,
+  "paths": 2,
+  "steps": 20,
+  "written": []
+ },
+ "run": {
+  "frame": 0,
+  "leaf_ms": 1521,
+  "loaded": [],
+  "loop_trials": 1,
+  "loops": 1,
+  "ms": 2279,
+  "omega": 89,
+  "omega_ms": 656,
+  "paths": 2,
+  "steps": 20,
+  "written": []
+ },
+ "seconds": 5.0
+}
+{
+ "id": "trail",
+ "elf_sha256": "4b2fed3905ded525a7bf37d827daf7edecbac2554cd9658b02bb42948b355cdd",
+ "label": "inconclusive",
+ "cause": "proof: contract_arith: open case refine_2.isTrue.isFalse.isFalse.isTrue v0\u271d : BitVec 64 r0\u271d r1\u271d : List (BitVec 8) p0\u271d p1\u271d : Nat s\u271d : Machine.RiscV.State i\u271d : Nat f\u271d\u00b9\u2076 : v0\u271d.toNat \u2264 100 f\u271d\u00b9\u2075 : r0\u271d.length = v0\u271d.toNat f\u271d\u00b9\u2074 : r1\u271d.length = 102 f\u271d\u00b9\u00b3 : look s\u271d 2 % 16 = 0 f\u271d\u00b9\u00b2 : look s\u271d 2 \u2264 s\u271d.memory.length f\u271d\u00b9\u00b9 : s\u271d.memory.length \u2264 4294967296 f\u271d\u00b9\u2070 : p0\u271d + r0\u271d.length < 4294967296 f\u271d\u2079 : p1\u271d + r1\u271d.length < 4294967",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 1,
+  "loops": 1,
+  "ms": 631,
+  "omega": 84,
+  "omega_ms": 612,
+  "paths": 2,
+  "steps": 20,
+  "written": []
+ },
+ "run": {
+  "frame": 0,
+  "leaf_ms": 1521,
+  "loaded": [],
+  "loop_trials": 1,
+  "loops": 1,
+  "ms": 2279,
+  "omega": 89,
+  "omega_ms": 656,
+  "paths": 2,
+  "steps": 20,
+  "written": []
+ },
+ "seconds": 5.0
+}
+-- build/loops/trail/out/trail.contract.log
+-- build/loops/trail/out/trail.log
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/build/loops/trail/out/Meetstrail.lean:28:33: error: contract_arith: open
+case refine_2.isTrue.isFalse.isFalse.isTrue
+v0✝ : BitVec 64
+r0✝ r1✝ : List (BitVec 8)
+p0✝ p1✝ : Nat
+s✝ : Machine.RiscV.State
+i✝ : Nat
+f✝¹⁶ : v0✝.toNat ≤ 100
+f✝¹⁵ : r0✝.length = v0✝.toNat
+f✝¹⁴ : r1✝.length = 102
+f✝¹³ : look s✝ 2 % 16 = 0
+f✝¹² : look s✝ 2 ≤ s✝.memory.length
+f✝¹¹ : s✝.memory.length ≤ 4294967296
+f✝¹⁰ : p0✝ + r0✝.length < 4294967296
+f✝⁹ : p1✝ + r1✝.length < 4294967296
+f✝⁸ : 0 < p0✝
+f✝⁷ : 0 < p1✝
+f✝⁶ : i✝ < 4294967296
+f✝⁵ : i✝ ≤ V.add v0✝.toNat 4294967295
+f✝⁴ : ¬v0✝.toNat = 0
+f✝³ : V.add (V.add p1✝ i✝) 1 = V.add p1✝ v0✝.toNat
+f✝² : True
+f✝¹ : r0✝ = [] ∨ p0✝ + r0✝.length ≤ s✝.memory.length
+f✝ : r1✝ = [] ∨ p1✝ + r1✝.length ≤ s✝.memory.length
+hpre✝ : (v0✝.toNat ≤ 100 ∧ r0✝.length = v0✝.toNat) ∧ r1✝.length = 102
+j : Nat
+hj : j < r1✝.length
+h✝³ : v0✝.toNat + 1 ≤ j ∧ j < v0✝.toNat + 1 + 1
+h✝² : ¬j < r0✝.length
+h✝¹ : ¬j - r0✝.length = 0
+h✝ : j - r0✝.length - 1 = 0
+⊢ 0 / 256 ^ (j - (v0✝.toNat + 1)) % 256 % 2 ^ 8 = v0✝.toNat / 256 % 2 ^ 8
+omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  j ≥ 0
+  0 ≤ j - 256*k ≤ 255
+  0 ≤ i ≤ 255
+  i - j + 256*k ≤ -1
+  0 ≤ h ≤ 268435455
+  1 ≤ g ≤ 4294967193
+  2 ≤ f ≤ 101
+  1 ≤ f - 256*i ≤ 256
+  0 ≤ e ≤ 4294967296
+  e - 16*h ≥ 0
+  0 ≤ d ≤ 4294967295
+  4294967296*c + d ≥ 1
+  0 ≤ b ≤ 4294967295
+  b - f ≤ -2
+  a ≥ 1
+  a + f ≤ 4294967296
+where
+ a := ↑x10
+ b := ↑x13
+ c := ↑(x20 + 1) / 4294967296
+ d := ↑x21
+ e := ↑x24
+ f := ↑x31
+ g := ↑x26
+ h := ↑x39 / 16
+ i := ↑x4 / 256
+ j := ↑x1
+ k := ↑x1 / 256
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/build/loops/trail/out/Meetstrail.lean:28:33: error: contract_arith: open
+case refine_2.isFalse.isTrue.isFalse.isTrue
+v0✝ : BitVec 64
+r0✝ r1✝ : List (BitVec 8)
+p0✝ p1✝ : Nat
+s✝ : Machine.RiscV.State
+i✝ : Nat
+f✝¹⁶ : v0✝.toNat ≤ 100
+f✝¹⁵ : r0✝.length = v0✝.toNat
+f✝¹⁴ : r1✝.length = 102
+f✝¹³ : look s✝ 2 % 16 = 0
+f✝¹² : look s✝ 2 ≤ s✝.memory.length
+f✝¹¹ : s✝.memory.length ≤ 4294967296
+f✝¹⁰ : p0✝ + r0✝.length < 4294967296
+f✝⁹ : p1✝ + r1✝.length < 4294967296
+f✝⁸ : 0 < p0✝
+f✝⁷ : 0 < p1✝
+f✝⁶ : i✝ < 4294967296
+f✝⁵ : i✝ ≤ V.add v0✝.toNat 4294967295
+f✝⁴ : ¬v0✝.toNat = 0
+f✝³ : V.add (V.add p1✝ i✝) 1 = V.add p1✝ v0✝.toNat
+f✝² : True
+f✝¹ : r0✝ = [] ∨ p0✝ + r0✝.length ≤ s✝.memory.length
+f✝ : r1✝ = [] ∨ p1✝ + r1✝.length ≤ s✝.memory.length
+hpre✝ : (v0✝.toNat ≤ 100 ∧ r0✝.length = v0✝.toNat) ∧ r1✝.length = 102
+j : Nat
+hj : j < r1✝.length
+h✝³ : ¬(v0✝.toNat + 1 ≤ j ∧ j < v0✝.toNat + 1 + 1)
+h✝² : v0✝.toNat ≤ j ∧ j < v0✝.toNat + 1
+h✝¹ : ¬j < r0✝.length
+h✝ : j - r0✝.length = 0
+⊢ v0✝.toNat / 256 ^ (j - v0✝.toNat) % 256 % 2 ^ 8 = v0✝.toNat % 2 ^ 8
+omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  i ≥ 0
+  0 ≤ i - 256*j ≤ 255
+  1 ≤ h ≤ 100
+  h - i + 256*j ≥ 1
+  0 ≤ g ≤ 268435455
+  1 ≤ f ≤ 4294967193
+  0 ≤ e ≤ 4294967296
+  e - 16*g ≥ 0
+  0 ≤ d ≤ 4294967295
+  4294967296*c + d ≥ 1
+  0 ≤ b ≤ 4294967295
+  b - h ≤ -1
+  a ≥ 1
+  a + h ≤ 4294967295
+where
+ a := ↑x10
+ b := ↑x13
+ c := ↑(x20 + 1) / 4294967296
+ d := ↑x21
+ e := ↑x24
+ f := ↑x26
+ g := ↑x39 / 16
+ h := ↑x3
+ i := ↑x1
+ j := ↑x1 / 256
+contract-run {"frame":0,"leaf_ms":1521,"loaded":[],"loop_trials":1,"loops":1,"ms":2279,"omega":89,"omega_ms":656,"paths":2,"steps":20,"written":[]}
+'RV2Lean.Meetstrail.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'RV2Lean.Meetstrail.inhabited' depends on axioms: [propext, Classical.choice, Quot.sound]
+-- build/loops/trail/out/trail.probe.log
+contract-run {"frame":0,"leaf_ms":0,"loaded":[],"loop_trials":1,"loops":1,"ms":631,"omega":84,"omega_ms":612,"paths":2,"steps":20,"written":[]}
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/build/loops/trail/out/Probetrail.lean:23:8: warning: declaration uses `sorry`

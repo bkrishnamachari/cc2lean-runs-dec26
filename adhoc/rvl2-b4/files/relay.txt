@@ -1,0 +1,128 @@
+Build completed successfully (22 jobs).
+{
+ "id": "relay",
+ "elf_sha256": "422bea8a6fa8af81ec7bb9f2f423460d4a827cd3a412dc6fb6f6215cad0f7b82",
+ "label": "inconclusive",
+ "cause": "proof: contract_arith: open case refine_2.isTrue.isTrue v0\u271d : BitVec 64 r0\u271d r1\u271d : List (BitVec 8) p0\u271d p1\u271d : Nat s\u271d : Machine.RiscV.State i\u271d\u00b9 i\u271d : Nat f\u271d\u00b9\u2079 : v0\u271d.toNat \u2264 64 f\u271d\u00b9\u2078 : r0\u271d.length = v0\u271d.toNat f\u271d\u00b9\u2077 : r1\u271d.length = 64 f\u271d\u00b9\u2076 : look s\u271d 2 % 16 = 0 f\u271d\u00b9\u2075 : look s\u271d 2 \u2264 s\u271d.memory.length f\u271d\u00b9\u2074 : s\u271d.memory.length \u2264 4294967296 f\u271d\u00b9\u00b3 : p0\u271d + r0\u271d.length < 4294967296 f\u271d\u00b9\u00b2 : p1\u271d + r1\u271d.length < 4294967296 f\u271d\u00b9\u00b9 : 0 ",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 2,
+  "loops": 2,
+  "ms": 2261,
+  "omega": 167,
+  "omega_ms": 924,
+  "paths": 2,
+  "steps": 31,
+  "written": [
+   1
+  ]
+ },
+ "run": {
+  "frame": 0,
+  "leaf_ms": 408,
+  "loaded": [],
+  "loop_trials": 2,
+  "loops": 2,
+  "ms": 7032,
+  "omega": 175,
+  "omega_ms": 1073,
+  "paths": 2,
+  "steps": 31,
+  "written": [
+   0
+  ]
+ },
+ "seconds": 11.4
+}
+{
+ "id": "relay",
+ "elf_sha256": "422bea8a6fa8af81ec7bb9f2f423460d4a827cd3a412dc6fb6f6215cad0f7b82",
+ "label": "inconclusive",
+ "cause": "proof: contract_arith: open case refine_2.isTrue.isTrue v0\u271d : BitVec 64 r0\u271d r1\u271d : List (BitVec 8) p0\u271d p1\u271d : Nat s\u271d : Machine.RiscV.State i\u271d\u00b9 i\u271d : Nat f\u271d\u00b9\u2079 : v0\u271d.toNat \u2264 64 f\u271d\u00b9\u2078 : r0\u271d.length = v0\u271d.toNat f\u271d\u00b9\u2077 : r1\u271d.length = 64 f\u271d\u00b9\u2076 : look s\u271d 2 % 16 = 0 f\u271d\u00b9\u2075 : look s\u271d 2 \u2264 s\u271d.memory.length f\u271d\u00b9\u2074 : s\u271d.memory.length \u2264 4294967296 f\u271d\u00b9\u00b3 : p0\u271d + r0\u271d.length < 4294967296 f\u271d\u00b9\u00b2 : p1\u271d + r1\u271d.length < 4294967296 f\u271d\u00b9\u00b9 : 0 ",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 2,
+  "loops": 2,
+  "ms": 2261,
+  "omega": 167,
+  "omega_ms": 924,
+  "paths": 2,
+  "steps": 31,
+  "written": [
+   1
+  ]
+ },
+ "run": {
+  "frame": 0,
+  "leaf_ms": 408,
+  "loaded": [],
+  "loop_trials": 2,
+  "loops": 2,
+  "ms": 7032,
+  "omega": 175,
+  "omega_ms": 1073,
+  "paths": 2,
+  "steps": 31,
+  "written": [
+   0
+  ]
+ },
+ "seconds": 11.4
+}
+-- build/loops/relay/out/relay.contract.log
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/build/loops/relay/out/Contractrelay.lean:8:5: warning: Variable name `n` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _n
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+-- build/loops/relay/out/relay.log
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/build/loops/relay/out/Meetsrelay.lean:28:33: error: contract_arith: open
+case refine_2.isTrue.isTrue
+v0✝ : BitVec 64
+r0✝ r1✝ : List (BitVec 8)
+p0✝ p1✝ : Nat
+s✝ : Machine.RiscV.State
+i✝¹ i✝ : Nat
+f✝¹⁹ : v0✝.toNat ≤ 64
+f✝¹⁸ : r0✝.length = v0✝.toNat
+f✝¹⁷ : r1✝.length = 64
+f✝¹⁶ : look s✝ 2 % 16 = 0
+f✝¹⁵ : look s✝ 2 ≤ s✝.memory.length
+f✝¹⁴ : s✝.memory.length ≤ 4294967296
+f✝¹³ : p0✝ + r0✝.length < 4294967296
+f✝¹² : p1✝ + r1✝.length < 4294967296
+f✝¹¹ : 0 < p0✝
+f✝¹⁰ : 0 < p1✝
+f✝⁹ : i✝¹ < 4294967296
+f✝⁸ : i✝¹ ≤ V.add v0✝.toNat 4294967295
+f✝⁷ : i✝ < 4294967296
+f✝⁶ : i✝ ≤ V.add v0✝.toNat 4294967295
+f✝⁵ : ¬v0✝.toNat = 0
+f✝⁴ : V.add i✝¹ 135643 = V.add v0✝.toNat 135642
+f✝³ : V.add (V.add p1✝ i✝) 1 = V.add p1✝ v0✝.toNat
+f✝² : True
+f✝¹ : r0✝ = [] ∨ p0✝ + r0✝.length ≤ s✝.memory.length
+f✝ : r1✝ = [] ∨ p1✝ + r1✝.length ≤ s✝.memory.length
+hpre✝ : (v0✝.toNat ≤ 64 ∧ r0✝.length = v0✝.toNat) ∧ r1✝.length = 64
+j : Nat
+hj : j < r1✝.length
+h✝¹ : 0 ≤ j ∧ j < 0 + (i✝ + 1)
+h✝ : j < r0✝.length
+⊢ V.xor (r0✝[j - 0]?.getD 0#8).toNat 1 % 2 ^ 8 = ((List.map (fun x => x ^^^ 1#8) r0✝)[j]?.getD 0#8).toNat
+omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  0 ≤ a ≤ 255
+  a ≥ 2
+where
+ a := ↑x7
+contract-run {"frame":0,"leaf_ms":408,"loaded":[],"loop_trials":2,"loops":2,"ms":7032,"omega":175,"omega_ms":1073,"paths":2,"steps":31,"written":[0]}
+'RV2Lean.Meetsrelay.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'RV2Lean.Meetsrelay.inhabited' depends on axioms: [propext, Classical.choice, Quot.sound]
+-- build/loops/relay/out/relay.probe.log
+contract-run {"frame":0,"leaf_ms":0,"loaded":[],"loop_trials":2,"loops":2,"ms":2261,"omega":167,"omega_ms":924,"paths":2,"steps":31,"written":[1]}
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/build/loops/relay/out/Proberelay.lean:23:8: warning: declaration uses `sorry`
