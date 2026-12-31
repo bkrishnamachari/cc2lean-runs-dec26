@@ -1,0 +1,176 @@
+0.0 note no summary: a loop of 4 iterations is unrolled
+0.2 note a return
+0.3 note regions done
+0.4 note simp done
+0.4 note simp 2 done
+0.9 note return done
+1.1 note no summary: a loop of 4 iterations is unrolled
+1.2 note a return
+1.4 note regions done
+1.4 note simp done
+1.4 note simp 2 done
+1.9 note return done
+2.2 note no summary: a loop of 4 iterations is unrolled
+2.4 note a return
+2.5 note regions done
+2.6 note simp done
+2.6 note simp 2 done
+3.3 note return done
+3.3 note a return
+3.5 note regions done
+3.5 note simp done
+3.5 note simp 2 done
+4.3 note return done
+4.7 note no summary: a loop of 4 iterations is unrolled
+4.9 note a return
+5.2 note regions done
+5.3 note simp done
+5.3 note simp 2 done
+6.1 note return done
+6.2 note no summary: a loop of 4 iterations is unrolled
+6.3 note a return
+6.6 note regions done
+6.6 note simp done
+6.6 note simp 2 done
+7.5 note return done
+7.7 note plan: steps
+7.8 note loop: steps
+8.1 note no summary: a loop of 4 iterations is unrolled
+8.4 note plan: steps
+8.7 note loop: steps
+9.1 note a return
+9.4 note regions done
+9.5 note simp done
+9.5 note simp 2 done
+10.8 note return done
+10.9 note plan: steps
+11.2 note loop: steps
+11.6 note a return
+11.9 note regions done
+12.0 note simp done
+12.0 note simp 2 done
+13.5 note return done
+14.0 note plan: steps
+14.3 note loop: steps
+14.9 note no summary: a loop of 4 iterations is unrolled
+15.3 note plan: steps
+15.8 note loop: steps
+16.3 note a return
+17.2 note regions done
+17.2 note simp done
+17.2 note simp 2 done
+18.8 note return done
+19.1 note no summary: a loop of 4 iterations is unrolled
+19.3 note a return
+19.7 note regions done
+19.7 note simp done
+19.7 note simp 2 done
+20.9 note return done
+21.0 note plan: steps
+21.3 note loop: steps
+21.7 note no summary: a loop of 4 iterations is unrolled
+22.1 note plan: steps
+22.6 note loop: steps
+23.2 note a return
+24.0 note regions done
+24.1 note simp done
+24.1 note simp 2 done
+25.6 note return done
+26.2 note no summary: a loop of 4 iterations is unrolled
+26.3 note a return
+26.5 note regions done
+26.5 note simp done
+26.5 note simp 2 done
+27.0 note return done
+27.2 note no summary: a loop of 4 iterations is unrolled
+27.3 note a return
+27.5 note regions done
+27.5 note simp done
+27.5 note simp 2 done
+28.1 note return done
+28.1 note no summary: a loop of 4 iterations is unrolled
+28.2 note a return
+28.4 note regions done
+28.4 note simp done
+28.4 note simp 2 done
+28.7 note return done
+28.9 note no summary: a loop of 4 iterations is unrolled
+29.1 note a return
+29.3 note regions done
+29.3 note simp done
+29.3 note simp 2 done
+30.1 note return done
+30.6 note no summary: a loop of 4 iterations is unrolled
+30.9 note a return
+31.2 note regions done
+31.2 note simp done
+31.2 note simp 2 done
+32.2 note return done
+32.5 note no summary: a loop of 4 iterations is unrolled
+32.6 note a return
+32.8 note regions done
+32.8 note simp done
+32.8 note simp 2 done
+33.1 note return done
+33.2 note plan: steps
+33.4 note loop: steps
+33.7 note no summary: a loop of 4 iterations is unrolled
+34.0 note plan: steps
+34.4 note loop: steps
+34.8 note a return
+35.2 note regions done
+35.3 note simp done
+35.3 note simp 2 done
+36.6 note return done
+36.8 note plan: steps
+37.1 note loop: steps
+37.5 note a return
+37.8 note regions done
+37.8 note simp done
+37.8 note simp 2 done
+39.3 note return done
+39.9 note plan: steps
+40.3 note loop: steps
+41.0 note no summary: a loop of 4 iterations is unrolled
+41.4 note plan: steps
+41.9 note loop: steps
+42.6 note a return
+43.4 note regions done
+43.5 note simp done
+43.5 note simp 2 done
+45.1 note return done
+45.4 note plan: steps
+45.7 note loop: steps
+46.2 note no summary: a loop of 4 iterations is unrolled
+46.6 note plan: steps
+47.2 note loop: steps
+47.8 note a return
+48.6 note regions done
+48.7 note simp done
+48.7 note simp 2 done
+50.4 note return done
+50.8 note no summary: a loop of 4 iterations is unrolled
+51.0 note a return
+51.3 note regions done
+51.3 note simp done
+51.3 note simp 2 done
+51.8 note return done
+52.1 note clock [(omega near, (3322, 12513154)),
+  (decided, (22, 587)),
+  (post, (22, 21459396)),
+  (omega no, (463, 0)),
+  (simp post, (22, 680952)),
+  (byte, (176, 9376070)),
+  (omega all, (1524, 17743103)),
+  (len, (23, 13791)),
+  (tac, (331, 13059731)),
+  (frame, (22, 5107873)),
+  (alone, (1116, 0)),
+  (rule, (8615, 1114211)),
+  (lget, (184, 1055305)),
+  (close, (1116, 2870405))]
+52.1 note loops: 14 summaries, 33 trial runs, 76 rounds unrolled, 5100 steps
+52.1 note run done
+53.9 note proof of 1149942 terms
+54.4 note ranges put in
+54.4 note time loops 54692 ms
