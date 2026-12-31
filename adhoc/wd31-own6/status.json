@@ -1,0 +1,38 @@
+{
+ "name": "wd31-own6",
+ "tool": "wasm2lean",
+ "tool_commit": "018fb34e7f361b38cce9084312d37d7ea82fa557",
+ "script": "scratch/own.sh",
+ "stage": "script",
+ "args": [
+  "bench/contracts/example-runs",
+  "runs",
+  "tier_small",
+  "tier_staged"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 29.6,
+ "lines_total": 2,
+ "output_bytes_total": 502,
+ "memory_limit_mb": 6144,
+ "peak_mb": 1257,
+ "cgroup_peak_mb": 1344,
+ "oom_kills": 0,
+ "lines_left_out": 2,
+ "lines_published": 1,
+ "files": [
+  "rows.txt",
+  "tier_small.txt",
+  "tier_staged.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53034514658,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53034514658",
+ "runner_result": "success"
+}
