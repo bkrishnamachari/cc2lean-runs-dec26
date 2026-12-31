@@ -1,0 +1,34 @@
+{
+ "name": "rvd22-t3",
+ "tool": "rv2lean",
+ "tool_commit": "b4be36e881ac604baeee2122f0def1de0316d958",
+ "script": "scratch/trace.sh",
+ "stage": "script",
+ "args": [
+  "D22",
+  "12000"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 428.2,
+ "lines_total": 2,
+ "output_bytes_total": 17,
+ "memory_limit_mb": 6144,
+ "peak_mb": 4646,
+ "cgroup_peak_mb": 4843,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 2,
+ "files": [
+  "D22.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52951364309,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/52951364309",
+ "runner_result": "success"
+}
