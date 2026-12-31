@@ -1,0 +1,40 @@
+{
+ "name": "rrv60-b57d",
+ "tool": "rv2lean",
+ "tool_commit": "273dc10e5744ca5c429516fa18573612955e25b1",
+ "script": "scratch/own.sh",
+ "stage": "script",
+ "args": [
+  "d-",
+  "y-"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 324.3,
+ "lines_total": 6,
+ "output_bytes_total": 1218,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2113,
+ "cgroup_peak_mb": 2179,
+ "oom_kills": 0,
+ "lines_left_out": 5,
+ "lines_published": 3,
+ "files": [
+  "d-cut.json",
+  "d-door.json",
+  "d-edge2.json",
+  "d-four.json",
+  "d-rung.json",
+  "summary.txt",
+  "y-cut.json"
+ ],
+ "files_skipped": [],
+ "run_id": 53010020211,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53010020211",
+ "runner_result": "success"
+}

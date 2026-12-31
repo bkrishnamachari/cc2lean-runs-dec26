@@ -1,0 +1,39 @@
+{
+ "id": "rung",
+ "elf_sha256": "423dece60ac0e323b23c0211665819cdb8ecefca50b08a5ddba43f72d13a431e",
+ "label": "unconditional",
+ "cause": "",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 0,
+  "loops": 0,
+  "ms": 35,
+  "omega": 18,
+  "omega_ms": 30,
+  "paths": 4,
+  "steps": 15,
+  "written": []
+ },
+ "run": {
+  "frame": 0,
+  "leaf_ms": 261,
+  "loaded": [],
+  "loop_trials": 0,
+  "loops": 0,
+  "ms": 325,
+  "omega": 22,
+  "omega_ms": 47,
+  "paths": 4,
+  "steps": 15,
+  "written": []
+ },
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "module_sha256": "a6164bf7408b81a0bc17752569bbda3c0620b8e0bed0fc277f2959e277127ae2",
+ "seconds": 2.4
+}
