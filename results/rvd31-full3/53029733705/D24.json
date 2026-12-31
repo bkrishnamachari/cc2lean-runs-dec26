@@ -1,0 +1,39 @@
+{
+ "import": true,
+ "agree": 200,
+ "admitted": 0,
+ "label": "inconclusive",
+ "cause": "symbolic run: memory limit of 6 GB",
+ "seconds": {
+  "build": 0.0,
+  "import": 17.3,
+  "contract": 0.9,
+  "load": 17.3,
+  "compare": 51.5,
+  "prove": 156.2,
+  "together": 246.4,
+  "search": 90.2
+ },
+ "elf_sha256": "3f777476c2f3ce684e809eacafcdaed5e0f6f19d8145f79f5bfb2be875c3c253",
+ "searched": 419,
+ "hosted": {
+  "id": "D24",
+  "tool": "rv2lean",
+  "profile": "rv32imc",
+  "tool_commit": "b22a1e1ca19cd0febecb737d6abd00a6af47b6eb",
+  "label": "inconclusive",
+  "judge": "-",
+  "seconds": 246.4,
+  "judge_seconds": null,
+  "peak_mb": 6149,
+  "image_sha256": "3f777476c2f3ce684e809eacafcdaed5e0f6f19d8145f79f5bfb2be875c3c253",
+  "wall_seconds": 333.5,
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "cores": "0,2",
+  "log_tail": [
+   "-- import.log",
+   "Build completed successfully (14 jobs).",
+   "[1 lines with terms left out]"
+  ]
+ }
+}
