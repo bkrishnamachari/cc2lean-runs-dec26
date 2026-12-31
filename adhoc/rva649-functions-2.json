@@ -1,0 +1,10 @@
+{
+ "tool": "arm2lean",
+ "commit": "2db73edf89339941ef199b0fc5b70a7763f341fb",
+ "script": "scratch/review-a64-9/run.sh",
+ "args": [
+  "functions"
+ ],
+ "build": true,
+ "minutes": 30
+}
