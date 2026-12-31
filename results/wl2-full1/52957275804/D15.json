@@ -1,0 +1,40 @@
+{
+ "label": "contradicted",
+ "sha256": "031ac11a3bdbf1921415d733613ed3bdae0b91952cc14d630c64fffd1e36ecc7",
+ "seconds": 6.1,
+ "confirmed_by": [
+  "Lean proof"
+ ],
+ "input": "given",
+ "lean_refuted": true,
+ "refute_seconds": 5.7,
+ "refute_rss_mb": 2350.2109375,
+ "stages": {
+  "refute": 1.7,
+  "check": 4.0,
+  "prepare": 0.4
+ },
+ "together": 6.1,
+ "peak_mb": 2350.2109375,
+ "check_clock": "inside the limit",
+ "id": "D15",
+ "cause": "",
+ "commit": "d6c96f82dc62f2d02b334e297434b75e7958c628",
+ "limit": 300,
+ "hosted": {
+  "id": "D15",
+  "tool": "wasm2lean",
+  "profile": "wasm",
+  "tool_commit": "d6c96f82dc62f2d02b334e297434b75e7958c628",
+  "label": "contradicted",
+  "judge": "accepted",
+  "seconds": 6.1,
+  "judge_seconds": null,
+  "peak_mb": 2350,
+  "image_sha256": "031ac11a3bdbf1921415d733613ed3bdae0b91952cc14d630c64fffd1e36ecc7",
+  "wall_seconds": 6.4,
+  "cpu": "AMD EPYC 9V45 96-Core Processor",
+  "cores": "0,2",
+  "log_tail": []
+ }
+}
