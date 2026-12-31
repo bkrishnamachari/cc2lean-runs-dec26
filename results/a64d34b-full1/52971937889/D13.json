@@ -1,0 +1,42 @@
+{
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "bytes_checked": 5048,
+ "check_seconds": 7.3,
+ "claim": "fails",
+ "contract_sha256": "c5d1f8d389dc22dec7471f7a059fc28fbee47c3bfe1ed73528e36bcedb0ac61c",
+ "elf_sha256": "a8e508c348a31272dd3e99c6e363eca920385b793689a608b313ea1bbfda2762",
+ "input": "given",
+ "label": "contradicted",
+ "limits": {
+  "memory_mb": 6144,
+  "seconds": 300
+ },
+ "peak_mb": 1945,
+ "prover_commit": "17fa84ca32a8aac7d7228a7d9329bbd552021fb4",
+ "prover_sha256": "09128dc5a02ff600f2a1996233e6fabafc7f338b57d41b194db09bf9d18d7ce9",
+ "runner_commit": "17fa84ca32a8aac7d7228a7d9329bbd552021fb4",
+ "runner_sha256": "8d1007a04fbad2c1672e2f47edbce17a9d273aa7d136bf544329f25493f6a4c8",
+ "seconds": 21.7,
+ "signature_sha256": "266a657dd1e307bbad451e602acb4fa7781aa2a5840fc02120a7021dc0388289",
+ "writable_data": false,
+ "hosted": {
+  "id": "D13",
+  "tool": "arm2lean",
+  "profile": "a64",
+  "tool_commit": "17fa84ca32a8aac7d7228a7d9329bbd552021fb4",
+  "label": "contradicted",
+  "judge": "accepted",
+  "seconds": 21.7,
+  "judge_seconds": 7.3,
+  "peak_mb": 1945,
+  "image_sha256": "a8e508c348a31272dd3e99c6e363eca920385b793689a608b313ea1bbfda2762",
+  "wall_seconds": 30.2,
+  "cpu": "AMD EPYC 9V45 96-Core Processor",
+  "cores": "0,2",
+  "log_tail": []
+ }
+}

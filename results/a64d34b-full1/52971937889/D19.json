@@ -1,0 +1,42 @@
+{
+ "bytes_checked": 5301,
+ "cause": "time limit",
+ "contract_sha256": "ab1bf0993a8a8996db7ed5d419bacaa3bca0715c8a0ed4e36be8d94549e1a1a7",
+ "elf_sha256": "cac649ad2b4e319b2978c1ee112dde98bc3456dba158752f19c34feadee58efb",
+ "label": "inconclusive",
+ "limits": {
+  "memory_mb": 6144,
+  "seconds": 300
+ },
+ "peak_mb": 2816,
+ "prover_commit": "17fa84ca32a8aac7d7228a7d9329bbd552021fb4",
+ "prover_sha256": "09128dc5a02ff600f2a1996233e6fabafc7f338b57d41b194db09bf9d18d7ce9",
+ "runner_commit": "17fa84ca32a8aac7d7228a7d9329bbd552021fb4",
+ "runner_sha256": "8d1007a04fbad2c1672e2f47edbce17a9d273aa7d136bf544329f25493f6a4c8",
+ "seconds": 285.7,
+ "signature_sha256": "06afe62a0d52b8263e02cb5cc18bf2f466b3019210f7b2644f3200caf4bbb048",
+ "writable_data": true,
+ "hosted": {
+  "id": "D19",
+  "tool": "arm2lean",
+  "profile": "a64",
+  "tool_commit": "17fa84ca32a8aac7d7228a7d9329bbd552021fb4",
+  "label": "inconclusive",
+  "judge": "-",
+  "seconds": 285.7,
+  "judge_seconds": null,
+  "peak_mb": 2816,
+  "image_sha256": "cac649ad2b4e319b2978c1ee112dde98bc3456dba158752f19c34feadee58efb",
+  "wall_seconds": 286.7,
+  "cpu": "AMD EPYC 7763 64-Core Processor",
+  "cores": "0,2",
+  "log_tail": [
+   "-- messages.txt",
+   "D19_meets_any.lean:10: error: a loop with a summary",
+   "start data was read as unknown bytes: the run with loop summaries is left to a later attempt",
+   "'Cohort.A64.D19.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]",
+   "D19_fails.lean:10: error: no counterexample at the edges of the types",
+   "'Cohort.A64.D19.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ]
+ }
+}
