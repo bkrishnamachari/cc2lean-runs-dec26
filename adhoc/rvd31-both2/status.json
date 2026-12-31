@@ -1,0 +1,33 @@
+{
+ "name": "rvd31-both2",
+ "tool": "rv2lean",
+ "tool_commit": "9b4560101ca83312530b80cf6e3c4a147837d107",
+ "script": "scratch/both.sh",
+ "stage": "script",
+ "args": [
+  "6f089fc44231e5c9e2390bdffee5c98aebfeb0d8"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 557.0,
+ "lines_total": 42,
+ "output_bytes_total": 1281,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2344,
+ "cgroup_peak_mb": 2459,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 42,
+ "files": [
+  "both.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53037943315,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53037943315",
+ "runner_result": "success"
+}
