@@ -1,0 +1,39 @@
+{
+ "name": "rrv60-bad1",
+ "tool": "rv2lean",
+ "tool_commit": "ee4ec12ba3b364d56c5e1d52be5570895c97348e",
+ "script": "scratch/own.sh",
+ "stage": "script",
+ "args": [
+  "bad-n",
+  "bad-b",
+  "bad-o"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 4.7,
+ "lines_total": 4,
+ "output_bytes_total": 620,
+ "memory_limit_mb": 6144,
+ "peak_mb": 132,
+ "cgroup_peak_mb": 190,
+ "oom_kills": 0,
+ "lines_left_out": 2,
+ "lines_published": 4,
+ "files": [
+  "bad-beyond.json",
+  "bad-none.json",
+  "bad-nopromise.json",
+  "bad-otherbyte.json",
+  "summary.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53007690547,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53007690547",
+ "runner_result": "success"
+}
