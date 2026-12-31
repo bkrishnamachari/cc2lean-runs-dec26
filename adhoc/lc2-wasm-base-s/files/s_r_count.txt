@@ -1,0 +1,36 @@
+{
+ "id": "s_r_count",
+ "sha256": "b49c95a3f4c545a2ad7f0249c4e0bfeea0a76243a22127be9413dbeaa95dbf0e",
+ "label": "start-data",
+ "cause": "",
+ "seconds": 5.3,
+ "cpu": 5.9,
+ "rss_mb": 1988.78515625,
+ "all_lengths": false,
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "premises": [
+  "the data segments are in memory as in the file, which an earlier call or the host can change"
+ ],
+ "written": []
+}
+proved P_s_r_count: 64 cases, 2903 ms before the kernel is done
+assumes the start values of globals [], data segments: true
+steps [(bounds, (2, 1)), (facts, (2, 0)), (hyps, (2, 20)), (absurdQ, (1, 0)), (search, (3, 0))]
+note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 1)
+note any contents of the data segments: leaves 46, only steer: false
+steps [(bounds, (65, 10)), (simpTarget, (64, 401)), (facts, (65, 5)), (leaf, (64, 547)), (hyps, (129, 1543)), (kernel case, (64, 15)), (absurdQ, (64, 35)), (finish, (64, 668)), (kernel run, (64, 0)), (simpHyps, (64, 6)), (normalize, (64, 120)), (search, (66, 4))]
+note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 1)
+note time hyps 41 ms
+note time hyps 42 ms
+note time hyps 41 ms
+note time hyps 42 ms
+note time hyps 44 ms
+note time hyps 43 ms
+note time hyps 44 ms
+note time hyps 45 ms
+note time hyps 47 ms
+note time hyps 42 ms
