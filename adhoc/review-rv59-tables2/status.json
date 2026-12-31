@@ -1,0 +1,31 @@
+{
+ "name": "review-rv59-tables2",
+ "tool": "rv2lean",
+ "tool_commit": "6046cc6b76b33751b5ae79f67e46d0e2e546febb",
+ "script": "scratch/tables.sh",
+ "stage": "script",
+ "args": [],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 62.0,
+ "lines_total": 0,
+ "output_bytes_total": 0,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2229,
+ "cgroup_peak_mb": 2298,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 0,
+ "files": [
+  "tables.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53008178867,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53008178867",
+ "runner_result": "success"
+}

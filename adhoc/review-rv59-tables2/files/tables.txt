@@ -1,0 +1,17 @@
+Build completed successfully (26 jobs).
+chime 4.2 s
+accepted {"frame": 0, "conditional": false, "elf_sha256": "8084a19712e000bccc45c21d22f2ed3b3c3c351c99fe0989f8fd9e93c09088a2"}
+parcel 4.1 s
+accepted {"frame": 0, "conditional": false, "elf_sha256": "fc00901355c0455970b35b5b21242d9a0208cef7cba3cc3ecff4c19af27f110a"}
+trim 11.4 s
+accepted {"frame": 0, "conditional": false, "elf_sha256": "2966ce175833f5fa69a7b992933a6af5dca333f87bbe6cab2a1aa740e13f056a"}
+encore refused
+gram refused
+beyond refused
+exit 0
+beyond inconclusive 11.4 1 None proof: contract_arith: open v0✝ : BitVec 64 s✝ : Machine.Ris
+chime unconditional 4.2 2 ['Classical.choice', 'Quot.sound', 'propext'] 
+encore inconclusive 4.2 2 None proof: contract_arith: open v0✝ : BitVec 64 s✝ : Machine.Ris
+gram inconclusive 4.1 1 None proof: contract_arith: open case isTrue.isTrue.isTrue.isTrue
+parcel unconditional 4.1 1 ['Classical.choice', 'Quot.sound', 'propext'] 
+trim unconditional 11.4 1 ['Classical.choice', 'Quot.sound', 'propext'] 
