@@ -1,0 +1,328 @@
+0.0 note tree leaves 2 bad [2] fixed 0
+0.0 note tree leaves 1 bad [] fixed 1
+0.0 note finish
+0.0 note lists differ: l0
+    and (Nat.brecOn.go (motive := fun x => List (BitVec 8) → List (BitVec 8)) x1.toNat List.take._f).1 l0
+0.0 note lists differ: l0
+    and (Nat.brecOn.go (motive := fun x => List (BitVec 8) → List (BitVec 8)) x1.toNat List.take._f).1 l0
+0.1 note not excluded: x1 : BitVec 64
+    ht1 : x1.toNat < 4294967296
+    l0 : Wasm2Lean.Contract.Bs
+    right✝¹ : x1.toNat ≤ 4000
+    ht0 right✝ : True
+    left✝ : List.length l0 = x1.toNat
+    ps : List (BitVec 32)
+    m0 : Nat → Nat
+    hp : 70688 ≤ (ps[0]?.getD 0#32).toNat
+    ⊢ l0 = List.take x1.toNat l0
+0.1 note time leaf 56 ms
+0.1 note failed: now all lengths at once
+0.1 note om 3 of 11 x0.toNat % 4294967296 = 0 ↔ x0.toNat = 0
+0.1 note om 0 of 12 False
+0.1 note om all
+0.1 note a return
+0.1 note regions done
+0.1 note simp done
+0.1 note simp 2 done
+0.1 note om 4 of 14 i < List.length l0
+0.1 note om 6 of 14 i < min x1.toNat (List.length l0)
+0.1 note om all
+0.1 note om 4 of 14 i < x1.toNat
+0.1 note om all
+0.1 note return done
+0.1 note om 0 of 12 False
+0.1 note om all
+0.1 note plan: steps [some (-1), some (0), some (1)], bounds [x0.toNat], filled from [P 0 + x1.toNat]
+0.1 note om 5 of 13 0 < x0.toNat
+0.1 note om 4 of 13 i + P 0 < 4294967296
+0.1 note om all
+0.1 note om 4 of 13 (i + P 0) % 4294967296 + 0 = i + P 0
+0.1 note om all
+0.2 note om 6 of 13 i + P 0 + 1 ≤ sz
+0.2 note om all
+0.2 note om 7 of 13 i + P 0 < P 0 + x1.toNat ∨ P 0 + x1.toNat + i ≤ i + P 0
+0.2 note om all
+0.2 note om 7 of 13 i + P 0 = P 0 + x1.toNat + (i - x1.toNat)
+0.2 note om all
+0.2 note om 8 of 14 i + P 0 < P 0 + x1.toNat ∨ P 0 + x1.toNat + i ≤ i + P 0
+0.2 note om 5 of 14 i + P 0 = P 0 + i
+0.2 note om 4 of 14 i < List.length l0
+0.2 note om 8 of 14 i + P 0 < P 0 + x1.toNat ∨ P 0 + x1.toNat + i ≤ i + P 0
+0.2 note om all
+0.2 note om 8 of 14 i + P 0 = P 0 + x1.toNat + (i - x1.toNat)
+0.2 note om 5 of 14 i - x1.toNat < i
+0.2 note om all
+0.2 note om 9 of 15 i + P 0 < P 0 + x1.toNat ∨ P 0 + x1.toNat + i ≤ i + P 0
+0.2 note om all
+0.2 note om 6 of 15 i - x1.toNat < i
+0.2 note om 9 of 15 i + P 0 < P 0 + x1.toNat ∨ P 0 + x1.toNat + i ≤ i + P 0
+0.2 note om 5 of 15 i < List.length l0
+0.2 note om 7 of 13 (if i + P 0 < P 0 + x1.toNat then (List.getD l0 i 0#8).toNat
+        else if i - x1.toNat < i then g0 (i - x1.toNat) else (List.getD l0 i 0#8).toNat) +
+        256 * 0 =
+      if i + P 0 < P 0 + x1.toNat then (List.getD l0 i 0#8).toNat
+      else if i - x1.toNat < i then g0 (i - x1.toNat) else (List.getD l0 i 0#8).toNat
+0.2 note om 7 of 13 i + P 0 + x1.toNat < 4294967296
+0.2 note om all
+0.2 note om 7 of 13 (i + P 0 + x1.toNat) % 4294967296 + 0 = i + P 0 + x1.toNat
+0.2 note om all
+0.2 note om 9 of 13 i + P 0 + x1.toNat + 1 ≤ sz
+0.2 note om 3 of 13 (List.getD l0 i 0#8).toNat % 256 = (List.getD l0 i 0#8).toNat
+0.2 note om 4 of 13 g0 (i - x1.toNat) % 256 = g0 (i - x1.toNat)
+0.2 note om all
+0.2 note om 5 of 13 (x0.toNat - i + 4294967295) % 4294967296 = (x0.toNat - (i + 1)) % 4294967296
+0.2 note om 5 of 13 (x0.toNat - (i + 1)) % 4294967296 = 0 ↔ x0.toNat - (i + 1) = 0
+0.3 note om 0 of 14 False
+0.3 note om all
+0.3 note om 0 of 14 False
+0.3 note om all
+0.3 note om 3 of 12 P 0 < 4294967296
+0.3 note om 3 of 12 P 0 % 4294967296 + 0 = P 0
+0.3 note om 5 of 12 P 0 + 1 ≤ sz
+0.3 note om all
+0.3 note om 3 of 12 P 0 = P 0 + 0
+0.3 note om 2 of 12 0 < List.length l0
+0.3 note om all
+0.3 note om 2 of 12 (List.getD l0 0 0#8).toNat + 256 * 0 = (List.getD l0 0 0#8).toNat
+0.3 note om 6 of 12 P 0 + x1.toNat < 4294967296
+0.3 note om all
+0.3 note om 6 of 12 (P 0 + x1.toNat) % 4294967296 + 0 = P 0 + x1.toNat
+0.3 note om all
+0.3 note om 8 of 12 P 0 + x1.toNat + 1 ≤ sz
+0.3 note om all
+0.3 note om 2 of 12 (List.getD l0 0 0#8).toNat % 256 = (List.getD l0 0 0#8).toNat
+0.3 note om 4 of 12 (x0.toNat + 4294967295) % 4294967296 = (x0.toNat - 1) % 4294967296
+0.3 note om 4 of 12 (x0.toNat - 1) % 4294967296 = 0 ↔ x0.toNat - 1 = 0
+0.3 note om 0 of 13 False
+0.3 note om all
+0.3 note om 6 of 13 (P 0 + 1 + x1.toNat) % 4294967296 = (P 0 + x1.toNat + 1) % 4294967296
+0.3 note om 3 of 13 P 0 + 1 < 4294967296
+0.3 note om all
+0.4 note om 3 of 13 (P 0 + 1) % 4294967296 + 0 = P 0 + 1
+0.4 note om all
+0.4 note om 5 of 13 P 0 + 1 + 1 ≤ sz
+0.4 note om all
+0.4 note om 6 of 13 P 0 + 1 < P 0 + x1.toNat ∨ P 0 + x1.toNat + 1 ≤ P 0 + 1
+0.4 note om all
+0.4 note om 6 of 13 P 0 + 1 = P 0 + x1.toNat + 0
+0.4 note om all
+0.4 note split on P 0 + 1 = P 0 + x1.toNat
+0.4 note om 7 of 14 P 0 + 1 < P 0 + x1.toNat ∨ P 0 + x1.toNat + 1 ≤ P 0 + 1
+0.4 note om all
+0.4 note om 7 of 14 P 0 + 1 = P 0 + x1.toNat + 0
+0.4 note om 4 of 14 P 0 + 1 + 1 = P 0 + 2
+0.4 note om 7 of 14 P 0 + x1.toNat + 1 < 4294967296
+0.4 note om all
+0.4 note om 7 of 14 (P 0 + x1.toNat + 1) % 4294967296 + 0 = P 0 + x1.toNat + 1
+0.4 note om all
+0.4 note om 9 of 14 P 0 + x1.toNat + 1 + 1 ≤ sz
+0.4 note om all
+0.4 note om 4 of 14 (P 0 + 1 + 1) % 4294967296 = (P 0 + 2) % 4294967296
+0.4 note om 5 of 14 (x0.toNat - 1 + 4294967295) % 4294967296 = (x0.toNat - 2) % 4294967296
+0.4 note om 5 of 14 (x0.toNat - 2) % 4294967296 = 0 ↔ x0.toNat - 2 = 0
+0.5 note om 0 of 15 False
+0.5 note om all
+0.5 note om 7 of 15 (P 0 + 2 + x1.toNat) % 4294967296 = (P 0 + x1.toNat + 2) % 4294967296
+0.5 note om 4 of 15 P 0 + 2 < 4294967296
+0.5 note om all
+0.5 note om 4 of 15 (P 0 + 2) % 4294967296 + 0 = P 0 + 2
+0.5 note om all
+0.5 note om 6 of 15 P 0 + 2 + 1 ≤ sz
+0.5 note om all
+0.5 note om 7 of 15 P 0 + 2 < P 0 + x1.toNat + 1 ∨ P 0 + x1.toNat + 1 + 1 ≤ P 0 + 2
+0.5 note om all
+0.5 note om 7 of 15 P 0 + 2 = P 0 + x1.toNat + 1 + 0
+0.5 note om 4 of 15 P 0 + 2 + 1 = P 0 + 3
+0.5 note om 7 of 15 P 0 + x1.toNat + 2 < 4294967296
+0.5 note om all
+0.5 note om 7 of 15 (P 0 + x1.toNat + 2) % 4294967296 + 0 = P 0 + x1.toNat + 2
+0.5 note om all
+0.6 note om 9 of 15 P 0 + x1.toNat + 2 + 1 ≤ sz
+0.6 note om all
+0.6 note om 4 of 15 (P 0 + 2 + 1) % 4294967296 = (P 0 + 3) % 4294967296
+0.6 note om 6 of 15 (x0.toNat - 2 + 4294967295) % 4294967296 = (x0.toNat - 3) % 4294967296
+0.6 note om 6 of 15 (x0.toNat - 3) % 4294967296 = 0 ↔ x0.toNat - 3 = 0
+0.6 note om 0 of 16 False
+0.6 note om all
+0.6 note om 7 of 16 (P 0 + 3 + x1.toNat) % 4294967296 = (P 0 + x1.toNat + 3) % 4294967296
+0.6 note om 4 of 16 P 0 + 3 < 4294967296
+0.6 note om all
+0.7 note om 4 of 16 (P 0 + 3) % 4294967296 + 0 = P 0 + 3
+0.7 note om all
+0.7 note om 6 of 16 P 0 + 3 + 1 ≤ sz
+0.7 note om all
+0.7 note om 7 of 16 P 0 + 3 < P 0 + x1.toNat + 2 ∨ P 0 + x1.toNat + 2 + 1 ≤ P 0 + 3
+0.7 note om all
+0.7 note om 7 of 16 P 0 + 3 = P 0 + x1.toNat + 2 + 0
+0.7 note om 4 of 16 P 0 + 3 + 1 = P 0 + 4
+0.7 note om 7 of 16 P 0 + x1.toNat + 3 < 4294967296
+0.7 note om all
+0.7 note om 7 of 16 (P 0 + x1.toNat + 3) % 4294967296 + 0 = P 0 + x1.toNat + 3
+0.7 note om all
+0.8 note om 9 of 16 P 0 + x1.toNat + 3 + 1 ≤ sz
+0.8 note om all
+0.8 note om 4 of 16 (P 0 + 3 + 1) % 4294967296 = (P 0 + 4) % 4294967296
+0.8 note om 7 of 16 (x0.toNat - 3 + 4294967295) % 4294967296 = (x0.toNat - 4) % 4294967296
+0.8 note om 7 of 16 (x0.toNat - 4) % 4294967296 = 0 ↔ x0.toNat - 4 = 0
+0.9 note om 0 of 17 False
+0.9 note om all
+0.9 note om 7 of 17 (P 0 + 4 + x1.toNat) % 4294967296 = (P 0 + x1.toNat + 4) % 4294967296
+0.9 note om 4 of 17 P 0 + 4 < 4294967296
+0.9 note om all
+0.9 note om 4 of 17 (P 0 + 4) % 4294967296 + 0 = P 0 + 4
+0.9 note om all
+1.0 note om 6 of 17 P 0 + 4 + 1 ≤ sz
+1.0 note om all
+1.0 note om 7 of 17 P 0 + 4 < P 0 + x1.toNat + 3 ∨ P 0 + x1.toNat + 3 + 1 ≤ P 0 + 4
+1.0 note om all
+1.0 note om 7 of 17 P 0 + 4 = P 0 + x1.toNat + 3 + 0
+1.0 note om 4 of 17 P 0 + 4 + 1 = P 0 + 5
+1.0 note om 7 of 17 P 0 + x1.toNat + 4 < 4294967296
+1.0 note om all
+1.0 note om 7 of 17 (P 0 + x1.toNat + 4) % 4294967296 + 0 = P 0 + x1.toNat + 4
+1.0 note om all
+1.1 note om 9 of 17 P 0 + x1.toNat + 4 + 1 ≤ sz
+1.1 note om all
+1.1 note om 4 of 17 (P 0 + 4 + 1) % 4294967296 = (P 0 + 5) % 4294967296
+1.1 note om 8 of 17 (x0.toNat - 4 + 4294967295) % 4294967296 = (x0.toNat - 5) % 4294967296
+1.2 note om 8 of 17 (x0.toNat - 5) % 4294967296 = 0 ↔ x0.toNat - 5 = 0
+1.3 note om 0 of 18 False
+1.3 note om all
+1.3 note om 7 of 18 (P 0 + 5 + x1.toNat) % 4294967296 = (P 0 + x1.toNat + 5) % 4294967296
+1.3 note om 4 of 18 P 0 + 5 < 4294967296
+1.3 note om all
+1.3 note om 4 of 18 (P 0 + 5) % 4294967296 + 0 = P 0 + 5
+1.3 note om all
+1.4 note om 6 of 18 P 0 + 5 + 1 ≤ sz
+1.4 note om all
+1.4 note om 7 of 18 P 0 + 5 < P 0 + x1.toNat + 4 ∨ P 0 + x1.toNat + 4 + 1 ≤ P 0 + 5
+1.4 note om all
+1.5 note om 7 of 18 P 0 + 5 = P 0 + x1.toNat + 4 + 0
+1.5 note om 4 of 18 P 0 + 5 + 1 = P 0 + 6
+1.5 note om 7 of 18 P 0 + x1.toNat + 5 < 4294967296
+1.5 note om all
+1.5 note om 7 of 18 (P 0 + x1.toNat + 5) % 4294967296 + 0 = P 0 + x1.toNat + 5
+1.5 note om all
+1.6 note om 9 of 18 P 0 + x1.toNat + 5 + 1 ≤ sz
+1.6 note om all
+1.6 note om 4 of 18 (P 0 + 5 + 1) % 4294967296 = (P 0 + 6) % 4294967296
+1.6 note om 9 of 18 (x0.toNat - 5 + 4294967295) % 4294967296 = (x0.toNat - 6) % 4294967296
+1.8 note om 9 of 18 (x0.toNat - 6) % 4294967296 = 0 ↔ x0.toNat - 6 = 0
+2.0 note om 0 of 19 False
+2.0 note om all
+2.0 note om 7 of 19 (P 0 + 6 + x1.toNat) % 4294967296 = (P 0 + x1.toNat + 6) % 4294967296
+2.0 note om 4 of 19 P 0 + 6 < 4294967296
+2.0 note om all
+2.1 note om 4 of 19 (P 0 + 6) % 4294967296 + 0 = P 0 + 6
+2.1 note om all
+2.3 note om 6 of 19 P 0 + 6 + 1 ≤ sz
+2.3 note om all
+2.3 note om 7 of 19 P 0 + 6 < P 0 + x1.toNat + 5 ∨ P 0 + x1.toNat + 5 + 1 ≤ P 0 + 6
+2.3 note om all
+2.4 note om 7 of 19 P 0 + 6 = P 0 + x1.toNat + 5 + 0
+2.4 note om 4 of 19 P 0 + 6 + 1 = P 0 + 7
+2.4 note om 7 of 19 P 0 + x1.toNat + 6 < 4294967296
+2.4 note om all
+2.4 note om 7 of 19 (P 0 + x1.toNat + 6) % 4294967296 + 0 = P 0 + x1.toNat + 6
+2.4 note om all
+2.7 note om 9 of 19 P 0 + x1.toNat + 6 + 1 ≤ sz
+2.7 note om all
+2.7 note om 4 of 19 (P 0 + 6 + 1) % 4294967296 = (P 0 + 7) % 4294967296
+2.7 note om 10 of 19 (x0.toNat - 6 + 4294967295) % 4294967296 = (x0.toNat - 7) % 4294967296
+3.1 note om 10 of 19 (x0.toNat - 7) % 4294967296 = 0 ↔ x0.toNat - 7 = 0
+3.3 note om 0 of 20 False
+3.3 note om all
+3.5 note om 7 of 20 (P 0 + 7 + x1.toNat) % 4294967296 = (P 0 + x1.toNat + 7) % 4294967296
+3.5 note om 4 of 20 P 0 + 7 < 4294967296
+3.5 note om all
+3.5 note om 4 of 20 (P 0 + 7) % 4294967296 + 0 = P 0 + 7
+3.5 note om all
+4.0 note om 6 of 20 P 0 + 7 + 1 ≤ sz
+4.0 note om all
+4.0 note om 7 of 20 P 0 + 7 < P 0 + x1.toNat + 6 ∨ P 0 + x1.toNat + 6 + 1 ≤ P 0 + 7
+4.0 note om all
+4.2 note om 7 of 20 P 0 + 7 = P 0 + x1.toNat + 6 + 0
+4.2 note om 4 of 20 P 0 + 7 + 1 = P 0 + 8
+4.2 note om 7 of 20 P 0 + x1.toNat + 7 < 4294967296
+4.2 note om all
+4.2 note om 7 of 20 (P 0 + x1.toNat + 7) % 4294967296 + 0 = P 0 + x1.toNat + 7
+4.2 note om all
+4.7 note om 9 of 20 P 0 + x1.toNat + 7 + 1 ≤ sz
+4.7 note om all
+4.7 note om 4 of 20 (P 0 + 7 + 1) % 4294967296 = (P 0 + 8) % 4294967296
+4.7 note om 11 of 20 (x0.toNat - 7 + 4294967295) % 4294967296 = (x0.toNat - 8) % 4294967296
+5.7 note om 11 of 20 (x0.toNat - 8) % 4294967296 = 0 ↔ x0.toNat - 8 = 0
+6.3 note om 0 of 21 False
+6.3 note om all
+6.6 note om 7 of 21 (P 0 + 8 + x1.toNat) % 4294967296 = (P 0 + x1.toNat + 8) % 4294967296
+6.6 note om 4 of 21 P 0 + 8 < 4294967296
+6.6 note om all
+6.6 note om 4 of 21 (P 0 + 8) % 4294967296 + 0 = P 0 + 8
+6.6 note om all
+7.8 note om took 1183
+7.8 note om 6 of 21 P 0 + 8 + 1 ≤ sz
+7.8 note om all
+7.8 note om 7 of 21 P 0 + 8 < P 0 + x1.toNat + 7 ∨ P 0 + x1.toNat + 7 + 1 ≤ P 0 + 8
+7.8 note om all
+8.3 note om 7 of 21 P 0 + 8 = P 0 + x1.toNat + 7 + 0
+8.3 note om 4 of 21 P 0 + 8 + 1 = P 0 + 9
+8.3 note om 7 of 21 P 0 + x1.toNat + 8 < 4294967296
+8.3 note om all
+8.3 note om 7 of 21 (P 0 + x1.toNat + 8) % 4294967296 + 0 = P 0 + x1.toNat + 8
+8.3 note om all
+9.4 note om took 1143
+9.4 note om 9 of 21 P 0 + x1.toNat + 8 + 1 ≤ sz
+9.4 note om all
+9.4 note om 4 of 21 (P 0 + 8 + 1) % 4294967296 = (P 0 + 9) % 4294967296
+9.4 note om 12 of 21 (x0.toNat - 8 + 4294967295) % 4294967296 = (x0.toNat - 9) % 4294967296
+11.5 note om 12 of 21 (x0.toNat - 9) % 4294967296 = 0 ↔ x0.toNat - 9 = 0
+12.8 note om 0 of 22 False
+12.8 note om all
+13.2 note om 7 of 22 (P 0 + 9 + x1.toNat) % 4294967296 = (P 0 + x1.toNat + 9) % 4294967296
+13.2 note om 4 of 22 P 0 + 9 < 4294967296
+13.2 note om all
+13.2 note om 4 of 22 (P 0 + 9) % 4294967296 + 0 = P 0 + 9
+13.2 note om all
+15.8 note om took 2532
+15.8 note om 6 of 22 P 0 + 9 + 1 ≤ sz
+15.8 note om all
+15.8 note om 7 of 22 P 0 + 9 < P 0 + x1.toNat + 8 ∨ P 0 + x1.toNat + 8 + 1 ≤ P 0 + 9
+15.8 note om all
+16.8 note om took 994
+16.8 note om 7 of 22 P 0 + 9 = P 0 + x1.toNat + 8 + 0
+16.8 note om 4 of 22 P 0 + 9 + 1 = P 0 + 10
+16.8 note om 7 of 22 P 0 + x1.toNat + 9 < 4294967296
+16.8 note om all
+16.8 note om 7 of 22 (P 0 + x1.toNat + 9) % 4294967296 + 0 = P 0 + x1.toNat + 9
+16.8 note om all
+19.3 note om took 2528
+19.3 note om 9 of 22 P 0 + x1.toNat + 9 + 1 ≤ sz
+19.3 note om all
+19.3 note om 4 of 22 (P 0 + 9 + 1) % 4294967296 = (P 0 + 10) % 4294967296
+19.4 note om 13 of 22 (x0.toNat - 9 + 4294967295) % 4294967296 = (x0.toNat - 10) % 4294967296
+24.0 note om 13 of 22 (x0.toNat - 10) % 4294967296 = 0 ↔ x0.toNat - 10 = 0
+27.0 note om 0 of 23 False
+27.0 note om all
+27.9 note om took 893
+27.9 note om 7 of 23 (P 0 + 10 + x1.toNat) % 4294967296 = (P 0 + x1.toNat + 10) % 4294967296
+28.0 note om 4 of 23 P 0 + 10 < 4294967296
+28.0 note om all
+28.0 note om 4 of 23 (P 0 + 10) % 4294967296 + 0 = P 0 + 10
+28.0 note om all
+33.5 note om took 5501
+33.5 note om 6 of 23 P 0 + 10 + 1 ≤ sz
+33.5 note om all
+33.5 note om 7 of 23 P 0 + 10 < P 0 + x1.toNat + 9 ∨ P 0 + x1.toNat + 9 + 1 ≤ P 0 + 10
+33.5 note om all
+35.5 note om took 2028
+35.5 note om 7 of 23 P 0 + 10 = P 0 + x1.toNat + 9 + 0
+35.5 note om 4 of 23 P 0 + 10 + 1 = P 0 + 11
+35.5 note om 7 of 23 P 0 + x1.toNat + 10 < 4294967296
+35.5 note om all
+35.5 note om 7 of 23 (P 0 + x1.toNat + 10) % 4294967296 + 0 = P 0 + x1.toNat + 10
+35.5 note om all
+41.1 note om took 5594
+41.1 note om 9 of 23 P 0 + x1.toNat + 10 + 1 ≤ sz
+41.1 note om all
+41.1 note om 4 of 23 (P 0 + 10 + 1) % 4294967296 = (P 0 + 11) % 4294967296
+41.1 note om 14 of 23 (x0.toNat - 10 + 4294967295) % 4294967296 = (x0.toNat - 11) % 4294967296
