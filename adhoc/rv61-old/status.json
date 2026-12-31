@@ -1,0 +1,35 @@
+{
+ "name": "rv61-old",
+ "tool": "rv2lean",
+ "tool_commit": "3ab50352f7038fb147a891cc2076068bde64007b",
+ "script": "scratch/r61.sh",
+ "stage": "script",
+ "args": [
+  "8a8d2de7371df3d7190e63df459c56d61ce8d6da",
+  "plateau,mirror,jumble,drawer,plateaux,bins,beacon"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V74 80-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 266.9,
+ "lines_total": 13,
+ "output_bytes_total": 494,
+ "memory_limit_mb": 6144,
+ "peak_mb": 4623,
+ "cgroup_peak_mb": 4954,
+ "oom_kills": 0,
+ "lines_left_out": 4,
+ "lines_published": 13,
+ "files": [
+  "build-8a8d2de7371df3d7190e63df459c56d61ce8d6da.txt",
+  "rows.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53043008422,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53043008422",
+ "runner_result": "success"
+}
