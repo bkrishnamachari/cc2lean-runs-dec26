@@ -1,0 +1,71 @@
+test_cases_come_before_the_bounds_of_tables (tests.test_prove.Prove.test_cases_come_before_the_bounds_of_tables)
+`trim` and `dwell` (tests/fixtures/tables/steps.c) read a small table at the square of a small input. Linear arithmetic finds no bound of ... 
+  test_cases_come_before_the_bounds_of_tables (tests.test_prove.Prove.test_cases_come_before_the_bounds_of_tables) [trim]
+`trim` and `dwell` (tests/fixtures/tables/steps.c) read a small table at the square of a small input. Linear arithmetic finds no bound of ... FAIL
+  test_cases_come_before_the_bounds_of_tables (tests.test_prove.Prove.test_cases_come_before_the_bounds_of_tables) [dwell]
+`trim` and `dwell` (tests/fixtures/tables/steps.c) read a small table at the square of a small input. Linear arithmetic finds no bound of ... FAIL
+
+======================================================================
+FAIL: test_cases_come_before_the_bounds_of_tables (tests.test_prove.Prove.test_cases_come_before_the_bounds_of_tables) [trim]
+`trim` and `dwell` (tests/fixtures/tables/steps.c) read a small table at the square of a small input. Linear arithmetic finds no bound of
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/tests/test_prove.py", line 511, in test_cases_come_before_the_bounds_of_tables
+    self.assertEqual(row['label'], 'unconditional', out)
+AssertionError: 'inconclusive' != 'unconditional'
+- inconclusive
++ unconditional
+ : /tmp/tmpo5os5d_0/Proof/Image_meets.lean:10:66: error: not solved: case refine_2.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+x1 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 u1 : BitVec 32
+hbd : BitVec.toNat b + 8192 < 2 ^ 64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+⊢ (x1 + BitVec.setWidth 32 (image.rom.read Size.b 268435504#64) -
+        BitVec.setWidth 32 (BitVec.setWidth 30 (image.rom.read Size.b 268435504#64)) <<< 2).toNat =
+    (x1.toNat + 4294967284) % 4294967296
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+/tmp/tmpo5os5d_0/Proof/Image_fails.lean:10:68: error: no counterexample at the edges of the types
+'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+{"seconds": 2.9, "peak_mb": 1586, "label": "inconclusive", "cause": "contract goal not solved", "elf_sha256": "68c016c6ea8d5d4e2cd22724b7c375fb07b43ff8f1df1706e28bc01adc1c5abf", "bytes_checked": 112, "prover_sha256": "43d3ef3730635c27d1534268a83bf8f9906b5e200ed303a8e0151422648611a9", "prover_commit": "468001c00e776c79da0833d8df8884f371b089d0", "runner_sha256": "a9fb11cdda9737b4c50251e6ae6a65795b507e0211c3b9ba87f902459ea31f28", "runner_commit": "b0bf45b351253aa762dbd73ca88d99527292d737", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmpo5os5d_0/Proof/Image_meets.lean
+
+
+======================================================================
+FAIL: test_cases_come_before_the_bounds_of_tables (tests.test_prove.Prove.test_cases_come_before_the_bounds_of_tables) [dwell]
+`trim` and `dwell` (tests/fixtures/tables/steps.c) read a small table at the square of a small input. Linear arithmetic finds no bound of
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/tests/test_prove.py", line 518, in test_cases_come_before_the_bounds_of_tables
+    self.assertLess(row['peak_mb'], 2600, out)
+AssertionError: 4148 not less than 2600 : loops: 0 summaries, 4 trial runs, at most 12 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; unconditional; -; Classical.choice, Quot.sound, propext
+callable; no data; -; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 185.2, "peak_mb": 4148, "callable": true, "check_seconds": 98.5, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "657bc3120c30297b6787c8c9254ca57a1bb429d549eddca0a88bd88dcdd45034", "bytes_checked": 150, "prover_sha256": "43d3ef3730635c27d1534268a83bf8f9906b5e200ed303a8e0151422648611a9", "prover_commit": "468001c00e776c79da0833d8df8884f371b089d0", "runner_sha256": "a9fb11cdda9737b4c50251e6ae6a65795b507e0211c3b9ba87f902459ea31f28", "runner_commit": "b0bf45b351253aa762dbd73ca88d99527292d737", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmpat2mzhfb/Proof/Image_callable.lean
+
+
+----------------------------------------------------------------------
+Ran 1 test in 292.017s
+
+FAILED (failures=2)
