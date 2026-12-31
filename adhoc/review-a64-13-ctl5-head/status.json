@@ -1,0 +1,37 @@
+{
+ "name": "review-a64-13-ctl5-head",
+ "tool": "arm2lean",
+ "tool_commit": "45f3ce004e06691272bb7fa18aef4af2db05ed15",
+ "script": "scratch/run.sh",
+ "stage": "script",
+ "args": [
+  "300",
+  "quot_mid",
+  "quot_start"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 35.6,
+ "lines_total": 2,
+ "output_bytes_total": 223,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2381,
+ "cgroup_peak_mb": 2452,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 2,
+ "files": [
+  "quot_mid.out",
+  "quot_start.out",
+  "rows.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53047981809,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53047981809",
+ "runner_result": "success"
+}
