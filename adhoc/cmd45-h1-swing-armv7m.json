@@ -1,0 +1,11 @@
+{
+ "tool": "cortexm2lean",
+ "commit": "43d39c44406c995243482ca5ad6ccd928b9053a4",
+ "script": "scratch/many.sh",
+ "args": [
+  "60",
+  "swing:armv7m"
+ ],
+ "build": false,
+ "minutes": 20
+}
