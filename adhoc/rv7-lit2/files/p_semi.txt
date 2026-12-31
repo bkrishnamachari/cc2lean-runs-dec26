@@ -1,0 +1,8 @@
+p_semi exit 0
+loops: 1 summaries, 2 trial runs, at most 1 open conditions at one branch of a path
+llable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; Classical.choice, Quot.sound, propext
+callable; no data; Classical.choice, Quot.sound, propext
+
+{"seconds": 1.4, "peak_mb": 1564, "callable": true, "check_seconds": 2.4, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "89a37cfb9185ca1c5008e8fb6d86923cf115526cce80a1a41856d7207b848ecb", "bytes_checked": 28, "prover_sha256": "75f9b5c37bfb794735fdb35be305e221d72535c649af9323df24ee50a07a31c4", "prover_commit": "b33cd4d0bd641a03af927a7391463286ae5275cc", "runner_sha256": "dcbc8b85146d232d291368c70eb79429cf56a610f79b8d3265543a43501f0be2", "runner_commit": "de2d93da7e9443ad076a342b12ebe3afe103d4e3", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/build/r7/p_semi/Proof/Image_callable.lean
