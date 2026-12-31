@@ -1,0 +1,23 @@
+{
+ "id": "p_r_scale",
+ "elf_sha256": "b9074df86e6219f9f6d0eb97f8951c144bbaa38982ecf85e5b29c7bde2f1293e",
+ "label": "inconclusive",
+ "cause": "proof: contract_arith: open v0\u271d v1\u271d : BitVec 64 s\u271d : Machine.RiscV.State f\u271d\u2077 : v0\u271d.toNat < 4294967296 f\u271d\u2076 : v1\u271d.toNat < 4294967296 f\u271d\u2075 : v0\u271d.toNat < 60 f\u271d\u2074 : look s\u271d 2 % 16 = 0 f\u271d\u00b3 : look s\u271d 2 \u2264 s\u271d.memory.length f\u271d\u00b2 : s\u271d.memory.length \u2264 4294967296 f\u271d\u00b9 : V.shr (V.mul v0\u271d.toNat v0\u271d.toNat) 2 = 0 x0\u271d : Nat hx\u271d : x0\u271d = V.mul v1\u271d.toNat 3 hpre\u271d : (v0\u271d.toNat < 4294967296 \u2227 v1\u271d.toNat < 4294967296) \u2227 v0\u271d.toNat < 6",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [
+   1
+  ],
+  "loop_trials": 0,
+  "loops": 0,
+  "ms": 1164,
+  "omega": 884,
+  "omega_ms": 761,
+  "paths": 871,
+  "steps": 2621,
+  "written": []
+ },
+ "run": null,
+ "seconds": 79.5
+}
