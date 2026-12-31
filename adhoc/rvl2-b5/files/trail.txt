@@ -1,0 +1,52 @@
+Build completed successfully (22 jobs).
+accepted {"frame": 0, "conditional": false, "elf_sha256": "4b2fed3905ded525a7bf37d827daf7edecbac2554cd9658b02bb42948b355cdd"}
+{
+ "id": "trail",
+ "elf_sha256": "4b2fed3905ded525a7bf37d827daf7edecbac2554cd9658b02bb42948b355cdd",
+ "label": "unconditional",
+ "cause": "",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 1,
+  "loops": 1,
+  "ms": 770,
+  "omega": 84,
+  "omega_ms": 726,
+  "paths": 2,
+  "steps": 20,
+  "written": []
+ },
+ "run": {
+  "frame": 0,
+  "leaf_ms": 1847,
+  "loaded": [],
+  "loop_trials": 1,
+  "loops": 1,
+  "ms": 2763,
+  "omega": 89,
+  "omega_ms": 789,
+  "paths": 2,
+  "steps": 20,
+  "written": []
+ },
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "module_sha256": "a2acda06c09f46a6f4c21b4c4b4e9b74faf95795fdccfc3237ec72c167509d54",
+ "seconds": 12.7
+}
+-- build/loops/trail/out/expected.log
+-- build/loops/trail/out/judge.log
+accepted
+-- build/loops/trail/out/trail.contract.log
+-- build/loops/trail/out/trail.log
+contract-run {"frame":0,"leaf_ms":1847,"loaded":[],"loop_trials":1,"loops":1,"ms":2763,"omega":89,"omega_ms":789,"paths":2,"steps":20,"written":[]}
+'RV2Lean.Meetstrail.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RV2Lean.Meetstrail.inhabited' depends on axioms: [propext, Classical.choice, Quot.sound]
+-- build/loops/trail/out/trail.probe.log
+contract-run {"frame":0,"leaf_ms":0,"loaded":[],"loop_trials":1,"loops":1,"ms":770,"omega":84,"omega_ms":726,"paths":2,"steps":20,"written":[]}
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/build/loops/trail/out/Probetrail.lean:23:8: warning: declaration uses `sorry`

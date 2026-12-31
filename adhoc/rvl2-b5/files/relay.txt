@@ -1,0 +1,62 @@
+Build completed successfully (22 jobs).
+accepted {"frame": 0, "conditional": false, "elf_sha256": "422bea8a6fa8af81ec7bb9f2f423460d4a827cd3a412dc6fb6f6215cad0f7b82"}
+{
+ "id": "relay",
+ "elf_sha256": "422bea8a6fa8af81ec7bb9f2f423460d4a827cd3a412dc6fb6f6215cad0f7b82",
+ "label": "unconditional",
+ "cause": "",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 2,
+  "loops": 2,
+  "ms": 2650,
+  "omega": 167,
+  "omega_ms": 1099,
+  "paths": 2,
+  "steps": 31,
+  "written": [
+   1
+  ]
+ },
+ "run": {
+  "frame": 0,
+  "leaf_ms": 623,
+  "loaded": [],
+  "loop_trials": 2,
+  "loops": 2,
+  "ms": 8463,
+  "omega": 175,
+  "omega_ms": 1265,
+  "paths": 2,
+  "steps": 31,
+  "written": [
+   0
+  ]
+ },
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "module_sha256": "11cc4fe6ca00ffc9c74a2cc135a6ca69e121514f288375d80ce05e6b6e7f94a4",
+ "seconds": 15.0
+}
+-- build/loops/relay/out/expected.log
+-- build/loops/relay/out/judge.log
+accepted
+-- build/loops/relay/out/relay.contract.log
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/build/loops/relay/out/Contractrelay.lean:8:5: warning: Variable name `n` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _n
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+-- build/loops/relay/out/relay.log
+contract-run {"frame":0,"leaf_ms":623,"loaded":[],"loop_trials":2,"loops":2,"ms":8463,"omega":175,"omega_ms":1265,"paths":2,"steps":31,"written":[0]}
+'RV2Lean.Meetsrelay.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RV2Lean.Meetsrelay.inhabited' depends on axioms: [propext, Classical.choice, Quot.sound]
+-- build/loops/relay/out/relay.probe.log
+contract-run {"frame":0,"leaf_ms":0,"loaded":[],"loop_trials":2,"loops":2,"ms":2650,"omega":167,"omega_ms":1099,"paths":2,"steps":31,"written":[1]}
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/build/loops/relay/out/Proberelay.lean:23:8: warning: declaration uses `sorry`
