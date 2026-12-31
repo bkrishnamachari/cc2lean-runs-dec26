@@ -1,0 +1,3874 @@
+0.0 note time search 609 ms
+0.0 note tree leaves 322 bad [9, 2] fixed 0
+0.7 note time search 662 ms
+0.7 note tree leaves 322 bad [2, 9] fixed 0
+0.7 note split
+3.5 note time search 2721 ms
+3.5 note tree leaves 322 bad [9] fixed 1
+3.5 note split
+3.5 note many cases: now all lengths at once
+3.9 note plan: steps
+3.9 note loop: steps
+4.0 note plan: steps
+4.1 note loop: steps
+4.3 note plan: steps
+4.5 note loop: steps
+4.7 note a return
+5.3 note regions done
+5.3 note simp done
+5.3 note simp 2 done
+5.4 note return done
+5.4 note open after a part: 8, first (Eq.{1} Nat (HMod.hMod.{0, 0, 0} Nat Nat Nat (instHMod.{0} Nat Nat.instMod) (ite.{1} Nat (Not (Eq.{1} Nat (BitVec.toNat (OfNat.ofNat.{0} Nat 64 (instOfNatNat 64)) _uniq.1548) (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) _uniq.96494 (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))))) (instDecidableNot (Eq.{1} Nat (BitVec.toNat (OfNat.ofNat.{0} Nat 64 (inst
+5.4 note no proof with loops: open part
+8.2 note time search 2695 ms
+8.2 note tree leaves 322 bad [9] fixed 2
+8.2 note split
+10.9 note time search 2577 ms
+10.9 note tree leaves 322 bad [9] fixed 3
+10.9 note split
+11.0 note tree leaves 1 bad [11] fixed 4
+11.0 note finish
+11.1 note tree leaves 1 bad [11] fixed 4
+11.1 note finish
+11.1 note tree leaves 1 bad [11] fixed 4
+11.1 note finish
+11.2 note tree leaves 1 bad [11] fixed 4
+11.2 note finish
+11.3 note tree leaves 1 bad [11] fixed 4
+11.3 note finish
+11.4 note tree leaves 1 bad [11] fixed 4
+11.4 note finish
+11.4 note tree leaves 1 bad [11] fixed 4
+11.4 note finish
+11.5 note tree leaves 1 bad [11] fixed 4
+11.5 note finish
+11.6 note tree leaves 1 bad [11] fixed 4
+11.6 note finish
+11.7 note tree leaves 1 bad [11] fixed 4
+11.7 note finish
+11.8 note tree leaves 1 bad [11] fixed 4
+11.8 note finish
+11.8 note tree leaves 1 bad [11] fixed 4
+11.8 note finish
+11.9 note tree leaves 1 bad [11] fixed 4
+11.9 note finish
+12.0 note tree leaves 1 bad [11] fixed 4
+12.0 note finish
+12.1 note tree leaves 1 bad [11] fixed 4
+12.1 note finish
+12.2 note tree leaves 1 bad [11] fixed 4
+12.2 note finish
+12.3 note tree leaves 1 bad [11] fixed 4
+12.3 note finish
+12.3 note tree leaves 1 bad [11] fixed 4
+12.3 note finish
+12.4 note tree leaves 1 bad [11] fixed 4
+12.4 note finish
+12.5 note tree leaves 1 bad [11] fixed 4
+12.5 note finish
+12.6 note tree leaves 1 bad [11] fixed 4
+12.6 note finish
+12.7 note tree leaves 1 bad [11] fixed 4
+12.7 note finish
+12.8 note tree leaves 1 bad [11] fixed 4
+12.8 note finish
+12.9 note tree leaves 1 bad [11] fixed 4
+12.9 note finish
+12.9 note tree leaves 1 bad [11] fixed 4
+12.9 note finish
+13.0 note tree leaves 1 bad [11] fixed 4
+13.0 note finish
+13.1 note tree leaves 1 bad [11] fixed 4
+13.1 note finish
+13.2 note tree leaves 1 bad [11] fixed 4
+13.2 note finish
+13.3 note tree leaves 1 bad [11] fixed 4
+13.3 note finish
+13.4 note tree leaves 1 bad [11] fixed 4
+13.4 note finish
+13.5 note tree leaves 1 bad [11] fixed 4
+13.5 note finish
+13.6 note tree leaves 1 bad [11] fixed 4
+13.6 note finish
+13.7 note tree leaves 1 bad [11] fixed 4
+13.7 note finish
+13.8 note tree leaves 1 bad [11] fixed 4
+13.8 note finish
+13.9 note tree leaves 1 bad [11] fixed 4
+13.9 note finish
+14.0 note tree leaves 1 bad [11] fixed 4
+14.0 note finish
+14.1 note tree leaves 1 bad [11] fixed 4
+14.1 note finish
+14.2 note tree leaves 1 bad [11] fixed 4
+14.2 note finish
+14.3 note tree leaves 1 bad [11] fixed 4
+14.3 note finish
+14.4 note tree leaves 1 bad [11] fixed 4
+14.4 note finish
+14.5 note tree leaves 1 bad [11] fixed 4
+14.5 note finish
+14.6 note tree leaves 1 bad [11] fixed 4
+14.6 note finish
+14.7 note tree leaves 1 bad [11] fixed 4
+14.7 note finish
+14.8 note tree leaves 1 bad [11] fixed 4
+14.8 note finish
+14.9 note tree leaves 1 bad [11] fixed 4
+14.9 note finish
+15.0 note tree leaves 1 bad [11] fixed 4
+15.0 note finish
+15.1 note tree leaves 1 bad [11] fixed 4
+15.1 note finish
+15.2 note tree leaves 1 bad [11] fixed 4
+15.2 note finish
+15.3 note tree leaves 1 bad [11] fixed 4
+15.3 note finish
+15.4 note tree leaves 1 bad [11] fixed 4
+15.4 note finish
+15.5 note tree leaves 1 bad [11] fixed 4
+15.5 note finish
+15.6 note tree leaves 1 bad [11] fixed 4
+15.6 note finish
+15.7 note tree leaves 1 bad [11] fixed 4
+15.7 note finish
+15.8 note tree leaves 1 bad [11] fixed 4
+15.8 note finish
+15.9 note tree leaves 1 bad [11] fixed 4
+15.9 note finish
+16.0 note tree leaves 1 bad [11] fixed 4
+16.0 note finish
+16.1 note tree leaves 1 bad [11] fixed 4
+16.1 note finish
+16.2 note tree leaves 1 bad [11] fixed 4
+16.2 note finish
+16.4 note tree leaves 1 bad [11] fixed 4
+16.4 note finish
+16.5 note tree leaves 1 bad [11] fixed 4
+16.5 note finish
+16.6 note tree leaves 1 bad [11] fixed 4
+16.6 note finish
+16.7 note tree leaves 1 bad [11] fixed 4
+16.7 note finish
+16.8 note tree leaves 1 bad [11] fixed 4
+16.8 note finish
+16.9 note tree leaves 1 bad [11] fixed 4
+16.9 note finish
+17.0 note tree leaves 1 bad [11] fixed 4
+17.0 note finish
+17.1 note tree leaves 1 bad [11] fixed 4
+17.1 note finish
+17.3 note tree leaves 1 bad [11] fixed 4
+17.3 note finish
+17.4 note tree leaves 1 bad [11] fixed 4
+17.4 note finish
+17.5 note tree leaves 1 bad [11] fixed 4
+17.5 note finish
+17.6 note tree leaves 1 bad [11] fixed 4
+17.6 note finish
+17.7 note tree leaves 1 bad [11] fixed 4
+17.7 note finish
+17.9 note tree leaves 1 bad [11] fixed 4
+17.9 note finish
+18.0 note tree leaves 1 bad [11] fixed 4
+18.0 note finish
+18.1 note tree leaves 1 bad [11] fixed 4
+18.1 note finish
+18.2 note tree leaves 1 bad [11] fixed 4
+18.2 note finish
+18.3 note tree leaves 1 bad [11] fixed 4
+18.3 note finish
+18.5 note tree leaves 1 bad [11] fixed 4
+18.5 note finish
+18.6 note tree leaves 1 bad [11] fixed 4
+18.6 note finish
+18.7 note tree leaves 1 bad [11] fixed 4
+18.7 note finish
+18.8 note tree leaves 1 bad [11] fixed 4
+18.8 note finish
+19.0 note tree leaves 1 bad [11] fixed 4
+19.0 note finish
+19.1 note tree leaves 1 bad [11] fixed 4
+19.1 note finish
+19.2 note tree leaves 1 bad [11] fixed 4
+19.2 note finish
+19.4 note tree leaves 1 bad [11] fixed 4
+19.4 note finish
+19.5 note tree leaves 1 bad [11] fixed 4
+19.5 note finish
+19.6 note tree leaves 1 bad [11] fixed 4
+19.6 note finish
+19.7 note tree leaves 1 bad [11] fixed 4
+19.7 note finish
+19.9 note tree leaves 1 bad [11] fixed 4
+19.9 note finish
+20.0 note tree leaves 1 bad [11] fixed 4
+20.0 note finish
+20.1 note tree leaves 1 bad [11] fixed 4
+20.1 note finish
+20.3 note tree leaves 1 bad [11] fixed 4
+20.3 note finish
+20.4 note tree leaves 1 bad [11] fixed 4
+20.4 note finish
+20.5 note tree leaves 1 bad [11] fixed 4
+20.5 note finish
+20.7 note tree leaves 1 bad [11] fixed 4
+20.7 note finish
+20.8 note tree leaves 1 bad [11] fixed 4
+20.8 note finish
+20.9 note tree leaves 1 bad [11] fixed 4
+20.9 note finish
+21.1 note tree leaves 1 bad [11] fixed 4
+21.1 note finish
+21.2 note tree leaves 1 bad [11] fixed 4
+21.2 note finish
+21.3 note tree leaves 1 bad [11] fixed 4
+21.3 note finish
+21.5 note tree leaves 1 bad [11] fixed 4
+21.5 note finish
+21.6 note tree leaves 1 bad [11] fixed 4
+21.6 note finish
+21.7 note tree leaves 1 bad [11] fixed 4
+21.7 note finish
+21.9 note tree leaves 1 bad [11] fixed 4
+21.9 note finish
+22.0 note tree leaves 1 bad [11] fixed 4
+22.0 note finish
+22.2 note tree leaves 1 bad [11] fixed 4
+22.2 note finish
+22.3 note tree leaves 1 bad [11] fixed 4
+22.3 note finish
+22.5 note tree leaves 1 bad [11] fixed 4
+22.5 note finish
+22.6 note tree leaves 1 bad [11] fixed 4
+22.6 note finish
+22.7 note tree leaves 1 bad [11] fixed 4
+22.7 note finish
+22.9 note tree leaves 1 bad [11] fixed 4
+22.9 note finish
+23.0 note tree leaves 1 bad [11] fixed 4
+23.0 note finish
+23.2 note tree leaves 1 bad [11] fixed 4
+23.2 note finish
+23.3 note tree leaves 1 bad [11] fixed 4
+23.3 note finish
+23.5 note tree leaves 1 bad [11] fixed 4
+23.5 note finish
+23.6 note tree leaves 1 bad [11] fixed 4
+23.6 note finish
+23.8 note tree leaves 1 bad [11] fixed 4
+23.8 note finish
+23.9 note tree leaves 1 bad [11] fixed 4
+23.9 note finish
+24.1 note tree leaves 1 bad [11] fixed 4
+24.1 note finish
+24.2 note tree leaves 1 bad [11] fixed 4
+24.2 note finish
+24.4 note tree leaves 1 bad [11] fixed 4
+24.4 note finish
+24.4 note time finish 41 ms
+24.5 note tree leaves 1 bad [11] fixed 4
+24.5 note finish
+24.7 note tree leaves 1 bad [11] fixed 4
+24.7 note finish
+24.9 note tree leaves 1 bad [11] fixed 4
+24.9 note finish
+25.0 note tree leaves 1 bad [11] fixed 4
+25.0 note finish
+25.2 note tree leaves 1 bad [11] fixed 4
+25.2 note finish
+25.3 note tree leaves 1 bad [11] fixed 4
+25.3 note finish
+25.5 note tree leaves 1 bad [11] fixed 4
+25.5 note finish
+25.6 note tree leaves 1 bad [11] fixed 4
+25.6 note finish
+25.8 note tree leaves 1 bad [11] fixed 4
+25.8 note finish
+26.0 note tree leaves 1 bad [11] fixed 4
+26.0 note finish
+26.1 note tree leaves 1 bad [11] fixed 4
+26.1 note finish
+26.3 note tree leaves 1 bad [11] fixed 4
+26.3 note finish
+26.4 note tree leaves 1 bad [11] fixed 4
+26.4 note finish
+26.6 note tree leaves 1 bad [11] fixed 4
+26.6 note finish
+26.8 note tree leaves 1 bad [11] fixed 4
+26.8 note finish
+26.8 note time finish 42 ms
+26.9 note tree leaves 1 bad [11] fixed 4
+26.9 note finish
+27.1 note tree leaves 1 bad [11] fixed 4
+27.1 note finish
+27.3 note tree leaves 1 bad [11] fixed 4
+27.3 note finish
+27.4 note tree leaves 1 bad [11] fixed 4
+27.4 note finish
+27.6 note tree leaves 1 bad [11] fixed 4
+27.6 note finish
+27.8 note tree leaves 1 bad [11] fixed 4
+27.8 note finish
+27.8 note time finish 45 ms
+27.9 note tree leaves 1 bad [11] fixed 4
+27.9 note finish
+28.1 note tree leaves 1 bad [11] fixed 4
+28.1 note finish
+28.3 note tree leaves 1 bad [11] fixed 4
+28.3 note finish
+28.5 note tree leaves 1 bad [11] fixed 4
+28.5 note finish
+28.6 note tree leaves 1 bad [11] fixed 4
+28.6 note finish
+28.8 note tree leaves 1 bad [11] fixed 4
+28.8 note finish
+29.0 note tree leaves 1 bad [11] fixed 4
+29.0 note finish
+29.1 note tree leaves 1 bad [11] fixed 4
+29.1 note finish
+29.3 note tree leaves 1 bad [11] fixed 4
+29.3 note finish
+29.5 note tree leaves 1 bad [11] fixed 4
+29.5 note finish
+29.6 note tree leaves 1 bad [11] fixed 4
+29.6 note finish
+29.8 note tree leaves 1 bad [11] fixed 4
+29.8 note finish
+30.0 note tree leaves 1 bad [11] fixed 4
+30.0 note finish
+30.2 note tree leaves 1 bad [11] fixed 4
+30.2 note finish
+30.3 note tree leaves 1 bad [11] fixed 4
+30.3 note finish
+30.5 note tree leaves 1 bad [11] fixed 4
+30.5 note finish
+30.7 note tree leaves 1 bad [11] fixed 4
+30.7 note finish
+30.8 note tree leaves 1 bad [11] fixed 4
+30.8 note finish
+31.0 note tree leaves 1 bad [11] fixed 4
+31.0 note finish
+31.2 note tree leaves 1 bad [11] fixed 4
+31.2 note finish
+31.4 note tree leaves 1 bad [11] fixed 4
+31.4 note finish
+31.6 note tree leaves 1 bad [11] fixed 4
+31.6 note finish
+31.7 note tree leaves 1 bad [11] fixed 4
+31.7 note finish
+31.9 note tree leaves 1 bad [11] fixed 4
+31.9 note finish
+32.0 note time finish 46 ms
+32.1 note tree leaves 1 bad [11] fixed 4
+32.1 note finish
+32.3 note tree leaves 1 bad [11] fixed 4
+32.3 note finish
+32.5 note tree leaves 1 bad [11] fixed 4
+32.5 note finish
+32.6 note tree leaves 1 bad [11] fixed 4
+32.6 note finish
+32.8 note tree leaves 1 bad [11] fixed 4
+32.8 note finish
+33.0 note tree leaves 1 bad [11] fixed 4
+33.0 note finish
+33.0 note time finish 41 ms
+33.2 note tree leaves 1 bad [11] fixed 4
+33.2 note finish
+33.4 note tree leaves 1 bad [11] fixed 4
+33.4 note finish
+33.4 note time finish 41 ms
+33.5 note tree leaves 1 bad [11] fixed 4
+33.5 note finish
+33.7 note tree leaves 1 bad [11] fixed 4
+33.7 note finish
+33.9 note tree leaves 1 bad [11] fixed 4
+33.9 note finish
+34.1 note tree leaves 1 bad [11] fixed 4
+34.1 note finish
+34.3 note tree leaves 1 bad [11] fixed 4
+34.3 note finish
+34.5 note tree leaves 1 bad [11] fixed 4
+34.5 note finish
+34.5 note time finish 41 ms
+34.7 note tree leaves 1 bad [11] fixed 4
+34.7 note finish
+34.7 note time finish 41 ms
+34.9 note tree leaves 1 bad [11] fixed 4
+34.9 note finish
+35.0 note tree leaves 1 bad [11] fixed 4
+35.0 note finish
+35.2 note tree leaves 1 bad [11] fixed 4
+35.2 note finish
+35.4 note tree leaves 1 bad [11] fixed 4
+35.4 note finish
+35.6 note tree leaves 1 bad [11] fixed 4
+35.6 note finish
+35.8 note tree leaves 1 bad [11] fixed 4
+35.8 note finish
+36.0 note tree leaves 1 bad [11] fixed 4
+36.0 note finish
+36.2 note tree leaves 1 bad [11] fixed 4
+36.2 note finish
+36.2 note time finish 41 ms
+36.4 note tree leaves 1 bad [11] fixed 4
+36.4 note finish
+36.4 note time finish 42 ms
+36.6 note tree leaves 1 bad [11] fixed 4
+36.6 note finish
+36.8 note tree leaves 1 bad [11] fixed 4
+36.8 note finish
+37.0 note tree leaves 1 bad [11] fixed 4
+37.0 note finish
+37.2 note tree leaves 1 bad [11] fixed 4
+37.2 note finish
+37.2 note time finish 41 ms
+37.4 note tree leaves 1 bad [11] fixed 4
+37.4 note finish
+37.4 note time finish 41 ms
+37.6 note tree leaves 1 bad [11] fixed 4
+37.6 note finish
+37.8 note tree leaves 1 bad [11] fixed 4
+37.8 note finish
+38.0 note tree leaves 1 bad [11] fixed 4
+38.0 note finish
+38.2 note tree leaves 1 bad [11] fixed 4
+38.2 note finish
+38.2 note time finish 41 ms
+38.4 note tree leaves 1 bad [11] fixed 4
+38.4 note finish
+38.6 note tree leaves 1 bad [11] fixed 4
+38.6 note finish
+38.8 note tree leaves 1 bad [11] fixed 4
+38.8 note finish
+39.0 note tree leaves 1 bad [11] fixed 4
+39.0 note finish
+39.2 note tree leaves 1 bad [11] fixed 4
+39.2 note finish
+39.4 note tree leaves 1 bad [11] fixed 4
+39.4 note finish
+39.5 note time finish 41 ms
+39.6 note tree leaves 1 bad [11] fixed 4
+39.6 note finish
+39.7 note time finish 41 ms
+39.8 note tree leaves 1 bad [11] fixed 4
+39.8 note finish
+40.0 note tree leaves 1 bad [11] fixed 4
+40.0 note finish
+40.1 note time finish 41 ms
+40.2 note tree leaves 1 bad [11] fixed 4
+40.2 note finish
+40.5 note tree leaves 1 bad [11] fixed 4
+40.5 note finish
+40.5 note time finish 41 ms
+40.7 note tree leaves 1 bad [11] fixed 4
+40.7 note finish
+40.7 note time finish 42 ms
+40.9 note tree leaves 1 bad [11] fixed 4
+40.9 note finish
+41.1 note tree leaves 1 bad [11] fixed 4
+41.1 note finish
+41.3 note tree leaves 1 bad [11] fixed 4
+41.3 note finish
+41.5 note tree leaves 1 bad [11] fixed 4
+41.5 note finish
+41.7 note tree leaves 1 bad [11] fixed 4
+41.7 note finish
+42.0 note tree leaves 1 bad [11] fixed 4
+42.0 note finish
+42.2 note tree leaves 1 bad [11] fixed 4
+42.2 note finish
+42.4 note tree leaves 1 bad [11] fixed 4
+42.4 note finish
+42.4 note time finish 44 ms
+42.6 note tree leaves 1 bad [11] fixed 4
+42.6 note finish
+42.6 note time finish 41 ms
+42.8 note tree leaves 1 bad [11] fixed 4
+42.8 note finish
+43.0 note tree leaves 1 bad [11] fixed 4
+43.0 note finish
+43.1 note time finish 41 ms
+43.3 note tree leaves 1 bad [11] fixed 4
+43.3 note finish
+43.3 note time finish 41 ms
+43.5 note tree leaves 1 bad [11] fixed 4
+43.5 note finish
+43.5 note time finish 44 ms
+43.7 note tree leaves 1 bad [11] fixed 4
+43.7 note finish
+43.7 note time finish 41 ms
+43.9 note tree leaves 1 bad [11] fixed 4
+43.9 note finish
+44.1 note tree leaves 1 bad [11] fixed 4
+44.1 note finish
+44.4 note tree leaves 1 bad [11] fixed 4
+44.4 note finish
+44.4 note time finish 41 ms
+44.6 note tree leaves 1 bad [11] fixed 4
+44.6 note finish
+44.8 note tree leaves 1 bad [11] fixed 4
+44.8 note finish
+44.9 note time finish 42 ms
+45.0 note tree leaves 1 bad [11] fixed 4
+45.0 note finish
+45.1 note time finish 41 ms
+45.3 note tree leaves 1 bad [11] fixed 4
+45.3 note finish
+45.5 note tree leaves 1 bad [11] fixed 4
+45.5 note finish
+45.5 note time finish 43 ms
+45.7 note tree leaves 1 bad [11] fixed 4
+45.7 note finish
+45.8 note time finish 42 ms
+46.0 note tree leaves 1 bad [11] fixed 4
+46.0 note finish
+46.0 note time finish 41 ms
+46.2 note tree leaves 1 bad [11] fixed 4
+46.2 note finish
+46.4 note tree leaves 1 bad [11] fixed 4
+46.4 note finish
+46.4 note time finish 41 ms
+46.6 note tree leaves 1 bad [11] fixed 4
+46.6 note finish
+46.7 note time finish 43 ms
+46.9 note tree leaves 1 bad [11] fixed 4
+46.9 note finish
+46.9 note time finish 41 ms
+47.1 note tree leaves 1 bad [11] fixed 4
+47.1 note finish
+47.1 note time finish 42 ms
+47.3 note tree leaves 1 bad [11] fixed 4
+47.3 note finish
+47.4 note time finish 41 ms
+47.6 note tree leaves 1 bad [11] fixed 4
+47.6 note finish
+47.6 note time finish 44 ms
+47.8 note tree leaves 1 bad [11] fixed 4
+47.8 note finish
+47.8 note time finish 41 ms
+48.0 note tree leaves 1 bad [11] fixed 4
+48.0 note finish
+48.1 note time finish 41 ms
+48.3 note tree leaves 1 bad [11] fixed 4
+48.3 note finish
+48.5 note tree leaves 1 bad [11] fixed 4
+48.5 note finish
+48.5 note time finish 41 ms
+48.7 note tree leaves 1 bad [11] fixed 4
+48.7 note finish
+48.8 note time finish 42 ms
+49.0 note tree leaves 1 bad [11] fixed 4
+49.0 note finish
+49.0 note time finish 41 ms
+49.2 note tree leaves 1 bad [11] fixed 4
+49.2 note finish
+49.3 note time finish 41 ms
+49.5 note tree leaves 1 bad [11] fixed 4
+49.5 note finish
+49.5 note time finish 41 ms
+49.7 note tree leaves 1 bad [11] fixed 4
+49.7 note finish
+49.7 note time finish 45 ms
+49.9 note tree leaves 1 bad [11] fixed 4
+49.9 note finish
+50.0 note time finish 44 ms
+50.2 note tree leaves 1 bad [11] fixed 4
+50.2 note finish
+50.2 note time finish 42 ms
+50.4 note tree leaves 1 bad [11] fixed 4
+50.4 note finish
+50.5 note time finish 44 ms
+50.7 note tree leaves 1 bad [11] fixed 4
+50.7 note finish
+50.7 note time finish 44 ms
+50.9 note tree leaves 1 bad [11] fixed 4
+50.9 note finish
+51.0 note time finish 43 ms
+51.1 note tree leaves 1 bad [11] fixed 4
+51.1 note finish
+51.2 note time finish 42 ms
+54.4 note time search 2558 ms
+54.4 note tree leaves 322 bad [9] fixed 3
+54.4 note split
+54.5 note tree leaves 1 bad [11] fixed 4
+54.5 note finish
+54.6 note tree leaves 1 bad [11] fixed 4
+54.6 note finish
+54.6 note tree leaves 1 bad [11] fixed 4
+54.6 note finish
+54.7 note tree leaves 1 bad [11] fixed 4
+54.7 note finish
+54.8 note tree leaves 1 bad [11] fixed 4
+54.8 note finish
+54.9 note tree leaves 1 bad [11] fixed 4
+54.9 note finish
+55.0 note tree leaves 1 bad [11] fixed 4
+55.0 note finish
+55.0 note tree leaves 1 bad [11] fixed 4
+55.0 note finish
+55.1 note tree leaves 1 bad [11] fixed 4
+55.1 note finish
+55.2 note tree leaves 1 bad [11] fixed 4
+55.2 note finish
+55.3 note tree leaves 1 bad [11] fixed 4
+55.3 note finish
+55.4 note tree leaves 1 bad [11] fixed 4
+55.4 note finish
+55.5 note tree leaves 1 bad [11] fixed 4
+55.5 note finish
+55.5 note tree leaves 1 bad [11] fixed 4
+55.5 note finish
+55.6 note tree leaves 1 bad [11] fixed 4
+55.6 note finish
+55.7 note tree leaves 1 bad [11] fixed 4
+55.7 note finish
+55.8 note tree leaves 1 bad [11] fixed 4
+55.8 note finish
+55.9 note tree leaves 1 bad [11] fixed 4
+55.9 note finish
+56.0 note tree leaves 1 bad [11] fixed 4
+56.0 note finish
+56.1 note tree leaves 1 bad [11] fixed 4
+56.1 note finish
+56.2 note tree leaves 1 bad [11] fixed 4
+56.2 note finish
+56.3 note tree leaves 1 bad [11] fixed 4
+56.3 note finish
+56.3 note tree leaves 1 bad [11] fixed 4
+56.3 note finish
+56.4 note tree leaves 1 bad [11] fixed 4
+56.4 note finish
+56.5 note tree leaves 1 bad [11] fixed 4
+56.5 note finish
+56.6 note tree leaves 1 bad [11] fixed 4
+56.6 note finish
+56.7 note tree leaves 1 bad [11] fixed 4
+56.7 note finish
+56.8 note tree leaves 1 bad [11] fixed 4
+56.8 note finish
+56.9 note tree leaves 1 bad [11] fixed 4
+56.9 note finish
+57.0 note tree leaves 1 bad [11] fixed 4
+57.0 note finish
+57.1 note tree leaves 1 bad [11] fixed 4
+57.1 note finish
+57.2 note tree leaves 1 bad [11] fixed 4
+57.2 note finish
+57.3 note tree leaves 1 bad [11] fixed 4
+57.3 note finish
+57.4 note tree leaves 1 bad [11] fixed 4
+57.4 note finish
+57.5 note tree leaves 1 bad [11] fixed 4
+57.5 note finish
+57.6 note tree leaves 1 bad [11] fixed 4
+57.6 note finish
+57.7 note tree leaves 1 bad [11] fixed 4
+57.7 note finish
+57.8 note tree leaves 1 bad [11] fixed 4
+57.8 note finish
+57.9 note tree leaves 1 bad [11] fixed 4
+57.9 note finish
+58.0 note tree leaves 1 bad [11] fixed 4
+58.0 note finish
+58.1 note tree leaves 1 bad [11] fixed 4
+58.1 note finish
+58.2 note tree leaves 1 bad [11] fixed 4
+58.2 note finish
+58.3 note tree leaves 1 bad [11] fixed 4
+58.3 note finish
+58.4 note tree leaves 1 bad [11] fixed 4
+58.4 note finish
+58.5 note tree leaves 1 bad [11] fixed 4
+58.5 note finish
+58.6 note tree leaves 1 bad [11] fixed 4
+58.6 note finish
+58.7 note tree leaves 1 bad [11] fixed 4
+58.7 note finish
+58.8 note tree leaves 1 bad [11] fixed 4
+58.8 note finish
+58.9 note tree leaves 1 bad [11] fixed 4
+58.9 note finish
+59.0 note tree leaves 1 bad [11] fixed 4
+59.0 note finish
+59.1 note tree leaves 1 bad [11] fixed 4
+59.1 note finish
+59.2 note tree leaves 1 bad [11] fixed 4
+59.2 note finish
+59.3 note tree leaves 1 bad [11] fixed 4
+59.3 note finish
+59.4 note tree leaves 1 bad [11] fixed 4
+59.4 note finish
+59.5 note tree leaves 1 bad [11] fixed 4
+59.5 note finish
+59.6 note tree leaves 1 bad [11] fixed 4
+59.6 note finish
+59.8 note tree leaves 1 bad [11] fixed 4
+59.8 note finish
+59.9 note tree leaves 1 bad [11] fixed 4
+59.9 note finish
+60.0 note tree leaves 1 bad [11] fixed 4
+60.0 note finish
+60.1 note tree leaves 1 bad [11] fixed 4
+60.1 note finish
+60.2 note tree leaves 1 bad [11] fixed 4
+60.2 note finish
+60.3 note tree leaves 1 bad [11] fixed 4
+60.3 note finish
+60.4 note tree leaves 1 bad [11] fixed 4
+60.4 note finish
+60.5 note tree leaves 1 bad [11] fixed 4
+60.5 note finish
+60.6 note tree leaves 1 bad [11] fixed 4
+60.6 note finish
+60.8 note tree leaves 1 bad [11] fixed 4
+60.8 note finish
+60.9 note tree leaves 1 bad [11] fixed 4
+60.9 note finish
+61.0 note tree leaves 1 bad [11] fixed 4
+61.0 note finish
+61.1 note tree leaves 1 bad [11] fixed 4
+61.1 note finish
+61.2 note tree leaves 1 bad [11] fixed 4
+61.2 note finish
+61.3 note tree leaves 1 bad [11] fixed 4
+61.3 note finish
+61.5 note tree leaves 1 bad [11] fixed 4
+61.5 note finish
+61.6 note tree leaves 1 bad [11] fixed 4
+61.6 note finish
+61.7 note tree leaves 1 bad [11] fixed 4
+61.7 note finish
+61.8 note tree leaves 1 bad [11] fixed 4
+61.8 note finish
+61.9 note tree leaves 1 bad [11] fixed 4
+61.9 note finish
+62.0 note tree leaves 1 bad [11] fixed 4
+62.0 note finish
+62.2 note tree leaves 1 bad [11] fixed 4
+62.2 note finish
+62.3 note tree leaves 1 bad [11] fixed 4
+62.3 note finish
+62.4 note tree leaves 1 bad [11] fixed 4
+62.4 note finish
+62.5 note tree leaves 1 bad [11] fixed 4
+62.5 note finish
+62.7 note tree leaves 1 bad [11] fixed 4
+62.7 note finish
+62.8 note tree leaves 1 bad [11] fixed 4
+62.8 note finish
+62.9 note tree leaves 1 bad [11] fixed 4
+62.9 note finish
+63.0 note tree leaves 1 bad [11] fixed 4
+63.0 note finish
+63.1 note tree leaves 1 bad [11] fixed 4
+63.1 note finish
+63.3 note tree leaves 1 bad [11] fixed 4
+63.3 note finish
+63.4 note tree leaves 1 bad [11] fixed 4
+63.4 note finish
+63.5 note tree leaves 1 bad [11] fixed 4
+63.5 note finish
+63.7 note tree leaves 1 bad [11] fixed 4
+63.7 note finish
+63.8 note tree leaves 1 bad [11] fixed 4
+63.8 note finish
+63.9 note tree leaves 1 bad [11] fixed 4
+63.9 note finish
+64.0 note tree leaves 1 bad [11] fixed 4
+64.0 note finish
+64.2 note tree leaves 1 bad [11] fixed 4
+64.2 note finish
+64.3 note tree leaves 1 bad [11] fixed 4
+64.3 note finish
+64.4 note tree leaves 1 bad [11] fixed 4
+64.4 note finish
+64.5 note tree leaves 1 bad [11] fixed 4
+64.5 note finish
+64.7 note tree leaves 1 bad [11] fixed 4
+64.7 note finish
+64.8 note tree leaves 1 bad [11] fixed 4
+64.8 note finish
+64.9 note tree leaves 1 bad [11] fixed 4
+64.9 note finish
+65.1 note tree leaves 1 bad [11] fixed 4
+65.1 note finish
+65.2 note tree leaves 1 bad [11] fixed 4
+65.2 note finish
+65.3 note tree leaves 1 bad [11] fixed 4
+65.3 note finish
+65.5 note tree leaves 1 bad [11] fixed 4
+65.5 note finish
+65.6 note tree leaves 1 bad [11] fixed 4
+65.6 note finish
+65.7 note tree leaves 1 bad [11] fixed 4
+65.7 note finish
+65.9 note tree leaves 1 bad [11] fixed 4
+65.9 note finish
+66.0 note tree leaves 1 bad [11] fixed 4
+66.0 note finish
+66.2 note tree leaves 1 bad [11] fixed 4
+66.2 note finish
+66.3 note tree leaves 1 bad [11] fixed 4
+66.3 note finish
+66.4 note tree leaves 1 bad [11] fixed 4
+66.4 note finish
+66.6 note tree leaves 1 bad [11] fixed 4
+66.6 note finish
+66.7 note tree leaves 1 bad [11] fixed 4
+66.7 note finish
+66.8 note tree leaves 1 bad [11] fixed 4
+66.8 note finish
+67.0 note tree leaves 1 bad [11] fixed 4
+67.0 note finish
+67.1 note tree leaves 1 bad [11] fixed 4
+67.1 note finish
+67.3 note tree leaves 1 bad [11] fixed 4
+67.3 note finish
+67.4 note tree leaves 1 bad [11] fixed 4
+67.4 note finish
+67.6 note tree leaves 1 bad [11] fixed 4
+67.6 note finish
+67.7 note tree leaves 1 bad [11] fixed 4
+67.7 note finish
+67.8 note tree leaves 1 bad [11] fixed 4
+67.8 note finish
+68.0 note tree leaves 1 bad [11] fixed 4
+68.0 note finish
+68.1 note tree leaves 1 bad [11] fixed 4
+68.1 note finish
+68.3 note tree leaves 1 bad [11] fixed 4
+68.3 note finish
+68.4 note tree leaves 1 bad [11] fixed 4
+68.4 note finish
+68.6 note tree leaves 1 bad [11] fixed 4
+68.6 note finish
+68.7 note tree leaves 1 bad [11] fixed 4
+68.7 note finish
+68.9 note tree leaves 1 bad [11] fixed 4
+68.9 note finish
+69.0 note tree leaves 1 bad [11] fixed 4
+69.0 note finish
+69.2 note tree leaves 1 bad [11] fixed 4
+69.2 note finish
+69.3 note tree leaves 1 bad [11] fixed 4
+69.3 note finish
+69.5 note tree leaves 1 bad [11] fixed 4
+69.5 note finish
+69.6 note tree leaves 1 bad [11] fixed 4
+69.6 note finish
+69.8 note tree leaves 1 bad [11] fixed 4
+69.8 note finish
+69.9 note tree leaves 1 bad [11] fixed 4
+69.9 note finish
+70.1 note tree leaves 1 bad [11] fixed 4
+70.1 note finish
+70.2 note tree leaves 1 bad [11] fixed 4
+70.2 note finish
+70.4 note tree leaves 1 bad [11] fixed 4
+70.4 note finish
+70.5 note tree leaves 1 bad [11] fixed 4
+70.5 note finish
+70.6 note time finish 41 ms
+70.7 note tree leaves 1 bad [11] fixed 4
+70.7 note finish
+70.8 note tree leaves 1 bad [11] fixed 4
+70.8 note finish
+71.0 note tree leaves 1 bad [11] fixed 4
+71.0 note finish
+71.1 note tree leaves 1 bad [11] fixed 4
+71.1 note finish
+71.3 note tree leaves 1 bad [11] fixed 4
+71.3 note finish
+71.5 note tree leaves 1 bad [11] fixed 4
+71.5 note finish
+71.6 note tree leaves 1 bad [11] fixed 4
+71.6 note finish
+71.7 note time finish 41 ms
+71.8 note tree leaves 1 bad [11] fixed 4
+71.8 note finish
+71.9 note tree leaves 1 bad [11] fixed 4
+71.9 note finish
+72.1 note tree leaves 1 bad [11] fixed 4
+72.1 note finish
+72.3 note tree leaves 1 bad [11] fixed 4
+72.3 note finish
+72.4 note tree leaves 1 bad [11] fixed 4
+72.4 note finish
+72.6 note tree leaves 1 bad [11] fixed 4
+72.6 note finish
+72.7 note tree leaves 1 bad [11] fixed 4
+72.7 note finish
+72.9 note tree leaves 1 bad [11] fixed 4
+72.9 note finish
+73.1 note tree leaves 1 bad [11] fixed 4
+73.1 note finish
+73.2 note tree leaves 1 bad [11] fixed 4
+73.2 note finish
+73.4 note tree leaves 1 bad [11] fixed 4
+73.4 note finish
+73.6 note tree leaves 1 bad [11] fixed 4
+73.6 note finish
+73.7 note tree leaves 1 bad [11] fixed 4
+73.7 note finish
+73.8 note time finish 41 ms
+73.9 note tree leaves 1 bad [11] fixed 4
+73.9 note finish
+74.1 note tree leaves 1 bad [11] fixed 4
+74.1 note finish
+74.2 note tree leaves 1 bad [11] fixed 4
+74.2 note finish
+74.4 note tree leaves 1 bad [11] fixed 4
+74.4 note finish
+74.6 note tree leaves 1 bad [11] fixed 4
+74.6 note finish
+74.7 note tree leaves 1 bad [11] fixed 4
+74.7 note finish
+74.8 note time finish 43 ms
+74.9 note tree leaves 1 bad [11] fixed 4
+74.9 note finish
+75.1 note tree leaves 1 bad [11] fixed 4
+75.1 note finish
+75.2 note tree leaves 1 bad [11] fixed 4
+75.2 note finish
+75.4 note tree leaves 1 bad [11] fixed 4
+75.4 note finish
+75.6 note tree leaves 1 bad [11] fixed 4
+75.6 note finish
+75.7 note tree leaves 1 bad [11] fixed 4
+75.7 note finish
+75.8 note time finish 41 ms
+75.9 note tree leaves 1 bad [11] fixed 4
+75.9 note finish
+76.1 note tree leaves 1 bad [11] fixed 4
+76.1 note finish
+76.3 note tree leaves 1 bad [11] fixed 4
+76.3 note finish
+76.5 note tree leaves 1 bad [11] fixed 4
+76.5 note finish
+76.6 note tree leaves 1 bad [11] fixed 4
+76.6 note finish
+76.8 note tree leaves 1 bad [11] fixed 4
+76.8 note finish
+76.8 note time finish 41 ms
+77.0 note tree leaves 1 bad [11] fixed 4
+77.0 note finish
+77.2 note tree leaves 1 bad [11] fixed 4
+77.2 note finish
+77.3 note tree leaves 1 bad [11] fixed 4
+77.3 note finish
+77.5 note tree leaves 1 bad [11] fixed 4
+77.5 note finish
+77.7 note tree leaves 1 bad [11] fixed 4
+77.7 note finish
+77.9 note tree leaves 1 bad [11] fixed 4
+77.9 note finish
+77.9 note time finish 41 ms
+78.1 note tree leaves 1 bad [11] fixed 4
+78.1 note finish
+78.2 note tree leaves 1 bad [11] fixed 4
+78.2 note finish
+78.3 note time finish 41 ms
+78.4 note tree leaves 1 bad [11] fixed 4
+78.4 note finish
+78.5 note time finish 41 ms
+78.6 note tree leaves 1 bad [11] fixed 4
+78.6 note finish
+78.6 note time finish 41 ms
+78.8 note tree leaves 1 bad [11] fixed 4
+78.8 note finish
+78.8 note time finish 41 ms
+79.0 note tree leaves 1 bad [11] fixed 4
+79.0 note finish
+79.0 note time finish 42 ms
+79.2 note tree leaves 1 bad [11] fixed 4
+79.2 note finish
+79.2 note time finish 41 ms
+79.3 note tree leaves 1 bad [11] fixed 4
+79.3 note finish
+79.4 note time finish 41 ms
+79.5 note tree leaves 1 bad [11] fixed 4
+79.5 note finish
+79.6 note time finish 42 ms
+79.7 note tree leaves 1 bad [11] fixed 4
+79.7 note finish
+79.7 note time finish 42 ms
+79.9 note tree leaves 1 bad [11] fixed 4
+79.9 note finish
+79.9 note time finish 41 ms
+80.1 note tree leaves 1 bad [11] fixed 4
+80.1 note finish
+80.1 note time finish 41 ms
+80.3 note tree leaves 1 bad [11] fixed 4
+80.3 note finish
+80.3 note time finish 41 ms
+80.5 note tree leaves 1 bad [11] fixed 4
+80.5 note finish
+80.5 note time finish 42 ms
+80.6 note tree leaves 1 bad [11] fixed 4
+80.6 note finish
+80.7 note time finish 41 ms
+80.8 note tree leaves 1 bad [11] fixed 4
+80.8 note finish
+80.9 note time finish 42 ms
+81.0 note tree leaves 1 bad [11] fixed 4
+81.0 note finish
+81.1 note time finish 42 ms
+81.2 note tree leaves 1 bad [11] fixed 4
+81.2 note finish
+81.3 note time finish 41 ms
+81.4 note tree leaves 1 bad [11] fixed 4
+81.4 note finish
+81.5 note time finish 41 ms
+81.6 note tree leaves 1 bad [11] fixed 4
+81.6 note finish
+81.8 note tree leaves 1 bad [11] fixed 4
+81.8 note finish
+82.0 note tree leaves 1 bad [11] fixed 4
+82.0 note finish
+82.2 note tree leaves 1 bad [11] fixed 4
+82.2 note finish
+82.4 note tree leaves 1 bad [11] fixed 4
+82.4 note finish
+82.6 note tree leaves 1 bad [11] fixed 4
+82.6 note finish
+82.8 note tree leaves 1 bad [11] fixed 4
+82.8 note finish
+83.0 note tree leaves 1 bad [11] fixed 4
+83.0 note finish
+83.2 note tree leaves 1 bad [11] fixed 4
+83.2 note finish
+83.2 note time finish 42 ms
+83.4 note tree leaves 1 bad [11] fixed 4
+83.4 note finish
+83.4 note time finish 41 ms
+83.6 note tree leaves 1 bad [11] fixed 4
+83.6 note finish
+83.8 note tree leaves 1 bad [11] fixed 4
+83.8 note finish
+84.0 note tree leaves 1 bad [11] fixed 4
+84.0 note finish
+84.2 note tree leaves 1 bad [11] fixed 4
+84.2 note finish
+84.2 note time finish 43 ms
+84.4 note tree leaves 1 bad [11] fixed 4
+84.4 note finish
+84.4 note time finish 42 ms
+84.6 note tree leaves 1 bad [11] fixed 4
+84.6 note finish
+84.6 note time finish 42 ms
+84.8 note tree leaves 1 bad [11] fixed 4
+84.8 note finish
+84.8 note time finish 41 ms
+85.0 note tree leaves 1 bad [11] fixed 4
+85.0 note finish
+85.2 note tree leaves 1 bad [11] fixed 4
+85.2 note finish
+85.2 note time finish 44 ms
+85.4 note tree leaves 1 bad [11] fixed 4
+85.4 note finish
+85.4 note time finish 41 ms
+85.6 note tree leaves 1 bad [11] fixed 4
+85.6 note finish
+85.8 note tree leaves 1 bad [11] fixed 4
+85.8 note finish
+86.0 note tree leaves 1 bad [11] fixed 4
+86.0 note finish
+86.0 note time finish 41 ms
+86.2 note tree leaves 1 bad [11] fixed 4
+86.2 note finish
+86.2 note time finish 44 ms
+86.4 note tree leaves 1 bad [11] fixed 4
+86.4 note finish
+86.4 note time finish 41 ms
+86.6 note tree leaves 1 bad [11] fixed 4
+86.6 note finish
+86.8 note tree leaves 1 bad [11] fixed 4
+86.8 note finish
+86.9 note time finish 41 ms
+87.0 note tree leaves 1 bad [11] fixed 4
+87.0 note finish
+87.2 note tree leaves 1 bad [11] fixed 4
+87.2 note finish
+87.3 note time finish 44 ms
+87.5 note tree leaves 1 bad [11] fixed 4
+87.5 note finish
+87.5 note time finish 42 ms
+87.7 note tree leaves 1 bad [11] fixed 4
+87.7 note finish
+87.7 note time finish 42 ms
+87.9 note tree leaves 1 bad [11] fixed 4
+87.9 note finish
+87.9 note time finish 42 ms
+88.1 note tree leaves 1 bad [11] fixed 4
+88.1 note finish
+88.1 note time finish 41 ms
+88.3 note tree leaves 1 bad [11] fixed 4
+88.3 note finish
+88.3 note time finish 44 ms
+88.5 note tree leaves 1 bad [11] fixed 4
+88.5 note finish
+88.6 note time finish 41 ms
+88.7 note tree leaves 1 bad [11] fixed 4
+88.7 note finish
+88.8 note time finish 41 ms
+89.0 note tree leaves 1 bad [11] fixed 4
+89.0 note finish
+89.0 note time finish 42 ms
+89.2 note tree leaves 1 bad [11] fixed 4
+89.2 note finish
+89.4 note tree leaves 1 bad [11] fixed 4
+89.4 note finish
+89.4 note time finish 43 ms
+89.6 note tree leaves 1 bad [11] fixed 4
+89.6 note finish
+89.6 note time finish 41 ms
+89.8 note tree leaves 1 bad [11] fixed 4
+89.8 note finish
+89.9 note time finish 41 ms
+90.0 note tree leaves 1 bad [11] fixed 4
+90.0 note finish
+90.3 note tree leaves 1 bad [11] fixed 4
+90.3 note finish
+90.3 note time finish 41 ms
+90.5 note tree leaves 1 bad [11] fixed 4
+90.5 note finish
+90.5 note time finish 42 ms
+90.7 note tree leaves 1 bad [11] fixed 4
+90.7 note finish
+90.7 note time finish 42 ms
+90.9 note tree leaves 1 bad [11] fixed 4
+90.9 note finish
+91.0 note time finish 41 ms
+91.1 note tree leaves 1 bad [11] fixed 4
+91.1 note finish
+91.2 note time finish 41 ms
+91.4 note tree leaves 1 bad [11] fixed 4
+91.4 note finish
+91.4 note time finish 46 ms
+91.6 note tree leaves 1 bad [11] fixed 4
+91.6 note finish
+91.6 note time finish 44 ms
+91.8 note tree leaves 1 bad [11] fixed 4
+91.8 note finish
+91.9 note time finish 42 ms
+92.0 note tree leaves 1 bad [11] fixed 4
+92.0 note finish
+92.1 note time finish 41 ms
+92.3 note tree leaves 1 bad [11] fixed 4
+92.3 note finish
+92.3 note time finish 42 ms
+92.5 note tree leaves 1 bad [11] fixed 4
+92.5 note finish
+92.5 note time finish 45 ms
+92.7 note tree leaves 1 bad [11] fixed 4
+92.7 note finish
+92.8 note time finish 45 ms
+96.0 note time search 2534 ms
+96.0 note tree leaves 322 bad [9] fixed 3
+96.0 note split
+96.0 note tree leaves 1 bad [11] fixed 4
+96.0 note finish
+96.1 note tree leaves 1 bad [11] fixed 4
+96.1 note finish
+96.2 note tree leaves 1 bad [11] fixed 4
+96.2 note finish
+96.3 note tree leaves 1 bad [11] fixed 4
+96.3 note finish
+96.3 note tree leaves 1 bad [11] fixed 4
+96.3 note finish
+96.4 note tree leaves 1 bad [11] fixed 4
+96.4 note finish
+96.5 note tree leaves 1 bad [11] fixed 4
+96.5 note finish
+96.6 note tree leaves 1 bad [11] fixed 4
+96.6 note finish
+96.7 note tree leaves 1 bad [11] fixed 4
+96.7 note finish
+96.8 note tree leaves 1 bad [11] fixed 4
+96.8 note finish
+96.9 note tree leaves 1 bad [11] fixed 4
+96.9 note finish
+96.9 note time finish 42 ms
+97.0 note tree leaves 1 bad [11] fixed 4
+97.0 note finish
+97.1 note tree leaves 1 bad [11] fixed 4
+97.1 note finish
+97.1 note time finish 41 ms
+97.2 note tree leaves 1 bad [11] fixed 4
+97.2 note finish
+97.3 note tree leaves 1 bad [11] fixed 4
+97.3 note finish
+97.4 note tree leaves 1 bad [11] fixed 4
+97.4 note finish
+97.4 note tree leaves 1 bad [11] fixed 4
+97.4 note finish
+97.5 note tree leaves 1 bad [11] fixed 4
+97.5 note finish
+97.6 note tree leaves 1 bad [11] fixed 4
+97.6 note finish
+97.7 note tree leaves 1 bad [11] fixed 4
+97.7 note finish
+97.8 note tree leaves 1 bad [11] fixed 4
+97.8 note finish
+97.9 note tree leaves 1 bad [11] fixed 4
+97.9 note finish
+98.0 note tree leaves 1 bad [11] fixed 4
+98.0 note finish
+98.1 note tree leaves 1 bad [11] fixed 4
+98.1 note finish
+98.2 note tree leaves 1 bad [11] fixed 4
+98.2 note finish
+98.3 note tree leaves 1 bad [11] fixed 4
+98.3 note finish
+98.4 note tree leaves 1 bad [11] fixed 4
+98.4 note finish
+98.5 note tree leaves 1 bad [11] fixed 4
+98.5 note finish
+98.6 note tree leaves 1 bad [11] fixed 4
+98.6 note finish
+98.7 note tree leaves 1 bad [11] fixed 4
+98.7 note finish
+98.8 note tree leaves 1 bad [11] fixed 4
+98.8 note finish
+98.9 note tree leaves 1 bad [11] fixed 4
+98.9 note finish
+99.0 note tree leaves 1 bad [11] fixed 4
+99.0 note finish
+99.1 note tree leaves 1 bad [11] fixed 4
+99.1 note finish
+99.1 note tree leaves 1 bad [11] fixed 4
+99.2 note finish
+99.2 note tree leaves 1 bad [11] fixed 4
+99.2 note finish
+99.3 note tree leaves 1 bad [11] fixed 4
+99.3 note finish
+99.4 note tree leaves 1 bad [11] fixed 4
+99.4 note finish
+99.5 note tree leaves 1 bad [11] fixed 4
+99.5 note finish
+99.7 note tree leaves 1 bad [11] fixed 4
+99.7 note finish
+99.8 note tree leaves 1 bad [11] fixed 4
+99.8 note finish
+99.9 note tree leaves 1 bad [11] fixed 4
+99.9 note finish
+100.0 note tree leaves 1 bad [11] fixed 4
+100.0 note finish
+100.1 note tree leaves 1 bad [11] fixed 4
+100.1 note finish
+100.2 note tree leaves 1 bad [11] fixed 4
+100.2 note finish
+100.3 note tree leaves 1 bad [11] fixed 4
+100.3 note finish
+100.4 note tree leaves 1 bad [11] fixed 4
+100.4 note finish
+100.5 note tree leaves 1 bad [11] fixed 4
+100.5 note finish
+100.6 note tree leaves 1 bad [11] fixed 4
+100.6 note finish
+100.7 note tree leaves 1 bad [11] fixed 4
+100.7 note finish
+100.8 note tree leaves 1 bad [11] fixed 4
+100.8 note finish
+100.9 note tree leaves 1 bad [11] fixed 4
+100.9 note finish
+101.1 note tree leaves 1 bad [11] fixed 4
+101.1 note finish
+101.2 note tree leaves 1 bad [11] fixed 4
+101.2 note finish
+101.3 note tree leaves 1 bad [11] fixed 4
+101.3 note finish
+101.4 note tree leaves 1 bad [11] fixed 4
+101.4 note finish
+101.5 note tree leaves 1 bad [11] fixed 4
+101.5 note finish
+101.6 note tree leaves 1 bad [11] fixed 4
+101.6 note finish
+101.7 note tree leaves 1 bad [11] fixed 4
+101.7 note finish
+101.8 note tree leaves 1 bad [11] fixed 4
+101.8 note finish
+101.9 note time finish 44 ms
+101.9 note tree leaves 1 bad [11] fixed 4
+101.9 note finish
+102.1 note tree leaves 1 bad [11] fixed 4
+102.1 note finish
+102.2 note tree leaves 1 bad [11] fixed 4
+102.2 note finish
+102.3 note tree leaves 1 bad [11] fixed 4
+102.3 note finish
+102.4 note tree leaves 1 bad [11] fixed 4
+102.4 note finish
+102.5 note tree leaves 1 bad [11] fixed 4
+102.5 note finish
+102.6 note tree leaves 1 bad [11] fixed 4
+102.6 note finish
+102.7 note tree leaves 1 bad [11] fixed 4
+102.7 note finish
+102.9 note tree leaves 1 bad [11] fixed 4
+102.9 note finish
+103.0 note tree leaves 1 bad [11] fixed 4
+103.0 note finish
+103.1 note tree leaves 1 bad [11] fixed 4
+103.1 note finish
+103.2 note tree leaves 1 bad [11] fixed 4
+103.2 note finish
+103.3 note tree leaves 1 bad [11] fixed 4
+103.3 note finish
+103.4 note tree leaves 1 bad [11] fixed 4
+103.4 note finish
+103.6 note tree leaves 1 bad [11] fixed 4
+103.6 note finish
+103.7 note tree leaves 1 bad [11] fixed 4
+103.7 note finish
+103.8 note tree leaves 1 bad [11] fixed 4
+103.8 note finish
+103.9 note tree leaves 1 bad [11] fixed 4
+103.9 note finish
+104.1 note tree leaves 1 bad [11] fixed 4
+104.1 note finish
+104.2 note tree leaves 1 bad [11] fixed 4
+104.2 note finish
+104.3 note tree leaves 1 bad [11] fixed 4
+104.3 note finish
+104.4 note tree leaves 1 bad [11] fixed 4
+104.4 note finish
+104.5 note tree leaves 1 bad [11] fixed 4
+104.5 note finish
+104.7 note tree leaves 1 bad [11] fixed 4
+104.7 note finish
+104.8 note tree leaves 1 bad [11] fixed 4
+104.8 note finish
+104.9 note tree leaves 1 bad [11] fixed 4
+104.9 note finish
+105.0 note tree leaves 1 bad [11] fixed 4
+105.0 note finish
+105.2 note tree leaves 1 bad [11] fixed 4
+105.2 note finish
+105.3 note tree leaves 1 bad [11] fixed 4
+105.3 note finish
+105.4 note tree leaves 1 bad [11] fixed 4
+105.4 note finish
+105.6 note tree leaves 1 bad [11] fixed 4
+105.6 note finish
+105.7 note tree leaves 1 bad [11] fixed 4
+105.7 note finish
+105.8 note tree leaves 1 bad [11] fixed 4
+105.8 note finish
+105.9 note tree leaves 1 bad [11] fixed 4
+105.9 note finish
+106.1 note tree leaves 1 bad [11] fixed 4
+106.1 note finish
+106.2 note tree leaves 1 bad [11] fixed 4
+106.2 note finish
+106.3 note tree leaves 1 bad [11] fixed 4
+106.3 note finish
+106.5 note tree leaves 1 bad [11] fixed 4
+106.5 note finish
+106.6 note tree leaves 1 bad [11] fixed 4
+106.6 note finish
+106.7 note tree leaves 1 bad [11] fixed 4
+106.7 note finish
+106.9 note tree leaves 1 bad [11] fixed 4
+106.9 note finish
+107.0 note tree leaves 1 bad [11] fixed 4
+107.0 note finish
+107.1 note tree leaves 1 bad [11] fixed 4
+107.1 note finish
+107.3 note tree leaves 1 bad [11] fixed 4
+107.3 note finish
+107.4 note tree leaves 1 bad [11] fixed 4
+107.4 note finish
+107.6 note tree leaves 1 bad [11] fixed 4
+107.6 note finish
+107.7 note tree leaves 1 bad [11] fixed 4
+107.7 note finish
+107.8 note tree leaves 1 bad [11] fixed 4
+107.8 note finish
+108.0 note tree leaves 1 bad [11] fixed 4
+108.0 note finish
+108.1 note tree leaves 1 bad [11] fixed 4
+108.1 note finish
+108.2 note tree leaves 1 bad [11] fixed 4
+108.2 note finish
+108.4 note tree leaves 1 bad [11] fixed 4
+108.4 note finish
+108.5 note tree leaves 1 bad [11] fixed 4
+108.5 note finish
+108.7 note tree leaves 1 bad [11] fixed 4
+108.7 note finish
+108.8 note tree leaves 1 bad [11] fixed 4
+108.8 note finish
+109.0 note tree leaves 1 bad [11] fixed 4
+109.0 note finish
+109.1 note tree leaves 1 bad [11] fixed 4
+109.1 note finish
+109.2 note tree leaves 1 bad [11] fixed 4
+109.2 note finish
+109.4 note tree leaves 1 bad [11] fixed 4
+109.4 note finish
+109.5 note tree leaves 1 bad [11] fixed 4
+109.5 note finish
+109.7 note tree leaves 1 bad [11] fixed 4
+109.7 note finish
+109.8 note tree leaves 1 bad [11] fixed 4
+109.8 note finish
+110.0 note tree leaves 1 bad [11] fixed 4
+110.0 note finish
+110.1 note tree leaves 1 bad [11] fixed 4
+110.1 note finish
+110.3 note tree leaves 1 bad [11] fixed 4
+110.3 note finish
+110.4 note tree leaves 1 bad [11] fixed 4
+110.4 note finish
+110.6 note tree leaves 1 bad [11] fixed 4
+110.6 note finish
+110.7 note tree leaves 1 bad [11] fixed 4
+110.7 note finish
+110.9 note tree leaves 1 bad [11] fixed 4
+110.9 note finish
+111.0 note tree leaves 1 bad [11] fixed 4
+111.0 note finish
+111.2 note tree leaves 1 bad [11] fixed 4
+111.2 note finish
+111.3 note tree leaves 1 bad [11] fixed 4
+111.3 note finish
+111.5 note tree leaves 1 bad [11] fixed 4
+111.5 note finish
+111.6 note tree leaves 1 bad [11] fixed 4
+111.6 note finish
+111.8 note tree leaves 1 bad [11] fixed 4
+111.8 note finish
+111.9 note tree leaves 1 bad [11] fixed 4
+111.9 note finish
+112.1 note tree leaves 1 bad [11] fixed 4
+112.1 note finish
+112.2 note tree leaves 1 bad [11] fixed 4
+112.2 note finish
+112.4 note tree leaves 1 bad [11] fixed 4
+112.4 note finish
+112.6 note tree leaves 1 bad [11] fixed 4
+112.6 note finish
+112.7 note tree leaves 1 bad [11] fixed 4
+112.7 note finish
+112.7 note time finish 41 ms
+112.9 note tree leaves 1 bad [11] fixed 4
+112.9 note finish
+113.0 note tree leaves 1 bad [11] fixed 4
+113.0 note finish
+113.2 note tree leaves 1 bad [11] fixed 4
+113.2 note finish
+113.3 note tree leaves 1 bad [11] fixed 4
+113.3 note finish
+113.4 note time finish 41 ms
+113.5 note tree leaves 1 bad [11] fixed 4
+113.5 note finish
+113.7 note tree leaves 1 bad [11] fixed 4
+113.7 note finish
+113.8 note tree leaves 1 bad [11] fixed 4
+113.8 note finish
+114.0 note tree leaves 1 bad [11] fixed 4
+114.0 note finish
+114.0 note time finish 41 ms
+114.1 note tree leaves 1 bad [11] fixed 4
+114.1 note finish
+114.2 note time finish 41 ms
+114.3 note tree leaves 1 bad [11] fixed 4
+114.3 note finish
+114.5 note tree leaves 1 bad [11] fixed 4
+114.5 note finish
+114.5 note time finish 41 ms
+114.6 note tree leaves 1 bad [11] fixed 4
+114.6 note finish
+114.8 note tree leaves 1 bad [11] fixed 4
+114.8 note finish
+115.0 note tree leaves 1 bad [11] fixed 4
+115.0 note finish
+115.1 note tree leaves 1 bad [11] fixed 4
+115.1 note finish
+115.3 note tree leaves 1 bad [11] fixed 4
+115.3 note finish
+115.5 note tree leaves 1 bad [11] fixed 4
+115.5 note finish
+115.5 note time finish 41 ms
+115.6 note tree leaves 1 bad [11] fixed 4
+115.6 note finish
+115.7 note time finish 41 ms
+115.8 note tree leaves 1 bad [11] fixed 4
+115.8 note finish
+116.0 note tree leaves 1 bad [11] fixed 4
+116.0 note finish
+116.0 note time finish 41 ms
+116.1 note tree leaves 1 bad [11] fixed 4
+116.1 note finish
+116.3 note tree leaves 1 bad [11] fixed 4
+116.3 note finish
+116.5 note tree leaves 1 bad [11] fixed 4
+116.5 note finish
+116.5 note time finish 43 ms
+116.6 note tree leaves 1 bad [11] fixed 4
+116.6 note finish
+116.7 note time finish 41 ms
+116.8 note tree leaves 1 bad [11] fixed 4
+116.8 note finish
+117.0 note tree leaves 1 bad [11] fixed 4
+117.0 note finish
+117.0 note time finish 41 ms
+117.2 note tree leaves 1 bad [11] fixed 4
+117.2 note finish
+117.3 note tree leaves 1 bad [11] fixed 4
+117.3 note finish
+117.5 note tree leaves 1 bad [11] fixed 4
+117.5 note finish
+117.5 note time finish 44 ms
+117.7 note tree leaves 1 bad [11] fixed 4
+117.7 note finish
+117.9 note tree leaves 1 bad [11] fixed 4
+117.9 note finish
+118.0 note tree leaves 1 bad [11] fixed 4
+118.0 note finish
+118.1 note time finish 41 ms
+118.2 note tree leaves 1 bad [11] fixed 4
+118.2 note finish
+118.4 note tree leaves 1 bad [11] fixed 4
+118.4 note finish
+118.6 note tree leaves 1 bad [11] fixed 4
+118.6 note finish
+118.6 note time finish 42 ms
+118.7 note tree leaves 1 bad [11] fixed 4
+118.7 note finish
+118.9 note tree leaves 1 bad [11] fixed 4
+118.9 note finish
+119.1 note tree leaves 1 bad [11] fixed 4
+119.1 note finish
+119.3 note tree leaves 1 bad [11] fixed 4
+119.3 note finish
+119.5 note tree leaves 1 bad [11] fixed 4
+119.5 note finish
+119.5 note time finish 42 ms
+119.6 note tree leaves 1 bad [11] fixed 4
+119.6 note finish
+119.7 note time finish 42 ms
+119.8 note tree leaves 1 bad [11] fixed 4
+119.8 note finish
+119.9 note time finish 41 ms
+120.0 note tree leaves 1 bad [11] fixed 4
+120.0 note finish
+120.1 note time finish 42 ms
+120.2 note tree leaves 1 bad [11] fixed 4
+120.2 note finish
+120.2 note time finish 42 ms
+120.4 note tree leaves 1 bad [11] fixed 4
+120.4 note finish
+120.4 note time finish 42 ms
+120.6 note tree leaves 1 bad [11] fixed 4
+120.6 note finish
+120.6 note time finish 42 ms
+120.7 note tree leaves 1 bad [11] fixed 4
+120.7 note finish
+120.8 note time finish 43 ms
+120.9 note tree leaves 1 bad [11] fixed 4
+120.9 note finish
+121.0 note time finish 42 ms
+121.1 note tree leaves 1 bad [11] fixed 4
+121.1 note finish
+121.2 note time finish 43 ms
+121.3 note tree leaves 1 bad [11] fixed 4
+121.3 note finish
+121.4 note time finish 42 ms
+121.5 note tree leaves 1 bad [11] fixed 4
+121.5 note finish
+121.5 note time finish 42 ms
+121.7 note tree leaves 1 bad [11] fixed 4
+121.7 note finish
+121.7 note time finish 43 ms
+121.9 note tree leaves 1 bad [11] fixed 4
+121.9 note finish
+121.9 note time finish 42 ms
+122.1 note tree leaves 1 bad [11] fixed 4
+122.1 note finish
+122.1 note time finish 43 ms
+122.3 note tree leaves 1 bad [11] fixed 4
+122.3 note finish
+122.3 note time finish 42 ms
+122.5 note tree leaves 1 bad [11] fixed 4
+122.5 note finish
+122.5 note time absurdT 45 ms
+122.5 note time finish 73 ms
+122.7 note tree leaves 1 bad [11] fixed 4
+122.7 note finish
+122.8 note time finish 47 ms
+122.9 note tree leaves 1 bad [11] fixed 4
+122.9 note finish
+123.0 note time finish 42 ms
+123.1 note tree leaves 1 bad [11] fixed 4
+123.1 note finish
+123.1 note time finish 42 ms
+123.3 note tree leaves 1 bad [11] fixed 4
+123.3 note finish
+123.5 note tree leaves 1 bad [11] fixed 4
+123.5 note finish
+123.7 note tree leaves 1 bad [11] fixed 4
+123.7 note finish
+123.9 note tree leaves 1 bad [11] fixed 4
+123.9 note finish
+123.9 note time finish 42 ms
+124.1 note tree leaves 1 bad [11] fixed 4
+124.1 note finish
+124.3 note tree leaves 1 bad [11] fixed 4
+124.3 note finish
+124.3 note time finish 41 ms
+124.5 note tree leaves 1 bad [11] fixed 4
+124.5 note finish
+124.5 note time finish 44 ms
+124.7 note tree leaves 1 bad [11] fixed 4
+124.7 note finish
+124.7 note time finish 43 ms
+124.9 note tree leaves 1 bad [11] fixed 4
+124.9 note finish
+124.9 note time finish 43 ms
+125.1 note tree leaves 1 bad [11] fixed 4
+125.1 note finish
+125.1 note time finish 43 ms
+125.3 note tree leaves 1 bad [11] fixed 4
+125.3 note finish
+125.3 note time finish 42 ms
+125.5 note tree leaves 1 bad [11] fixed 4
+125.5 note finish
+125.5 note time finish 43 ms
+125.7 note tree leaves 1 bad [11] fixed 4
+125.7 note finish
+125.7 note time finish 43 ms
+125.9 note tree leaves 1 bad [11] fixed 4
+125.9 note finish
+125.9 note time finish 44 ms
+126.1 note tree leaves 1 bad [11] fixed 4
+126.1 note finish
+126.1 note time finish 43 ms
+126.3 note tree leaves 1 bad [11] fixed 4
+126.3 note finish
+126.3 note time finish 43 ms
+126.5 note tree leaves 1 bad [11] fixed 4
+126.5 note finish
+126.5 note time finish 43 ms
+126.7 note tree leaves 1 bad [11] fixed 4
+126.7 note finish
+126.7 note time finish 43 ms
+126.9 note tree leaves 1 bad [11] fixed 4
+126.9 note finish
+126.9 note time finish 44 ms
+127.1 note tree leaves 1 bad [11] fixed 4
+127.1 note finish
+127.1 note time finish 43 ms
+127.3 note tree leaves 1 bad [11] fixed 4
+127.3 note finish
+127.3 note time finish 43 ms
+127.5 note tree leaves 1 bad [11] fixed 4
+127.5 note finish
+127.5 note time finish 42 ms
+127.7 note tree leaves 1 bad [11] fixed 4
+127.7 note finish
+127.8 note time finish 41 ms
+127.9 note tree leaves 1 bad [11] fixed 4
+127.9 note finish
+128.0 note time finish 42 ms
+128.1 note tree leaves 1 bad [11] fixed 4
+128.1 note finish
+128.2 note time finish 41 ms
+128.3 note tree leaves 1 bad [11] fixed 4
+128.3 note finish
+128.4 note time finish 41 ms
+128.5 note tree leaves 1 bad [11] fixed 4
+128.5 note finish
+128.6 note time finish 42 ms
+128.8 note tree leaves 1 bad [11] fixed 4
+128.8 note finish
+128.8 note time finish 41 ms
+129.0 note tree leaves 1 bad [11] fixed 4
+129.0 note finish
+129.0 note time finish 43 ms
+129.2 note tree leaves 1 bad [11] fixed 4
+129.2 note finish
+129.2 note time finish 41 ms
+129.4 note tree leaves 1 bad [11] fixed 4
+129.4 note finish
+129.4 note time finish 41 ms
+129.6 note tree leaves 1 bad [11] fixed 4
+129.6 note finish
+129.6 note time finish 41 ms
+129.8 note tree leaves 1 bad [11] fixed 4
+129.8 note finish
+130.0 note tree leaves 1 bad [11] fixed 4
+130.0 note finish
+130.1 note time finish 47 ms
+130.3 note tree leaves 1 bad [11] fixed 4
+130.3 note finish
+130.3 note time finish 43 ms
+130.5 note tree leaves 1 bad [11] fixed 4
+130.5 note finish
+130.5 note time finish 44 ms
+130.7 note tree leaves 1 bad [11] fixed 4
+130.7 note finish
+130.7 note time finish 42 ms
+130.9 note tree leaves 1 bad [11] fixed 4
+130.9 note finish
+130.9 note time finish 42 ms
+131.1 note tree leaves 1 bad [11] fixed 4
+131.1 note finish
+131.2 note time finish 44 ms
+131.3 note tree leaves 1 bad [11] fixed 4
+131.3 note finish
+131.4 note time finish 43 ms
+131.6 note tree leaves 1 bad [11] fixed 4
+131.6 note finish
+131.6 note time finish 41 ms
+131.8 note tree leaves 1 bad [11] fixed 4
+131.8 note finish
+132.0 note tree leaves 1 bad [11] fixed 4
+132.0 note finish
+132.0 note time finish 41 ms
+132.2 note tree leaves 1 bad [11] fixed 4
+132.2 note finish
+132.3 note time finish 44 ms
+132.4 note tree leaves 1 bad [11] fixed 4
+132.4 note finish
+132.5 note time finish 43 ms
+132.7 note tree leaves 1 bad [11] fixed 4
+132.7 note finish
+132.7 note time finish 43 ms
+132.9 note tree leaves 1 bad [11] fixed 4
+132.9 note finish
+132.9 note time finish 42 ms
+133.1 note tree leaves 1 bad [11] fixed 4
+133.1 note finish
+133.1 note time finish 41 ms
+133.3 note tree leaves 1 bad [11] fixed 4
+133.3 note finish
+133.4 note time finish 44 ms
+133.5 note tree leaves 1 bad [11] fixed 4
+133.5 note finish
+133.6 note time finish 45 ms
+133.8 note tree leaves 1 bad [11] fixed 4
+133.8 note finish
+133.8 note time finish 44 ms
+134.0 note tree leaves 1 bad [11] fixed 4
+134.0 note finish
+134.0 note time finish 45 ms
+134.2 note tree leaves 1 bad [11] fixed 4
+134.2 note finish
+134.3 note time finish 48 ms
+134.5 note tree leaves 1 bad [11] fixed 4
+134.5 note finish
+134.5 note time finish 45 ms
+134.7 note tree leaves 1 bad [11] fixed 4
+134.7 note finish
+134.7 note time finish 44 ms
+134.9 note tree leaves 1 bad [11] fixed 4
+134.9 note finish
+135.0 note time finish 44 ms
+138.2 note time search 2543 ms
+138.2 note tree leaves 322 bad [9] fixed 3
+138.2 note split
+138.2 note tree leaves 1 bad [11] fixed 4
+138.2 note finish
+138.3 note tree leaves 1 bad [11] fixed 4
+138.3 note finish
+138.4 note tree leaves 1 bad [11] fixed 4
+138.4 note finish
+138.5 note tree leaves 1 bad [11] fixed 4
+138.5 note finish
+138.6 note tree leaves 1 bad [11] fixed 4
+138.6 note finish
+138.7 note tree leaves 1 bad [11] fixed 4
+138.7 note finish
+138.7 note tree leaves 1 bad [11] fixed 4
+138.7 note finish
+138.8 note tree leaves 1 bad [11] fixed 4
+138.8 note finish
+138.9 note tree leaves 1 bad [11] fixed 4
+138.9 note finish
+139.0 note tree leaves 1 bad [11] fixed 4
+139.0 note finish
+139.1 note tree leaves 1 bad [11] fixed 4
+139.1 note finish
+139.2 note tree leaves 1 bad [11] fixed 4
+139.2 note finish
+139.2 note tree leaves 1 bad [11] fixed 4
+139.2 note finish
+139.3 note tree leaves 1 bad [11] fixed 4
+139.3 note finish
+139.4 note tree leaves 1 bad [11] fixed 4
+139.4 note finish
+139.5 note tree leaves 1 bad [11] fixed 4
+139.5 note finish
+139.6 note tree leaves 1 bad [11] fixed 4
+139.6 note finish
+139.7 note tree leaves 1 bad [11] fixed 4
+139.7 note finish
+139.8 note tree leaves 1 bad [11] fixed 4
+139.8 note finish
+139.9 note tree leaves 1 bad [11] fixed 4
+139.9 note finish
+140.0 note tree leaves 1 bad [11] fixed 4
+140.0 note finish
+140.1 note tree leaves 1 bad [11] fixed 4
+140.1 note finish
+140.1 note tree leaves 1 bad [11] fixed 4
+140.1 note finish
+140.2 note tree leaves 1 bad [11] fixed 4
+140.2 note finish
+140.3 note tree leaves 1 bad [11] fixed 4
+140.3 note finish
+140.4 note tree leaves 1 bad [11] fixed 4
+140.4 note finish
+140.5 note tree leaves 1 bad [11] fixed 4
+140.5 note finish
+140.6 note tree leaves 1 bad [11] fixed 4
+140.6 note finish
+140.7 note tree leaves 1 bad [11] fixed 4
+140.7 note finish
+140.8 note tree leaves 1 bad [11] fixed 4
+140.8 note finish
+140.9 note tree leaves 1 bad [11] fixed 4
+140.9 note finish
+141.0 note tree leaves 1 bad [11] fixed 4
+141.0 note finish
+141.1 note tree leaves 1 bad [11] fixed 4
+141.1 note finish
+141.2 note tree leaves 1 bad [11] fixed 4
+141.2 note finish
+141.3 note tree leaves 1 bad [11] fixed 4
+141.3 note finish
+141.4 note tree leaves 1 bad [11] fixed 4
+141.4 note finish
+141.5 note tree leaves 1 bad [11] fixed 4
+141.5 note finish
+141.5 note time finish 42 ms
+141.6 note tree leaves 1 bad [11] fixed 4
+141.6 note finish
+141.7 note tree leaves 1 bad [11] fixed 4
+141.7 note finish
+141.8 note tree leaves 1 bad [11] fixed 4
+141.8 note finish
+141.9 note tree leaves 1 bad [11] fixed 4
+141.9 note finish
+142.0 note tree leaves 1 bad [11] fixed 4
+142.0 note finish
+142.1 note tree leaves 1 bad [11] fixed 4
+142.1 note finish
+142.2 note tree leaves 1 bad [11] fixed 4
+142.2 note finish
+142.3 note tree leaves 1 bad [11] fixed 4
+142.3 note finish
+142.4 note tree leaves 1 bad [11] fixed 4
+142.4 note finish
+142.5 note tree leaves 1 bad [11] fixed 4
+142.5 note finish
+142.6 note time finish 41 ms
+142.6 note tree leaves 1 bad [11] fixed 4
+142.6 note finish
+142.8 note tree leaves 1 bad [11] fixed 4
+142.8 note finish
+142.9 note tree leaves 1 bad [11] fixed 4
+142.9 note finish
+143.0 note tree leaves 1 bad [11] fixed 4
+143.0 note finish
+143.1 note tree leaves 1 bad [11] fixed 4
+143.1 note finish
+143.2 note tree leaves 1 bad [11] fixed 4
+143.2 note finish
+143.3 note tree leaves 1 bad [11] fixed 4
+143.3 note finish
+143.4 note tree leaves 1 bad [11] fixed 4
+143.4 note finish
+143.5 note tree leaves 1 bad [11] fixed 4
+143.5 note finish
+143.6 note tree leaves 1 bad [11] fixed 4
+143.6 note finish
+143.7 note time finish 41 ms
+143.7 note tree leaves 1 bad [11] fixed 4
+143.7 note finish
+143.8 note tree leaves 1 bad [11] fixed 4
+143.8 note finish
+144.0 note tree leaves 1 bad [11] fixed 4
+144.0 note finish
+144.1 note tree leaves 1 bad [11] fixed 4
+144.1 note finish
+144.2 note tree leaves 1 bad [11] fixed 4
+144.2 note finish
+144.3 note tree leaves 1 bad [11] fixed 4
+144.3 note finish
+144.4 note tree leaves 1 bad [11] fixed 4
+144.4 note finish
+144.5 note tree leaves 1 bad [11] fixed 4
+144.5 note finish
+144.6 note tree leaves 1 bad [11] fixed 4
+144.6 note finish
+144.8 note tree leaves 1 bad [11] fixed 4
+144.8 note finish
+144.9 note tree leaves 1 bad [11] fixed 4
+144.9 note finish
+145.0 note tree leaves 1 bad [11] fixed 4
+145.0 note finish
+145.1 note tree leaves 1 bad [11] fixed 4
+145.1 note finish
+145.2 note tree leaves 1 bad [11] fixed 4
+145.2 note finish
+145.4 note tree leaves 1 bad [11] fixed 4
+145.4 note finish
+145.5 note tree leaves 1 bad [11] fixed 4
+145.5 note finish
+145.6 note tree leaves 1 bad [11] fixed 4
+145.6 note finish
+145.7 note tree leaves 1 bad [11] fixed 4
+145.7 note finish
+145.8 note tree leaves 1 bad [11] fixed 4
+145.8 note finish
+146.0 note tree leaves 1 bad [11] fixed 4
+146.0 note finish
+146.1 note tree leaves 1 bad [11] fixed 4
+146.1 note finish
+146.2 note tree leaves 1 bad [11] fixed 4
+146.2 note finish
+146.3 note tree leaves 1 bad [11] fixed 4
+146.3 note finish
+146.4 note tree leaves 1 bad [11] fixed 4
+146.4 note finish
+146.6 note tree leaves 1 bad [11] fixed 4
+146.6 note finish
+146.7 note tree leaves 1 bad [11] fixed 4
+146.7 note finish
+146.8 note tree leaves 1 bad [11] fixed 4
+146.8 note finish
+147.0 note tree leaves 1 bad [11] fixed 4
+147.0 note finish
+147.1 note tree leaves 1 bad [11] fixed 4
+147.1 note finish
+147.2 note tree leaves 1 bad [11] fixed 4
+147.2 note finish
+147.3 note tree leaves 1 bad [11] fixed 4
+147.3 note finish
+147.5 note tree leaves 1 bad [11] fixed 4
+147.5 note finish
+147.6 note tree leaves 1 bad [11] fixed 4
+147.6 note finish
+147.7 note tree leaves 1 bad [11] fixed 4
+147.7 note finish
+147.8 note tree leaves 1 bad [11] fixed 4
+147.8 note finish
+148.0 note tree leaves 1 bad [11] fixed 4
+148.0 note finish
+148.1 note tree leaves 1 bad [11] fixed 4
+148.1 note finish
+148.2 note tree leaves 1 bad [11] fixed 4
+148.2 note finish
+148.4 note tree leaves 1 bad [11] fixed 4
+148.4 note finish
+148.4 note time finish 41 ms
+148.5 note tree leaves 1 bad [11] fixed 4
+148.5 note finish
+148.6 note tree leaves 1 bad [11] fixed 4
+148.6 note finish
+148.8 note tree leaves 1 bad [11] fixed 4
+148.8 note finish
+148.9 note tree leaves 1 bad [11] fixed 4
+148.9 note finish
+149.0 note tree leaves 1 bad [11] fixed 4
+149.0 note finish
+149.2 note tree leaves 1 bad [11] fixed 4
+149.2 note finish
+149.2 note time finish 43 ms
+149.3 note tree leaves 1 bad [11] fixed 4
+149.3 note finish
+149.5 note tree leaves 1 bad [11] fixed 4
+149.5 note finish
+149.6 note tree leaves 1 bad [11] fixed 4
+149.6 note finish
+149.7 note tree leaves 1 bad [11] fixed 4
+149.7 note finish
+149.9 note tree leaves 1 bad [11] fixed 4
+149.9 note finish
+149.9 note time finish 41 ms
+150.0 note tree leaves 1 bad [11] fixed 4
+150.0 note finish
+150.2 note tree leaves 1 bad [11] fixed 4
+150.2 note finish
+150.3 note tree leaves 1 bad [11] fixed 4
+150.3 note finish
+150.4 note tree leaves 1 bad [11] fixed 4
+150.4 note finish
+150.6 note tree leaves 1 bad [11] fixed 4
+150.6 note finish
+150.7 note tree leaves 1 bad [11] fixed 4
+150.7 note finish
+150.8 note tree leaves 1 bad [11] fixed 4
+150.8 note finish
+151.0 note tree leaves 1 bad [11] fixed 4
+151.0 note finish
+151.0 note time finish 41 ms
+151.1 note tree leaves 1 bad [11] fixed 4
+151.1 note finish
+151.3 note tree leaves 1 bad [11] fixed 4
+151.3 note finish
+151.4 note tree leaves 1 bad [11] fixed 4
+151.4 note finish
+151.6 note tree leaves 1 bad [11] fixed 4
+151.6 note finish
+151.7 note tree leaves 1 bad [11] fixed 4
+151.7 note finish
+151.9 note tree leaves 1 bad [11] fixed 4
+151.9 note finish
+152.0 note tree leaves 1 bad [11] fixed 4
+152.0 note finish
+152.1 note time finish 41 ms
+152.2 note tree leaves 1 bad [11] fixed 4
+152.2 note finish
+152.2 note time finish 41 ms
+152.3 note tree leaves 1 bad [11] fixed 4
+152.3 note finish
+152.5 note tree leaves 1 bad [11] fixed 4
+152.5 note finish
+152.6 note tree leaves 1 bad [11] fixed 4
+152.6 note finish
+152.8 note tree leaves 1 bad [11] fixed 4
+152.8 note finish
+152.9 note tree leaves 1 bad [11] fixed 4
+152.9 note finish
+153.1 note tree leaves 1 bad [11] fixed 4
+153.1 note finish
+153.1 note time finish 41 ms
+153.2 note tree leaves 1 bad [11] fixed 4
+153.2 note finish
+153.4 note tree leaves 1 bad [11] fixed 4
+153.4 note finish
+153.5 note tree leaves 1 bad [11] fixed 4
+153.5 note finish
+153.7 note tree leaves 1 bad [11] fixed 4
+153.7 note finish
+153.8 note tree leaves 1 bad [11] fixed 4
+153.8 note finish
+154.0 note tree leaves 1 bad [11] fixed 4
+154.0 note finish
+154.1 note tree leaves 1 bad [11] fixed 4
+154.1 note finish
+154.2 note time finish 41 ms
+154.3 note tree leaves 1 bad [11] fixed 4
+154.3 note finish
+154.4 note tree leaves 1 bad [11] fixed 4
+154.4 note finish
+154.6 note tree leaves 1 bad [11] fixed 4
+154.6 note finish
+154.8 note tree leaves 1 bad [11] fixed 4
+154.8 note finish
+154.9 note tree leaves 1 bad [11] fixed 4
+154.9 note finish
+155.1 note tree leaves 1 bad [11] fixed 4
+155.1 note finish
+155.2 note tree leaves 1 bad [11] fixed 4
+155.2 note finish
+155.4 note tree leaves 1 bad [11] fixed 4
+155.4 note finish
+155.6 note tree leaves 1 bad [11] fixed 4
+155.6 note finish
+155.7 note tree leaves 1 bad [11] fixed 4
+155.7 note finish
+155.9 note tree leaves 1 bad [11] fixed 4
+155.9 note finish
+156.0 note tree leaves 1 bad [11] fixed 4
+156.0 note finish
+156.1 note time finish 44 ms
+156.2 note tree leaves 1 bad [11] fixed 4
+156.2 note finish
+156.2 note time finish 42 ms
+156.4 note tree leaves 1 bad [11] fixed 4
+156.4 note finish
+156.5 note tree leaves 1 bad [11] fixed 4
+156.5 note finish
+156.7 note tree leaves 1 bad [11] fixed 4
+156.7 note finish
+156.9 note tree leaves 1 bad [11] fixed 4
+156.9 note finish
+157.0 note tree leaves 1 bad [11] fixed 4
+157.0 note finish
+157.2 note tree leaves 1 bad [11] fixed 4
+157.2 note finish
+157.2 note time finish 42 ms
+157.4 note tree leaves 1 bad [11] fixed 4
+157.4 note finish
+157.5 note tree leaves 1 bad [11] fixed 4
+157.5 note finish
+157.7 note tree leaves 1 bad [11] fixed 4
+157.7 note finish
+157.9 note tree leaves 1 bad [11] fixed 4
+157.9 note finish
+158.0 note tree leaves 1 bad [11] fixed 4
+158.0 note finish
+158.2 note tree leaves 1 bad [11] fixed 4
+158.2 note finish
+158.4 note tree leaves 1 bad [11] fixed 4
+158.4 note finish
+158.5 note tree leaves 1 bad [11] fixed 4
+158.5 note finish
+158.7 note tree leaves 1 bad [11] fixed 4
+158.7 note finish
+158.9 note tree leaves 1 bad [11] fixed 4
+158.9 note finish
+159.1 note tree leaves 1 bad [11] fixed 4
+159.1 note finish
+159.2 note tree leaves 1 bad [11] fixed 4
+159.2 note finish
+159.4 note tree leaves 1 bad [11] fixed 4
+159.4 note finish
+159.4 note time finish 41 ms
+159.6 note tree leaves 1 bad [11] fixed 4
+159.6 note finish
+159.6 note time finish 42 ms
+159.7 note tree leaves 1 bad [11] fixed 4
+159.7 note finish
+159.8 note time finish 42 ms
+159.9 note tree leaves 1 bad [11] fixed 4
+159.9 note finish
+160.0 note time finish 41 ms
+160.1 note tree leaves 1 bad [11] fixed 4
+160.1 note finish
+160.1 note time finish 42 ms
+160.3 note tree leaves 1 bad [11] fixed 4
+160.3 note finish
+160.3 note time finish 41 ms
+160.4 note tree leaves 1 bad [11] fixed 4
+160.4 note finish
+160.5 note time finish 42 ms
+160.6 note tree leaves 1 bad [11] fixed 4
+160.6 note finish
+160.7 note time finish 42 ms
+160.8 note tree leaves 1 bad [11] fixed 4
+160.8 note finish
+160.8 note time finish 42 ms
+161.0 note tree leaves 1 bad [11] fixed 4
+161.0 note finish
+161.0 note time finish 42 ms
+161.2 note tree leaves 1 bad [11] fixed 4
+161.2 note finish
+161.2 note time finish 42 ms
+161.3 note tree leaves 1 bad [11] fixed 4
+161.3 note finish
+161.4 note time finish 43 ms
+161.5 note tree leaves 1 bad [11] fixed 4
+161.5 note finish
+161.6 note time finish 42 ms
+161.7 note tree leaves 1 bad [11] fixed 4
+161.7 note finish
+161.7 note time finish 41 ms
+161.9 note tree leaves 1 bad [11] fixed 4
+161.9 note finish
+161.9 note time finish 41 ms
+162.1 note tree leaves 1 bad [11] fixed 4
+162.1 note finish
+162.3 note tree leaves 1 bad [11] fixed 4
+162.3 note finish
+162.4 note tree leaves 1 bad [11] fixed 4
+162.4 note finish
+162.5 note time finish 43 ms
+162.6 note tree leaves 1 bad [11] fixed 4
+162.6 note finish
+162.7 note time finish 41 ms
+162.8 note tree leaves 1 bad [11] fixed 4
+162.8 note finish
+163.0 note tree leaves 1 bad [11] fixed 4
+163.0 note finish
+163.0 note time finish 41 ms
+163.2 note tree leaves 1 bad [11] fixed 4
+163.2 note finish
+163.4 note tree leaves 1 bad [11] fixed 4
+163.4 note finish
+163.6 note tree leaves 1 bad [11] fixed 4
+163.6 note finish
+163.6 note time finish 41 ms
+163.7 note tree leaves 1 bad [11] fixed 4
+163.7 note finish
+163.9 note tree leaves 1 bad [11] fixed 4
+163.9 note finish
+164.1 note tree leaves 1 bad [11] fixed 4
+164.1 note finish
+164.2 note time finish 41 ms
+164.3 note tree leaves 1 bad [11] fixed 4
+164.3 note finish
+164.5 note tree leaves 1 bad [11] fixed 4
+164.5 note finish
+164.6 note time finish 44 ms
+164.7 note tree leaves 1 bad [11] fixed 4
+164.7 note finish
+164.7 note time finish 41 ms
+164.9 note tree leaves 1 bad [11] fixed 4
+164.9 note finish
+165.1 note tree leaves 1 bad [11] fixed 4
+165.1 note finish
+165.3 note tree leaves 1 bad [11] fixed 4
+165.3 note finish
+165.5 note tree leaves 1 bad [11] fixed 4
+165.5 note finish
+165.7 note tree leaves 1 bad [11] fixed 4
+165.7 note finish
+165.7 note time finish 41 ms
+165.9 note tree leaves 1 bad [11] fixed 4
+165.9 note finish
+166.1 note tree leaves 1 bad [11] fixed 4
+166.1 note finish
+166.1 note time finish 41 ms
+166.3 note tree leaves 1 bad [11] fixed 4
+166.3 note finish
+166.5 note tree leaves 1 bad [11] fixed 4
+166.5 note finish
+166.5 note time finish 41 ms
+166.7 note tree leaves 1 bad [11] fixed 4
+166.7 note finish
+166.7 note time finish 43 ms
+166.9 note tree leaves 1 bad [11] fixed 4
+166.9 note finish
+166.9 note time finish 42 ms
+167.1 note tree leaves 1 bad [11] fixed 4
+167.1 note finish
+167.3 note tree leaves 1 bad [11] fixed 4
+167.3 note finish
+167.3 note time finish 42 ms
+167.5 note tree leaves 1 bad [11] fixed 4
+167.5 note finish
+167.5 note time finish 41 ms
+167.7 note tree leaves 1 bad [11] fixed 4
+167.7 note finish
+167.7 note time finish 44 ms
+167.9 note tree leaves 1 bad [11] fixed 4
+167.9 note finish
+167.9 note time finish 43 ms
+168.1 note tree leaves 1 bad [11] fixed 4
+168.1 note finish
+168.1 note time finish 42 ms
+168.3 note tree leaves 1 bad [11] fixed 4
+168.3 note finish
+168.3 note time finish 42 ms
+168.5 note tree leaves 1 bad [11] fixed 4
+168.5 note finish
+168.5 note time finish 42 ms
+168.7 note tree leaves 1 bad [11] fixed 4
+168.7 note finish
+168.7 note time finish 45 ms
+168.9 note tree leaves 1 bad [11] fixed 4
+168.9 note finish
+168.9 note time finish 41 ms
+169.1 note tree leaves 1 bad [11] fixed 4
+169.1 note finish
+169.1 note time finish 41 ms
+169.3 note tree leaves 1 bad [11] fixed 4
+169.3 note finish
+169.3 note time finish 41 ms
+169.5 note tree leaves 1 bad [11] fixed 4
+169.5 note finish
+169.5 note time finish 41 ms
+169.7 note tree leaves 1 bad [11] fixed 4
+169.7 note finish
+169.7 note time finish 44 ms
+169.9 note tree leaves 1 bad [11] fixed 4
+169.9 note finish
+170.0 note time finish 41 ms
+170.1 note tree leaves 1 bad [11] fixed 4
+170.1 note finish
+170.2 note time finish 41 ms
+170.3 note tree leaves 1 bad [11] fixed 4
+170.3 note finish
+170.4 note time finish 41 ms
+170.5 note tree leaves 1 bad [11] fixed 4
+170.5 note finish
+170.6 note time finish 41 ms
+170.7 note tree leaves 1 bad [11] fixed 4
+170.7 note finish
+170.8 note time finish 44 ms
+171.0 note tree leaves 1 bad [11] fixed 4
+171.0 note finish
+171.0 note time finish 41 ms
+171.2 note tree leaves 1 bad [11] fixed 4
+171.2 note finish
+171.2 note time finish 42 ms
+171.4 note tree leaves 1 bad [11] fixed 4
+171.4 note finish
+171.4 note time finish 42 ms
+171.6 note tree leaves 1 bad [11] fixed 4
+171.6 note finish
+171.6 note time finish 41 ms
+171.8 note tree leaves 1 bad [11] fixed 4
+171.8 note finish
+171.9 note time finish 45 ms
+172.0 note tree leaves 1 bad [11] fixed 4
+172.0 note finish
+172.1 note time finish 43 ms
+172.2 note tree leaves 1 bad [11] fixed 4
+172.2 note finish
+172.3 note time finish 41 ms
+172.5 note tree leaves 1 bad [11] fixed 4
+172.5 note finish
+172.5 note time finish 42 ms
+172.7 note tree leaves 1 bad [11] fixed 4
+172.7 note finish
+172.7 note time finish 41 ms
+172.9 note tree leaves 1 bad [11] fixed 4
+172.9 note finish
+172.9 note time finish 45 ms
+173.1 note tree leaves 1 bad [11] fixed 4
+173.1 note finish
+173.2 note time finish 42 ms
+173.3 note tree leaves 1 bad [11] fixed 4
+173.3 note finish
+173.4 note time finish 43 ms
+173.5 note tree leaves 1 bad [11] fixed 4
+173.5 note finish
+173.6 note time finish 42 ms
+173.8 note tree leaves 1 bad [11] fixed 4
+173.8 note finish
+173.8 note time finish 41 ms
+174.0 note tree leaves 1 bad [11] fixed 4
+174.0 note finish
+174.0 note time finish 44 ms
+174.2 note tree leaves 1 bad [11] fixed 4
+174.2 note finish
+174.2 note time finish 43 ms
+174.4 note tree leaves 1 bad [11] fixed 4
+174.4 note finish
+174.5 note time finish 42 ms
+174.6 note tree leaves 1 bad [11] fixed 4
+174.6 note finish
+174.7 note time finish 42 ms
+174.9 note tree leaves 1 bad [11] fixed 4
+174.9 note finish
+174.9 note time finish 41 ms
+175.1 note tree leaves 1 bad [11] fixed 4
+175.1 note finish
+175.1 note time finish 42 ms
+175.3 note tree leaves 1 bad [11] fixed 4
+175.3 note finish
+175.4 note time finish 43 ms
+175.5 note tree leaves 1 bad [11] fixed 4
+175.5 note finish
+175.6 note time finish 42 ms
+175.8 note tree leaves 1 bad [11] fixed 4
+175.8 note finish
+175.8 note time finish 42 ms
+176.0 note tree leaves 1 bad [11] fixed 4
+176.0 note finish
+176.0 note time finish 47 ms
+176.2 note tree leaves 1 bad [11] fixed 4
+176.2 note finish
+176.3 note time finish 44 ms
+176.4 note tree leaves 1 bad [11] fixed 4
+176.4 note finish
+176.5 note time finish 43 ms
+176.7 note tree leaves 1 bad [11] fixed 4
+176.7 note finish
+176.7 note time finish 42 ms
+176.9 note tree leaves 1 bad [11] fixed 4
+176.9 note finish
+177.0 note time finish 42 ms
+177.1 note tree leaves 1 bad [11] fixed 4
+177.1 note finish
+177.2 note time finish 44 ms
+180.4 note time search 2540 ms
+180.4 note tree leaves 322 bad [9] fixed 3
+180.4 note split
+180.5 note tree leaves 1 bad [11] fixed 4
+180.5 note finish
+180.5 note tree leaves 1 bad [11] fixed 4
+180.5 note finish
+180.6 note tree leaves 1 bad [11] fixed 4
+180.6 note finish
+180.7 note tree leaves 1 bad [11] fixed 4
+180.7 note finish
+180.8 note tree leaves 1 bad [11] fixed 4
+180.8 note finish
+180.9 note tree leaves 1 bad [11] fixed 4
+180.9 note finish
+180.9 note tree leaves 1 bad [11] fixed 4
+180.9 note finish
+181.0 note tree leaves 1 bad [11] fixed 4
+181.0 note finish
+181.1 note tree leaves 1 bad [11] fixed 4
+181.1 note finish
+181.2 note tree leaves 1 bad [11] fixed 4
+181.2 note finish
+181.3 note tree leaves 1 bad [11] fixed 4
+181.3 note finish
+181.4 note tree leaves 1 bad [11] fixed 4
+181.4 note finish
+181.5 note tree leaves 1 bad [11] fixed 4
+181.5 note finish
+181.6 note tree leaves 1 bad [11] fixed 4
+181.6 note finish
+181.6 note tree leaves 1 bad [11] fixed 4
+181.6 note finish
+181.7 note tree leaves 1 bad [11] fixed 4
+181.7 note finish
+181.8 note tree leaves 1 bad [11] fixed 4
+181.8 note finish
+181.9 note tree leaves 1 bad [11] fixed 4
+181.9 note finish
+182.0 note tree leaves 1 bad [11] fixed 4
+182.0 note finish
+182.1 note tree leaves 1 bad [11] fixed 4
+182.1 note finish
+182.2 note tree leaves 1 bad [11] fixed 4
+182.2 note finish
+182.3 note tree leaves 1 bad [11] fixed 4
+182.3 note finish
+182.4 note tree leaves 1 bad [11] fixed 4
+182.4 note finish
+182.5 note tree leaves 1 bad [11] fixed 4
+182.5 note finish
+182.6 note tree leaves 1 bad [11] fixed 4
+182.6 note finish
+182.7 note tree leaves 1 bad [11] fixed 4
+182.7 note finish
+182.7 note tree leaves 1 bad [11] fixed 4
+182.7 note finish
+182.8 note tree leaves 1 bad [11] fixed 4
+182.8 note finish
+182.9 note tree leaves 1 bad [11] fixed 4
+182.9 note finish
+183.0 note tree leaves 1 bad [11] fixed 4
+183.0 note finish
+183.1 note tree leaves 1 bad [11] fixed 4
+183.1 note finish
+183.2 note tree leaves 1 bad [11] fixed 4
+183.2 note finish
+183.3 note tree leaves 1 bad [11] fixed 4
+183.3 note finish
+183.4 note tree leaves 1 bad [11] fixed 4
+183.4 note finish
+183.5 note tree leaves 1 bad [11] fixed 4
+183.5 note finish
+183.6 note tree leaves 1 bad [11] fixed 4
+183.6 note finish
+183.7 note tree leaves 1 bad [11] fixed 4
+183.7 note finish
+183.8 note tree leaves 1 bad [11] fixed 4
+183.8 note finish
+183.9 note tree leaves 1 bad [11] fixed 4
+183.9 note finish
+184.0 note tree leaves 1 bad [11] fixed 4
+184.0 note finish
+184.1 note tree leaves 1 bad [11] fixed 4
+184.1 note finish
+184.2 note tree leaves 1 bad [11] fixed 4
+184.2 note finish
+184.3 note tree leaves 1 bad [11] fixed 4
+184.3 note finish
+184.4 note tree leaves 1 bad [11] fixed 4
+184.4 note finish
+184.5 note tree leaves 1 bad [11] fixed 4
+184.5 note finish
+184.6 note tree leaves 1 bad [11] fixed 4
+184.6 note finish
+184.7 note tree leaves 1 bad [11] fixed 4
+184.7 note finish
+184.8 note tree leaves 1 bad [11] fixed 4
+184.8 note finish
+185.0 note tree leaves 1 bad [11] fixed 4
+185.0 note finish
+185.1 note tree leaves 1 bad [11] fixed 4
+185.1 note finish
+185.2 note tree leaves 1 bad [11] fixed 4
+185.2 note finish
+185.3 note tree leaves 1 bad [11] fixed 4
+185.3 note finish
+185.4 note tree leaves 1 bad [11] fixed 4
+185.4 note finish
+185.5 note tree leaves 1 bad [11] fixed 4
+185.5 note finish
+185.6 note tree leaves 1 bad [11] fixed 4
+185.6 note finish
+185.7 note tree leaves 1 bad [11] fixed 4
+185.7 note finish
+185.8 note tree leaves 1 bad [11] fixed 4
+185.8 note finish
+185.9 note tree leaves 1 bad [11] fixed 4
+185.9 note finish
+186.0 note tree leaves 1 bad [11] fixed 4
+186.0 note finish
+186.2 note tree leaves 1 bad [11] fixed 4
+186.2 note finish
+186.3 note tree leaves 1 bad [11] fixed 4
+186.3 note finish
+186.4 note tree leaves 1 bad [11] fixed 4
+186.4 note finish
+186.5 note tree leaves 1 bad [11] fixed 4
+186.5 note finish
+186.6 note tree leaves 1 bad [11] fixed 4
+186.6 note finish
+186.7 note tree leaves 1 bad [11] fixed 4
+186.7 note finish
+186.8 note tree leaves 1 bad [11] fixed 4
+186.8 note finish
+187.0 note tree leaves 1 bad [11] fixed 4
+187.0 note finish
+187.1 note tree leaves 1 bad [11] fixed 4
+187.1 note finish
+187.2 note tree leaves 1 bad [11] fixed 4
+187.2 note finish
+187.3 note tree leaves 1 bad [11] fixed 4
+187.3 note finish
+187.4 note tree leaves 1 bad [11] fixed 4
+187.4 note finish
+187.6 note tree leaves 1 bad [11] fixed 4
+187.6 note finish
+187.7 note tree leaves 1 bad [11] fixed 4
+187.7 note finish
+187.8 note tree leaves 1 bad [11] fixed 4
+187.8 note finish
+187.9 note tree leaves 1 bad [11] fixed 4
+187.9 note finish
+188.0 note tree leaves 1 bad [11] fixed 4
+188.0 note finish
+188.2 note tree leaves 1 bad [11] fixed 4
+188.2 note finish
+188.3 note tree leaves 1 bad [11] fixed 4
+188.3 note finish
+188.4 note tree leaves 1 bad [11] fixed 4
+188.4 note finish
+188.5 note tree leaves 1 bad [11] fixed 4
+188.5 note finish
+188.7 note tree leaves 1 bad [11] fixed 4
+188.7 note finish
+188.8 note tree leaves 1 bad [11] fixed 4
+188.8 note finish
+188.9 note tree leaves 1 bad [11] fixed 4
+188.9 note finish
+189.0 note tree leaves 1 bad [11] fixed 4
+189.0 note finish
+189.2 note tree leaves 1 bad [11] fixed 4
+189.2 note finish
+189.3 note tree leaves 1 bad [11] fixed 4
+189.3 note finish
+189.4 note tree leaves 1 bad [11] fixed 4
+189.4 note finish
+189.5 note tree leaves 1 bad [11] fixed 4
+189.5 note finish
+189.7 note tree leaves 1 bad [11] fixed 4
+189.7 note finish
+189.8 note tree leaves 1 bad [11] fixed 4
+189.8 note finish
+189.9 note tree leaves 1 bad [11] fixed 4
+189.9 note finish
+190.1 note tree leaves 1 bad [11] fixed 4
+190.1 note finish
+190.2 note tree leaves 1 bad [11] fixed 4
+190.2 note finish
+190.3 note tree leaves 1 bad [11] fixed 4
+190.3 note finish
+190.4 note tree leaves 1 bad [11] fixed 4
+190.4 note finish
+190.6 note tree leaves 1 bad [11] fixed 4
+190.6 note finish
+190.7 note tree leaves 1 bad [11] fixed 4
+190.7 note finish
+190.8 note tree leaves 1 bad [11] fixed 4
+190.8 note finish
+191.0 note tree leaves 1 bad [11] fixed 4
+191.0 note finish
+191.1 note tree leaves 1 bad [11] fixed 4
+191.1 note finish
+191.2 note tree leaves 1 bad [11] fixed 4
+191.2 note finish
+191.4 note tree leaves 1 bad [11] fixed 4
+191.4 note finish
+191.5 note tree leaves 1 bad [11] fixed 4
+191.5 note finish
+191.7 note tree leaves 1 bad [11] fixed 4
+191.7 note finish
+191.8 note tree leaves 1 bad [11] fixed 4
+191.8 note finish
+191.9 note tree leaves 1 bad [11] fixed 4
+191.9 note finish
+192.1 note tree leaves 1 bad [11] fixed 4
+192.1 note finish
+192.2 note tree leaves 1 bad [11] fixed 4
+192.2 note finish
+192.3 note tree leaves 1 bad [11] fixed 4
+192.3 note finish
+192.5 note tree leaves 1 bad [11] fixed 4
+192.5 note finish
+192.6 note tree leaves 1 bad [11] fixed 4
+192.6 note finish
+192.8 note tree leaves 1 bad [11] fixed 4
+192.8 note finish
+192.9 note tree leaves 1 bad [11] fixed 4
+192.9 note finish
+193.1 note tree leaves 1 bad [11] fixed 4
+193.1 note finish
+193.2 note tree leaves 1 bad [11] fixed 4
+193.2 note finish
+193.3 note tree leaves 1 bad [11] fixed 4
+193.3 note finish
+193.5 note tree leaves 1 bad [11] fixed 4
+193.5 note finish
+193.6 note tree leaves 1 bad [11] fixed 4
+193.6 note finish
+193.8 note tree leaves 1 bad [11] fixed 4
+193.8 note finish
+193.9 note tree leaves 1 bad [11] fixed 4
+193.9 note finish
+194.1 note tree leaves 1 bad [11] fixed 4
+194.1 note finish
+194.2 note tree leaves 1 bad [11] fixed 4
+194.2 note finish
+194.3 note time finish 41 ms
+194.4 note tree leaves 1 bad [11] fixed 4
+194.4 note finish
+194.5 note tree leaves 1 bad [11] fixed 4
+194.5 note finish
+194.7 note tree leaves 1 bad [11] fixed 4
+194.7 note finish
+194.8 note tree leaves 1 bad [11] fixed 4
+194.8 note finish
+195.0 note tree leaves 1 bad [11] fixed 4
+195.0 note finish
+195.0 note time finish 41 ms
+195.1 note tree leaves 1 bad [11] fixed 4
+195.1 note finish
+195.3 note tree leaves 1 bad [11] fixed 4
+195.3 note finish
+195.4 note tree leaves 1 bad [11] fixed 4
+195.4 note finish
+195.6 note tree leaves 1 bad [11] fixed 4
+195.6 note finish
+195.7 note tree leaves 1 bad [11] fixed 4
+195.7 note finish
+195.9 note tree leaves 1 bad [11] fixed 4
+195.9 note finish
+196.0 note tree leaves 1 bad [11] fixed 4
+196.0 note finish
+196.2 note tree leaves 1 bad [11] fixed 4
+196.2 note finish
+196.3 note tree leaves 1 bad [11] fixed 4
+196.3 note finish
+196.4 note time finish 41 ms
+196.5 note tree leaves 1 bad [11] fixed 4
+196.5 note finish
+196.5 note time finish 42 ms
+196.7 note tree leaves 1 bad [11] fixed 4
+196.7 note finish
+196.7 note time finish 41 ms
+196.8 note tree leaves 1 bad [11] fixed 4
+196.8 note finish
+196.8 note time finish 41 ms
+197.0 note tree leaves 1 bad [11] fixed 4
+197.0 note finish
+197.0 note time finish 41 ms
+197.1 note tree leaves 1 bad [11] fixed 4
+197.1 note finish
+197.2 note time finish 41 ms
+197.3 note tree leaves 1 bad [11] fixed 4
+197.3 note finish
+197.3 note time finish 41 ms
+197.4 note tree leaves 1 bad [11] fixed 4
+197.4 note finish
+197.5 note time finish 41 ms
+197.6 note tree leaves 1 bad [11] fixed 4
+197.6 note finish
+197.6 note time finish 41 ms
+197.8 note tree leaves 1 bad [11] fixed 4
+197.8 note finish
+197.8 note time finish 41 ms
+197.9 note tree leaves 1 bad [11] fixed 4
+197.9 note finish
+198.0 note time finish 42 ms
+198.1 note tree leaves 1 bad [11] fixed 4
+198.1 note finish
+198.2 note tree leaves 1 bad [11] fixed 4
+198.2 note finish
+198.3 note time finish 41 ms
+198.4 note tree leaves 1 bad [11] fixed 4
+198.4 note finish
+198.4 note time finish 41 ms
+198.6 note tree leaves 1 bad [11] fixed 4
+198.6 note finish
+198.6 note time finish 42 ms
+198.7 note tree leaves 1 bad [11] fixed 4
+198.7 note finish
+198.8 note time finish 42 ms
+198.9 note tree leaves 1 bad [11] fixed 4
+198.9 note finish
+198.9 note time finish 41 ms
+199.1 note tree leaves 1 bad [11] fixed 4
+199.1 note finish
+199.1 note time finish 41 ms
+199.2 note tree leaves 1 bad [11] fixed 4
+199.2 note finish
+199.3 note time finish 41 ms
+199.4 note tree leaves 1 bad [11] fixed 4
+199.4 note finish
+199.4 note time finish 41 ms
+199.6 note tree leaves 1 bad [11] fixed 4
+199.6 note finish
+199.6 note time finish 42 ms
+199.7 note tree leaves 1 bad [11] fixed 4
+199.7 note finish
+199.8 note time finish 41 ms
+199.9 note tree leaves 1 bad [11] fixed 4
+199.9 note finish
+199.9 note time finish 41 ms
+200.1 note tree leaves 1 bad [11] fixed 4
+200.1 note finish
+200.1 note time finish 41 ms
+200.2 note tree leaves 1 bad [11] fixed 4
+200.2 note finish
+200.3 note time finish 41 ms
+200.4 note tree leaves 1 bad [11] fixed 4
+200.4 note finish
+200.4 note time finish 41 ms
+200.6 note tree leaves 1 bad [11] fixed 4
+200.6 note finish
+200.6 note time finish 41 ms
+200.7 note tree leaves 1 bad [11] fixed 4
+200.7 note finish
+200.8 note time finish 42 ms
+200.9 note tree leaves 1 bad [11] fixed 4
+200.9 note finish
+200.9 note time finish 41 ms
+201.1 note tree leaves 1 bad [11] fixed 4
+201.1 note finish
+201.1 note time finish 42 ms
+201.3 note tree leaves 1 bad [11] fixed 4
+201.3 note finish
+201.3 note time finish 42 ms
+201.4 note tree leaves 1 bad [11] fixed 4
+201.4 note finish
+201.5 note time finish 42 ms
+201.6 note tree leaves 1 bad [11] fixed 4
+201.6 note finish
+201.6 note time finish 42 ms
+201.8 note tree leaves 1 bad [11] fixed 4
+201.8 note finish
+201.8 note time finish 41 ms
+201.9 note tree leaves 1 bad [11] fixed 4
+201.9 note finish
+202.0 note time finish 41 ms
+202.1 note tree leaves 1 bad [11] fixed 4
+202.1 note finish
+202.2 note time finish 42 ms
+202.3 note tree leaves 1 bad [11] fixed 4
+202.3 note finish
+202.3 note time finish 41 ms
+202.5 note tree leaves 1 bad [11] fixed 4
+202.5 note finish
+202.5 note time finish 42 ms
+202.7 note tree leaves 1 bad [11] fixed 4
+202.7 note finish
+202.7 note time finish 41 ms
+202.8 note tree leaves 1 bad [11] fixed 4
+202.8 note finish
+202.9 note time finish 42 ms
+203.0 note tree leaves 1 bad [11] fixed 4
+203.0 note finish
+203.1 note time finish 42 ms
+203.2 note tree leaves 1 bad [11] fixed 4
+203.2 note finish
+203.2 note time finish 42 ms
+203.4 note tree leaves 1 bad [11] fixed 4
+203.4 note finish
+203.4 note time finish 41 ms
+203.6 note tree leaves 1 bad [11] fixed 4
+203.6 note finish
+203.6 note time finish 42 ms
+203.7 note tree leaves 1 bad [11] fixed 4
+203.7 note finish
+203.8 note time finish 42 ms
+203.9 note tree leaves 1 bad [11] fixed 4
+203.9 note finish
+204.0 note time finish 42 ms
+204.1 note tree leaves 1 bad [11] fixed 4
+204.1 note finish
+204.1 note time finish 41 ms
+204.3 note tree leaves 1 bad [11] fixed 4
+204.3 note finish
+204.3 note time finish 42 ms
+204.5 note tree leaves 1 bad [11] fixed 4
+204.5 note finish
+204.5 note time finish 42 ms
+204.6 note tree leaves 1 bad [11] fixed 4
+204.6 note finish
+204.7 note time finish 42 ms
+204.8 note tree leaves 1 bad [11] fixed 4
+204.8 note finish
+204.9 note time finish 42 ms
+205.0 note tree leaves 1 bad [11] fixed 4
+205.0 note finish
+205.1 note time finish 42 ms
+205.2 note tree leaves 1 bad [11] fixed 4
+205.2 note finish
+205.2 note time finish 43 ms
+205.4 note tree leaves 1 bad [11] fixed 4
+205.4 note finish
+205.4 note time finish 42 ms
+205.6 note tree leaves 1 bad [11] fixed 4
+205.6 note finish
+205.6 note time finish 43 ms
+205.8 note tree leaves 1 bad [11] fixed 4
+205.8 note finish
+205.8 note time finish 42 ms
+205.9 note tree leaves 1 bad [11] fixed 4
+205.9 note finish
+206.0 note time finish 42 ms
+206.1 note tree leaves 1 bad [11] fixed 4
+206.1 note finish
+206.2 note time finish 42 ms
+206.3 note tree leaves 1 bad [11] fixed 4
+206.3 note finish
+206.4 note time finish 42 ms
+206.5 note tree leaves 1 bad [11] fixed 4
+206.5 note finish
+206.6 note time finish 43 ms
+206.7 note tree leaves 1 bad [11] fixed 4
+206.7 note finish
+206.8 note time finish 42 ms
+206.9 note tree leaves 1 bad [11] fixed 4
+206.9 note finish
+206.9 note time finish 42 ms
+207.1 note tree leaves 1 bad [11] fixed 4
+207.1 note finish
+207.1 note time finish 42 ms
+207.3 note tree leaves 1 bad [11] fixed 4
+207.3 note finish
+207.3 note time finish 42 ms
+207.5 note tree leaves 1 bad [11] fixed 4
+207.5 note finish
+207.5 note time finish 43 ms
+207.7 note tree leaves 1 bad [11] fixed 4
+207.7 note finish
+207.7 note time finish 43 ms
+207.9 note tree leaves 1 bad [11] fixed 4
+207.9 note finish
+207.9 note time finish 43 ms
+208.1 note tree leaves 1 bad [11] fixed 4
+208.1 note finish
+208.1 note time finish 43 ms
+208.3 note tree leaves 1 bad [11] fixed 4
+208.3 note finish
+208.3 note time finish 42 ms
+208.4 note tree leaves 1 bad [11] fixed 4
+208.4 note finish
+208.5 note time finish 43 ms
+208.6 note tree leaves 1 bad [11] fixed 4
+208.6 note finish
+208.7 note time finish 42 ms
+208.8 note tree leaves 1 bad [11] fixed 4
+208.8 note finish
+208.9 note time finish 43 ms
+209.0 note tree leaves 1 bad [11] fixed 4
+209.0 note finish
+209.1 note time finish 43 ms
+209.2 note tree leaves 1 bad [11] fixed 4
+209.2 note finish
+209.3 note time finish 43 ms
+209.4 note tree leaves 1 bad [11] fixed 4
+209.4 note finish
+209.5 note time finish 47 ms
+209.6 note tree leaves 1 bad [11] fixed 4
+209.6 note finish
+209.7 note time finish 43 ms
+209.8 note tree leaves 1 bad [11] fixed 4
+209.8 note finish
+209.9 note time finish 44 ms
+210.0 note tree leaves 1 bad [11] fixed 4
+210.0 note finish
+210.1 note time finish 42 ms
+210.2 note tree leaves 1 bad [11] fixed 4
+210.2 note finish
+210.3 note time finish 43 ms
+210.4 note tree leaves 1 bad [11] fixed 4
+210.4 note finish
+210.5 note time finish 43 ms
+210.7 note tree leaves 1 bad [11] fixed 4
+210.7 note finish
+210.7 note time finish 44 ms
+210.9 note tree leaves 1 bad [11] fixed 4
+210.9 note finish
+210.9 note time finish 43 ms
+211.1 note tree leaves 1 bad [11] fixed 4
+211.1 note finish
+211.1 note time finish 43 ms
+211.3 note tree leaves 1 bad [11] fixed 4
+211.3 note finish
+211.3 note time finish 42 ms
+211.5 note tree leaves 1 bad [11] fixed 4
+211.5 note finish
+211.5 note time finish 42 ms
+211.7 note tree leaves 1 bad [11] fixed 4
+211.7 note finish
+211.7 note time finish 43 ms
+211.9 note tree leaves 1 bad [11] fixed 4
+211.9 note finish
+211.9 note time finish 43 ms
+212.1 note tree leaves 1 bad [11] fixed 4
+212.1 note finish
+212.1 note time finish 43 ms
+212.3 note tree leaves 1 bad [11] fixed 4
+212.3 note finish
+212.3 note time finish 44 ms
+212.5 note tree leaves 1 bad [11] fixed 4
+212.5 note finish
+212.5 note time finish 43 ms
+212.7 note tree leaves 1 bad [11] fixed 4
+212.7 note finish
+212.8 note time finish 43 ms
+212.9 note tree leaves 1 bad [11] fixed 4
+212.9 note finish
+213.0 note time finish 43 ms
+213.1 note tree leaves 1 bad [11] fixed 4
+213.1 note finish
+213.2 note time finish 44 ms
+213.3 note tree leaves 1 bad [11] fixed 4
+213.3 note finish
+213.4 note time finish 44 ms
+213.6 note tree leaves 1 bad [11] fixed 4
+213.6 note finish
+213.6 note time finish 43 ms
+213.8 note tree leaves 1 bad [11] fixed 4
+213.8 note finish
+213.8 note time finish 44 ms
+214.0 note tree leaves 1 bad [11] fixed 4
+214.0 note finish
+214.0 note time finish 43 ms
+214.2 note tree leaves 1 bad [11] fixed 4
+214.2 note finish
+214.2 note time finish 43 ms
+214.4 note tree leaves 1 bad [11] fixed 4
+214.4 note finish
+214.5 note time finish 44 ms
+214.6 note tree leaves 1 bad [11] fixed 4
+214.6 note finish
+214.7 note time finish 50 ms
+214.8 note tree leaves 1 bad [11] fixed 4
+214.8 note finish
+214.9 note time finish 44 ms
+215.1 note tree leaves 1 bad [11] fixed 4
+215.1 note finish
+215.1 note time finish 44 ms
+215.3 note tree leaves 1 bad [11] fixed 4
+215.3 note finish
+215.3 note time finish 44 ms
+215.5 note tree leaves 1 bad [11] fixed 4
+215.5 note finish
+215.5 note time finish 44 ms
+215.7 note tree leaves 1 bad [11] fixed 4
+215.7 note finish
+215.8 note time finish 45 ms
+215.9 note tree leaves 1 bad [11] fixed 4
+215.9 note finish
+216.0 note time finish 44 ms
+216.2 note tree leaves 1 bad [11] fixed 4
+216.2 note finish
+216.2 note time finish 44 ms
+216.4 note tree leaves 1 bad [11] fixed 4
+216.4 note finish
+216.4 note time finish 44 ms
+216.6 note tree leaves 1 bad [11] fixed 4
+216.6 note finish
+216.7 note time finish 44 ms
+216.8 note tree leaves 1 bad [11] fixed 4
+216.8 note finish
+216.9 note time finish 44 ms
+217.1 note tree leaves 1 bad [11] fixed 4
+217.1 note finish
+217.1 note time finish 44 ms
+217.3 note tree leaves 1 bad [11] fixed 4
+217.3 note finish
+217.3 note time finish 44 ms
+217.5 note tree leaves 1 bad [11] fixed 4
+217.5 note finish
+217.5 note time finish 43 ms
+217.7 note tree leaves 1 bad [11] fixed 4
+217.7 note finish
+217.8 note time finish 44 ms
+218.0 note tree leaves 1 bad [11] fixed 4
+218.0 note finish
+218.0 note time finish 45 ms
+218.2 note tree leaves 1 bad [11] fixed 4
+218.2 note finish
+218.2 note time finish 44 ms
+218.4 note tree leaves 1 bad [11] fixed 4
+218.4 note finish
+218.5 note time finish 45 ms
+218.6 note tree leaves 1 bad [11] fixed 4
+218.6 note finish
+218.7 note time finish 44 ms
+218.9 note tree leaves 1 bad [11] fixed 4
+218.9 note finish
+218.9 note time finish 45 ms
+219.1 note tree leaves 1 bad [11] fixed 4
+219.1 note finish
+219.1 note time finish 45 ms
+219.3 note tree leaves 1 bad [11] fixed 4
+219.3 note finish
+219.4 note time finish 44 ms
+222.6 note time search 2529 ms
+222.6 note tree leaves 322 bad [9] fixed 3
+222.6 note split
+222.6 note tree leaves 1 bad [11] fixed 4
+222.6 note finish
+222.7 note tree leaves 1 bad [11] fixed 4
+222.7 note finish
+222.8 note tree leaves 1 bad [11] fixed 4
+222.8 note finish
+222.9 note tree leaves 1 bad [11] fixed 4
+222.9 note finish
+223.0 note tree leaves 1 bad [11] fixed 4
+223.0 note finish
+223.0 note tree leaves 1 bad [11] fixed 4
+223.0 note finish
+223.1 note tree leaves 1 bad [11] fixed 4
+223.1 note finish
+223.2 note tree leaves 1 bad [11] fixed 4
+223.2 note finish
+223.3 note tree leaves 1 bad [11] fixed 4
+223.3 note finish
+223.4 note tree leaves 1 bad [11] fixed 4
+223.4 note finish
+223.5 note tree leaves 1 bad [11] fixed 4
+223.5 note finish
+223.6 note tree leaves 1 bad [11] fixed 4
+223.6 note finish
+223.6 note tree leaves 1 bad [11] fixed 4
+223.6 note finish
+223.7 note tree leaves 1 bad [11] fixed 4
+223.7 note finish
+223.8 note tree leaves 1 bad [11] fixed 4
+223.8 note finish
+223.9 note tree leaves 1 bad [11] fixed 4
+223.9 note finish
+224.0 note tree leaves 1 bad [11] fixed 4
+224.0 note finish
+224.1 note tree leaves 1 bad [11] fixed 4
+224.1 note finish
+224.2 note tree leaves 1 bad [11] fixed 4
+224.2 note finish
+224.3 note tree leaves 1 bad [11] fixed 4
+224.3 note finish
+224.4 note tree leaves 1 bad [11] fixed 4
+224.4 note finish
+224.5 note tree leaves 1 bad [11] fixed 4
+224.5 note finish
+224.6 note tree leaves 1 bad [11] fixed 4
+224.6 note finish
+224.7 note tree leaves 1 bad [11] fixed 4
+224.7 note finish
+224.7 note tree leaves 1 bad [11] fixed 4
+224.7 note finish
+224.8 note tree leaves 1 bad [11] fixed 4
+224.8 note finish
+224.9 note tree leaves 1 bad [11] fixed 4
+224.9 note finish
+225.0 note tree leaves 1 bad [11] fixed 4
+225.0 note finish
+225.1 note tree leaves 1 bad [11] fixed 4
+225.1 note finish
+225.2 note tree leaves 1 bad [11] fixed 4
+225.2 note finish
+225.3 note tree leaves 1 bad [11] fixed 4
+225.3 note finish
+225.4 note tree leaves 1 bad [11] fixed 4
+225.4 note finish
+225.5 note tree leaves 1 bad [11] fixed 4
+225.5 note finish
+225.6 note tree leaves 1 bad [11] fixed 4
+225.6 note finish
+225.7 note tree leaves 1 bad [11] fixed 4
+225.7 note finish
+225.8 note tree leaves 1 bad [11] fixed 4
+225.8 note finish
+225.9 note tree leaves 1 bad [11] fixed 4
+225.9 note finish
+226.0 note tree leaves 1 bad [11] fixed 4
+226.0 note finish
+226.1 note tree leaves 1 bad [11] fixed 4
+226.1 note finish
+226.2 note tree leaves 1 bad [11] fixed 4
+226.2 note finish
+226.3 note tree leaves 1 bad [11] fixed 4
+226.3 note finish
+226.4 note tree leaves 1 bad [11] fixed 4
+226.4 note finish
+226.5 note tree leaves 1 bad [11] fixed 4
+226.5 note finish
+226.7 note tree leaves 1 bad [11] fixed 4
+226.7 note finish
+226.8 note tree leaves 1 bad [11] fixed 4
+226.8 note finish
+226.9 note tree leaves 1 bad [11] fixed 4
+226.9 note finish
+227.0 note tree leaves 1 bad [11] fixed 4
+227.0 note finish
+227.1 note tree leaves 1 bad [11] fixed 4
+227.1 note finish
+227.2 note tree leaves 1 bad [11] fixed 4
+227.2 note finish
+227.3 note tree leaves 1 bad [11] fixed 4
+227.3 note finish
+227.4 note tree leaves 1 bad [11] fixed 4
+227.4 note finish
+227.5 note tree leaves 1 bad [11] fixed 4
+227.5 note finish
+227.6 note tree leaves 1 bad [11] fixed 4
+227.6 note finish
+227.7 note tree leaves 1 bad [11] fixed 4
+227.7 note finish
+227.8 note tree leaves 1 bad [11] fixed 4
+227.8 note finish
+228.0 note tree leaves 1 bad [11] fixed 4
+228.0 note finish
+228.1 note tree leaves 1 bad [11] fixed 4
+228.1 note finish
+228.2 note tree leaves 1 bad [11] fixed 4
+228.2 note finish
+228.3 note tree leaves 1 bad [11] fixed 4
+228.3 note finish
+228.4 note tree leaves 1 bad [11] fixed 4
+228.4 note finish
+228.5 note tree leaves 1 bad [11] fixed 4
+228.5 note finish
+228.6 note tree leaves 1 bad [11] fixed 4
+228.6 note finish
+228.7 note tree leaves 1 bad [11] fixed 4
+228.7 note finish
+228.9 note tree leaves 1 bad [11] fixed 4
+228.9 note finish
+229.0 note tree leaves 1 bad [11] fixed 4
+229.0 note finish
+229.1 note tree leaves 1 bad [11] fixed 4
+229.1 note finish
+229.2 note tree leaves 1 bad [11] fixed 4
+229.2 note finish
+229.3 note tree leaves 1 bad [11] fixed 4
+229.3 note finish
+229.5 note tree leaves 1 bad [11] fixed 4
+229.5 note finish
+229.6 note tree leaves 1 bad [11] fixed 4
+229.6 note finish
+229.7 note tree leaves 1 bad [11] fixed 4
+229.7 note finish
+229.8 note tree leaves 1 bad [11] fixed 4
+229.8 note finish
+229.9 note tree leaves 1 bad [11] fixed 4
+229.9 note finish
+230.1 note tree leaves 1 bad [11] fixed 4
+230.1 note finish
+230.2 note tree leaves 1 bad [11] fixed 4
+230.2 note finish
+230.3 note tree leaves 1 bad [11] fixed 4
+230.3 note finish
+230.4 note tree leaves 1 bad [11] fixed 4
+230.4 note finish
+230.5 note tree leaves 1 bad [11] fixed 4
+230.5 note finish
+230.7 note tree leaves 1 bad [11] fixed 4
+230.7 note finish
+230.8 note tree leaves 1 bad [11] fixed 4
+230.8 note finish
+230.9 note tree leaves 1 bad [11] fixed 4
+230.9 note finish
+231.0 note tree leaves 1 bad [11] fixed 4
+231.0 note finish
+231.2 note tree leaves 1 bad [11] fixed 4
+231.2 note finish
+231.3 note tree leaves 1 bad [11] fixed 4
+231.3 note finish
+231.4 note tree leaves 1 bad [11] fixed 4
+231.4 note finish
+231.6 note tree leaves 1 bad [11] fixed 4
+231.6 note finish
+231.7 note tree leaves 1 bad [11] fixed 4
+231.7 note finish
+231.8 note tree leaves 1 bad [11] fixed 4
+231.8 note finish
+231.9 note tree leaves 1 bad [11] fixed 4
+231.9 note finish
+232.1 note tree leaves 1 bad [11] fixed 4
+232.1 note finish
+232.2 note tree leaves 1 bad [11] fixed 4
+232.2 note finish
+232.3 note tree leaves 1 bad [11] fixed 4
+232.3 note finish
+232.5 note tree leaves 1 bad [11] fixed 4
+232.5 note finish
+232.6 note tree leaves 1 bad [11] fixed 4
+232.6 note finish
+232.7 note tree leaves 1 bad [11] fixed 4
+232.7 note finish
+232.9 note tree leaves 1 bad [11] fixed 4
+232.9 note finish
+233.0 note tree leaves 1 bad [11] fixed 4
+233.0 note finish
+233.1 note tree leaves 1 bad [11] fixed 4
+233.1 note finish
+233.3 note tree leaves 1 bad [11] fixed 4
+233.3 note finish
+233.4 note tree leaves 1 bad [11] fixed 4
+233.4 note finish
+233.5 note tree leaves 1 bad [11] fixed 4
+233.5 note finish
+233.7 note tree leaves 1 bad [11] fixed 4
+233.7 note finish
+233.8 note tree leaves 1 bad [11] fixed 4
+233.8 note finish
+234.0 note tree leaves 1 bad [11] fixed 4
+234.0 note finish
+234.1 note tree leaves 1 bad [11] fixed 4
+234.1 note finish
+234.2 note tree leaves 1 bad [11] fixed 4
+234.2 note finish
+234.4 note tree leaves 1 bad [11] fixed 4
+234.4 note finish
+234.5 note tree leaves 1 bad [11] fixed 4
+234.5 note finish
+234.6 note time finish 44 ms
+234.7 note tree leaves 1 bad [11] fixed 4
+234.7 note finish
+234.8 note tree leaves 1 bad [11] fixed 4
+234.8 note finish
+234.9 note tree leaves 1 bad [11] fixed 4
+234.9 note finish
+235.1 note tree leaves 1 bad [11] fixed 4
+235.1 note finish
+235.2 note tree leaves 1 bad [11] fixed 4
+235.2 note finish
+235.4 note tree leaves 1 bad [11] fixed 4
+235.4 note finish
+235.5 note tree leaves 1 bad [11] fixed 4
+235.5 note finish
+235.7 note tree leaves 1 bad [11] fixed 4
+235.7 note finish
+235.8 note tree leaves 1 bad [11] fixed 4
+235.8 note finish
+236.0 note tree leaves 1 bad [11] fixed 4
+236.0 note finish
+236.1 note tree leaves 1 bad [11] fixed 4
+236.1 note finish
+236.2 note tree leaves 1 bad [11] fixed 4
+236.2 note finish
+236.4 note tree leaves 1 bad [11] fixed 4
+236.4 note finish
+236.5 note tree leaves 1 bad [11] fixed 4
+236.5 note finish
+236.6 note time finish 42 ms
+236.7 note tree leaves 1 bad [11] fixed 4
+236.7 note finish
+236.9 note tree leaves 1 bad [11] fixed 4
+236.9 note finish
+237.0 note tree leaves 1 bad [11] fixed 4
+237.0 note finish
+237.2 note tree leaves 1 bad [11] fixed 4
+237.2 note finish
+237.3 note tree leaves 1 bad [11] fixed 4
+237.3 note finish
+237.5 note tree leaves 1 bad [11] fixed 4
+237.5 note finish
+237.5 note time finish 41 ms
+237.6 note tree leaves 1 bad [11] fixed 4
+237.6 note finish
+237.7 note time finish 41 ms
+237.8 note tree leaves 1 bad [11] fixed 4
+237.8 note finish
+237.8 note time finish 42 ms
+237.9 note tree leaves 1 bad [11] fixed 4
+237.9 note finish
+238.1 note tree leaves 1 bad [11] fixed 4
+238.1 note finish
+238.2 note tree leaves 1 bad [11] fixed 4
+238.2 note finish
+238.4 note tree leaves 1 bad [11] fixed 4
+238.4 note finish
+238.6 note tree leaves 1 bad [11] fixed 4
+238.6 note finish
+238.7 note tree leaves 1 bad [11] fixed 4
+238.7 note finish
+238.8 note time finish 43 ms
+238.9 note tree leaves 1 bad [11] fixed 4
+238.9 note finish
+238.9 note time finish 41 ms
+239.0 note tree leaves 1 bad [11] fixed 4
+239.0 note finish
+239.2 note tree leaves 1 bad [11] fixed 4
+239.2 note finish
+239.4 note tree leaves 1 bad [11] fixed 4
+239.4 note finish
+239.4 note time finish 42 ms
+239.5 note tree leaves 1 bad [11] fixed 4
+239.5 note finish
+239.7 note tree leaves 1 bad [11] fixed 4
+239.7 note finish
+239.7 note time finish 41 ms
+239.9 note tree leaves 1 bad [11] fixed 4
+239.9 note finish
+239.9 note time finish 41 ms
+240.0 note tree leaves 1 bad [11] fixed 4
+240.0 note finish
+240.2 note tree leaves 1 bad [11] fixed 4
+240.2 note finish
+240.3 note tree leaves 1 bad [11] fixed 4
+240.3 note finish
+240.4 note time finish 41 ms
+240.5 note tree leaves 1 bad [11] fixed 4
+240.5 note finish
+240.7 note tree leaves 1 bad [11] fixed 4
+240.7 note finish
+240.9 note tree leaves 1 bad [11] fixed 4
+240.9 note finish
+240.9 note time finish 43 ms
+241.0 note tree leaves 1 bad [11] fixed 4
+241.0 note finish
+241.1 note time finish 41 ms
+241.2 note tree leaves 1 bad [11] fixed 4
+241.2 note finish
+241.2 note time finish 42 ms
+241.4 note tree leaves 1 bad [11] fixed 4
+241.4 note finish
+241.4 note time finish 43 ms
+241.5 note tree leaves 1 bad [11] fixed 4
+241.5 note finish
+241.6 note time finish 42 ms
+241.7 note tree leaves 1 bad [11] fixed 4
+241.7 note finish
+241.9 note tree leaves 1 bad [11] fixed 4
+241.9 note finish
+241.9 note time finish 42 ms
+242.1 note tree leaves 1 bad [11] fixed 4
+242.1 note finish
+242.1 note time finish 42 ms
+242.2 note tree leaves 1 bad [11] fixed 4
+242.2 note finish
+242.3 note time finish 41 ms
+242.4 note tree leaves 1 bad [11] fixed 4
+242.4 note finish
+242.4 note time finish 41 ms
+242.6 note tree leaves 1 bad [11] fixed 4
+242.6 note finish
+242.6 note time finish 41 ms
+242.8 note tree leaves 1 bad [11] fixed 4
+242.8 note finish
+242.8 note time finish 42 ms
+242.9 note tree leaves 1 bad [11] fixed 4
+242.9 note finish
+243.0 note time finish 41 ms
+243.1 note tree leaves 1 bad [11] fixed 4
+243.1 note finish
+243.1 note time finish 42 ms
+243.3 note tree leaves 1 bad [11] fixed 4
+243.3 note finish
+243.3 note time finish 42 ms
+243.5 note tree leaves 1 bad [11] fixed 4
+243.5 note finish
+243.5 note time finish 44 ms
+243.6 note tree leaves 1 bad [11] fixed 4
+243.6 note finish
+243.7 note time finish 42 ms
+243.8 note tree leaves 1 bad [11] fixed 4
+243.8 note finish
+243.9 note time finish 41 ms
+244.0 note tree leaves 1 bad [11] fixed 4
+244.0 note finish
+244.0 note time finish 41 ms
+244.2 note tree leaves 1 bad [11] fixed 4
+244.2 note finish
+244.2 note time finish 42 ms
+244.3 note tree leaves 1 bad [11] fixed 4
+244.3 note finish
+244.4 note time finish 42 ms
+244.5 note tree leaves 1 bad [11] fixed 4
+244.5 note finish
+244.6 note time finish 42 ms
+244.7 note tree leaves 1 bad [11] fixed 4
+244.7 note finish
+244.7 note time finish 42 ms
+244.9 note tree leaves 1 bad [11] fixed 4
+244.9 note finish
+244.9 note time finish 42 ms
+245.1 note tree leaves 1 bad [11] fixed 4
+245.1 note finish
+245.1 note time finish 42 ms
+245.2 note tree leaves 1 bad [11] fixed 4
+245.2 note finish
+245.3 note time finish 43 ms
+245.4 note tree leaves 1 bad [11] fixed 4
+245.4 note finish
+245.5 note time finish 42 ms
+245.6 note tree leaves 1 bad [11] fixed 4
+245.6 note finish
+245.6 note time finish 42 ms
+245.8 note tree leaves 1 bad [11] fixed 4
+245.8 note finish
+245.8 note time finish 42 ms
+246.0 note tree leaves 1 bad [11] fixed 4
+246.0 note finish
+246.0 note time finish 49 ms
+246.1 note tree leaves 1 bad [11] fixed 4
+246.1 note finish
+246.2 note time finish 46 ms
+246.4 note tree leaves 1 bad [11] fixed 4
+246.4 note finish
+246.4 note time finish 42 ms
+246.5 note tree leaves 1 bad [11] fixed 4
+246.5 note finish
+246.6 note time finish 43 ms
+246.7 note tree leaves 1 bad [11] fixed 4
+246.7 note finish
+246.8 note time finish 42 ms
+246.9 note tree leaves 1 bad [11] fixed 4
+246.9 note finish
+246.9 note time finish 42 ms
+247.1 note tree leaves 1 bad [11] fixed 4
+247.1 note finish
+247.1 note time finish 43 ms
+247.3 note tree leaves 1 bad [11] fixed 4
+247.3 note finish
+247.3 note time finish 43 ms
+247.5 note tree leaves 1 bad [11] fixed 4
+247.5 note finish
+247.5 note time finish 42 ms
+247.7 note tree leaves 1 bad [11] fixed 4
+247.7 note finish
+247.7 note time finish 43 ms
+247.8 note tree leaves 1 bad [11] fixed 4
+247.8 note finish
+247.9 note time finish 43 ms
+248.0 note tree leaves 1 bad [11] fixed 4
+248.0 note finish
+248.1 note time finish 42 ms
+248.2 note tree leaves 1 bad [11] fixed 4
+248.2 note finish
+248.3 note time finish 43 ms
+248.4 note tree leaves 1 bad [11] fixed 4
+248.4 note finish
+248.5 note time finish 43 ms
+248.6 note tree leaves 1 bad [11] fixed 4
+248.6 note finish
+248.6 note time finish 43 ms
+248.8 note tree leaves 1 bad [11] fixed 4
+248.8 note finish
+248.8 note time finish 43 ms
+249.0 note tree leaves 1 bad [11] fixed 4
+249.0 note finish
+249.0 note time finish 44 ms
+249.2 note tree leaves 1 bad [11] fixed 4
+249.2 note finish
+249.2 note time finish 42 ms
+249.4 note tree leaves 1 bad [11] fixed 4
+249.4 note finish
+249.4 note time finish 43 ms
+249.6 note tree leaves 1 bad [11] fixed 4
+249.6 note finish
+249.6 note time finish 43 ms
+249.8 note tree leaves 1 bad [11] fixed 4
+249.8 note finish
+249.8 note time finish 44 ms
+249.9 note tree leaves 1 bad [11] fixed 4
+249.9 note finish
+250.0 note time finish 43 ms
+250.1 note tree leaves 1 bad [11] fixed 4
+250.1 note finish
+250.2 note time finish 44 ms
+250.3 note tree leaves 1 bad [11] fixed 4
+250.3 note finish
+250.4 note time finish 43 ms
+250.5 note tree leaves 1 bad [11] fixed 4
+250.5 note finish
+250.6 note time finish 44 ms
+250.7 note tree leaves 1 bad [11] fixed 4
+250.7 note finish
+250.8 note time finish 42 ms
+250.9 note tree leaves 1 bad [11] fixed 4
+250.9 note finish
+251.0 note time finish 43 ms
+251.1 note tree leaves 1 bad [11] fixed 4
+251.1 note finish
+251.2 note time finish 43 ms
+251.3 note tree leaves 1 bad [11] fixed 4
+251.3 note finish
+251.4 note time finish 43 ms
+251.5 note tree leaves 1 bad [11] fixed 4
+251.5 note finish
+251.6 note time finish 42 ms
+251.7 note tree leaves 1 bad [11] fixed 4
+251.7 note finish
+251.8 note time finish 41 ms
+251.9 note tree leaves 1 bad [11] fixed 4
+251.9 note finish
+252.0 note time finish 41 ms
+252.1 note tree leaves 1 bad [11] fixed 4
+252.1 note finish
+252.2 note time finish 41 ms
+252.3 note tree leaves 1 bad [11] fixed 4
+252.3 note finish
+252.4 note time finish 43 ms
+252.5 note tree leaves 1 bad [11] fixed 4
+252.5 note finish
+252.6 note time finish 44 ms
+252.7 note tree leaves 1 bad [11] fixed 4
+252.7 note finish
+252.8 note time finish 43 ms
+252.9 note tree leaves 1 bad [11] fixed 4
+252.9 note finish
+253.0 note time finish 44 ms
+253.2 note tree leaves 1 bad [11] fixed 4
+253.2 note finish
+253.2 note time finish 43 ms
+253.4 note tree leaves 1 bad [11] fixed 4
+253.4 note finish
+253.4 note time finish 43 ms
+253.6 note tree leaves 1 bad [11] fixed 4
+253.6 note finish
+253.6 note time finish 44 ms
+253.8 note tree leaves 1 bad [11] fixed 4
+253.8 note finish
+253.8 note time finish 44 ms
+254.0 note tree leaves 1 bad [11] fixed 4
+254.0 note finish
+254.0 note time finish 44 ms
+254.2 note tree leaves 1 bad [11] fixed 4
+254.2 note finish
+254.2 note time finish 43 ms
+254.4 note tree leaves 1 bad [11] fixed 4
+254.4 note finish
+254.4 note time finish 44 ms
+254.6 note tree leaves 1 bad [11] fixed 4
+254.6 note finish
+254.6 note time finish 44 ms
+254.8 note tree leaves 1 bad [11] fixed 4
+254.8 note finish
+254.9 note time finish 44 ms
+255.0 note tree leaves 1 bad [11] fixed 4
+255.0 note finish
+255.1 note time finish 43 ms
+255.2 note tree leaves 1 bad [11] fixed 4
+255.2 note finish
+255.3 note time finish 44 ms
+255.4 note tree leaves 1 bad [11] fixed 4
+255.4 note finish
+255.5 note time finish 44 ms
+255.7 note tree leaves 1 bad [11] fixed 4
+255.7 note finish
+255.7 note time finish 44 ms
+255.9 note tree leaves 1 bad [11] fixed 4
+255.9 note finish
+255.9 note time finish 44 ms
+256.1 note tree leaves 1 bad [11] fixed 4
+256.1 note finish
+256.1 note time finish 44 ms
+256.3 note tree leaves 1 bad [11] fixed 4
+256.3 note finish
+256.3 note time finish 44 ms
+256.5 note tree leaves 1 bad [11] fixed 4
+256.5 note finish
+256.5 note time finish 44 ms
+256.7 note tree leaves 1 bad [11] fixed 4
+256.7 note finish
+256.8 note time finish 44 ms
+256.9 note tree leaves 1 bad [11] fixed 4
+256.9 note finish
+257.0 note time finish 44 ms
+257.1 note tree leaves 1 bad [11] fixed 4
+257.1 note finish
+257.2 note time finish 44 ms
+257.4 note tree leaves 1 bad [11] fixed 4
+257.4 note finish
+257.4 note time finish 44 ms
+257.6 note tree leaves 1 bad [11] fixed 4
+257.6 note finish
+257.6 note time finish 45 ms
+257.8 note tree leaves 1 bad [11] fixed 4
+257.8 note finish
+257.8 note time finish 44 ms
+258.0 note tree leaves 1 bad [11] fixed 4
+258.0 note finish
+258.1 note time finish 44 ms
+258.2 note tree leaves 1 bad [11] fixed 4
+258.2 note finish
+258.3 note time finish 43 ms
+258.5 note tree leaves 1 bad [11] fixed 4
+258.5 note finish
+258.5 note time finish 44 ms
+258.7 note tree leaves 1 bad [11] fixed 4
+258.7 note finish
+258.8 note time absurdT 46 ms
+258.8 note time finish 71 ms
+258.9 note tree leaves 1 bad [11] fixed 4
+258.9 note finish
+259.0 note time finish 44 ms
+259.2 note tree leaves 1 bad [11] fixed 4
+259.2 note finish
+259.2 note time finish 44 ms
+259.4 note tree leaves 1 bad [11] fixed 4
+259.4 note finish
+259.4 note time finish 43 ms
+259.6 note tree leaves 1 bad [11] fixed 4
+259.6 note finish
+259.7 note time finish 45 ms
+259.8 note tree leaves 1 bad [11] fixed 4
+259.8 note finish
+259.9 note time finish 44 ms
+260.1 note tree leaves 1 bad [11] fixed 4
+260.1 note finish
+260.1 note time finish 44 ms
+260.3 note tree leaves 1 bad [11] fixed 4
+260.3 note finish
+260.3 note time finish 44 ms
+260.5 note tree leaves 1 bad [11] fixed 4
+260.5 note finish
+260.6 note time finish 45 ms
+260.7 note tree leaves 1 bad [11] fixed 4
+260.7 note finish
+260.8 note time finish 45 ms
+261.0 note tree leaves 1 bad [11] fixed 4
+261.0 note finish
+261.0 note time finish 46 ms
+261.2 note tree leaves 1 bad [11] fixed 4
+261.2 note finish
+261.2 note time finish 45 ms
+261.4 note tree leaves 1 bad [11] fixed 4
+261.4 note finish
+261.5 note time finish 52 ms
+261.7 note tree leaves 1 bad [11] fixed 4
+261.7 note finish
+261.7 note time finish 48 ms
+261.9 note tree leaves 1 bad [11] fixed 4
+261.9 note finish
+261.9 note time finish 45 ms
+262.1 note tree leaves 1 bad [11] fixed 4
+262.1 note finish
+262.2 note time finish 45 ms
+265.4 note time search 2527 ms
+265.4 note tree leaves 322 bad [9] fixed 3
+265.4 note split
+265.4 note tree leaves 1 bad [11] fixed 4
+265.4 note finish
+265.5 note tree leaves 1 bad [11] fixed 4
+265.5 note finish
+265.6 note tree leaves 1 bad [11] fixed 4
+265.6 note finish
+265.7 note tree leaves 1 bad [11] fixed 4
+265.7 note finish
+265.8 note tree leaves 1 bad [11] fixed 4
+265.8 note finish
+265.9 note tree leaves 1 bad [11] fixed 4
+265.9 note finish
+265.9 note tree leaves 1 bad [11] fixed 4
+265.9 note finish
+266.0 note tree leaves 1 bad [11] fixed 4
+266.0 note finish
+266.1 note tree leaves 1 bad [11] fixed 4
+266.1 note finish
+266.2 note tree leaves 1 bad [11] fixed 4
+266.2 note finish
+266.3 note tree leaves 1 bad [11] fixed 4
+266.3 note finish
+266.4 note tree leaves 1 bad [11] fixed 4
+266.4 note finish
+266.5 note tree leaves 1 bad [11] fixed 4
+266.5 note finish
+266.6 note tree leaves 1 bad [11] fixed 4
+266.6 note finish
+266.6 note tree leaves 1 bad [11] fixed 4
+266.6 note finish
+266.7 note tree leaves 1 bad [11] fixed 4
+266.7 note finish
+266.8 note tree leaves 1 bad [11] fixed 4
+266.8 note finish
+266.9 note tree leaves 1 bad [11] fixed 4
+266.9 note finish
+267.0 note tree leaves 1 bad [11] fixed 4
+267.0 note finish
+267.1 note tree leaves 1 bad [11] fixed 4
+267.1 note finish
+267.2 note tree leaves 1 bad [11] fixed 4
+267.2 note finish
+267.3 note tree leaves 1 bad [11] fixed 4
+267.3 note finish
+267.4 note tree leaves 1 bad [11] fixed 4
+267.4 note finish
+267.5 note tree leaves 1 bad [11] fixed 4
+267.5 note finish
+267.6 note tree leaves 1 bad [11] fixed 4
+267.6 note finish
+267.7 note tree leaves 1 bad [11] fixed 4
+267.7 note finish
+267.8 note tree leaves 1 bad [11] fixed 4
+267.8 note finish
+267.9 note tree leaves 1 bad [11] fixed 4
+267.9 note finish
+267.9 note tree leaves 1 bad [11] fixed 4
+267.9 note finish
+268.0 note tree leaves 1 bad [11] fixed 4
+268.0 note finish
+268.1 note tree leaves 1 bad [11] fixed 4
+268.1 note finish
+268.2 note tree leaves 1 bad [11] fixed 4
+268.2 note finish
+268.3 note tree leaves 1 bad [11] fixed 4
+268.3 note finish
+268.4 note tree leaves 1 bad [11] fixed 4
+268.4 note finish
+268.5 note tree leaves 1 bad [11] fixed 4
+268.5 note finish
+268.6 note tree leaves 1 bad [11] fixed 4
+268.6 note finish
+268.7 note tree leaves 1 bad [11] fixed 4
+268.7 note finish
+268.8 note tree leaves 1 bad [11] fixed 4
+268.8 note finish
+268.9 note tree leaves 1 bad [11] fixed 4
+268.9 note finish
+269.1 note tree leaves 1 bad [11] fixed 4
+269.1 note finish
+269.2 note tree leaves 1 bad [11] fixed 4
+269.2 note finish
+269.3 note tree leaves 1 bad [11] fixed 4
+269.3 note finish
+269.4 note tree leaves 1 bad [11] fixed 4
+269.4 note finish
+269.5 note tree leaves 1 bad [11] fixed 4
+269.5 note finish
+269.6 note tree leaves 1 bad [11] fixed 4
+269.6 note finish
+269.7 note tree leaves 1 bad [11] fixed 4
+269.7 note finish
+269.8 note tree leaves 1 bad [11] fixed 4
+269.8 note finish
+269.9 note tree leaves 1 bad [11] fixed 4
+269.9 note finish
+270.0 note tree leaves 1 bad [11] fixed 4
+270.0 note finish
+270.1 note tree leaves 1 bad [11] fixed 4
+270.1 note finish
+270.2 note tree leaves 1 bad [11] fixed 4
+270.2 note finish
+270.3 note tree leaves 1 bad [11] fixed 4
+270.3 note finish
+270.4 note tree leaves 1 bad [11] fixed 4
+270.4 note finish
+270.5 note tree leaves 1 bad [11] fixed 4
+270.5 note finish
+270.7 note tree leaves 1 bad [11] fixed 4
+270.7 note finish
+270.8 note tree leaves 1 bad [11] fixed 4
+270.8 note finish
+270.9 note tree leaves 1 bad [11] fixed 4
+270.9 note finish
+271.0 note tree leaves 1 bad [11] fixed 4
+271.0 note finish
+271.1 note tree leaves 1 bad [11] fixed 4
+271.1 note finish
+271.2 note tree leaves 1 bad [11] fixed 4
+271.2 note finish
+271.3 note tree leaves 1 bad [11] fixed 4
+271.3 note finish
+271.5 note tree leaves 1 bad [11] fixed 4
+271.5 note finish
+271.6 note tree leaves 1 bad [11] fixed 4
+271.6 note finish
+271.7 note tree leaves 1 bad [11] fixed 4
+271.7 note finish
+271.8 note tree leaves 1 bad [11] fixed 4
+271.8 note finish
+271.9 note tree leaves 1 bad [11] fixed 4
+271.9 note finish
+272.0 note tree leaves 1 bad [11] fixed 4
+272.0 note finish
+272.2 note tree leaves 1 bad [11] fixed 4
+272.2 note finish
+272.3 note tree leaves 1 bad [11] fixed 4
+272.3 note finish
+272.4 note tree leaves 1 bad [11] fixed 4
+272.4 note finish
+272.5 note tree leaves 1 bad [11] fixed 4
+272.5 note finish
+272.6 note tree leaves 1 bad [11] fixed 4
+272.6 note finish
+272.8 note tree leaves 1 bad [11] fixed 4
+272.8 note finish
+272.9 note tree leaves 1 bad [11] fixed 4
+272.9 note finish
+273.0 note tree leaves 1 bad [11] fixed 4
+273.0 note finish
+273.1 note tree leaves 1 bad [11] fixed 4
+273.1 note finish
+273.2 note tree leaves 1 bad [11] fixed 4
+273.2 note finish
+273.4 note tree leaves 1 bad [11] fixed 4
+273.4 note finish
+273.5 note tree leaves 1 bad [11] fixed 4
+273.5 note finish
+273.6 note tree leaves 1 bad [11] fixed 4
+273.6 note finish
+273.7 note tree leaves 1 bad [11] fixed 4
+273.7 note finish
+273.9 note tree leaves 1 bad [11] fixed 4
+273.9 note finish
+274.0 note tree leaves 1 bad [11] fixed 4
+274.0 note finish
+274.1 note tree leaves 1 bad [11] fixed 4
+274.1 note finish
+274.3 note tree leaves 1 bad [11] fixed 4
+274.3 note finish
+274.4 note tree leaves 1 bad [11] fixed 4
+274.4 note finish
+274.5 note tree leaves 1 bad [11] fixed 4
+274.5 note finish
+274.6 note tree leaves 1 bad [11] fixed 4
+274.6 note finish
+274.8 note tree leaves 1 bad [11] fixed 4
+274.8 note finish
+274.9 note tree leaves 1 bad [11] fixed 4
+274.9 note finish
+275.0 note tree leaves 1 bad [11] fixed 4
+275.0 note finish
+275.2 note tree leaves 1 bad [11] fixed 4
+275.2 note finish
+275.3 note tree leaves 1 bad [11] fixed 4
+275.3 note finish
+275.4 note tree leaves 1 bad [11] fixed 4
+275.4 note finish
+275.6 note tree leaves 1 bad [11] fixed 4
+275.6 note finish
+275.7 note tree leaves 1 bad [11] fixed 4
+275.7 note finish
+275.8 note tree leaves 1 bad [11] fixed 4
+275.8 note finish
+276.0 note tree leaves 1 bad [11] fixed 4
+276.0 note finish
+276.1 note tree leaves 1 bad [11] fixed 4
+276.1 note finish
+276.2 note tree leaves 1 bad [11] fixed 4
+276.2 note finish
+276.3 note time finish 47 ms
+276.4 note tree leaves 1 bad [11] fixed 4
+276.4 note finish
+276.5 note tree leaves 1 bad [11] fixed 4
+276.5 note finish
+276.7 note tree leaves 1 bad [11] fixed 4
+276.7 note finish
+276.8 note tree leaves 1 bad [11] fixed 4
+276.8 note finish
+276.9 note tree leaves 1 bad [11] fixed 4
+276.9 note finish
+277.1 note tree leaves 1 bad [11] fixed 4
+277.1 note finish
+277.2 note tree leaves 1 bad [11] fixed 4
+277.2 note finish
+277.4 note tree leaves 1 bad [11] fixed 4
+277.4 note finish
+277.4 note time finish 44 ms
+277.5 note tree leaves 1 bad [11] fixed 4
+277.5 note finish
+277.6 note tree leaves 1 bad [11] fixed 4
+277.6 note finish
+277.8 note tree leaves 1 bad [11] fixed 4
+277.8 note finish
+277.9 note tree leaves 1 bad [11] fixed 4
+277.9 note finish
+278.1 note tree leaves 1 bad [11] fixed 4
+278.1 note finish
