@@ -1,0 +1,2 @@
+case bad-first exit 1 judge none inconclusive 2.6 loops 1 paths 1 omega 67 cause proof: contract_arith: open case isTrue r0✝ : List (BitVec 8) p0✝ : Nat s✝ : Machine.RiscV.State i✝ : Nat f✝¹⁰ : List.idxOf (0#8) r0✝ + 1 = r0✝.length f✝⁹ : r0✝.length ≤ 500 f✝⁸ : look s✝ 2 % 16 = 0 f
+case bad-wipe-first exit 1 judge none inconclusive 4.3 loops 2 paths 2 omega 160 cause proof: contract_arith: open case refine_2 r0✝ r1✝ : List (BitVec 8) p0✝ p1✝ : Nat s✝ : Machine.RiscV.State i✝ : Nat f✝¹⁵ : List.idxOf (0#8) r0✝ + 1 = r0✝.length f✝¹⁴ : r0✝.length ≤ 300 f✝¹³ : r1✝.leng
