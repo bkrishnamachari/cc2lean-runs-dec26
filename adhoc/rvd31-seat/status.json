@@ -1,0 +1,35 @@
+{
+ "name": "rvd31-seat",
+ "tool": "rv2lean",
+ "tool_commit": "80ba0d2f9474573c2988a07aa37cb3e222b8997e",
+ "script": "scratch/seat.sh",
+ "stage": "script",
+ "args": [
+  "6f089fc44231e5c9e2390bdffee5c98aebfeb0d8"
+ ],
+ "build": true,
+ "minutes": 40,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 485.0,
+ "lines_total": 8,
+ "output_bytes_total": 250,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2263,
+ "cgroup_peak_mb": 2384,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 8,
+ "files": [
+  "build-base.txt",
+  "build-head.txt",
+  "seat.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53040604624,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53040604624",
+ "runner_result": "success"
+}
