@@ -1,0 +1,13 @@
+{
+ "tool": "cortexm2lean",
+ "commit": "f01529155835d9e0eb595ba32ad4b73bb5f33025",
+ "script": "scratch/run.sh",
+ "args": [
+  "seat_price",
+  "gauge_volume",
+  "latch_of",
+  "frost_level"
+ ],
+ "build": true,
+ "minutes": 20
+}
