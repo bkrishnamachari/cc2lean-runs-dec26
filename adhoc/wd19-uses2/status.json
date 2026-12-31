@@ -1,0 +1,40 @@
+{
+ "name": "wd19-uses2",
+ "tool": "wasm2lean",
+ "tool_commit": "1ea5db22e5f089cd15349b4a2012feb6097d3f70",
+ "script": "scratch/uses.sh",
+ "stage": "script",
+ "args": [
+  "Title",
+  "Apply",
+  "Head",
+  "Overlay",
+  "Frame",
+  "Hook",
+  "Slide",
+  "Trade"
+ ],
+ "build": true,
+ "minutes": 12,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 54.2,
+ "lines_total": 16,
+ "output_bytes_total": 525,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2085,
+ "cgroup_peak_mb": 2313,
+ "oom_kills": 0,
+ "lines_left_out": 13,
+ "lines_published": 7,
+ "files": [
+  "uses.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52955548102,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/52955548102",
+ "runner_result": "success"
+}
