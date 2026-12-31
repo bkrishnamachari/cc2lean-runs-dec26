@@ -1,0 +1,37 @@
+{
+ "name": "m6div-diag-3638",
+ "tool": "cortexm2lean",
+ "tool_commit": "e88bd057245d9cbe85485916650d0f096a1cd22a",
+ "script": "scratch/diag.sh",
+ "stage": "script",
+ "args": [
+  "armv6m",
+  "D36",
+  "D38"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V74 80-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 484.9,
+ "lines_total": 1,
+ "output_bytes_total": 45,
+ "memory_limit_mb": 6144,
+ "peak_mb": 550,
+ "cgroup_peak_mb": 675,
+ "oom_kills": 0,
+ "lines_left_out": 1,
+ "lines_published": 1,
+ "files": [
+  "D36.txt",
+  "D38.txt",
+  "summary.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53041469493,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53041469493",
+ "runner_result": "success"
+}
