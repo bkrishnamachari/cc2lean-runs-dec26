@@ -1,0 +1,34 @@
+{
+ "name": "wl2-g-into_the_regions",
+ "tool": "wasm2lean",
+ "tool_commit": "4787696c5c07efa3f5e38e58b1d77b680501b271",
+ "script": "scratch/blocks_trace.sh",
+ "stage": "script",
+ "args": [
+  "default",
+  "into_the_regions"
+ ],
+ "build": true,
+ "minutes": 12,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 113.0,
+ "lines_total": 1,
+ "output_bytes_total": 257,
+ "memory_limit_mb": 6144,
+ "peak_mb": 3680,
+ "cgroup_peak_mb": 3765,
+ "oom_kills": 0,
+ "lines_left_out": 1,
+ "lines_published": 1,
+ "files": [
+  "into_the_regions.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52951819405,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/52951819405",
+ "runner_result": "success"
+}
