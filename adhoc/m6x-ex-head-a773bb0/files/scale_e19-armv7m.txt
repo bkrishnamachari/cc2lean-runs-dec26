@@ -1,0 +1,23 @@
+ B1b1 +
+                            256 *
+                              (BitVec.toNat B1b2 +
+                                256 *
+                                  (BitVec.toNat B1b3 +
+                                    256 *
+                                      (BitVec.toNat B1b4 +
+                                        256 *
+                                          (BitVec.toNat B1b5 +
+                                            256 * (BitVec.toNat B1b6 + 256 * BitVec.toNat B1b7))))))) /
+                    256 /
+                  256 /
+                256 /
+              256 /
+            256 /
+          256 /
+        256)
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+/tmp/tmp.MSy9qNKhg8/Proof/Image_fails.lean:10:73: error: no counterexample at the edges of the types
+'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+{"seconds": 7.0, "peak_mb": 1606, "label": "inconclusive", "cause": "contract goal not solved", "elf_sha256": "5ac440b827c1120bd814365781ba6c885bd89992bff304b55ae45903366636c0", "bytes_checked": 246, "prover_sha256": "9a39a008d679876d7269f38efc1f4db2bac9d3909574cf9d1b7d48e50b85cc0c", "prover_commit": "794ea7ce5c589cad0e583cab12ac1c548f4b288f", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.MSy9qNKhg8/Proof/Image_meets.lean
