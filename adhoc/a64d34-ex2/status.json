@@ -1,0 +1,37 @@
+{
+ "name": "a64d34-ex2",
+ "tool": "arm2lean",
+ "tool_commit": "434264f3c910ea08f71735e5f9148d308615e555",
+ "script": "scratch/a64-d34/ex.sh",
+ "stage": "script",
+ "args": [
+  "relay",
+  "relay_wrong"
+ ],
+ "build": true,
+ "minutes": 10,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V74 80-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 8.7,
+ "lines_total": 9,
+ "output_bytes_total": 548,
+ "memory_limit_mb": 6144,
+ "peak_mb": 127,
+ "cgroup_peak_mb": 203,
+ "oom_kills": 0,
+ "lines_left_out": 7,
+ "lines_published": 4,
+ "files": [
+  "relay_bytes.steps.txt",
+  "relay_bytes.txt",
+  "relay_wrong.steps.txt",
+  "relay_wrong.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52949060648,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/52949060648",
+ "runner_result": "success"
+}
