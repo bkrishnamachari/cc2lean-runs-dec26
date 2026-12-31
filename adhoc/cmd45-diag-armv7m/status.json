@@ -1,0 +1,34 @@
+{
+ "name": "cmd45-diag-armv7m",
+ "tool": "cortexm2lean",
+ "tool_commit": "616535f808b0521ca6ce586b2af7733cb1a1b41c",
+ "script": "scratch/diag.sh",
+ "stage": "script",
+ "args": [
+  "armv7m",
+  "D45"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 287.0,
+ "lines_total": 30,
+ "output_bytes_total": 1193,
+ "memory_limit_mb": 6144,
+ "peak_mb": 1111,
+ "cgroup_peak_mb": 1501,
+ "oom_kills": 0,
+ "lines_left_out": 1,
+ "lines_published": 30,
+ "files": [
+  "armv7m-D45.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53042450234,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53042450234",
+ "runner_result": "success"
+}
