@@ -1,0 +1,25 @@
+Build completed successfully (23 jobs).
+{
+ "id": "crest",
+ "elf_sha256": "0a794b0a6425e2d1bee0590bd24ff8a50e4f09021c3132bd0e336f151e01c7d8",
+ "label": "inconclusive",
+ "cause": "symbolic run: region 2 may be shorter than 18 bytes at pc 131340",
+ "seconds": 5.3
+}
+
+== json
+{
+ "id": "crest",
+ "elf_sha256": "0a794b0a6425e2d1bee0590bd24ff8a50e4f09021c3132bd0e336f151e01c7d8",
+ "label": "inconclusive",
+ "cause": "symbolic run: region 2 may be shorter than 18 bytes at pc 131340",
+ "seconds": 5.3
+}
+== trace Probe
+TProbecrest.lean:29:12: error: region 2 may be shorter than 18 bytes at pc 131340
+[RV2Lean.loop] loop at 131340: a store met recorded values: the run with summaries first is asked for
+[RV2Lean.loop] the run with summaries first starts
+[RV2Lean.loop] loop at 131302: literal count 31, not long
+[RV2Lean.loop] loop at 131302: literal count 31, not long
+[RV2Lean.loop] loop at 131302: literal count 31, not long
+[RV2Lean.loop] loop at 131302: literal count 31, not long
