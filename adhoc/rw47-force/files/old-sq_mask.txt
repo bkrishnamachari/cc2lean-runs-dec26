@@ -1,0 +1,50 @@
+{"id": "K", "sha256": "ab151aa93ce05f97e8b088ec4b0667f28fd2522aa0183ebae16492519bd911d9", "label": "start-data", "cause": "", "seconds": 4.4, "cpu": 5.3, "rss_mb": 2061.43359375, "all_lengths": false, "axioms": ["Classical.choice", "Quot.sound", "propext"], "premises": ["the data segments are in memory as in the file, which an earlier call or the host can change"], "written": []}
+proved P_K: 1 cases, 961 ms before the kernel is done
+assumes the start values of globals [], data segments: true
+steps [(bounds, (25, 4)), (absurdQ, (23, 5)), (kernel case, (22, 2)), (address, (1, 0)), (allExcluded, (1, 0)), (facts, (25, 2)), (simpTarget, (22, 43)), (hyps, (47, 219)), (leaf, (22, 107)), (kernel run, (23, 0)), (finish, (22, 139)), (normalize, (22, 53)), (simpHyps, (22, 0)), (lastAbsurd, (1, 0)), (absurdT, (1, 58)), (search, (29, 1))]
+note any contents of the data segments: leaves 1, only steer: true
+note trial reaches the last step, forced out of time: true, old rule: true
+note any contents of the data segments: leaves 1, only steer: true
+note trial reaches the last step, forced out of time: true, old rule: true
+note any contents of the data segments: leaves 1, only steer: true
+note trial reaches the last step, forced out of time: true, old rule: true
+note any contents of the data segments: leaves 1, only steer: true
+note trial reaches the last step, forced out of time: true, old rule: true
+note any contents of the data segments: leaves 1, only steer: true
+note trial reaches the last step, forced out of time: true, old rule: true
+note tables: the cases first (few values: false)
+note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 1)
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note not excluded: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+H : x0.toNat < 2100
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hgt : 16 < x0.toNat
+hp : True
+⊢ False
+note time absurdT 58 ms
+steps [(table bound, (1, 2)), (bounds, (1, 0)), (facts, (1, 0)), (leaf, (1, 64)), (hyps, (1, 3)), (kernel case, (1, 0)), (finish, (1, 68)), (kernel run, (1, 0)), (block rule, (1, 63)), (search, (3, 0))]
+note constant tables under conditions of the path: 2 leaves
+note table index: at most 2099, table to 2099
+note block rule: 12 bits
+note time block rule 63 ms
+note time leaf 64 ms
+note time finish 68 ms
