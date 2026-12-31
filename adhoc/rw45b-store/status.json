@@ -1,0 +1,37 @@
+{
+ "name": "rw45b-store",
+ "tool": "wasm2lean",
+ "tool_commit": "3ead617789cc9479a0990b905f292d1298667b74",
+ "script": "scratch/run.sh",
+ "stage": "script",
+ "args": [
+  "store_const",
+  "store_index",
+  "lab_drop_any"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 14.0,
+ "lines_total": 3,
+ "output_bytes_total": 143,
+ "memory_limit_mb": 6144,
+ "peak_mb": 937,
+ "cgroup_peak_mb": 991,
+ "oom_kills": 0,
+ "lines_left_out": 3,
+ "lines_published": 1,
+ "files": [
+  "lab_drop_any.txt",
+  "store_const.txt",
+  "store_index.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53001918531,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53001918531",
+ "runner_result": "success"
+}

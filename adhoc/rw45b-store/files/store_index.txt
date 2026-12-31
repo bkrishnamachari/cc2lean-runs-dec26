@@ -1,0 +1,43 @@
+{"id": "K", "sha256": "367ff1a86f080a16e9f439bf669154c58055133ae35866672e0713efa12e4bdc", "label": "inconclusive", "cause": "leaf open: K.contract.post { scalars := [14#64], regions := [] } { ret := BitVec.ofNat 64 (0 % 4294967296), regions := [] } = true steps [(bounds, (3, 1)), (simpTarget, (1, 4)), (facts, (3, 0)), (leaf, (1, 9)), (hyps, (4, 26)), (kernel case, (1, 0)), (absurdQ, (2, 1)), (finish, (1, 13)), (kernel run", "seconds": 2.3, "cpu": 2.4, "rss_mb": 1947.47265625, "all_lengths": false}
+/tmp/o-store_index/Proof.lean:155:0: error: leaf open: K.contract.post { scalars := [14#64], regions := [] }
+    { ret := BitVec.ofNat 64 (0 % 4294967296), regions := [] } =
+  true
+steps [(bounds, (3, 1)), (simpTarget, (1, 4)), (facts, (3, 0)), (leaf, (1, 9)), (hyps, (4, 26)), (kernel case, (1, 0)), (absurdQ, (2, 1)), (finish, (1, 13)), (kernel run, (1, 0)), (simpHyps, (1, 0)), (normalize, (1, 4)), (search, (5, 2))]
+note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 1)
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: false
+steps [(bounds, (4, 0)), (absurdQ, (3, 0)), (kernel case, (2, 0)), (splitGoal, (1, 42)), (condNorm, (1, 1)), (facts, (4, 2)), (simpTarget, (3, 9)), (hyps, (8, 23)), (leaf, (3, 85)), (exfalso, (1, 2)), (kernel run, (3, 1)), (finish, (2, 15)), (normalize, (3, 7)), (simpHyps, (3, 0)), (search, (6, 0))]
+note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 1)
+note open:ht0 H hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : True
+⊢ False
+note time splitGoal 42 ms
+note not excluded: ht0 H hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : True
+⊢ False
+note time leaf 73 ms
+note failed: now all lengths at once
+note no proof with loops: store outside the memory: ((Wasm2Lean.Contract.bin32 Wasm2Lean.IBinOp.and
+            (BitVec.ofNat 32 (Wasm2Lean.Contract.bin32 Wasm2Lean.IBinOp.remU (BitVec.ofNat 32 x0.toNat) 6000#32).toNat)
+            8190#32).toNat +
+        1024) %
+      4294967296 +
+    1 ≤
+  sz
+from [BitVec 64,
+ x0.toNat < 4294967296,
+ x0.toNat < 4294967296,
+ List (Nat × Nat),
+ Type,
+ Wasm2Lean.Host σ,
+ Wasm2Lean.World σ,
+ Nat,
+ Nat,
+ host.indirect = none,
+ 72560 ≤ sz,
+ sz ≤ 4294967296]
+/tmp/o-store_index/Proof.lean:157:0: error: P_K is not proved
