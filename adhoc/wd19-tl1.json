@@ -1,0 +1,13 @@
+{
+ "tool": "wasm2lean",
+ "commit": "fcc3e88c1048412867117c75b3923a77d0e0af2a",
+ "script": "scratch/tests.sh",
+ "args": [
+  "bench/test_loops.py",
+  "Loops.test_scan_wrong_mark",
+  "Loops.test_scan_without_a_mark",
+  "Loops.test_scan_wrong_result"
+ ],
+ "build": true,
+ "minutes": 15
+}
