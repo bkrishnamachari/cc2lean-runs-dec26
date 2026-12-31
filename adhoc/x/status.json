@@ -1,0 +1,31 @@
+{
+ "name": "x",
+ "tool": "wasm2lean",
+ "tool_commit": "88fa8e7e45ecbe0128a7df49edd09ae4faf2f66b",
+ "script": "scratch/b.sh",
+ "stage": "script",
+ "args": [],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V74 80-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 0.2,
+ "lines_total": 1,
+ "output_bytes_total": 2,
+ "memory_limit_mb": 6144,
+ "peak_mb": 0,
+ "cgroup_peak_mb": 23,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 1,
+ "files": [
+  "build.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53044850977,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53044850977",
+ "runner_result": "success"
+}

@@ -1,0 +1,9 @@
+info: Wasm2Lean/Fuel.lean:192:0: 'Wasm2Lean.Fuel.invoke_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wasm2Lean/Fuel.lean:193:0: 'Wasm2Lean.Fuel.equivalent_if_completed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wasm2Lean/Fuel.lean:194:0: 'Wasm2Lean.Fuel.equivalent_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wasm2Lean/HostRefinement.lean:326:0: 'Wasm2Lean.HostRefinement.invoke_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (79 jobs).
+
+real	0m0.144s
+user	0m0.042s
+sys	0m0.019s
