@@ -1,0 +1,67 @@
+Build completed successfully (23 jobs).
+accepted {"frame": 0, "conditional": false, "elf_sha256": "740e3e4eb2045e6a019dad56594cde3232455af510233f9c2a468860de164e7a"}
+
+== json
+{
+ "id": "stamp",
+ "elf_sha256": "740e3e4eb2045e6a019dad56594cde3232455af510233f9c2a468860de164e7a",
+ "label": "unconditional",
+ "cause": "",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 3,
+  "loops": 3,
+  "ms": 1180,
+  "omega": 197,
+  "omega_ms": 967,
+  "paths": 1,
+  "steps": 37,
+  "written": []
+ },
+ "run": {
+  "frame": 0,
+  "leaf_ms": 2877,
+  "loaded": [],
+  "loop_trials": 3,
+  "loops": 3,
+  "ms": 4150,
+  "omega": 205,
+  "omega_ms": 1023,
+  "paths": 1,
+  "steps": 37,
+  "written": []
+ },
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "module_sha256": "91bd8fc98a2dbace039f7ef1631c2b486db74d7524dd17444dd8cdbbaf08fa97",
+ "seconds": 9.3
+}
+== trace Probe
+contract-run {"frame":0,"leaf_ms":0,"loaded":[],"loop_trials":3,"loops":3,"ms":1214,"omega":197,"omega_ms":1011,"paths":1,"steps":37,"written":[]}
+[RV2Lean.loop] loop at 131242: no plan: a store at V.add p0 i at pc 131246 may change a value at a known place
+[RV2Lean.loop] loop at 131242: a store met recorded values: the run with summaries first is asked for
+[RV2Lean.loop] the run with summaries first starts
+[RV2Lean.loop] loop at 131226: a plan
+[RV2Lean.loop] loop at 131226: literal count 39, long
+[RV2Lean.loop] loop at 131242: a plan
+[RV2Lean.loop] loop at 131278: a plan
+[RV2Lean.loop] loop at 131278: literal count 39, long
+TProbestamp.lean:24:8: warning: declaration uses `sorry`
+== trace Meets
+contract-run {"frame":0,"leaf_ms":3034,"loaded":[],"loop_trials":3,"loops":3,"ms":4434,"omega":205,"omega_ms":1116,"paths":1,"steps":37,"written":[]}
+[RV2Lean.loop] loop at 131242: no plan: a store at V.add p0 i at pc 131246 may change a value at a known place
+[RV2Lean.loop] loop at 131242: a store met recorded values: the run with summaries first is asked for
+[RV2Lean.loop] the run with summaries first starts
+[RV2Lean.loop] loop at 131226: a plan
+[RV2Lean.loop] loop at 131226: literal count 39, long
+[RV2Lean.loop] loop at 131242: a plan
+[RV2Lean.loop] loop at 131278: a plan
+[RV2Lean.loop] loop at 131278: literal count 39, long
+[RV2Lean.loop] leaf 1: 3034 ms
+'RV2Lean.Meetsstamp.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RV2Lean.Meetsstamp.inhabited' depends on axioms: [propext, Classical.choice, Quot.sound]
