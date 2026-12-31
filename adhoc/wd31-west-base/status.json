@@ -1,0 +1,40 @@
+{
+ "name": "wd31-west-base",
+ "tool": "wasm2lean",
+ "tool_commit": "5a130ac3063bd39a3ea03973d2e92ed239f75c19",
+ "script": "scratch/own.sh",
+ "stage": "script",
+ "args": [
+  "bench/contracts/example-runs",
+  "runs",
+  "west_class",
+  "ctl_small",
+  "ctl_mask"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 22.3,
+ "lines_total": 3,
+ "output_bytes_total": 753,
+ "memory_limit_mb": 6144,
+ "peak_mb": 1215,
+ "cgroup_peak_mb": 1307,
+ "oom_kills": 0,
+ "lines_left_out": 3,
+ "lines_published": 1,
+ "files": [
+  "ctl_mask.txt",
+  "ctl_small.txt",
+  "rows.txt",
+  "west_class.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53037394774,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53037394774",
+ "runner_result": "success"
+}
