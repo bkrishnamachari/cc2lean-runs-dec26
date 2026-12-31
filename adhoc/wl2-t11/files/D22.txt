@@ -1,0 +1,66 @@
+0.0 note no proof with loops: needs the start value of a global
+0.2 note no summary: a loop of 3 iterations is unrolled
+0.9 note plan: steps
+1.0 note loop: steps
+1.1 note plan: steps
+1.2 note loop: steps
+1.4 note no summary: a loop of 12 iterations is unrolled
+2.3 note plan: steps
+2.4 note loop: steps
+2.5 note plan: steps
+2.7 note loop: steps
+2.8 note a return
+2.9 note regions done
+2.9 note simp done
+3.0 note simp 2 done
+3.5 note return done
+4.5 note plan: steps
+4.7 note loop: steps
+4.9 note no summary: a loop of 3 iterations is unrolled
+4.9 note no proof with loops: needs a start value
+5.1 note no summary: a loop of 3 iterations is unrolled
+5.9 note plan: steps
+6.0 note loop: steps
+6.1 note plan: steps
+6.2 note loop: steps
+6.4 note no summary: a loop of 12 iterations is unrolled
+7.3 note plan: steps
+7.4 note loop: steps
+7.6 note plan: steps
+7.7 note loop: steps
+7.9 note a return
+8.0 note regions done
+8.0 note simp done
+8.0 note simp 2 done
+8.6 note return done
+9.8 note plan: steps
+9.9 note loop: steps
+10.1 note no summary: a loop of 3 iterations is unrolled
+10.2 note plan: steps
+10.5 note loop: steps
+10.8 note no summary: a loop of 1 iterations is unrolled
+10.8 note no summary: a loop of 12 iterations is unrolled
+11.4 note plan: steps
+11.8 note loop: steps
+12.3 note plan: steps
+12.5 note loop: steps
+12.7 note a return
+12.9 note regions done
+12.9 note simp done
+12.9 note simp 2 done
+19.6 note return done
+22.3 note plan: steps
+22.5 note loop: steps
+22.7 note no summary: a loop of 1 iterations is unrolled
+22.8 note no summary: a loop of 12 iterations is unrolled
+23.3 note plan: steps
+23.5 note loop: steps
+23.9 note plan: steps
+24.1 note loop: steps
+24.3 note a return
+24.6 note regions done
+24.6 note simp done
+24.6 note simp 2 done
+27.4 note return done
+29.3 note refused constant _private.Proof.0._proof_815
+29.3 note no proof with loops: the kernel refuses a part

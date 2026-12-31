@@ -1,0 +1,27 @@
+cause the separate check refused the proof: while checking 'P_Line': unknown constant _private.Proof.0._proof_232
+0.0 note plan: steps [some (0), some (1), none, none], bounds [List.idxOf (10#8) l0 + 1], filled from []
+0.1 note loop: steps [some (0), some (1), none, none], at most List.idxOf (10#8) l0 + 1 times, filled from []
+0.1 note a return
+0.1 note regions done
+0.1 note simp done
+0.1 note simp 2 done
+0.2 note return done
+0.2 note clock [(omega near, (39, 70706)),
+ (decided, (1, 35)),
+ (post, (1, 13936)),
+ (omega no, (6, 0)),
+ (simp post, (1, 7285)),
+ (byte, (1, 1702)),
+ (omega all, (17, 33813)),
+ (tac, (3, 12539)),
+ (frame, (1, 254)),
+ (alone, (8, 0)),
+ (simp post 2, (1, 971)),
+ (rule, (130, 11378)),
+ (lget, (1, 20)),
+ (close, (8, 5489))]
+0.2 note loops: 1 summaries, 1 trial runs, 0 rounds unrolled, 72 steps
+0.2 note run done
+0.2 note proof of 6742 terms
+0.2 note ranges put in
+0.2 note time loops 206 ms
