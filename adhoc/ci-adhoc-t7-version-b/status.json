@@ -1,0 +1,32 @@
+{
+ "name": "ci-adhoc-t7-version-b",
+ "tool": "cortexm2lean",
+ "tool_commit": "79d66ab94d69bccd70f7a1a62cbff5ecdadf4716",
+ "script": "scratch/ci-adhoc/run.sh",
+ "stage": "script",
+ "args": [],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 4.5,
+ "lines_total": 7,
+ "output_bytes_total": 261,
+ "memory_limit_mb": 6144,
+ "peak_mb": 4420,
+ "cgroup_peak_mb": 4703,
+ "oom_kills": 0,
+ "lines_left_out": 1,
+ "lines_published": 7,
+ "files": [
+  "driver.txt",
+  "lean-version.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52936369962,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/52936369962",
+ "runner_result": "success"
+}
