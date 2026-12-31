@@ -1,0 +1,51 @@
+armv7m D01 steps 19889
+  run 1 steps 19889 returns 264
+  run 1 kind step seconds 59.9 times 19449
+  run 1 kind tt seconds 27.6 times 517
+  run 1 kind value seconds 27.5 times 204
+  run 1 kind omega+tt seconds 7.9 times 1
+  run 1 kind loop+tt seconds 2.1 times 5
+  run 1 kind loop seconds 0.8 times 2
+  run 1 kind open+tt seconds 0.4 times 7
+  loop 1 steps times 2 first at second 2
+  loop 1 a way through times 4 first at second 2
+  loop 1 no summary with a counter in memory times 2 first at second 2
+  loop 2 no summary times 4 first at second 6
+  loop 2 a way through times 4 first at second 6
+  loop 2 no summary with a counter in memory times 2 first at second 6
+second run because: a loop with a summary
+second run because: a loop with a summary
+armv6m D01 steps 4286
+  run 1 steps 1213 returns 15
+  run 2 steps 2143 returns 26
+  run 3 steps 930 returns 11
+  run 2 kind step seconds 24.7 times 2075
+  run 2 kind loop+plan seconds 4.9 times 9
+  run 3 kind loop+plan seconds 4.9 times 10
+  run 3 kind step seconds 4.3 times 895
+  run 1 kind step seconds 4.3 times 1185
+  run 2 kind tt seconds 1.9 times 70
+  run 2 kind value seconds 1.5 times 88
+  run 2 kind loop+tt seconds 1.5 times 5
+  run 1 kind tt seconds 1.1 times 44
+  run 3 kind loop+plan+tt seconds 1.1 times 2
+  run 2 kind open+tt seconds 1.0 times 13
+  run 3 kind value seconds 0.9 times 42
+  run 2 kind loop+plan+tt seconds 0.9 times 1
+  run 3 kind loop+tt seconds 0.8 times 2
+  loop 1 steps times 6 first at second 2
+  loop 1 a way through times 8 first at second 2
+  loop 1 no summary with a counter in memory times 4 first at second 3
+  loop 2 no summary times 4 first at second 6
+  loop 2 a way through times 8 first at second 6
+  loop 2 counter in memory, steps times 4 first at second 6
+  loop 0 second run starts times 2 first at second 45
+  loop 3 a way through times 4 first at second 8
+  loop 3 no summary with a counter in memory times 2 first at second 8
+  loop 4 a way through times 44 first at second 8
+  loop 4 no summary with a counter in memory times 22 first at second 8
+  loop 5 no summary times 2 first at second 10
+  loop 5 a way through times 4 first at second 10
+  loop 5 no summary with a counter in memory times 2 first at second 10
+  loop 6 a way through times 4 first at second 15
+  loop 6 no summary with a counter in memory times 2 first at second 15
