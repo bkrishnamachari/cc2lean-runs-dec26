@@ -1,0 +1,29 @@
+{
+ "tool": "wasm2lean",
+ "commit": "fa784802ec507e372c6a6f9fe78c66e743367b33",
+ "script": "scratch/run.sh",
+ "args": [
+  "dn_small",
+  "dn_steer",
+  "dn_ranges",
+  "dn_rel",
+  "dn_large",
+  "dn_value",
+  "lab_drop_2600",
+  "ok_one",
+  "ok_two",
+  "ok_export",
+  "bad_entry",
+  "bad_contract_one_value",
+  "bad_range",
+  "bad_outside",
+  "past_wrong",
+  "past_silent",
+  "past_far",
+  "stage_past",
+  "store_const",
+  "store_index"
+ ],
+ "build": true,
+ "minutes": 40
+}
