@@ -1,0 +1,31 @@
+{
+ "name": "ci-adhoc-t5-time-b",
+ "tool": "cortexm2lean",
+ "tool_commit": "f6e9d99799da11acaf90fb718b1bb1419153aa38",
+ "script": "scratch/ci-adhoc/limits.sh",
+ "stage": "script",
+ "args": [
+  "time"
+ ],
+ "build": false,
+ "minutes": 1,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 124,
+ "timed_out": true,
+ "seconds": 60.0,
+ "lines_total": 1,
+ "output_bytes_total": 9,
+ "memory_limit_mb": 6144,
+ "peak_mb": 1,
+ "cgroup_peak_mb": 2,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 1,
+ "files": [],
+ "files_skipped": [],
+ "run_id": 52935837770,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/52935837770",
+ "runner_result": "success"
+}
