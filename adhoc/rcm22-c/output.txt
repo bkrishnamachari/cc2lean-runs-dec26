@@ -1,0 +1,8 @@
+sum_ok armv6m exit 0 proved
+sum_ok armv7m exit 0 proved
+sum_byte3 armv6m exit 1 not proved
+sum_byte3 armv7m exit 1 not proved
+unit_ok armv6m exit 0 proved
+unit_ok armv7m exit 0 proved
+unit_edge armv6m exit 1 not proved
+unit_edge armv7m exit 1 not proved

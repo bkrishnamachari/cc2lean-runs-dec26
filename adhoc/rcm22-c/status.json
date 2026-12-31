@@ -1,0 +1,43 @@
+{
+ "name": "rcm22-c",
+ "tool": "cortexm2lean",
+ "tool_commit": "587dd7f01e950f087fe1d17747b6854d4d729bf8",
+ "script": "scratch/run.sh",
+ "stage": "script",
+ "args": [
+  "sum_ok",
+  "sum_byte3",
+  "unit_ok",
+  "unit_edge"
+ ],
+ "build": true,
+ "minutes": 40,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 86.4,
+ "lines_total": 8,
+ "output_bytes_total": 254,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2374,
+ "cgroup_peak_mb": 2437,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 8,
+ "files": [
+  "sum_byte3-armv6m.txt",
+  "sum_byte3-armv7m.txt",
+  "sum_ok-armv6m.txt",
+  "sum_ok-armv7m.txt",
+  "unit_edge-armv6m.txt",
+  "unit_edge-armv7m.txt",
+  "unit_ok-armv6m.txt",
+  "unit_ok-armv7m.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52947953246,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/52947953246",
+ "runner_result": "success"
+}
