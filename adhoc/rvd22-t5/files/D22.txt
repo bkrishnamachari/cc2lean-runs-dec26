@@ -1,0 +1,71 @@
+== row
+{"id": "D22", "label": "inconclusive", "seconds": 30.1, "probe": null, "run": null} peak_mb 2829
+== trace Probe
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/scratch/trace.sh: line 28:  4231 Aborted                 LEAN_PATH=$OLDPWD/.lake/build/lib/lean:. RV2LEAN_LOG="$OLDPWD/$o/log.txt" LEAN_NUM_THREADS=2 timeout 280 lean -M 5500 T$m$id.lean 2>&1
+the Lean process ended at its memory limit  (x2)
+0 other lines not shown
+log 0.1 s: step 500 paths 0 pc 268435920 facts 0
+log 0.1 s: step 1000 paths 0 pc 268435920 facts 0
+log 0.1 s: step 1500 paths 0 pc 268435924 facts 1
+log 0.1 s: step 2000 paths 0 pc 268435930 facts 1
+log 0.2 s: step 2500 paths 0 pc 268435930 facts 1
+log 0.2 s: path 1 ends
+log 0.2 s: step 3000 paths 1 pc 268435932 facts 2
+log 0.2 s: step 3500 paths 1 pc 268435924 facts 2
+log 0.2 s: step 4000 paths 1 pc 268435874 facts 2
+log 0.2 s: path 2 ends
+log 0.3 s: plan at 268436082: no
+log 0.3 s: split before the loop at 268436082
+log 0.5 s: plan at 268436082: yes
+log 0.5 s: summary at 268436082
+log 1.0 s: plan at 268436272: no
+log 1.0 s: blocked at 268436272
+log 1.0 s: second run starts
+log 1.3 s: plan at 268435678: no
+log 1.4 s: plan at 268435678: no
+log 1.6 s: plan at 268435678: no
+log 1.9 s: plan at 268435920: yes
+log 1.9 s: literal count at 268435920: 79
+log 1.9 s: summary at 268435920
+log 2.3 s: plan at 268435920: yes
+log 2.3 s: literal count at 268435920: 159
+log 2.3 s: summary at 268435920
+log 2.9 s: plan at 268435822: no
+log 3.3 s: plan at 268435822: no
+log 3.7 s: plan at 268435822: no
+log 4.1 s: plan at 268435822: no
+log 4.8 s: plan at 268435920: yes
+log 4.8 s: literal count at 268435920: 79
+log 4.8 s: summary at 268435920
+log 5.6 s: plan at 268435920: yes
+log 5.6 s: literal count at 268435920: 159
+log 5.6 s: summary at 268435920
+log 6.2 s: path 1 ends
+log 7.7 s: plan at 268435920: yes
+log 7.7 s: literal count at 268435920: 79
+log 7.7 s: summary at 268435920
+log 8.9 s: plan at 268435920: yes
+log 8.9 s: literal count at 268435920: 159
+log 8.9 s: summary at 268435920
+log 9.7 s: path 2 ends
+log 9.9 s: plan at 268436082: no
+log 9.9 s: split before the loop at 268436082
+log 10.1 s: step 500 paths 2 pc 268436090 facts 5
+log 10.2 s: plan at 268436082: yes
+log 10.2 s: summary at 268436082
+log 10.3 s: step 500 paths 2 pc 268435504 facts 6
+log 10.5 s: plan at 268435920: no
+log 10.7 s: plan at 268435920: no
+log 10.9 s: plan at 268435920: no
+log 12.0 s: plan at 268436272: yes
+log 12.0 s: summary at 268436272
+log 12.8 s: plan at 268436306: nothing
+log 14.6 s: plan at 268435920: yes
+log 14.6 s: literal count at 268435920: 79
+log 14.6 s: summary at 268435920
+log 15.3 s: plan at 268436082: no
+log 15.3 s: plan at 268436082: no
+log 15.3 s: plan at 268436082: no
+log 101.2 s: step 1000 paths 2 pc 268436092 facts 79
+log: 2006 calls to omega; slow ones: ['56.9 s: omega? 98 facts took 2439 ms', '59.4 s: omega? 99 facts took 2517 ms', '62.1 s: omega? 100 facts took 2752 ms', '64.9 s: omega? 101 facts took 2738 ms', '67.8 s: omega? 102 facts took 2891 ms', '70.8 s: omega? 103 facts took 3000 ms', '73.9 s: omega? 104 facts took 3251 ms', '77.3 s: omega? 105 facts took 3386 ms', '80.8 s: omega? 106 facts took 3561 ms', '84.5 s: omega? 107 facts took 3658 ms', '88.3 s: omega? 108 facts took 3939 ms', '92.4 s: omega? 109 facts took 4128 ms', '96.7 s: omega? 110 facts took 4365 ms', '101.2 s: omega? 111 facts took 4423 ms', '105.8 s: omega? 112 facts took 4605 ms', '110.6 s: omega? 113 facts took 4773 ms', '115.5 s: omega? 114 facts took 5154 ms', '120.8 s: omega? 115 facts took 5317 ms', '126.3 s: omega? 116 facts took 5187 ms', '131.7 s: omega? 117 facts took 5443 ms']
+log, last lines: ['131.7 s: omega? 1 facts', '131.7 s: omega! false', '131.7 s: omega? 1 facts', '131.7 s: omega! false', '131.7 s: omega? 117 facts', '137.1 s: omega! true']
