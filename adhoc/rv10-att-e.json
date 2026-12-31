@@ -1,0 +1,15 @@
+{
+ "tool": "arm2lean",
+ "commit": "822e09a066eefb59c42204e957ab54037a617a25",
+ "script": "scratch/rv10/run.sh",
+ "args": [
+  "pad8_ok",
+  "pad8_wrap",
+  "le8_ok",
+  "le8_endless",
+  "le64_ok",
+  "le64_short"
+ ],
+ "build": true,
+ "minutes": 45
+}
