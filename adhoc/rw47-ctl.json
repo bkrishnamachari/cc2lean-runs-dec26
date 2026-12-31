@@ -1,0 +1,28 @@
+{
+ "tool": "wasm2lean",
+ "commit": "ce72b869dd6f1a99c475c97e4ddfddf95f0d109a",
+ "script": "scratch/big.sh",
+ "args": [
+  "dn_small",
+  "dn_steer",
+  "dn_ranges",
+  "dn_rel",
+  "dn_large",
+  "dn_value",
+  "ok_export",
+  "ok_two",
+  "bad_entry",
+  "bad_contract_one_value",
+  "past_wrong",
+  "store_index",
+  "stage_past",
+  "sg_1024",
+  "sg_1025",
+  "sg_1025_bad",
+  "sg_two",
+  "sg_two_bad",
+  "sq_2100"
+ ],
+ "build": true,
+ "minutes": 40
+}
