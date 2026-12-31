@@ -1,0 +1,37 @@
+{
+ "name": "wd19-ex3",
+ "tool": "wasm2lean",
+ "tool_commit": "806ccf819e857ef24f597b879866c61a25716e98",
+ "script": "scratch/blocks.sh",
+ "stage": "script",
+ "args": [
+  "Blocks.test_wrong_number",
+  "Blocks.test_without_space",
+  "Blocks.test_wrong_length_bytes",
+  "Blocks.test_third_way",
+  "Blocks.test_any_place"
+ ],
+ "build": true,
+ "minutes": 30,
+ "cores": "0,2",
+ "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 30.2,
+ "lines_total": 12,
+ "output_bytes_total": 3641,
+ "memory_limit_mb": 6144,
+ "peak_mb": 221,
+ "cgroup_peak_mb": 282,
+ "oom_kills": 0,
+ "lines_left_out": 10,
+ "lines_published": 3,
+ "files": [
+  "blocks.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52943605016,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/52943605016",
+ "runner_result": "success"
+}
