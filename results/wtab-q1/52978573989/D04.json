@@ -1,0 +1,69 @@
+{
+ "label": "unconditional",
+ "sha256": "9dbdf77b8109823c02766396179199d23387b97bad26685cf2af039e26517409",
+ "seconds": 13.9,
+ "cpu": 16.2,
+ "rss_mb": 2277.98046875,
+ "premises": [],
+ "written": [
+  [
+   1024,
+   1039
+  ],
+  [
+   1040,
+   1154
+  ]
+ ],
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "all_lengths": true,
+ "stages": {
+  "prove": 10.8,
+  "check": 3.1,
+  "prepare": 0.3
+ },
+ "together": 14.2,
+ "peak_mb": 2277.98046875,
+ "check_clock": "inside the limit",
+ "id": "D04",
+ "cause": "",
+ "commit": "e8502a38984421fd65ec639d2bf37d6c4e602c27",
+ "limit": 300,
+ "hosted": {
+  "id": "D04",
+  "tool": "wasm2lean",
+  "profile": "wasm",
+  "tool_commit": "e8502a38984421fd65ec639d2bf37d6c4e602c27",
+  "label": "unconditional",
+  "judge": "accepted",
+  "seconds": 13.9,
+  "judge_seconds": null,
+  "peak_mb": 2278,
+  "image_sha256": "9dbdf77b8109823c02766396179199d23387b97bad26685cf2af039e26517409",
+  "wall_seconds": 14.6,
+  "cpu": "Intel(R) Xeon(R) 6975P-C",
+  "cores": "0,1",
+  "log_tail": [
+   "-- check.log",
+   "[1 lines with terms left out]",
+   "-- lean.log",
+   "[1 lines with terms left out]",
+   "assumes the start values of globals [], data segments: false",
+   "proved for all lengths at once",
+   "[1 lines with terms left out]",
+   "note time search 705 ms",
+   "note time search 773 ms",
+   "[5 lines with terms left out]",
+   "note time search 3107 ms",
+   "[3 lines with terms left out]",
+   "note many cases, now all lengths at once",
+   "[12 lines with terms left out]",
+   "note loops: 3 summaries, 3 trial runs, 0 rounds unrolled, 303 steps",
+   "note time loops 4179 ms"
+  ]
+ }
+}
