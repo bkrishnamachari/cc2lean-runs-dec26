@@ -1,0 +1,32 @@
+{
+ "name": "a64d34f-unit1",
+ "tool": "arm2lean",
+ "tool_commit": "a42d119eb3fac2d0e2f324f8d4d2eead9c43de3f",
+ "script": "scratch/unit.sh",
+ "stage": "script",
+ "args": [],
+ "build": true,
+ "minutes": 40,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 400.6,
+ "lines_total": 66,
+ "output_bytes_total": 7278,
+ "memory_limit_mb": 6144,
+ "peak_mb": 4828,
+ "cgroup_peak_mb": 5180,
+ "oom_kills": 0,
+ "lines_left_out": 47,
+ "lines_published": 20,
+ "files": [
+  "examples.txt",
+  "unit.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53055400563,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53055400563",
+ "runner_result": "success"
+}

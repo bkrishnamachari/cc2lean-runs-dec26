@@ -1,0 +1,20 @@
+[1 lines with terms left out]
+The loop has a summary with its counter in memory, but the goal after it needs the count as a number. All that the prover did before there ... ok
+[1 lines with terms left out]
+In a run with loop summaries the paths are proved without the kernel, and `Chain` has it check them in another environment. It takes a theorem ... FAIL
+[7 lines with terms left out]
+A claim for any start data that needs loop summaries because a loop is too long to unroll, not because unrolling has failed: the summaries ... ok
+[2 lines with terms left out]
+In a run with loop summaries the paths are proved without the kernel, and `Chain` has it check them in another environment. It takes a theorem
+----------------------------------------------------------------------
+[5 lines with terms left out]
+[]
+['checked true 2', 'refused', 'refused', 'refused']
+- ([], None)
+[1 lines with terms left out]
+refused
+refused
+refused
+----------------------------------------------------------------------
+[30 lines with terms left out]
+28 of 28 proved
