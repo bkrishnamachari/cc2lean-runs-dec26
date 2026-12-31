@@ -1,0 +1,95 @@
+{"id": "K", "sha256": "e1b890f2677d8cc5131e51106048d728137f7f053d525a3fbefd019c5b81332f", "label": "inconclusive", "cause": "path not excluded (code 2, Wasm2Lean.Contract.T.o32 (Wasm2Lean.IBinOp.add) (Wasm2Lean.Contract.T.v 32 1) (Wasm2Lean.Contract.T.c 1024)): x0 : BitVec 64 ht0 : x0.toNat < 4294967296 h\u271d : 5000 \u2264 x0.toNat \u2227 x0.toNat < 5010 hgt : \u00acx0.toNat \u2264 16 hne\u271d\u00b9\u2074 : \u00acx0.toNat = 4294967295 hne\u271d\u00b9\u00b3 : \u00acx0.toNat = 4294967", "seconds": 1.9, "cpu": 2.0, "rss_mb": 1942.01953125, "all_lengths": false}
+/tmp/o-tr_masked/Proof.lean:154:0: error: path not excluded (code 2, Wasm2Lean.Contract.T.o32
+  (Wasm2Lean.IBinOp.add)
+  (Wasm2Lean.Contract.T.v 32 1)
+  (Wasm2Lean.Contract.T.c 1024)): x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+h✝ : 5000 ≤ x0.toNat ∧ x0.toNat < 5010
+hgt : ¬x0.toNat ≤ 16
+hne✝¹⁴ : ¬x0.toNat = 4294967295
+hne✝¹³ : ¬x0.toNat = 4294967294
+hne✝¹² : ¬x0.toNat = 4294967293
+hne✝¹¹ : ¬x0.toNat = 4294967292
+hne✝¹⁰ : ¬x0.toNat = 4294967291
+hne✝⁹ : ¬x0.toNat = 4294967290
+hne✝⁸ : ¬x0.toNat = 4294967289
+hne✝⁷ : ¬x0.toNat = 4294967288
+hne✝⁶ : ¬x0.toNat = 4294967287
+hne✝⁵ : ¬x0.toNat = 4294967286
+hne✝⁴ : ¬x0.toNat = 4294967285
+hne✝³ : ¬x0.toNat = 4294967284
+hne✝² : ¬x0.toNat = 4294967283
+hne✝¹ : ¬x0.toNat = 4294967282
+hne✝ : ¬x0.toNat = 4294967281
+hne : ¬x0.toNat = 4294967280
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 72560 ≤ (ps.getD k 0#32).toNat
+⊢ False
+steps [(bounds, (14, 4)), (absurdQ, (13, 6)), (kernel case, (10, 0)), (address, (1, 1)), (allExcluded, (1, 0)), (facts, (14, 0)), (simpTarget, (10, 15)), (hyps, (40, 115)), (leaf, (10, 43)), (kernel run, (11, 0)), (finish, (10, 55)), (normalize, (10, 20)), (simpHyps, (10, 1)), (lastAbsurd, (1, 0)), (absurdT, (1, 51)), (search, (17, 2))]
+note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 1)
+note two ranges of x0
+note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 1)
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 1)
+note any contents of the data segments: leaves 1, only steer: true
+note not excluded: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+h✝ : 5000 ≤ x0.toNat ∧ x0.toNat < 5010
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hgt : 16 < x0.toNat
+hp : True
+⊢ False
+note time absurdT 51 ms
+steps [(bounds, (15, 3)), (absurdQ, (13, 4)), (kernel case, (10, 1)), (address, (2, 1)), (allExcluded, (2, 0)), (facts, (15, 1)), (simpTarget, (10, 15)), (hyps, (58, 151)), (leaf, (10, 39)), (kernel run, (12, 1)), (finish, (10, 52)), (normalize, (10, 20)), (simpHyps, (10, 0)), (lastAbsurd, (2, 0)), (absurdT, (2, 69)), (search, (19, 1))]
+note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 1)
+note two ranges of x0
+note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 1)
+note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 1)
+note not excluded: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+h✝ : 5000 ≤ x0.toNat ∧ x0.toNat < 5010
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hgt : 16 < x0.toNat
+hp : True
+⊢ False
+note values at the upper end of x0.toNat
+note not excluded: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+h✝ : 5000 ≤ x0.toNat ∧ x0.toNat < 5010
+hne✝¹⁴ : ¬x0.toNat = 4294967295
+hne✝¹³ : ¬x0.toNat = 4294967294
+hne✝¹² : ¬x0.toNat = 4294967293
+hne✝¹¹ : ¬x0.toNat = 4294967292
+hne✝¹⁰ : ¬x0.toNat = 4294967291
+hne✝⁹ : ¬x0.toNat = 4294967290
+hne✝⁸ : ¬x0.toNat = 4294967289
+hne✝⁷ : ¬x0.toNat = 4294967288
+hne✝⁶ : ¬x0.toNat = 4294967287
+hne✝⁵ : ¬x0.toNat = 4294967286
+hne✝⁴ : ¬x0.toNat = 4294967285
+hne✝³ : ¬x0.toNat = 4294967284
+hne✝² : ¬x0.toNat = 4294967283
+hne✝¹ : ¬x0.toNat = 4294967282
+hne✝ : ¬x0.toNat = 4294967281
+hne : ¬x0.toNat = 4294967280
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hgt : 16 < x0.toNat
+hp : True
+⊢ False
+note time absurdT 44 ms
+note failed: now all lengths at once
+note no proof with loops: a data segment at a place that is not known
+/tmp/o-tr_masked/Proof.lean:156:0: error: P_K is not proved

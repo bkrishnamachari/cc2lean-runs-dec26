@@ -1,0 +1,39 @@
+{
+ "name": "rw45d-base",
+ "tool": "wasm2lean",
+ "tool_commit": "6549fac374df06f958b38df32abb28e9ee7d50f5",
+ "script": "scratch/run.sh",
+ "stage": "script",
+ "args": [
+  "tr_block",
+  "tr_block_bad",
+  "tr_excluded",
+  "tr_masked"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,2",
+ "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 10.7,
+ "lines_total": 4,
+ "output_bytes_total": 186,
+ "memory_limit_mb": 6144,
+ "peak_mb": 93,
+ "cgroup_peak_mb": 148,
+ "oom_kills": 0,
+ "lines_left_out": 4,
+ "lines_published": 1,
+ "files": [
+  "tr_block.txt",
+  "tr_block_bad.txt",
+  "tr_excluded.txt",
+  "tr_masked.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53014643401,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53014643401",
+ "runner_result": "success"
+}
