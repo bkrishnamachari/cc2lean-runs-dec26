@@ -1,0 +1,12 @@
+{
+ "tool": "cortexm2lean",
+ "commit": "be59b8527504d1292a58fce3766da9b86e01219a",
+ "script": "scratch/m6log.sh",
+ "args": [
+  "both_short",
+  "armv6m",
+  "60"
+ ],
+ "build": true,
+ "minutes": 20
+}
