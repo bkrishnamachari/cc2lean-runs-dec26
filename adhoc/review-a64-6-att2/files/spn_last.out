@@ -1,0 +1,40 @@
+                                                                                                      (19886 ≤
+                                                                                                        (BitVec.setWidth
+                                                                                                            64
+                                                                                                            x0).toNat) &&
+                                                                                                    decide
+                                                                                                      ((BitVec.setWidth
+                                                                                                            64
+                                                                                                            x0).toNat <
+                                                                                                        19888) ||
+                                                                                                  (decide
+                                                                                                        (20741 ≤
+                                                                                                          (BitVec.setWidth
+                                                                                                              64
+                                                                                                              x0).toNat) &&
+                                                                                                      decide
+                                                                                                        ((BitVec.setWidth
+                                                                                                              64
+                                                                                                              x0).toNat <
+                                                                                                          20744) ||
+                                                                                                    (decide
+                                                                                                          (21614 ≤
+                                                                                                            (BitVec.setWidth
+                                                                                                                64
+                                                                                                                x0).toNat) &&
+                                                                                                        decide
+                                                                                                          ((BitVec.setWidth
+                                                                                                                64
+                                                                                                                x0).toNat <
+                                                                                                            21618) ||
+                                                                                                      (⋯ ||
+                                                                                                        ⋯)))))))))))))))))))))))))))))))))))))))))))))))))) =
+    true
+⊢ False
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+'Proof.Image.fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+fails; no data; Classical.choice, Quot.sound, propext
+
+{"seconds": 4.3, "peak_mb": 1614, "check_seconds": 2.2, "label": "contradicted", "claim": "fails", "axioms": ["Classical.choice", "Quot.sound", "propext"], "input": "found", "elf_sha256": "150b298ea677997b31b667b8792be0880d6cca2a2b35ef4222091903113e1d27", "bytes_checked": 16824, "prover_sha256": "b746b3e7e39d5e67086bc2a8ea4fa9d86c4f7f9ce4fef37571f28d3a78c3e63b", "prover_commit": "7cf676e1a7218cdc99d81e7485d1aed27fe4facd", "runner_sha256": "dcbc8b85146d232d291368c70eb79429cf56a610f79b8d3265543a43501f0be2", "runner_commit": "de2d93da7e9443ad076a342b12ebe3afe103d4e3", "limits": {"seconds": 300, "

@@ -1,0 +1,20 @@
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b
+bounds: 5 facts, lower #[131072], upper #[4294967295], of (BitVec.setWidth 64 x0).toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b
+tt: bits 17, nodes 1466, facts 2
+tt: table index of 14 bits
+tt: bits 17, nodes 1464, facts 1
+215267 tt: block: start, table node 23
+215367 tt: block: first entries of 1024 blocks
+216063 tt: block: values of 14720 entries
+216095 tt: block: tables
+216097 tt: block: planes checked
+216097 tt: block: blocks checked
+216103 tt: block: done
+tt: block rule, node 29: blocks of 2^7, 1024 of them, 14720 entries, 2 planes
+216159 tt: nodes done

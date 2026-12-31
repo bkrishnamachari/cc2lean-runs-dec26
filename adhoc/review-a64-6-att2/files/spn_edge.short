@@ -1,0 +1,35 @@
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b
+bounds: 5 facts, lower #[131072], upper #[4294967295], of (BitVec.setWidth 64 x0).toNat
+bounds: 5 facts, lower #[131072], upper #[4294967295], of (BitVec.setWidth 64 x0).toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b
+tt: bits 17, nodes 1478, facts 2
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b
+tt: table index of 14 bits
+tt: bits 17, nodes 1476, facts 1
+245335 tt: block: start, table node 23
+245438 tt: block: first entries of 1024 blocks
+246145 tt: block: values of 14720 entries
+246172 tt: block: tables
+246174 tt: block: planes checked
+246174 tt: block: blocks checked
+246179 tt: block: done
+tt: block rule, node 29: blocks of 2^7, 1024 of them, 14720 entries, 2 planes
+246235 tt: nodes done

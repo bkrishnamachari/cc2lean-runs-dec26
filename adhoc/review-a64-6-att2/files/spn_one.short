@@ -1,0 +1,53 @@
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b
+bounds: 5 facts, lower #[131072], upper #[4294967295], of (BitVec.setWidth 64 x0).toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b
+tt: bits 17, nodes 1466, facts 2
+tt: table index of 14 bits
+tt: bits 17, nodes 1464, facts 1
+227169 tt: block: start, table node 23
+227271 tt: block: first entries of 1024 blocks
+227987 tt: block: values of 14720 entries
+228014 tt: block: tables
+228015 tt: block: planes checked
+228016 tt: block: blocks checked
+228021 tt: block: done
+tt: block rule, node 29: blocks of 2^7, 1024 of them, 14720 entries, 2 planes
+228081 tt: nodes done
+bounds: 6 facts, lower #[0], upper #[4294967295, 131071, 228], of (BitVec.setWidth 64 x0).toNat
+tt: bits 17, nodes 1222, facts 2
+tt: table index of 14 bits
+tt: bits 17, nodes 1220, facts 1
+230272 tt: block: start, table node 23
+230362 tt: block: first entries of 1024 blocks
+231015 tt: block: values of 14720 entries
+231042 tt: block: tables
+231045 tt: block: planes checked
+231046 tt: block: blocks checked
+231051 tt: block: done
+tt: block rule, node 26: blocks of 2^7, 1024 of them, 14720 entries, 2 planes
+231107 tt: nodes done
+tt: bits 17, nodes 1220, facts 3
+tt: table index of 14 bits
+tt: bits 17, nodes 1218, facts 2
+232587 tt: block: start, table node 23
+232683 tt: block: first entries of 1024 blocks
+233325 tt: block: values of 14720 entries
+233352 tt: block: tables
+233353 tt: block: planes checked
+233353 tt: block: blocks checked
+233356 tt: block: done
+tt: block rule, node 26: blocks of 2^7, 1024 of them, 14720 entries, 2 planes
+233408 tt: nodes done
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
