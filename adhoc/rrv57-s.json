@@ -1,0 +1,11 @@
+{
+ "tool": "rv2lean",
+ "commit": "3e35598c23586973200d26514ee34abb695bea05",
+ "script": "scratch/own.sh",
+ "args": [
+  "ok-seal:stamp",
+  "bad-seal:stamp"
+ ],
+ "build": true,
+ "minutes": 20
+}
