@@ -1,0 +1,22 @@
+model name	: Intel(R) Xeon(R) 6975P-C
+cut1 build exit 0 seconds 26
+cut1 D34 start-data  169.6 s 4533 MB, check 42.3 s
+cut1 attempt D34.lean seconds 0.2 end ['None', '0']
+cut1 attempt D34.lean seconds 0.2 end ['None', '0']
+cut1 attempt meets_any.lean seconds 7.9 end ['None', '1'] cpu seconds 14.3 seconds with one core 0.5 peak 1813 threads [2.43, 1.89, 1.78, 1.41, 1.18]
+cut1   cores per 10 s: 1.9
+cut1 attempt meets.lean seconds 161.1 end ['None', '0'] cpu seconds 260.6 seconds with one core 58.5 peak 4533 threads [48.31, 23.11, 22.29, 20.71, 19.41]
+cut1   cores per 10 s: 1.9 2.0 2.0 2.0 2.0 2.0 2.0 2.0 2.0 2.0 1.1 1.0 1.0 1.0 1.0 1.0
+cut1 attempt start.lean seconds 0.4 end ['None', '0']
+cut1 attempt callable.lean seconds 0.2 end ['None', '0']
+cut1 attempt Cohort.A64.D34.callable seconds 42.3 end ['None', '0'] cpu seconds 41.8 seconds with one core 41.8 peak 3473 threads [41.77, 0.02, 0.0]
+cut1   cores per 10 s: 1.0 1.0 1.0 1.0 1.0
+cut1 D34_meets.out
+loops: 28 summaries, 52 trial runs, at most 2 open conditions at one branch of a path
+the run with loop summaries started after 7452 ms
+cut1 D34_meets_any.out
+start data was read as unknown bytes: the run with loop summaries is left to a later attempt
+cut1 file MB 112
+cut1 constants 3574 objects as stored 3319814
+cut1 objects shared 1677863 in 1783 ms
+cut1 largest [29962, 29489, 28711, 28499, 27495, 24675, 24599, 23922, 23691, 21377, 21366, 21265]

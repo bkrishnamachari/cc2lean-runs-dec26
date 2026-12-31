@@ -1,0 +1,35 @@
+{
+ "name": "a64d34f-size1",
+ "tool": "arm2lean",
+ "tool_commit": "cf2f5fc648e0ca6af6ee723a2cbc07d9d69f22f6",
+ "script": "scratch/run.sh",
+ "stage": "script",
+ "args": [
+  "D34",
+  "cut1"
+ ],
+ "build": true,
+ "minutes": 30,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 250.1,
+ "lines_total": 17,
+ "output_bytes_total": 1144,
+ "memory_limit_mb": 6144,
+ "peak_mb": 3056,
+ "cgroup_peak_mb": 4212,
+ "oom_kills": 0,
+ "lines_left_out": 8,
+ "lines_published": 13,
+ "files": [
+  "build-cut1.txt",
+  "summary.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53041191124,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53041191124",
+ "runner_result": "success"
+}
