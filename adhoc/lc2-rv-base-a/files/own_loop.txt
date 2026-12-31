@@ -1,0 +1,7 @@
+{
+ "id": "own_loop",
+ "elf_sha256": "8c3315ccf6181b029de4cca3be2e243c711a014b2c35388a90d8267d9139997a",
+ "label": "inconclusive",
+ "cause": "symbolic run: no small range for V.shr (V.mul v0.toNat v0.toNat) 5 at pc 131106",
+ "seconds": 1.1
+}

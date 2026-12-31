@@ -1,0 +1,7 @@
+{
+ "id": "r_shift",
+ "elf_sha256": "fdc19f4fb9e7acefe1c8b6a3e8e5d4d26890ef9182dd58f55d1c7aff078e2d05",
+ "label": "inconclusive",
+ "cause": "symbolic run: no small range for V.shr (V.mul v0.toNat v0.toNat) 6 at pc 131096",
+ "seconds": 0.9
+}
