@@ -1,0 +1,11 @@
+row head beacon unconditional 4.5 tables 1 cause 
+judge accepted
+row head beacon-within inconclusive 13.1 tables 1 cause proof: contract_arith: open case left.isTrue v0✝ : BitVec 64 r0✝ : List (BitVec 8) p0✝ : Nat s✝ : Machine.Risc
+row head beacon-below inconclusive 47.9 tables None cause proof: memory limit of 6 GB
+row head beacon-undecided inconclusive 53.4 tables None cause proof: memory limit of 6 GB
+row head beacon-high inconclusive 12.9 tables 1 cause proof: contract_arith: open case right.isFalse v0✝ : BitVec 64 r0✝ : List (BitVec 8) p0✝ : Nat s✝ : Machine.Ri
+row head beacon-last inconclusive 47.7 tables None cause proof: memory limit of 6 GB
+row head bins unconditional 5.7 tables 2 cause 
+judge accepted
+row head bins-within inconclusive 6.0 tables 2 cause proof: contract_arith: open v0✝ : BitVec 64 s✝ : Machine.RiscV.State f✝⁵ : v0✝.toNat < 4294967296 f✝⁴ : look s
+row head wild inconclusive 3.6 tables 2 cause proof: contract_arith: open v0✝ : BitVec 64 s✝ : Machine.RiscV.State f✝⁷ : v0✝.toNat < 4294967296 f✝⁶ : look s

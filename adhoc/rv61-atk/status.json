@@ -1,0 +1,35 @@
+{
+ "name": "rv61-atk",
+ "tool": "rv2lean",
+ "tool_commit": "3ab50352f7038fb147a891cc2076068bde64007b",
+ "script": "scratch/r61.sh",
+ "stage": "script",
+ "args": [
+  "head",
+  "beacon,beacon-within,beacon-below,beacon-undecided,beacon-high,beacon-last,bins,bins-within,wild"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 207.4,
+ "lines_total": 11,
+ "output_bytes_total": 1086,
+ "memory_limit_mb": 6144,
+ "peak_mb": 4604,
+ "cgroup_peak_mb": 4801,
+ "oom_kills": 0,
+ "lines_left_out": 4,
+ "lines_published": 10,
+ "files": [
+  "build-head.txt",
+  "rows.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53043002599,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53043002599",
+ "runner_result": "success"
+}
