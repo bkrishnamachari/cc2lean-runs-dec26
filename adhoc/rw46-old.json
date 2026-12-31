@@ -1,0 +1,12 @@
+{
+ "tool": "wasm2lean",
+ "commit": "9bdfd9992b4665960ebc663622e930e47067f47b",
+ "script": "scratch/run.sh",
+ "args": [
+  "old",
+  "100",
+  "true"
+ ],
+ "build": true,
+ "minutes": 40
+}
