@@ -1,0 +1,31 @@
+/tmp/adhoc-grade_of/Proof/Image_meets.lean:10:70: error: not solved: case refine_2.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+x0 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 : BitVec 32
+hbd : BitVec.toNat b + 8192 < 2 ^ 64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+h✝ : ¬(u0 ++ x0).toNat / 2147483648 % 2 = 1
+hbnd : x0.toNat ≤ 4095
+h : x0.toInt < 1200
+⊢ (BitVec.setWidth 32 (image.rom.read Size.b (BitVec.setWidth 64 x0 + 268435500#64))).toNat = 1
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+/tmp/adhoc-grade_of/Proof/Image_fails.lean:10:72: error: no counterexample at the edges of the types
+'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+{"seconds": 3.0, "peak_mb": 1604, "label": "inconclusive", "cause": "contract goal not solved", "elf_sha256": "1fcfc9da8309a30407d961ce48b30397f7f90db3c760fbeb6deb7bde197cda79", "bytes_checked": 4140, "prover_sha256": "9acbcc0c3f72c32ca252208c5ca2ee87f87141b0510da5bac1469ef10b7ec5d9", "prover_commit": "8241382afbec84aeecaedd6eedc9f425fe79b7b8", "runner_sha256": "dcbc8b85146d232d291368c70eb79429cf5
