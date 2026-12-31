@@ -1,0 +1,12 @@
+{
+ "tool": "cortexm2lean",
+ "commit": "de40756575f03816caaccee2da824c755dc0c45f",
+ "script": "scratch/lean.sh",
+ "args": [
+  "SoftDivB",
+  "SoftDivC",
+  "SoftDivD"
+ ],
+ "build": false,
+ "minutes": 25
+}
