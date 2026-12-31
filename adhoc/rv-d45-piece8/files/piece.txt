@@ -1,0 +1,433 @@
+Build completed successfully (24 jobs).
+{
+ "id": "piece",
+ "elf_sha256": "c026c7260bf62b0f027ce9762c5639650feb7ebc424bd76e959ba466d9c1d07b",
+ "label": "inconclusive",
+ "cause": "proof: time limit",
+ "probe": {
+  "cut": 0,
+  "frame": 0,
+  "joined": 0,
+  "leaf_ms": 0,
+  "loaded": [
+   1
+  ],
+  "loop_trials": 4,
+  "loops": 0,
+  "ms": 869,
+  "named": 46,
+  "omega": 87,
+  "omega_ms": 669,
+  "paths": 16,
+  "steps": 525,
+  "written": []
+ },
+ "run": null,
+ "seconds": 280.2
+}
+{
+ "id": "piece",
+ "elf_sha256": "c026c7260bf62b0f027ce9762c5639650feb7ebc424bd76e959ba466d9c1d07b",
+ "label": "inconclusive",
+ "cause": "proof: time limit",
+ "probe": {
+  "cut": 0,
+  "frame": 0,
+  "joined": 0,
+  "leaf_ms": 0,
+  "loaded": [
+   1
+  ],
+  "loop_trials": 4,
+  "loops": 0,
+  "ms": 869,
+  "named": 46,
+  "omega": 87,
+  "omega_ms": 669,
+  "paths": 16,
+  "steps": 525,
+  "written": []
+ },
+ "run": null,
+ "seconds": 280.2
+}
+== build/rounds/piece/out/piece.contract.log
+== build/rounds/piece/out/piece.log
+note 240092 steps 41 paths 0 omega 9: plan for the loop at 131164, asked at 131200
+note 240092 steps 41 paths 0 omega 9: open branch at 131200, time 1, facts 0
+note 240136 steps 53 paths 0 omega 11: open branch at 131200, time 1, facts 0, trial
+note 240153 steps 65 paths 0 omega 13: open branch at 131200, time 1, facts 0, trial
+note 240154 steps 41 paths 0 omega 13: plan none
+note 240155 steps 53 paths 0 omega 13: second way: asked at 131200
+note 240177 steps 29 paths 0 omega 7: head of a loop at 131164: names for 0 registers
+note 240221 steps 41 paths 0 omega 9: open branch at 131200, time 1, facts 0
+note 240222 steps 41 paths 0 omega 9: plan for the loop at 131164, asked at 131200
+note 240265 steps 53 paths 0 omega 11: open branch at 131200, time 1, facts 0, trial
+note 240282 steps 65 paths 0 omega 13: open branch at 131200, time 1, facts 0, trial
+note 240283 steps 41 paths 0 omega 13: plan none
+note 240283 steps 41 paths 0 omega 13: head of a loop at 131164: names for 4 registers
+note 240300 steps 53 paths 0 omega 15: open branch at 131200, time 2, facts 1
+note 240300 steps 53 paths 0 omega 15: plan for the loop at 131164, asked at 131200
+note 240345 steps 65 paths 0 omega 17: open branch at 131200, time 1, facts 0, trial
+note 240362 steps 77 paths 0 omega 19: open branch at 131200, time 1, facts 0, trial
+note 240362 steps 53 paths 0 omega 19: plan none
+note 240363 steps 53 paths 0 omega 19: ask the premises at 131200
+note 240363 steps 53 paths 0 omega 19: end of a path at 131164, facts 2, names 4, for a contradiction
+note 240369 leaf: a path to exclude, 1 goals
+note 240428 rounds: 4 names, 8 bytes
+note 240429 rounds: 4 names with values, table of 12
+note 240431 rounds: 71 terms to look at
+note 240432 rounds: a match, depth 25
+note 240642 rounds: not proved
+note 240644 rounds: 71 terms to look at
+note 241530 steps 53 paths 0 omega 20: not excluded
+note 241531 steps 53 paths 0 omega 20: head of a loop at 131164: names for 3 registers
+note 241549 steps 65 paths 0 omega 22: open branch at 131200, time 3, facts 2
+note 241549 steps 65 paths 0 omega 22: plan for the loop at 131164, asked at 131200
+note 241596 steps 77 paths 0 omega 24: open branch at 131200, time 1, facts 0, trial
+note 241614 steps 89 paths 0 omega 26: open branch at 131200, time 1, facts 0, trial
+note 241614 steps 65 paths 0 omega 26: plan none
+note 241614 steps 65 paths 0 omega 26: end of a path at 131164, facts 3, names 7, for a contradiction
+note 241614 steps 65 paths 0 omega 26: ask the premises at 131200
+note 241621 leaf: a path to exclude, 1 goals
+note 241674 rounds: 7 names, 8 bytes
+note 241675 rounds: 7 names with values, table of 35
+note 241677 rounds: 71 terms to look at
+note 241677 rounds: a match, depth 25
+note 241905 rounds: not proved
+note 241907 rounds: 71 terms to look at
+note 241908 rounds: a match, depth 31
+note 242107 rounds: not proved
+note 242109 rounds: 71 terms to look at
+note 243505 steps 65 paths 0 omega 27: not excluded
+note 243506 steps 65 paths 0 omega 27: head of a loop at 131164: names for 3 registers
+note 243524 steps 77 paths 0 omega 29: open branch at 131200, time 4, facts 3
+note 243524 steps 77 paths 0 omega 29: plan for the loop at 131164, asked at 131200
+note 243572 steps 89 paths 0 omega 31: open branch at 131200, time 1, facts 0, trial
+note 243590 steps 101 paths 0 omega 33: open branch at 131200, time 1, facts 0, trial
+note 243590 steps 77 paths 0 omega 33: plan none
+note 243590 steps 77 paths 0 omega 33: ask the premises at 131200
+note 243591 steps 77 paths 0 omega 33: end of a path at 131164, facts 4, names 10, for a contradiction
+note 243598 leaf: a path to exclude, 1 goals
+note 243654 rounds: 10 names, 8 bytes
+note 243655 rounds: 10 names with values, table of 70
+note 243657 rounds: 71 terms to look at
+note 243658 rounds: a match, depth 25
+note 243893 rounds: not proved
+note 243896 rounds: 71 terms to look at
+note 243896 rounds: a match, depth 31
+note 244107 rounds: not proved
+note 244109 rounds: 71 terms to look at
+note 244110 rounds: a match, depth 37
+note 244314 rounds: not proved
+note 244317 rounds: 71 terms to look at
+note 246439 steps 77 paths 0 omega 34: not excluded
+note 246440 steps 77 paths 0 omega 34: head of a loop at 131164: names for 3 registers
+note 246458 steps 89 paths 0 omega 36: open branch at 131200, time 5, facts 4
+note 246458 steps 89 paths 0 omega 36: ask the premises at 131200
+note 246458 steps 89 paths 0 omega 36: end of a path at 131164, facts 5, names 13, for a contradiction
+note 246466 leaf: a path to exclude, 1 goals
+note 246526 rounds: 13 names, 8 bytes
+note 246528 rounds: 13 names with values, table of 117
+note 246530 rounds: 71 terms to look at
+note 246531 rounds: a match, depth 25
+note 246777 rounds: not proved
+note 246782 rounds: 71 terms to look at
+note 246783 rounds: a match, depth 31
+note 247006 rounds: not proved
+note 247011 rounds: 71 terms to look at
+note 247013 rounds: a match, depth 37
+note 247224 rounds: not proved
+note 247228 rounds: 71 terms to look at
+note 247234 rounds: a match, depth 43
+note 247477 rounds: not proved
+note 247480 rounds: 71 terms to look at
+note 250846 steps 89 paths 0 omega 37: not excluded
+note 250846 steps 89 paths 0 omega 37: head of a loop at 131164: names for 3 registers
+note 250865 steps 101 paths 0 omega 39: open branch at 131200, time 6, facts 5
+note 250866 steps 101 paths 0 omega 39: ask the premises at 131200
+note 250866 steps 101 paths 0 omega 39: end of a path at 131164, facts 6, names 16, for a contradiction
+note 250873 leaf: a path to exclude, 1 goals
+note 250938 rounds: 16 names, 8 bytes
+note 250941 rounds: 16 names with values, table of 176
+note 250943 rounds: 71 terms to look at
+note 250944 rounds: a match, depth 25
+note 251208 rounds: not proved
+note 251211 rounds: 71 terms to look at
+note 251212 rounds: a match, depth 31
+note 251457 rounds: not proved
+note 251460 rounds: 71 terms to look at
+note 251460 rounds: a match, depth 37
+note 251685 rounds: not proved
+note 251688 rounds: 71 terms to look at
+note 251688 rounds: a match, depth 43
+note 251922 rounds: not proved
+note 251925 rounds: 71 terms to look at
+note 251925 rounds: a match, depth 49
+note 252237 rounds: not proved
+note 252240 rounds: 71 terms to look at
+note 257440 steps 101 paths 0 omega 40: not excluded
+note 257441 steps 101 paths 0 omega 40: head of a loop at 131164: names for 3 registers
+note 257461 steps 113 paths 0 omega 42: open branch at 131200, time 7, facts 6
+note 257461 steps 113 paths 0 omega 42: ask the premises at 131200
+note 257461 steps 113 paths 0 omega 42: end of a path at 131164, facts 7, names 19, for a contradiction
+note 257471 leaf: a path to exclude, 1 goals
+note 257538 rounds: 19 names, 8 bytes
+note 257541 rounds: 19 names with values, table of 247
+note 257544 rounds: 71 terms to look at
+note 257545 rounds: a match, depth 25
+note 257819 rounds: not proved
+note 257822 rounds: 71 terms to look at
+note 257822 rounds: a match, depth 31
+note 258082 rounds: not proved
+note 258085 rounds: 71 terms to look at
+note 258086 rounds: a match, depth 37
+note 258325 rounds: not proved
+note 258328 rounds: 71 terms to look at
+note 258330 rounds: a match, depth 43
+note 258582 rounds: not proved
+note 258585 rounds: 71 terms to look at
+note 258585 rounds: a match, depth 49
+note 258902 rounds: not proved
+note 258905 rounds: 71 terms to look at
+note 267185 steps 113 paths 0 omega 43: not excluded
+note 267185 steps 113 paths 0 omega 43: head of a loop at 131164: names for 3 registers
+note 267205 steps 125 paths 0 omega 45: open branch at 131200, time 8, facts 7
+note 267205 steps 125 paths 0 omega 45: ask the premises at 131200
+note 267205 steps 125 paths 0 omega 45: end of a path at 131164, facts 8, names 22, for a contradiction
+note 267214 leaf: a path to exclude, 1 goals
+note 267282 rounds: 22 names, 8 bytes
+note 267287 rounds: 22 names with values, table of 330
+note 267290 rounds: 71 terms to look at
+note 267290 rounds: a match, depth 25
+note 267572 rounds: not proved
+note 267576 rounds: 71 terms to look at
+note 267576 rounds: a match, depth 31
+note 267789 rounds: not proved
+note 267793 rounds: 71 terms to look at
+note 267793 rounds: a match, depth 37
+note 268095 rounds: not proved
+note 268098 rounds: 71 terms to look at
+note 268099 rounds: a match, depth 43
+note 268359 rounds: not proved
+note 268363 rounds: 71 terms to look at
+note 268363 rounds: a match, depth 49
+note 268704 rounds: not proved
+note 268710 rounds: 71 terms to look at
+note 281270 steps 125 paths 0 omega 46: not excluded
+note 281271 steps 125 paths 0 omega 46: head of a loop at 131164: names for 3 registers
+note 281290 steps 137 paths 0 omega 48: open branch at 131200, time 9, facts 8
+note 281290 steps 137 paths 0 omega 48: end of a path at 131164, facts 9, names 25, for a contradiction
+note 281290 steps 137 paths 0 omega 48: ask the premises at 131200
+note 281299 leaf: a path to exclude, 1 goals
+note 281372 rounds: 25 names, 8 bytes
+note 281377 rounds: 25 names with values, table of 425
+note 281381 rounds: 71 terms to look at
+note 281381 rounds: a match, depth 25
+note 281680 rounds: not proved
+note 281690 rounds: 71 terms to look at
+note 281691 rounds: a match, depth 31
+note 281932 rounds: not proved
+note 281936 rounds: 71 terms to look at
+note 281937 rounds: a match, depth 37
+note 282185 rounds: not proved
+note 282188 rounds: 71 terms to look at
+note 282189 rounds: a match, depth 43
+note 282486 rounds: not proved
+note 282490 rounds: 71 terms to look at
+note 282491 rounds: a match, depth 49
+note 282816 rounds: not proved
+note 282820 rounds: 71 terms to look at
+note 301319 steps 137 paths 0 omega 49: not excluded
+note 301320 steps 137 paths 0 omega 49: head of a loop at 131164: names for 3 registers
+note 301339 steps 149 paths 0 omega 51: open branch at 131200, time 10, facts 9
+note 301340 steps 149 paths 0 omega 51: end of a path at 131164, facts 10, names 28, for a contradiction
+note 301339 steps 149 paths 0 omega 51: ask the premises at 131200
+note 301350 leaf: a path to exclude, 1 goals
+note 301426 rounds: 28 names, 8 bytes
+note 301433 rounds: 28 names with values, table of 532
+note 301436 rounds: 71 terms to look at
+note 301437 rounds: a match, depth 25
+note 301746 rounds: not proved
+note 301750 rounds: 71 terms to look at
+note 301750 rounds: a match, depth 31
+note 301994 rounds: not proved
+note 301997 rounds: 71 terms to look at
+note 301998 rounds: a match, depth 37
+note 302280 rounds: not proved
+note 302283 rounds: 71 terms to look at
+note 302284 rounds: a match, depth 43
+note 302582 rounds: not proved
+note 302586 rounds: 71 terms to look at
+note 302586 rounds: a match, depth 49
+note 302933 rounds: not proved
+note 302937 rounds: 71 terms to look at
+note 329496 steps 149 paths 0 omega 52: not excluded
+note 329497 steps 149 paths 0 omega 52: head of a loop at 131164: names for 3 registers
+note 329516 steps 161 paths 0 omega 54: open branch at 131200, time 11, facts 10
+note 329516 steps 161 paths 0 omega 54: ask the premises at 131200
+note 329516 steps 161 paths 0 omega 54: end of a path at 131164, facts 11, names 31, for a contradiction
+note 329528 leaf: a path to exclude, 1 goals
+note 329605 rounds: 31 names, 8 bytes
+note 329612 rounds: 31 names with values, table of 651
+note 329616 rounds: 71 terms to look at
+note 329617 rounds: a match, depth 25
+note 329934 rounds: not proved
+note 329938 rounds: 71 terms to look at
+note 329938 rounds: a match, depth 31
+note 330183 rounds: not proved
+note 330186 rounds: 71 terms to look at
+note 330187 rounds: a match, depth 37
+note 330454 rounds: not proved
+note 330457 rounds: 71 terms to look at
+note 330458 rounds: a match, depth 43
+note 330774 rounds: not proved
+note 330778 rounds: 71 terms to look at
+note 330778 rounds: a match, depth 49
+note 331129 rounds: not proved
+note 331133 rounds: 71 terms to look at
+note 368188 steps 161 paths 0 omega 55: not excluded
+note 368188 steps 161 paths 0 omega 55: head of a loop at 131164: names for 3 registers
+note 368208 steps 173 paths 0 omega 57: open branch at 131200, time 12, facts 11
+note 368208 steps 173 paths 0 omega 57: ask the premises at 131200
+note 368210 steps 173 paths 0 omega 57: end of a path at 131164, facts 12, names 34, for a contradiction
+note 368220 leaf: a path to exclude, 1 goals
+note 368300 rounds: 34 names, 8 bytes
+note 368310 rounds: 34 names with values, table of 782
+note 368314 rounds: 71 terms to look at
+note 368314 rounds: a match, depth 25
+note 368649 rounds: not proved
+note 368653 rounds: 71 terms to look at
+note 368654 rounds: a match, depth 31
+note 368922 rounds: not proved
+note 368928 rounds: 71 terms to look at
+note 368929 rounds: a match, depth 37
+note 369210 rounds: not proved
+note 369214 rounds: 71 terms to look at
+note 369215 rounds: a match, depth 43
+note 369536 rounds: not proved
+note 369540 rounds: 71 terms to look at
+note 369541 rounds: a match, depth 49
+note 369891 rounds: not proved
+note 369895 rounds: 71 terms to look at
+note 420878 steps 173 paths 0 omega 58: not excluded
+note 420879 steps 173 paths 0 omega 58: head of a loop at 131164: names for 3 registers
+note 420898 steps 185 paths 0 omega 60: open branch at 131200, time 13, facts 12
+note 420899 steps 185 paths 0 omega 60: end of a path at 131164, facts 13, names 37, for a contradiction
+note 420898 steps 185 paths 0 omega 60: ask the premises at 131200
+note 420913 leaf: a path to exclude, 1 goals
+note 420996 rounds: 37 names, 8 bytes
+note 421006 rounds: 37 names with values, table of 900
+note 421010 rounds: 71 terms to look at
+note 421011 rounds: a match, depth 25
+note 421366 rounds: not proved
+note 421370 rounds: 71 terms to look at
+note 421370 rounds: a match, depth 31
+note 421632 rounds: not proved
+note 421637 rounds: 71 terms to look at
+note 421637 rounds: a match, depth 37
+note 421924 rounds: not proved
+note 421928 rounds: 71 terms to look at
+note 421929 rounds: a match, depth 43
+note 422256 rounds: not proved
+note 422260 rounds: 71 terms to look at
+note 422261 rounds: a match, depth 49
+note 422635 rounds: not proved
+note 422639 rounds: 71 terms to look at
+note 490571 steps 185 paths 0 omega 61: not excluded
+note 490571 steps 185 paths 0 omega 61: head of a loop at 131164: names for 3 registers
+note 490591 steps 197 paths 0 omega 63: open branch at 131200, time 14, facts 13
+note 490591 steps 197 paths 0 omega 63: end of a path at 131164, facts 14, names 40, for a contradiction
+note 490591 steps 197 paths 0 omega 63: ask the premises at 131200
+note 490606 leaf: a path to exclude, 1 goals
+note 490704 rounds: 40 names, 8 bytes
+note 490716 rounds: 40 names with values, table of 1053
+note 490720 rounds: 71 terms to look at
+note 490721 rounds: a match, depth 25
+note 491099 rounds: not proved
+note 491103 rounds: 71 terms to look at
+note 491104 rounds: a match, depth 31
+note 491378 rounds: not proved
+note 491382 rounds: 71 terms to look at
+note 491383 rounds: a match, depth 37
+note 491685 rounds: not proved
+note 491689 rounds: 71 terms to look at
+note 491690 rounds: a match, depth 43
+note 492023 rounds: not proved
+note 492028 rounds: 71 terms to look at
+note 492029 rounds: a match, depth 49
+note 492421 rounds: not proved
+note 492425 rounds: 71 terms to look at
+== build/rounds/piece/out/piece.probe.log
+note 238367 steps 41 paths 0 omega 9: plan for the loop at 131164, asked at 131200
+note 238367 steps 41 paths 0 omega 9: open branch at 131200, time 1, facts 0
+note 238410 steps 53 paths 0 omega 11: open branch at 131200, time 1, facts 0, trial
+note 238427 steps 65 paths 0 omega 13: open branch at 131200, time 1, facts 0, trial
+note 238427 steps 41 paths 0 omega 13: plan none
+note 238428 steps 53 paths 0 omega 13: second way: asked at 131200
+note 238449 steps 29 paths 0 omega 7: head of a loop at 131164: names for 0 registers
+note 238493 steps 41 paths 0 omega 9: plan for the loop at 131164, asked at 131200
+note 238493 steps 41 paths 0 omega 9: open branch at 131200, time 1, facts 0
+note 238535 steps 53 paths 0 omega 11: open branch at 131200, time 1, facts 0, trial
+note 238551 steps 65 paths 0 omega 13: open branch at 131200, time 1, facts 0, trial
+note 238552 steps 41 paths 0 omega 13: plan none
+note 238552 steps 41 paths 0 omega 13: head of a loop at 131164: names for 4 registers
+note 238568 steps 53 paths 0 omega 15: open branch at 131200, time 2, facts 1
+note 238568 steps 53 paths 0 omega 15: plan for the loop at 131164, asked at 131200
+note 238611 steps 65 paths 0 omega 17: open branch at 131200, time 1, facts 0, trial
+note 238627 steps 77 paths 0 omega 19: open branch at 131200, time 1, facts 0, trial
+note 238628 steps 53 paths 0 omega 19: plan none
+note 238628 steps 53 paths 0 omega 19: head of a loop at 131164: names for 3 registers
+note 238645 steps 65 paths 0 omega 21: open branch at 131200, time 3, facts 2
+note 238645 steps 65 paths 0 omega 21: plan for the loop at 131164, asked at 131200
+note 238688 steps 77 paths 0 omega 23: open branch at 131200, time 1, facts 0, trial
+note 238705 steps 89 paths 0 omega 25: open branch at 131200, time 1, facts 0, trial
+note 238705 steps 65 paths 0 omega 25: plan none
+note 238706 steps 65 paths 0 omega 25: head of a loop at 131164: names for 3 registers
+note 238722 steps 77 paths 0 omega 27: open branch at 131200, time 4, facts 3
+note 238722 steps 77 paths 0 omega 27: plan for the loop at 131164, asked at 131200
+note 238765 steps 89 paths 0 omega 29: open branch at 131200, time 1, facts 0, trial
+note 238782 steps 101 paths 0 omega 31: open branch at 131200, time 1, facts 0, trial
+note 238782 steps 77 paths 0 omega 31: plan none
+note 238782 steps 77 paths 0 omega 31: head of a loop at 131164: names for 3 registers
+note 238799 steps 89 paths 0 omega 33: open branch at 131200, time 5, facts 4
+note 238799 steps 89 paths 0 omega 33: head of a loop at 131164: names for 3 registers
+note 238815 steps 101 paths 0 omega 35: open branch at 131200, time 6, facts 5
+note 238816 steps 101 paths 0 omega 35: head of a loop at 131164: names for 3 registers
+note 238832 steps 113 paths 0 omega 37: open branch at 131200, time 7, facts 6
+note 238832 steps 113 paths 0 omega 37: head of a loop at 131164: names for 3 registers
+note 238849 steps 125 paths 0 omega 39: open branch at 131200, time 8, facts 7
+note 238849 steps 125 paths 0 omega 39: head of a loop at 131164: names for 3 registers
+note 238866 steps 137 paths 0 omega 41: open branch at 131200, time 9, facts 8
+note 238866 steps 137 paths 0 omega 41: head of a loop at 131164: names for 3 registers
+note 238885 steps 149 paths 0 omega 43: open branch at 131200, time 10, facts 9
+note 238885 steps 149 paths 0 omega 43: head of a loop at 131164: names for 3 registers
+note 238902 steps 161 paths 0 omega 45: open branch at 131200, time 11, facts 10
+note 238902 steps 161 paths 0 omega 45: head of a loop at 131164: names for 3 registers
+note 238919 steps 173 paths 0 omega 47: open branch at 131200, time 12, facts 11
+note 238920 steps 173 paths 0 omega 47: head of a loop at 131164: names for 3 registers
+note 238936 steps 185 paths 0 omega 49: open branch at 131200, time 13, facts 12
+note 238937 steps 185 paths 0 omega 49: head of a loop at 131164: names for 3 registers
+note 238953 steps 197 paths 0 omega 51: open branch at 131200, time 14, facts 13
+note 238954 steps 197 paths 0 omega 51: head of a loop at 131164: names for 3 registers
+note 238970 steps 209 paths 0 omega 53: open branch at 131200, time 15, facts 14
+note 238971 steps 209 paths 0 omega 53: head of a loop at 131164: names for 3 registers
+note 238987 steps 221 paths 0 omega 55: open branch at 131200, time 16, facts 15
+note 239001 steps 240 paths 0 omega 57: end of a path at 131274, facts 16, names 46
+note 239012 steps 259 paths 1 omega 59: end of a path at 131274, facts 15, names 43
+note 239022 steps 278 paths 2 omega 61: end of a path at 131274, facts 14, names 40
+note 239033 steps 297 paths 3 omega 63: end of a path at 131274, facts 13, names 37
+note 239043 steps 316 paths 4 omega 65: end of a path at 131274, facts 12, names 34
+note 239054 steps 335 paths 5 omega 67: end of a path at 131274, facts 11, names 31
+note 239065 steps 354 paths 6 omega 69: end of a path at 131274, facts 10, names 28
+note 239075 steps 373 paths 7 omega 71: end of a path at 131274, facts 9, names 25
+note 239086 steps 392 paths 8 omega 73: end of a path at 131274, facts 8, names 22
+note 239096 steps 411 paths 9 omega 75: end of a path at 131274, facts 7, names 19
+note 239107 steps 430 paths 10 omega 77: end of a path at 131274, facts 6, names 16
+note 239117 steps 449 paths 11 omega 79: end of a path at 131274, facts 5, names 13
+note 239128 steps 468 paths 12 omega 81: end of a path at 131274, facts 4, names 10
+note 239138 steps 487 paths 13 omega 83: end of a path at 131274, facts 3, names 7
+note 239149 steps 506 paths 14 omega 85: end of a path at 131274, facts 2, names 4
+note 239168 steps 525 paths 15 omega 87: end of a path at 131274, facts 1, names 0
+contract-run {"cut":0,"frame":0,"joined":0,"leaf_ms":0,"loaded":[1],"loop_trials":4,"loops":0,"ms":869,"named":46,"omega":87,"omega_ms":669,"paths":16,"steps":525,"written":[]}
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/build/rounds/piece/out/Probepiece.lean:23:8: warning: declaration uses `sorry`
