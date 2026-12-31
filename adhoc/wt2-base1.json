@@ -1,0 +1,12 @@
+{
+ "tool": "wasm2lean",
+ "commit": "dd760d12815829b99072b466c3e51cf13b29148f",
+ "script": "scratch/run.sh",
+ "args": [
+  "Touch",
+  "Near",
+  "Cell"
+ ],
+ "build": true,
+ "minutes": 20
+}
