@@ -1,0 +1,30 @@
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+hE : E.Ok image [(b, 8192)]
+u0 : BitVec 32
+hbd : BitVec.toNat b + 8192 < 2 ^ 64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+⊢ Arm64.Prove.WP E [(b, 8192)]
+    (Arm64.Prove.regs (u0 ++ 63#32) r1 r2 r3 r4 r5 r6 r7 (124#64) (268435496#64) r10 r11 r12 r13 r14 r15 r16 r17 r18 r19
+      r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 E.stop (b + 8192#64) r32)
+    (268435480#64) (subFlags (63#32) (63#32) (63#32 - 63#32)) [Arm64.Prove.Mm.base fS]
+    (Arm64.Prove.Post image { params := [Param.int 4 false], result := some (4, false), stack := 8192 }
+      v_past_free.contract [BitVec.setWidth 64 63#32] []
+      (Arm64.Prove.regs (u0 ++ 63#32) r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23
+        r24 r25 r26 r27 r28 r29 E.stop (b + 8192#64) r32))
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+/tmp/tmp.27vmfRtAy7/v_past_free/Proof/Image_fails.lean:10:75: error: no counterexample at the edges of the types
+'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+{"seconds": 3.5, "peak_mb": 1625, "label": "inconclusive", "cause": "access that could not be placed", "elf_sha256": "1b61b4cd55bded06b679066d6291c778ddcc6800b98cf8b4c2474f4fffffe507", "bytes_checked": 164, "prover_sha256": "43d3ef3730635c27d1534268a83bf8f9906b5e200ed303a8e0151422648611a9", "prover_commit": "468001c00e776c79da0833d8df8884f371b089d0", "runner_sha256": "a9fb11cdda9737b4c50251e6ae6a65795b507e0211c3b9ba87f902459ea31f28", "runner_commit": "b0bf45b351253aa762dbd73ca88d99527292d737", "
