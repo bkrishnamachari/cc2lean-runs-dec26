@@ -1,0 +1,150 @@
+604258 note tree leaves 2 bad [2] fixed 0
+604262 note tree leaves 1 bad [] fixed 1
+604263 note any contents of the data segments: leaves 1, only steer: false
+604263 note data changes the end: the outcome has data in it
+604263 note the case 0 needs the data segments
+604465 note tree leaves 2 bad [2] fixed 0
+604465 note constant tables under conditions of the path: 3 leaves
+604465 note finish
+bounds: 5 facts, lower #[16384, 16384], upper #[18446744073709551615, 4294967295, 4294967295], of x0.toNat
+604478 note table index: at most 16383, table to 16383
+604482 note block rule: 14 bits
+tt: bits 14, nodes 20, facts 1
+tt: block: 20 nodes, stretches #[8], tables #[4]
+tt: block: 2^8, table 4: index 0 + 256 high + 1 low + 0 entry, shift 0
+604487 tt: block: start, table node 4
+604505 tt: block: first entries of 64 blocks
+604525 tt: block: values of 16384 entries
+604567 tt: block: tables
+604569 tt: block: planes checked
+604569 tt: block: blocks checked
+604571 tt: block: done
+tt: block rule, node 7: blocks of 2^8, 64 of them, 16384 entries, 4 planes
+604572 tt: runs: start, 3 stretches
+604585 tt: runs: checked
+604586 note time block rule 107 ms
+bounds: 5 facts, lower #[], upper #[18446744073709551615, 16383, 16383, 4294967295, 4294967295], of x0.toNat
+604594 note block rule: 14 bits
+cut: exposed for a read of values [5, 12, 13, 11, 8, 2, 14, 7]
+tt: bits 14, nodes 14, facts 1
+tt: block: 14 nodes, stretches #[8], tables #[4]
+tt: block: 2^8, table 4: index 0 + 256 high + 1 low + 0 entry, shift 0
+604767 tt: block: start, table node 4
+604785 tt: block: first entries of 64 blocks
+604804 tt: block: values of 16384 entries
+604846 tt: block: tables
+604848 tt: block: planes checked
+604848 tt: block: blocks checked
+604850 tt: block: done
+tt: block rule, node 5: blocks of 2^8, 64 of them, 16384 entries, 4 planes
+604851 tt: runs: start, 3 stretches
+604863 tt: runs: checked
+cut: the values are not equal
+604865 note time one value 278 ms
+604865 note time leaf 386 ms
+604869 note block rule: 14 bits
+tt: bits 14, nodes 20, facts 1
+tt: block: 20 nodes, stretches #[8], tables #[4]
+tt: block: 2^8, table 4: index 0 + 256 high + 1 low + 0 entry, shift 0
+604872 tt: block: start, table node 4
+604890 tt: block: first entries of 64 blocks
+604909 tt: block: values of 16384 entries
+604952 tt: block: tables
+604953 tt: block: planes checked
+604954 tt: block: blocks checked
+604956 tt: block: done
+tt: block rule, node 7: blocks of 2^8, 64 of them, 16384 entries, 4 planes
+604957 tt: runs: start, 3 stretches
+604969 tt: runs: checked
+604970 note time block rule 105 ms
+bounds: 7 facts, lower #[], upper #[18446744073709551615, 16383, 16383, 16383, 16383, 4294967295, 4294967295], of x0.toNat
+604977 note block rule: 14 bits
+cut: exposed for a read of values [5, 12, 13, 11, 8, 2, 14, 7]
+tt: bits 14, nodes 14, facts 1
+tt: block: 14 nodes, stretches #[8], tables #[4]
+tt: block: 2^8, table 4: index 0 + 256 high + 1 low + 0 entry, shift 0
+605152 tt: block: start, table node 4
+605170 tt: block: first entries of 64 blocks
+605189 tt: block: values of 16384 entries
+605231 tt: block: tables
+605233 tt: block: planes checked
+605233 tt: block: blocks checked
+605235 tt: block: done
+tt: block rule, node 5: blocks of 2^8, 64 of them, 16384 entries, 4 planes
+605236 tt: runs: start, 3 stretches
+605249 tt: runs: checked
+cut: the values are not equal
+605250 note time one value 280 ms
+605250 note time leaf 385 ms
+605605 note tables: leaf open: w_last.contract.post { scalars := [x0], regions := [] }
+605606 note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 2)
+605619 note tree leaves 1 bad [] fixed 1
+605619 note finish
+605667 note time leaf 47 ms
+605668 note time finish 49 ms
+605672 note tree leaves 1 bad [] fixed 1
+605672 note finish
+605715 note time leaf 41 ms
+605715 note time finish 43 ms
+605720 note tree leaves 1 bad [] fixed 1
+605720 note finish
+605762 note time leaf 41 ms
+605763 note time finish 43 ms
+605769 note tree leaves 1 bad [] fixed 1
+605769 note finish
+605811 note time leaf 41 ms
+605811 note time finish 42 ms
+605817 note tree leaves 1 bad [] fixed 1
+605817 note finish
+605859 note time leaf 41 ms
+605859 note time finish 42 ms
+605867 note tree leaves 1 bad [] fixed 1
+605867 note finish
+605908 note time finish 41 ms
+605916 note tree leaves 1 bad [] fixed 1
+605916 note finish
+605958 note time finish 42 ms
+605966 note tree leaves 1 bad [] fixed 1
+605966 note finish
+606007 note time finish 41 ms
+606016 note tree leaves 1 bad [] fixed 1
+606016 note finish
+606058 note time leaf 41 ms
+606059 note time finish 43 ms
+606069 note tree leaves 1 bad [] fixed 1
+606069 note finish
+606112 note time leaf 42 ms
+606113 note time finish 44 ms
+606123 note tree leaves 1 bad [] fixed 1
+606124 note finish
+606165 note time finish 41 ms
+606177 note tree leaves 1 bad [] fixed 1
+606177 note finish
+606218 note time finish 41 ms
+606230 note tree leaves 1 bad [] fixed 1
+606230 note finish
+606272 note time finish 42 ms
+606285 note tree leaves 1 bad [] fixed 1
+606285 note finish
+606326 note time finish 41 ms
+606340 note tree leaves 1 bad [] fixed 1
+606340 note finish
+606382 note time leaf 41 ms
+606382 note time finish 42 ms
+606398 note tree leaves 1 bad [] fixed 1
+606398 note finish
+606440 note time leaf 41 ms
+606440 note time finish 42 ms
+606454 note tree leaves 1 bad [] fixed 1
+606454 note finish
+606496 note time leaf 41 ms
+606496 note time finish 42 ms
+606500 note tree leaves 2 bad [2] fixed 0
+606500 note finish
+606602 note not excluded: x0 : BitVec 64
+606602 note time absurdT 53 ms
+606604 note values at the upper end of x0.toNat
+606607 note tree leaves 1 bad [] fixed 1
+606607 note finish
+606617 note tree leaves 1 bad [] fixed 1
+606617 note finish

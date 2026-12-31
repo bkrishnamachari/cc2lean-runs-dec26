@@ -1,0 +1,12 @@
+model name	: AMD EPYC 9V74 80-Core Processor
+head  w_128     inconclusive      4.5 s   1963 MB  path not excluded (code 2, Wasm2Lean.Contract.T.o32 (Wasm2Lean.IBinOp.add) (Wasm2Lean.Cont | 0
+head  w_jumble  inconclusive      5.2 s   1978 MB  path not excluded (code 2, Wasm2Lean.Contract.T.o32 (Wasm2Lean.IBinOp.add) (Wasm2Lean.Cont | 0
+head  w_kedge   inconclusive     95.1 s   4070 MB  Tactic `simp` failed with a nested error: maximum recursion depth has been reached use `se | 0
+head  w_kiln    inconclusive     25.2 s   2039 MB  path not excluded (code 2, Wasm2Lean.Contract.T.o32 (Wasm2Lean.IBinOp.add) (Wasm2Lean.Cont | 0
+head  w_kilnu   inconclusive     99.6 s   2090 MB  time limit | 0
+head  w_kmin    inconclusive     89.5 s   3184 MB  time limit steps [(bounds, (2, 0)), (facts, (2, 0)), (hyps, (2, 23)), (absurdQ, (1, 1)), ( | 0
+head  w_kneg    inconclusive     88.8 s   3182 MB  time limit steps [(bounds, (2, 0)), (facts, (2, 1)), (hyps, (2, 25)), (absurdQ, (1, 1)), ( | 0
+head  w_ktop    inconclusive     18.7 s   2079 MB  path not excluded (code 2, Wasm2Lean.Contract.T.o32 (Wasm2Lean.IBinOp.add) (Wasm2Lean.Cont | 0
+head  w_kunsig  inconclusive      8.0 s   2088 MB  leaf open: w_kunsig.contract.post { scalars := [4294967295#64], regions := [] } { ret := B | 0
+head  w_last    inconclusive      4.5 s   1965 MB  path not excluded (code 2, Wasm2Lean.Contract.T.o32 (Wasm2Lean.IBinOp.add) (Wasm2Lean.Cont | 0
+head  w_page    inconclusive      5.8 s   1970 MB  path not excluded (code 2, Wasm2Lean.Contract.T.o32 (Wasm2Lean.IBinOp.add) (Wasm2Lean.Cont | 0
