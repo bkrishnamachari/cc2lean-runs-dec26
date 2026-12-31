@@ -1,0 +1,13 @@
+{
+ "tool": "wasm2lean",
+ "commit": "6549fac374df06f958b38df32abb28e9ee7d50f5",
+ "script": "scratch/run.sh",
+ "args": [
+  "tr_block",
+  "tr_block_bad",
+  "tr_excluded",
+  "tr_masked"
+ ],
+ "build": true,
+ "minutes": 45
+}
