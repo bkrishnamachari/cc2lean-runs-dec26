@@ -1,0 +1,11 @@
+{
+ "tool": "rv2lean",
+ "commit": "3ab50352f7038fb147a891cc2076068bde64007b",
+ "script": "scratch/r61.sh",
+ "args": [
+  "head",
+  "beacon,beacon-within,beacon-below,beacon-undecided,beacon-high,beacon-last,bins,bins-within,wild"
+ ],
+ "build": true,
+ "minutes": 45
+}
