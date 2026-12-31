@@ -1,0 +1,30 @@
+0.0 note plan: steps
+0.1 note loop: steps
+0.3 note plan: steps
+0.4 note loop: steps
+0.8 note plan: steps
+1.0 note loop: steps
+1.3 note a return
+2.2 note regions done
+2.3 note simp done
+2.3 note simp 2 done
+2.4 note return done
+2.5 note clock [(omega near, (619, 1370650)),
+  (decided, (1, 41)),
+  (post, (1, 151254)),
+  (omega no, (42, 0)),
+  (simp post, (1, 17900)),
+  (byte, (1, 118382)),
+  (omega all, (164, 1154940)),
+  (len, (3, 2481)),
+  (tac, (2, 39727)),
+  (frame, (1, 161660)),
+  (alone, (28, 0)),
+  (rule, (589, 73491)),
+  (lget, (3, 64406)),
+  (close, (28, 73932))]
+2.5 note loops: 3 summaries, 3 trial runs, 0 rounds unrolled, 311 steps
+2.5 note run done
+2.5 note proof of 99060 terms
+2.5 note ranges put in
+2.5 note time loops 3132 ms
