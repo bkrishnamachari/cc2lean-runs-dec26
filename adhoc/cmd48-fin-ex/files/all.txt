@@ -1,0 +1,615 @@
+cnt_ok armv6m exit 0 seconds 8
+125485 path 1 ends
+126599 path 16 ends
+126599 the other run starts
+call joined: 4 paths, result leading zeros
+call joined: 4 paths, result leading zeros
+127425 the other run fails: not solved: case refine_3.isTrue.isTrue
+⊢ (BitVec.clz (x0 &&& 7#32) + BitVec.clz (x1 &&& 7#32)).toNat = 58
+loops: 0 summaries, 0 trial runs, at most 2 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; Classical.choice, Quot.sound, propext
+callable; no data; Classical.choice, Quot.sound, propext
+
+{"seconds": 3.5, "peak_mb": 1595, "callable": true, "check_seconds": 3.1, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "2331013500de6244915eb6cc3ffb47ec3594c24f8250c644f1e8bf93bb6d9b6c", "bytes_checked": 60, "prover_sha256": "69698b00479050b5e364659fedfb2aec38ff4e3d7cf4c6a2cefe09915af09105", "prover_commit": "b799db5e6e4a1535cd13d0dbd572c9f1368c8bdf", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.Q98jjgZ5qX/Proof/Image_callable.lean
+
+----
+cnt_ok armv7m exit 0 seconds 7
+133108 path 1 ends
+134326 path 16 ends
+134326 the other run starts
+call joined: 4 paths, result leading zeros
+call joined: 4 paths, result leading zeros
+135200 the other run fails: not solved: case refine_3.isTrue.isTrue
+⊢ (BitVec.clz (x0 &&& 7#32) + BitVec.clz (x1 &&& 7#32)).toNat = 58
+loops: 0 summaries, 0 trial runs, at most 2 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; Classical.choice, Quot.sound, propext
+callable; no data; Classical.choice, Quot.sound, propext
+
+{"seconds": 3.8, "peak_mb": 1589, "callable": true, "check_seconds": 2.9, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "41bf9fc220c7506db9ba97f39865ce8e48917ccebe02c226aff3507ba3308b0b", "bytes_checked": 56, "prover_sha256": "69698b00479050b5e364659fedfb2aec38ff4e3d7cf4c6a2cefe09915af09105", "prover_commit": "b799db5e6e4a1535cd13d0dbd572c9f1368c8bdf", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.havNJ8DyWH/Proof/Image_callable.lean
+
+----
+loop3_ok armv6m exit 0 seconds 11
+140378 path 1 ends
+141118 path 16 ends
+141118 the other run starts
+call joined: 4 paths, result leading zeros
+call joined: 4 paths, result leading zeros
+call joined: 4 paths, result leading zeros
+142050 the other run fails: not solved: case refine_3.left
+142160 path 17 ends
+142869 path 32 ends
+144632 path 64 ends
+144632 path 64 ends
+loops: 0 summaries, 0 trial runs, at most 3 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; Classical.choice, Quot.sound, propext
+callable; no data; Classical.choice, Quot.sound, propext
+
+{"seconds": 6.8, "peak_mb": 1615, "callable": true, "check_seconds": 3.5, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "a420c01ec8b9520008680c7e24e4d6ed86cffa63153a6819ad956a2294a792a0", "bytes_checked": 64, "prover_sha256": "69698b00479050b5e364659fedfb2aec38ff4e3d7cf4c6a2cefe09915af09105", "prover_commit": "b799db5e6e4a1535cd13d0dbd572c9f1368c8bdf", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.Txj3RxohI9/Proof/Image_callable.lean
+
+----
+loop3_ok armv7m exit 0 seconds 11
+151357 path 1 ends
+152041 path 16 ends
+152041 the other run starts
+call joined: 4 paths, result leading zeros
+call joined: 4 paths, result leading zeros
+call joined: 4 paths, result leading zeros
+152851 the other run fails: not solved: case refine_3.left
+152994 path 17 ends
+153641 path 32 ends
+155371 path 64 ends
+155371 path 64 ends
+loops: 0 summaries, 0 trial runs, at most 3 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; Classical.choice, Quot.sound, propext
+callable; no data; Classical.choice, Quot.sound, propext
+
+{"seconds": 6.6, "peak_mb": 1610, "callable": true, "check_seconds": 3.5, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "570218f1f447110abe3c808d99e1d67cff7cc66f2ce4a45ddaebaaf6ec5d5c54", "bytes_checked": 68, "prover_sha256": "69698b00479050b5e364659fedfb2aec38ff4e3d7cf4c6a2cefe09915af09105", "prover_commit": "b799db5e6e4a1535cd13d0dbd572c9f1368c8bdf", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.74cpxoNSS3/Proof/Image_callable.lean
+
+----
+keep1_ok armv6m exit 0 seconds 4
+162100 path 1 ends
+162102 path 2 ends
+loops: 0 summaries, 0 trial runs, at most 1 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; Classical.choice, Quot.sound, propext
+callable; no data; Classical.choice, Quot.sound, propext
+
+{"seconds": 1.3, "peak_mb": 1550, "callable": true, "check_seconds": 2.5, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "686555dba0689c7073aa04edf2d034c46e272a472775a914012cef74e522f985", "bytes_checked": 26, "prover_sha256": "69698b00479050b5e364659fedfb2aec38ff4e3d7cf4c6a2cefe09915af09105", "prover_commit": "b799db5e6e4a1535cd13d0dbd572c9f1368c8bdf", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.p6WcMLh1GN/Proof/Image_callable.lean
+
+----
+keep1_ok armv7m exit 0 seconds 5
+166610 path 1 ends
+166612 path 2 ends
+loops: 0 summaries, 0 trial runs, at most 1 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; Classical.choice, Quot.sound, propext
+callable; no data; Classical.choice, Quot.sound, propext
+
+{"seconds": 1.3, "peak_mb": 1548, "callable": true, "check_seconds": 2.5, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "64785f2ff0885ef3a300a918de8a38894d5243335dfa6f81e56a17e19b7c2f51", "bytes_checked": 26, "prover_sha256": "69698b00479050b5e364659fedfb2aec38ff4e3d7cf4c6a2cefe09915af09105", "prover_commit": "b799db5e6e4a1535cd13d0dbd572c9f1368c8bdf", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.3J1Hpq9pKQ/Proof/Image_callable.lean
+
+----
+high2_ok armv6m exit 0 seconds 4
+171130 path 1 ends
+171130 path 2 ends
+loops: 0 summaries, 0 trial runs, at most 1 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; Classical.choice, Quot.sound, propext
+callable; no data; Classical.choice, Quot.sound, propext
+
+{"seconds": 1.3, "peak_mb": 1552, "callable": true, "check_seconds": 2.5, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "a2c0eb03654fc92798eb3fa2c7f7f5eb07f16f770df5754b016645a84812935e", "bytes_checked": 26, "prover_sha256": "69698b00479050b5e364659fedfb2aec38ff4e3d7cf4c6a2cefe09915af09105", "prover_commit": "b799db5e6e4a1535cd13d0dbd572c9f1368c8bdf", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.8RetKwLzVF/Proof/Image_callable.lean
+
+----
+high2_ok armv7m exit 0 seconds 5
+175647 path 1 ends
+175647 path 1 ends
+loops: 0 summaries, 0 trial runs, at most 0 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; Classical.choice, Quot.sound, propext
+callable; no data; Classical.choice, Quot.sound, propext
+
+{"seconds": 1.3, "peak_mb": 1550, "callable": true, "check_seconds": 2.4, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "40e4b6a3cb428411b527b31efd04e6c71708920abf582e3d55e9dd1305d01a5e", "bytes_checked": 26, "prover_sha256": "69698b00479050b5e364659fedfb2aec38ff4e3d7cf4c6a2cefe09915af09105", "prover_commit": "b799db5e6e4a1535cd13d0dbd572c9f1368c8bdf", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.vS6jX1kN3Z/Proof/Image_callable.lean
+
+----
+cnt_bad armv6m exit 1 seconds 5
+180121 path 1 ends
+tt: too many input bits: x0.toNat
+, 8192)]
+hbd : BitVec.toNat b + 8192 < 2 ^ 32
+halign :
+  ∀ (k : Nat),
+    (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧
+      (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧
+        (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3#32 = 0#32) ∧ b + BitVec.ofNat 32 k &&& 7#32 = BitVec.ofNat 32 (k % 8)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 : Word
+hbnd✝² : BitVec.toNat (x0 &&& 7#32) ≤ 3
+hbnd✝¹ : 2 ≤ BitVec.toNat (x0 &&& 7#32)
+hbnd✝ : 0 ≤ BitVec.toNat (x1 &&& 7#32)
+hbnd : BitVec.toNat (x1 &&& 7#32) ≤ 0
+⊢ False
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+'Proof.Image.fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+fails; no data; Classical.choice, Quot.sound, propext
+
+{"seconds": 1.8, "peak_mb": 1551, "check_seconds": 2.3, "label": "contradicted", "claim": "fails", "axioms": ["Classical.choice", "Quot.sound", "propext"], "input": "found", "elf_sha256": "c569f1f8c0b076a8b3b49210cc8ee9ff4baee0de189cc96384b0bbbec65a1d92", "bytes_checked": 60, "prover_sha256": "69698b00479050b5e364659fedfb2aec38ff4e3d7cf4c6a2cefe09915af09105", "prover_commit": "b799db5e6e4a1535cd13d0dbd572c9f1368c8bdf", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.0FhWncAj74/Proof/Image_fails.lean
+
+----
+cnt_bad armv7m exit 1 seconds 5
+184946 path 1 ends
+tt: too many input bits: x0.toNat
+, 8192)]
+hbd : BitVec.toNat b + 8192 < 2 ^ 32
+halign :
+  ∀ (k : Nat),
+    (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧
+      (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧
+        (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3#32 = 0#32) ∧ b + BitVec.ofNat 32 k &&& 7#32 = BitVec.ofNat 32 (k % 8)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 : Word
+hbnd✝² : BitVec.toNat (x0 &&& 7#32) ≤ 3
+hbnd✝¹ : 2 ≤ BitVec.toNat (x0 &&& 7#32)
+hbnd✝ : 0 ≤ BitVec.toNat (x1 &&& 7#32)
+hbnd : BitVec.toNat (x1 &&& 7#32) ≤ 0
+⊢ False
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+'Proof.Image.fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+fails; no data; Classical.choice, Quot.sound, propext
+
+{"seconds": 1.8, "peak_mb": 1552, "check_seconds": 2.5, "label": "contradicted", "claim": "fails", "axioms": ["Classical.choice", "Quot.sound", "propext"], "input": "found", "elf_sha256": "d61100e863fb83711bf6e4bda33db577bd96dd9a14259049611069eeb1b1ae6b", "bytes_checked": 56, "prover_sha256": "69698b00479050b5e364659fedfb2aec38ff4e3d7cf4c6a2cefe09915af09105", "prover_commit": "b799db5e6e4a1535cd13d0dbd572c9f1368c8bdf", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.wY79OxZCzj/Proof/Image_fails.lean
+
+----
+cntw_bad armv6m exit 1 seconds 5
+190026 path 1 ends
+tt: too many input bits: x0.toNat
+
+hE : E.Ok image [(b, 8192)]
+hbd : BitVec.toNat b + 8192 < 2 ^ 32
+halign :
+  ∀ (k : Nat),
+    (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧
+      (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧
+        (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3#32 = 0#32) ∧ b + BitVec.ofNat 32 k &&& 7#32 = BitVec.ofNat 32 (k % 8)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 : Word
+hbnd✝¹ : BitVec.toNat (x0 &&& 7#32) ≤ 3
+hbnd✝ : 2 ≤ BitVec.toNat (x0 &&& 7#32)
+hbnd : BitVec.toNat (x1 &&& 7#32) ≤ 1
+h : ¬1 ≤ x1.toNat % 8
+⊢ False
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+'Proof.Image.fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+fails; no data; Classical.choice, Quot.sound, propext
+
+{"seconds": 1.8, "peak_mb": 1549, "check_seconds": 2.6, "label": "contradicted", "claim": "fails", "axioms": ["Classical.choice", "Quot.sound", "propext"], "input": "found", "elf_sha256": "dfe5543dab2083fad0de7aabb600fdff3f8b7e00b30b26cacfadd4cf81c19545", "bytes_checked": 52, "prover_sha256": "69698b00479050b5e364659fedfb2aec38ff4e3d7cf4c6a2cefe09915af09105", "prover_commit": "b799db5e6e4a1535cd13d0dbd572c9f1368c8bdf", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.er5fMpM1i2/Proof/Image_fails.lean
+
+----
+cntw_bad armv7m exit 1 seconds 5
+195083 path 1 ends
+tt: too many input bits: x0.toNat
+
+hE : E.Ok image [(b, 8192)]
+hbd : BitVec.toNat b + 8192 < 2 ^ 32
+halign :
+  ∀ (k : Nat),
+    (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧
+      (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧
+        (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3#32 = 0#32) ∧ b + BitVec.ofNat 32 k &&& 7#32 = BitVec.ofNat 32 (k % 8)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 : Word
+hbnd✝¹ : BitVec.toNat (x0 &&& 7#32) ≤ 3
+hbnd✝ : 2 ≤ BitVec.toNat (x0 &&& 7#32)
+hbnd : BitVec.toNat (x1 &&& 7#32) ≤ 1
+h : ¬1 ≤ x1.toNat % 8
+⊢ False
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+'Proof.Image.fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+fails; no data; Classical.choice, Quot.sound, propext
+
+{"seconds": 1.7, "peak_mb": 1548, "check_seconds": 2.4, "label": "contradicted", "claim": "fails", "axioms": ["Classical.choice", "Quot.sound", "propext"], "input": "found", "elf_sha256": "26ff29f0285b4b64902dd3d8cae02ee75d624a830aba905574b1bde87d4052ff", "bytes_checked": 48, "prover_sha256": "69698b00479050b5e364659fedfb2aec38ff4e3d7cf4c6a2cefe09915af09105", "prover_commit": "b799db5e6e4a1535cd13d0dbd572c9f1368c8bdf", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.f2j5gCeU18/Proof/Image_fails.lean
+
+----
+high_bad armv6m exit 1 seconds 4
+199736 path 1 ends
+tt: too many input bits: BitVec.toNat b
+.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 8 = 0
+x0 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+hbd : BitVec.toNat b + 8192 < 2 ^ 32
+halign :
+  ∀ (k : Nat),
+    (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧
+      (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧
+        (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3#32 = 0#32) ∧ b + BitVec.ofNat 32 k &&& 7#32 = BitVec.ofNat 32 (k % 8)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 : Word
+hbnd : 100 ≤ x0.toNat
+⊢ ((x0 ^^^ 21#32) + 6#32).toNat = 9
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+'Proof.Image.fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+fails; no data; Classical.choice, Quot.sound, propext
+
+{"seconds": 1.3, "peak_mb": 1548, "check_seconds": 2.3, "label": "contradicted", "claim": "fails", "axioms": ["Classical.choice", "Quot.sound", "propext"], "input": "found", "elf_sha256": "cdb30ca3797cff56a832968359b20f61cacd9697b2a92c96332fbb9c8ab81063", "bytes_checked": 30, "prover_sha256": "69698b00479050b5e364659fedfb2aec38ff4e3d7cf4c6a2cefe09915af09105", "prover_commit": "b799db5e6e4a1535cd13d0dbd572c9f1368c8bdf", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.q29HlG09dR/Proof/Image_fails.lean
+
+----
+high_bad armv7m exit 1 seconds 4
+tt: too many input bits: BitVec.toNat b
+exM.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 8 = 0
+x0 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+hbd : BitVec.toNat b + 8192 < 2 ^ 32
+halign :
+  ∀ (k : Nat),
+    (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧
+      (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧
+        (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3#32 = 0#32) ∧ b + BitVec.ofNat 32 k &&& 7#32 = BitVec.ofNat 32 (k % 8)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 : Word
+h : 99#32 < x0
+⊢ ((x0 ^^^ 21#32) + 6#32).toNat = 9
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+'Proof.Image.fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+fails; no data; Classical.choice, Quot.sound, propext
+
+{"seconds": 1.4, "peak_mb": 1539, "check_seconds": 2.4, "label": "contradicted", "claim": "fails", "axioms": ["Classical.choice", "Quot.sound", "propext"], "input": "found", "elf_sha256": "3fa09ea6b963e13cb0d7d7dd0436389bf9667da2f4312263e9ce1c9f0acfe821", "bytes_checked": 26, "prover_sha256": "69698b00479050b5e364659fedfb2aec38ff4e3d7cf4c6a2cefe09915af09105", "prover_commit": "b799db5e6e4a1535cd13d0dbd572c9f1368c8bdf", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.9295pXvoJ2/Proof/Image_fails.lean
+
+----
+keep1_bad armv6m exit 1 seconds 5
+208570 path 1 ends
+tt: too many input bits: BitVec.toNat b
+d
+E : CortexM.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 8 = 0
+x0 x1 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+hbd : BitVec.toNat b + 8192 < 2 ^ 32
+halign :
+  ∀ (k : Nat),
+    (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧
+      (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧
+        (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3#32 = 0#32) ∧ b + BitVec.ofNat 32 k &&& 7#32 = BitVec.ofNat 32 (k % 8)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 : Word
+hbnd : 9 ≤ x0.toNat
+⊢ 77 = x1.toNat
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+'Proof.Image.fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+fails; no data; Classical.choice, Quot.sound, propext
+
+{"seconds": 1.3, "peak_mb": 1547, "check_seconds": 2.4, "label": "contradicted", "claim": "fails", "axioms": ["Classical.choice", "Quot.sound", "propext"], "input": "found", "elf_sha256": "686555dba0689c7073aa04edf2d034c46e272a472775a914012cef74e522f985", "bytes_checked": 26, "prover_sha256": "69698b00479050b5e364659fedfb2aec38ff4e3d7cf4c6a2cefe09915af09105", "prover_commit": "b799db5e6e4a1535cd13d0dbd572c9f1368c8bdf", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.KvSPqz6F8D/Proof/Image_fails.lean
+
+----
+keep1_bad armv7m exit 1 seconds 4
+212974 path 1 ends
+tt: too many input bits: BitVec.toNat b
+d
+E : CortexM.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 8 = 0
+x0 x1 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+hbd : BitVec.toNat b + 8192 < 2 ^ 32
+halign :
+  ∀ (k : Nat),
+    (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧
+      (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧
+        (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3#32 = 0#32) ∧ b + BitVec.ofNat 32 k &&& 7#32 = BitVec.ofNat 32 (k % 8)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 : Word
+hbnd : 9 ≤ x0.toNat
+⊢ 77 = x1.toNat
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+'Proof.Image.fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+fails; no data; Classical.choice, Quot.sound, propext
+
+{"seconds": 1.4, "peak_mb": 1547, "check_seconds": 2.4, "label": "contradicted", "claim": "fails", "axioms": ["Classical.choice", "Quot.sound", "propext"], "input": "found", "elf_sha256": "64785f2ff0885ef3a300a918de8a38894d5243335dfa6f81e56a17e19b7c2f51", "bytes_checked": 26, "prover_sha256": "69698b00479050b5e364659fedfb2aec38ff4e3d7cf4c6a2cefe09915af09105", "prover_commit": "b799db5e6e4a1535cd13d0dbd572c9f1368c8bdf", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.pa4BQWdbh6/Proof/Image_fails.lean
+
+----
+keep4_bad armv6m exit 1 seconds 5
+217448 path 1 ends
+tt: too many input bits: BitVec.toNat b
+d
+E : CortexM.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 8 = 0
+x0 x1 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+hbd : BitVec.toNat b + 8192 < 2 ^ 32
+halign :
+  ∀ (k : Nat),
+    (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧
+      (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧
+        (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3#32 = 0#32) ∧ b + BitVec.ofNat 32 k &&& 7#32 = BitVec.ofNat 32 (k % 8)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 : Word
+hbnd : 9 ≤ x0.toNat
+⊢ 77 = x1.toNat
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+'Proof.Image.fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+fails; no data; Classical.choice, Quot.sound, propext
+
+{"seconds": 1.3, "peak_mb": 1547, "check_seconds": 2.3, "label": "contradicted", "claim": "fails", "axioms": ["Classical.choice", "Quot.sound", "propext"], "input": "found", "elf_sha256": "63b4c76254de55619c302e3586632a17fcc31b061871a7e5782d40775f66b052", "bytes_checked": 28, "prover_sha256": "69698b00479050b5e364659fedfb2aec38ff4e3d7cf4c6a2cefe09915af09105", "prover_commit": "b799db5e6e4a1535cd13d0dbd572c9f1368c8bdf", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.oTr8iuKscu/Proof/Image_fails.lean
+
+----
+keep4_bad armv7m exit 1 seconds 4
+221763 path 1 ends
+tt: too many input bits: BitVec.toNat b
+d
+E : CortexM.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 8 = 0
+x0 x1 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+hbd : BitVec.toNat b + 8192 < 2 ^ 32
+halign :
+  ∀ (k : Nat),
+    (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧
+      (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧
+        (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3#32 = 0#32) ∧ b + BitVec.ofNat 32 k &&& 7#32 = BitVec.ofNat 32 (k % 8)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 : Word
+hbnd : 9 ≤ x0.toNat
+⊢ 77 = x1.toNat
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+'Proof.Image.fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+fails; no data; Classical.choice, Quot.sound, propext
+
+{"seconds": 1.3, "peak_mb": 1547, "check_seconds": 2.3, "label": "contradicted", "claim": "fails", "axioms": ["Classical.choice", "Quot.sound", "propext"], "input": "found", "elf_sha256": "ec669ff6f6d656527f52398b84e31261ce0762ac47e43530c6e09277cff57512", "bytes_checked": 28, "prover_sha256": "69698b00479050b5e364659fedfb2aec38ff4e3d7cf4c6a2cefe09915af09105", "prover_commit": "b799db5e6e4a1535cd13d0dbd572c9f1368c8bdf", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.c0axcq53DV/Proof/Image_fails.lean
+
+----
+poke_bad armv6m exit 1 seconds 4
+226093 path 1 ends
+tt: too many input bits: BitVec.toNat a0
+ 0
+a0 : Word
+x0 : BitVec 32
+hnn : ¬a0 = 0#32
+halign :
+  ∀ (k : Nat),
+    (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧
+      (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧
+        (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3#32 = 0#32) ∧ b + BitVec.ofNat 32 k &&& 7#32 = BitVec.ofNat 32 (k % 8)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 : Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 32
+B0b0 B0b1 B0b2 B0b3 : Byte
+hE : E.Ok image [(b, 8192), (a0, 4)]
+right✝ : BitVec.toNat a0 + 4 < 2 ^ 32
+hbnd : 50 ≤ x0.toNat
+⊢ 9#8 = B0b1
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+'Proof.Image.fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+fails; no data; Classical.choice, Quot.sound, propext
+
+{"seconds": 1.4, "peak_mb": 1548, "check_seconds": 2.3, "label": "contradicted", "claim": "fails", "axioms": ["Classical.choice", "Quot.sound", "propext"], "input": "found", "elf_sha256": "1cca36bed82440f124a58fc9793e6fc4c924ca8ea3b04c099611cf0457d9eb76", "bytes_checked": 28, "prover_sha256": "69698b00479050b5e364659fedfb2aec38ff4e3d7cf4c6a2cefe09915af09105", "prover_commit": "b799db5e6e4a1535cd13d0dbd572c9f1368c8bdf", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.7ZNhXUKhs8/Proof/Image_fails.lean
+
+----
+poke_bad armv7m exit 1 seconds 5
+230540 path 1 ends
+tt: too many input bits: BitVec.toNat a0
+ 0
+a0 : Word
+x0 : BitVec 32
+hnn : ¬a0 = 0#32
+halign :
+  ∀ (k : Nat),
+    (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧
+      (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧
+        (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3#32 = 0#32) ∧ b + BitVec.ofNat 32 k &&& 7#32 = BitVec.ofNat 32 (k % 8)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 : Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 32
+B0b0 B0b1 B0b2 B0b3 : Byte
+hE : E.Ok image [(b, 8192), (a0, 4)]
+right✝ : BitVec.toNat a0 + 4 < 2 ^ 32
+hbnd : 50 ≤ x0.toNat
+⊢ 9#8 = B0b1
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+'Proof.Image.fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+fails; no data; Classical.choice, Quot.sound, propext
+
+{"seconds": 1.4, "peak_mb": 1550, "check_seconds": 2.3, "label": "contradicted", "claim": "fails", "axioms": ["Classical.choice", "Quot.sound", "propext"], "input": "found", "elf_sha256": "0554697d83b136ded3953f8376d82caa56bb0ff136fb68ad660084662140418d", "bytes_checked": 28, "prover_sha256": "69698b00479050b5e364659fedfb2aec38ff4e3d7cf4c6a2cefe09915af09105", "prover_commit": "b799db5e6e4a1535cd13d0dbd572c9f1368c8bdf", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.tTRkyzW5fk/Proof/Image_fails.lean
+
+----
+loop3_bad armv6m exit 1 seconds 8
+234976 path 1 ends
+235655 path 16 ends
+235655 the other run starts
+call joined: 4 paths, result leading zeros
+call joined: 4 paths, result leading zeros
+call joined: 4 paths, result leading zeros
+236470 the other run fails: not solved: case refine_3.left
+236579 path 17 ends
+237257 path 32 ends
+tt: too many input bits: x0.toNat
+& 4294967292#32 = b + BitVec.ofNat 32 k) ∧
+      (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧
+        (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3#32 = 0#32) ∧ b + BitVec.ofNat 32 k &&& 7#32 = BitVec.ofNat 32 (k % 8)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 : Word
+hbnd✝⁴ : 0 ≤ BitVec.toNat (7#32 &&& x0)
+hbnd✝³ : BitVec.toNat (7#32 &&& x0) ≤ 0
+hbnd✝² : 0 ≤ BitVec.toNat (7#32 &&& x0 >>> 3)
+hbnd✝¹ : BitVec.toNat (7#32 &&& x0 >>> 3) ≤ 0
+hbnd✝ : 0 ≤ BitVec.toNat (7#32 &&& x0 >>> 6)
+hbnd : BitVec.toNat (7#32 &&& x0 >>> 6) ≤ 0
+⊢ False
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+'Proof.Image.fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+fails; no data; Classical.choice, Quot.sound, propext
+
+{"seconds": 5.4, "peak_mb": 1586, "check_seconds": 2.5, "label": "contradicted", "claim": "fails", "axioms": ["Classical.choice", "Quot.sound", "propext"], "input": "found", "elf_sha256": "2b74a9c4614d900a1dbdc5bc6a6995746bc335c808f676a6c2445388f54fa2c5", "bytes_checked": 64, "prover_sha256": "69698b00479050b5e364659fedfb2aec38ff4e3d7cf4c6a2cefe09915af09105", "prover_commit": "b799db5e6e4a1535cd13d0dbd572c9f1368c8bdf", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.3zE9p6j8bo/Proof/Image_fails.lean
+
+----
+loop3_bad armv7m exit 1 seconds 9
+243689 path 1 ends
+244465 path 16 ends
+244465 the other run starts
+call joined: 4 paths, result leading zeros
+call joined: 4 paths, result leading zeros
+call joined: 4 paths, result leading zeros
+245339 the other run fails: not solved: case refine_3.left
+245442 path 17 ends
+246134 path 32 ends
+tt: too many input bits: x0.toNat
+& 4294967292#32 = b + BitVec.ofNat 32 k) ∧
+      (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧
+        (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3#32 = 0#32) ∧ b + BitVec.ofNat 32 k &&& 7#32 = BitVec.ofNat 32 (k % 8)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 : Word
+hbnd✝⁴ : 0 ≤ BitVec.toNat (x0 &&& 7#32)
+hbnd✝³ : BitVec.toNat (x0 &&& 7#32) ≤ 0
+hbnd✝² : 0 ≤ BitVec.toNat (x0 >>> 3 &&& 7#32)
+hbnd✝¹ : BitVec.toNat (x0 >>> 3 &&& 7#32) ≤ 0
+hbnd✝ : 0 ≤ BitVec.toNat (x0 >>> 6 &&& 7#32)
+hbnd : BitVec.toNat (x0 >>> 6 &&& 7#32) ≤ 0
+⊢ False
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+'Proof.Image.fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+fails; no data; Classical.choice, Quot.sound, propext
+
+{"seconds": 5.7, "peak_mb": 1585, "check_seconds": 2.4, "label": "contradicted", "claim": "fails", "axioms": ["Classical.choice", "Quot.sound", "propext"], "input": "found", "elf_sha256": "e06913be962eda01ae5f76dac1093a5fde1bcdf247a12e0883518fb970fb4b46", "bytes_checked": 68, "prover_sha256": "69698b00479050b5e364659fedfb2aec38ff4e3d7cf4c6a2cefe09915af09105", "prover_commit": "b799db5e6e4a1535cd13d0dbd572c9f1368c8bdf", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.7PiXzn5AzX/Proof/Image_fails.lean
+
+----
+cntw_ok armv6m exit 0 seconds 6
+252420 path 1 ends
+253103 path 9 ends
+loops: 0 summaries, 0 trial runs, at most 2 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; Classical.choice, Quot.sound, propext
+callable; no data; Classical.choice, Quot.sound, propext
+
+{"seconds": 2.1, "peak_mb": 1581, "callable": true, "check_seconds": 2.7, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "d1a8519602772cfee141f673f73e2f98d06f0448e787344724ec363fe59bf1ae", "bytes_checked": 52, "prover_sha256": "69698b00479050b5e364659fedfb2aec38ff4e3d7cf4c6a2cefe09915af09105", "prover_commit": "b799db5e6e4a1535cd13d0dbd572c9f1368c8bdf", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.P4cZ9vzrZ1/Proof/Image_callable.lean
+
+----
+cntw_ok armv7m exit 0 seconds 5
+257856 path 1 ends
+258454 path 9 ends
+loops: 0 summaries, 0 trial runs, at most 2 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; Classical.choice, Quot.sound, propext
+callable; no data; Classical.choice, Quot.sound, propext
+
+{"seconds": 2.0, "peak_mb": 1570, "callable": true, "check_seconds": 2.7, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "493d5644daea4ecfce17bcaf2d29d0ebf815e7eb34888292a6e6ce984520aef9", "bytes_checked": 48, "prover_sha256": "69698b00479050b5e364659fedfb2aec38ff4e3d7cf4c6a2cefe09915af09105", "prover_commit": "b799db5e6e4a1535cd13d0dbd572c9f1368c8bdf", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.EfYhUIrgZj/Proof/Image_callable.lean
+
+----
+keep4_ok armv6m exit 0 seconds 5
+263238 path 1 ends
+263240 path 2 ends
+loops: 0 summaries, 0 trial runs, at most 1 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; Classical.choice, Quot.sound, propext
+callable; no data; Classical.choice, Quot.sound, propext
+
+{"seconds": 1.4, "peak_mb": 1552, "callable": true, "check_seconds": 2.6, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "63b4c76254de55619c302e3586632a17fcc31b061871a7e5782d40775f66b052", "bytes_checked": 28, "prover_sha256": "69698b00479050b5e364659fedfb2aec38ff4e3d7cf4c6a2cefe09915af09105", "prover_commit": "b799db5e6e4a1535cd13d0dbd572c9f1368c8bdf", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.gXHGU7ALeB/Proof/Image_callable.lean
+
+----
+keep4_ok armv7m exit 0 seconds 4
+267899 path 1 ends
+267900 path 2 ends
+loops: 0 summaries, 0 trial runs, at most 1 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; Classical.choice, Quot.sound, propext
+callable; no data; Classical.choice, Quot.sound, propext
+
+{"seconds": 1.4, "peak_mb": 1554, "callable": true, "check_seconds": 2.5, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "ec669ff6f6d656527f52398b84e31261ce0762ac47e43530c6e09277cff57512", "bytes_checked": 28, "prover_sha256": "69698b00479050b5e364659fedfb2aec38ff4e3d7cf4c6a2cefe09915af09105", "prover_commit": "b799db5e6e4a1535cd13d0dbd572c9f1368c8bdf", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.ZaMTjgkYDc/Proof/Image_callable.lean
+
+----
+poke_ok armv6m exit 0 seconds 5
+272489 path 1 ends
+272489 path 2 ends
+loops: 0 summaries, 0 trial runs, at most 1 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; Classical.choice, Quot.sound, propext
+callable; no data; Classical.choice, Quot.sound, propext
+
+{"seconds": 1.4, "peak_mb": 1559, "callable": true, "check_seconds": 2.5, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "d57062375a7cf2b7379b9508228b504f757b46abdb4566a67cd29cc50140122e", "bytes_checked": 28, "prover_sha256": "69698b00479050b5e364659fedfb2aec38ff4e3d7cf4c6a2cefe09915af09105", "prover_commit": "b799db5e6e4a1535cd13d0dbd572c9f1368c8bdf", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.jdAc2ILxB8/Proof/Image_callable.lean
+
+----
+poke_ok armv7m exit 0 seconds 4
+277078 path 1 ends
+277079 path 2 ends
+loops: 0 summaries, 0 trial runs, at most 1 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; Classical.choice, Quot.sound, propext
+callable; no data; Classical.choice, Quot.sound, propext
+
+{"seconds": 1.4, "peak_mb": 1561, "callable": true, "check_seconds": 2.5, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "911b270338cc84e34a9a4ecb36400a9cbd84628cf08dd7c2b33cfbdc22c195e7", "bytes_checked": 28, "prover_sha256": "69698b00479050b5e364659fedfb2aec38ff4e3d7cf4c6a2cefe09915af09105", "prover_commit": "b799db5e6e4a1535cd13d0dbd572c9f1368c8bdf", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.mY2BSHq2l0/Proof/Image_callable.lean
+
+----
