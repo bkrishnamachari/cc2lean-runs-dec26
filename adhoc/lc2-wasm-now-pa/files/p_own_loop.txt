@@ -1,0 +1,26 @@
+{
+ "id": "p_own_loop",
+ "sha256": "2c67c4150f37cb55c1de17722960b634478547b75d83e143282f94c658b4b09c",
+ "label": "start-data",
+ "cause": "",
+ "seconds": 4.5,
+ "cpu": 5.0,
+ "rss_mb": 1971.78515625,
+ "all_lengths": false,
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "premises": [
+  "the data segments are in memory as in the file, which an earlier call or the host can change"
+ ],
+ "written": []
+}
+proved P_p_own_loop: 50 cases, 2275 ms before the kernel is done
+assumes the start values of globals [], data segments: true
+steps [(bounds, (2, 1)), (facts, (2, 0)), (hyps, (2, 19)), (absurdQ, (1, 0)), (search, (3, 0))]
+note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 1)
+note any contents of the data segments: leaves 1, only steer: false
+steps [(bounds, (51, 2)), (kernel case, (50, 12)), (absurdQ, (50, 25)), (splitGoal, (50, 130)), (condNorm, (50, 47)), (facts, (51, 4)), (simpTarget, (50, 241)), (hyps, (101, 970)), (exfalso, (50, 58)), (leaf, (50, 608)), (finish, (50, 706)), (kernel run, (50, 1)), (normalize, (50, 99)), (simpHyps, (50, 2)), (search, (52, 2))]
+note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 1)
