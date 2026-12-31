@@ -1,0 +1,14 @@
+{
+ "tool": "rv2lean",
+ "commit": "b47f808d882d4bdc5b7a17c8173806cac6dccdb2",
+ "script": "scratch/scan.sh",
+ "args": [
+  "seek",
+  "line",
+  "blank",
+  "bare",
+  "peek"
+ ],
+ "build": true,
+ "minutes": 20
+}
