@@ -1,0 +1,51 @@
+up_word armv7m unconditional - 2.3
+      1 loop 134217732: a way through: #[¬1#32 = x0], contents [CortexM.Prove.Mm.base fS,
+      2 loop 134217732: a way through: #[¬2#32 = x0], contents [CortexM.Prove.Mm.base fS,
+      1 loop 134217732: a way through: #[¬3#32 = x0], contents [CortexM.Prove.Mm.base fS,
+      1 loop 134217732: counter in memory, steps #[(some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)], places #[0], bounds #[fun i => i.toNat ≤ (x0 + 4294967294#32).toNat]
+      1 loop 134217732: counter in memory, steps #[(some 0), (some 0), (some 0), none, (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)], places #[0], bounds #[fun i => i.toNat ≤ (x0 + 4294967295#32).toNat]
+      2 loop 134217732: no summary: stores are not next to each other
+up_word armv6m inconclusive a proof step failed 2.0
+      1 loop 134217728: a way through: #[¬1#32 = x0], contents [CortexM.Prove.Mm.base fS,
+      1 loop 134217728: a way through: #[¬2#32 = x0], contents [CortexM.Prove.Mm.base fS,
+      1 loop 134217728: no summary with a counter in memory: alignment not proved: (BitVec.toNat a0 + 0) % 4 = 0
+      1 loop 134217728: no summary: stores are not next to each other
+by_two armv7m inconclusive time limit 135.8
+      1 loop 134217732: a way through: #[¬4#32 = BitVec.setWidth 32 x0], contents [CortexM.Prove.Mm.base fS,
+      2 loop 134217732: a way through: #[¬6#32 = BitVec.setWidth 32 x0], contents [CortexM.Prove.Mm.base fS,
+      1 loop 134217732: a way through: #[¬8#32 = BitVec.setWidth 32 x0], contents [CortexM.Prove.Mm.base fS,
+      2 loop 134217732: no summary with a counter in memory: no bound
+      4 loop 134217732: no summary: stores are not next to each other
+by_two armv6m inconclusive time limit 135.8
+      1 loop 134217728: a way through: #[¬4#32 = BitVec.setWidth 32 x0], contents [CortexM.Prove.Mm.base fS,
+      2 loop 134217728: a way through: #[¬6#32 = BitVec.setWidth 32 x0], contents [CortexM.Prove.Mm.base fS,
+      1 loop 134217728: a way through: #[¬8#32 = BitVec.setWidth 32 x0], contents [CortexM.Prove.Mm.base fS,
+      2 loop 134217728: no summary with a counter in memory: no bound
+      4 loop 134217728: no summary: stores are not next to each other
+two_stores armv7m inconclusive time limit 135.8
+      1 loop 134217732: a way through: #[¬3#32 = BitVec.setWidth 32 x0], contents [CortexM.Prove.Mm.base fS,
+      2 loop 134217732: a way through: #[¬5#32 = BitVec.setWidth 32 x0], contents [CortexM.Prove.Mm.base fS,
+      1 loop 134217732: a way through: #[¬7#32 = BitVec.setWidth 32 x0], contents [CortexM.Prove.Mm.base fS,
+      2 loop 134217732: no summary with a counter in memory: stores
+      4 loop 134217732: no summary: several stores to a segment
+two_stores armv6m inconclusive time limit 135.8
+      1 loop 134217728: a way through: #[¬3#32 = BitVec.setWidth 32 x0], contents [CortexM.Prove.Mm.base fS,
+      2 loop 134217728: a way through: #[¬5#32 = BitVec.setWidth 32 x0], contents [CortexM.Prove.Mm.base fS,
+      1 loop 134217728: a way through: #[¬7#32 = BitVec.setWidth 32 x0], contents [CortexM.Prove.Mm.base fS,
+      2 loop 134217728: no summary with a counter in memory: stores
+      4 loop 134217728: no summary: several stores to a segment
+moving_end armv7m inconclusive time limit 135.8
+      1 loop 134217736: a way through: #[¬2#32 = BitVec.setWidth 32 (BitVec.setWidth 8 (BitVec.setWidth 32 x0 + 4294967295#32))], contents [CortexM.Prove.Mm.base fS,
+      2 loop 134217736: a way through: #[¬3#32 =
+      1 loop 134217736: a way through: #[¬4#32 =
+      2 loop 134217736: no summary with a counter in memory: several stores to a segment
+      4 loop 134217736: no summary: several stores to a segment
+moving_end armv6m inconclusive time limit 135.8
+      1 loop 134217730: a way through: #[¬2#32 = BitVec.setWidth 32 (BitVec.setWidth 8 (BitVec.setWidth 32 x0 + 4294967295#32))], contents [CortexM.Prove.Mm.base fS,
+      2 loop 134217730: a way through: #[¬3#32 =
+      1 loop 134217730: a way through: #[¬4#32 =
+      2 loop 134217730: no summary with a counter in memory: several stores to a segment
+      4 loop 134217730: no summary: several stores to a segment
+count_to armv6m proved {'seconds': 3.2, 'peak_mb': 1587, 'callable': True, 'check_seconds': 2.6, 'label': 'unconditional', 'claim': 'meets', 'axioms': ['Classical.choice', 'Quot.sound', 'propext'], 'e
+count_to armv7m proved {'seconds': 3.1, 'peak_mb': 1585, 'callable': True, 'check_seconds': 2.6, 'label': 'unconditional', 'claim': 'meets', 'axioms': ['Classical.choice', 'Quot.sound', 'propext'], 'e
+2 of 2 proved
