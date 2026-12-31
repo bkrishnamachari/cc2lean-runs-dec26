@@ -1,0 +1,13 @@
+{
+ "tool": "arm2lean",
+ "commit": "03eb7d66f8af377172d1a85477c2c4c50ed7851f",
+ "script": "scratch/run.sh",
+ "args": [
+  "own_mixed",
+  "own_open",
+  "r_shift",
+  "own_scale"
+ ],
+ "build": true,
+ "minutes": 40
+}
