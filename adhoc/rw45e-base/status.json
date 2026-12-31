@@ -1,0 +1,37 @@
+{
+ "name": "rw45e-base",
+ "tool": "wasm2lean",
+ "tool_commit": "4037ce0632abf4e611838f8b79b14ebdbdd3f006",
+ "script": "scratch/run.sh",
+ "stage": "script",
+ "args": [
+  "tr_bit",
+  "tr_bit_bad",
+  "tr_bit_any"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 10.2,
+ "lines_total": 3,
+ "output_bytes_total": 133,
+ "memory_limit_mb": 6144,
+ "peak_mb": 93,
+ "cgroup_peak_mb": 148,
+ "oom_kills": 0,
+ "lines_left_out": 3,
+ "lines_published": 1,
+ "files": [
+  "tr_bit.txt",
+  "tr_bit_any.txt",
+  "tr_bit_bad.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53017064994,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53017064994",
+ "runner_result": "success"
+}
