@@ -1,0 +1,11 @@
+{
+ "tool": "rv2lean",
+ "commit": "811bfd3dce4d772b20155f54f0547eed6f748dc3",
+ "script": "scratch/loops.sh",
+ "args": [
+  "knit",
+  "cross"
+ ],
+ "build": true,
+ "minutes": 20
+}
