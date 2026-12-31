@@ -1,0 +1,121 @@
+{
+ "label": "unconditional",
+ "sha256": "737c9a719bc39a3ebc9fa7b6feb9d5a774b9ffa301107639c4172f6975bc9fa1",
+ "seconds": 115.9,
+ "cpu": 116.4,
+ "rss_mb": 2948.06640625,
+ "premises": [
+  "global 0 (the stack pointer) has its start value 66640; every function of the module puts it back before it returns, but a call that traps may not"
+ ],
+ "written": [
+  [
+   1024,
+   1028
+  ],
+  [
+   1036,
+   1040
+  ],
+  [
+   1080,
+   1092
+  ],
+  [
+   66620,
+   66632
+  ]
+ ],
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "all_lengths": false,
+ "stages": {
+  "prove": 114.3,
+  "check": 1.7,
+  "prepare": 0.3
+ },
+ "together": 116.3,
+ "peak_mb": 2948.06640625,
+ "check_clock": "inside the limit",
+ "id": "D32",
+ "cause": "",
+ "commit": "f4d7adae18b43d62361a2223589089f5431186d3",
+ "limit": 300,
+ "hosted": {
+  "id": "D32",
+  "tool": "wasm2lean",
+  "profile": "wasm",
+  "tool_commit": "f4d7adae18b43d62361a2223589089f5431186d3",
+  "label": "unconditional",
+  "judge": "accepted",
+  "seconds": 115.9,
+  "judge_seconds": null,
+  "peak_mb": 2948,
+  "image_sha256": "737c9a719bc39a3ebc9fa7b6feb9d5a774b9ffa301107639c4172f6975bc9fa1",
+  "wall_seconds": 116.5,
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "cores": "0,2",
+  "log_tail": [
+   "-- check.log",
+   "[1 lines with terms left out]",
+   "-- lean.log",
+   "[1 lines with terms left out]",
+   "assumes the start values of globals [0], data segments: false",
+   "[21 lines with terms left out]",
+   "note branch: case isTrue",
+   "[140 lines with terms left out]",
+   "note enum: 1 bytes, [1] parts, 256 cases",
+   "note enum: false",
+   "[13 lines with terms left out]",
+   "note enum: 1 bytes, [1] parts, 256 cases",
+   "note enum: false",
+   "[13 lines with terms left out]",
+   "note enum: 1 bytes, [1] parts, 256 cases",
+   "note enum: false",
+   "[13 lines with terms left out]",
+   "note enum: 1 bytes, [1] parts, 256 cases",
+   "note enum: false",
+   "[130 lines with terms left out]",
+   "note time splitGoal 55800 ms",
+   "note time leaf 55860 ms",
+   "note time condNorm 67 ms",
+   "[19 lines with terms left out]",
+   "note branch: case isTrue",
+   "[287 lines with terms left out]",
+   "note time splitGoal 55562 ms",
+   "note time leaf 55673 ms",
+   "[10 lines with terms left out]",
+   "note branch: case isTrue",
+   "[34 lines with terms left out]",
+   "note enum: 1 bytes, [1] parts, 256 cases",
+   "note enum: false",
+   "[13 lines with terms left out]",
+   "note enum: 1 bytes, [1] parts, 256 cases",
+   "note enum: false",
+   "[13 lines with terms left out]",
+   "note enum: 1 bytes, [1] parts, 256 cases",
+   "note enum: false",
+   "[13 lines with terms left out]",
+   "note enum: 1 bytes, [1] parts, 256 cases",
+   "note enum: false",
+   "[46 lines with terms left out]",
+   "note time splitGoal 433 ms",
+   "note time leaf 503 ms",
+   "note time condNorm 57 ms",
+   "[19 lines with terms left out]",
+   "note branch: case isTrue",
+   "[135 lines with terms left out]",
+   "note enum: 1 bytes, [1] parts, 256 cases",
+   "note enum: false",
+   "[16 lines with terms left out]",
+   "note enum: 1 bytes, [2] parts, 256 cases",
+   "note enum: false",
+   "[113 lines with terms left out]",
+   "note time splitGoal 714 ms",
+   "note time leaf 811 ms",
+   "note time finish 112887 ms"
+  ]
+ }
+}
