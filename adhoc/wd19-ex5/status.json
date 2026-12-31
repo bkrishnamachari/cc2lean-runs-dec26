@@ -1,0 +1,31 @@
+{
+ "name": "wd19-ex5",
+ "tool": "wasm2lean",
+ "tool_commit": "9c5c8475ceb6c18f8e36114e8143bdff8e577567",
+ "script": "scratch/blocks.sh",
+ "stage": "script",
+ "args": [],
+ "build": true,
+ "minutes": 30,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 354.5,
+ "lines_total": 32,
+ "output_bytes_total": 9279,
+ "memory_limit_mb": 6144,
+ "peak_mb": 3951,
+ "cgroup_peak_mb": 4093,
+ "oom_kills": 0,
+ "lines_left_out": 30,
+ "lines_published": 3,
+ "files": [
+  "blocks.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52946804886,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/52946804886",
+ "runner_result": "success"
+}
