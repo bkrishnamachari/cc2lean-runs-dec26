@@ -1,0 +1,25 @@
+r_count armv7m unconditional |  | 219.6 4837 meets ['Classical.choice', 'Quot.sound', 'propext']
+    blocks 0 values 105 loopsum 0
+     path end, table route true: no goal about a long table
+     path end, table route true: no goal about a long table
+     path end, table route true: no goal about a long table
+     path end, table route true: no goal about a long table
+r_scale armv7m unconditional |  | 4.9 1638 meets ['Classical.choice', 'Quot.sound', 'propext']
+    blocks 0 values 63 loopsum 0
+     path end, table route true: no goal about a long table
+r_shift armv7m inconclusive | a proof step failed | 3.3 1576  
+    blocks 0 values 4 loopsum 0
+     path end, table route true: no goal about a long table
+     path end, table route false: not solved: case refine_3.isTrue b : Word E : CortexM.Prove.Env r : Reg → Word f : Flags fS : Nat → Byte hb : (BitVec.toNat b + 8192) % 8 = 0 x1 : BitVec 32 hE : E.Ok image [(b, 8192)] hbd : BitVec.toNat b + 8192 < 2 ^ 32 halign : 
+     end: /tmp/tmp.ZmasThK7vS/r_shift/Proof/Image_meets.lean:10:69: error: no goal about a long table 'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound] /tmp/tmp.ZmasThK7vS/r_shift/Proof/Image_fails.lean:10:71: error: no counterexample at the edges of the types 'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound] {"seconds": 3.3, "peak_mb": 1576, "label": "inconclusive", "cause": "a proof step failed", "elf_sha256": "2fd514ac1f62e6df0
+r_odd armv7m unconditional |  | 3.8 1613 meets ['Classical.choice', 'Quot.sound', 'propext']
+    blocks 0 values 73 loopsum 0
+     path end, table route true: no goal about a long table
+r_chain armv7m unconditional |  | 14.5 1642 meets ['Classical.choice', 'Quot.sound', 'propext']
+    blocks 0 values 71 loopsum 0
+     path end, table route true: no goal about a long table
+     path end, table route true: no goal about a long table
+     path end, table route true: no goal about a long table
+     path end, table route true: no goal about a long table
+r_cube armv7m unconditional |  | 2.1 1591 meets ['Classical.choice', 'Quot.sound', 'propext']
+    blocks 0 values 1 loopsum 0
