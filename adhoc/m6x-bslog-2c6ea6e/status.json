@@ -1,0 +1,37 @@
+{
+ "name": "m6x-bslog-2c6ea6e",
+ "tool": "cortexm2lean",
+ "tool_commit": "2c6ea6e27a0e556e590c695682e9cace1380e1e5",
+ "script": "scratch/m6log.sh",
+ "stage": "script",
+ "args": [
+  "both_short",
+  "armv6m",
+  "120"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 26.8,
+ "lines_total": 1,
+ "output_bytes_total": 41,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2422,
+ "cgroup_peak_mb": 2502,
+ "oom_kills": 0,
+ "lines_left_out": 1,
+ "lines_published": 1,
+ "files": [
+  "call-detail.txt",
+  "calls.txt",
+  "diag.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52960901702,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/52960901702",
+ "runner_result": "success"
+}
