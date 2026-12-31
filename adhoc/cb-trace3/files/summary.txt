@@ -1,0 +1,50 @@
+armv7m D01 steps 19891
+  run 1 steps 19891 returns 264
+  run 1 kind step seconds 80.7 times 19439
+  run 1 kind tt seconds 39.3 times 540
+  run 1 kind value seconds 35.9 times 193
+  run 1 kind loop+tt seconds 2.7 times 6
+  run 1 kind loop seconds 1.1 times 2
+  run 1 kind open+tt seconds 0.6 times 7
+  loop 1 steps times 2 first at second 3
+  loop 1 a way through times 4 first at second 3
+  loop 1 no summary with a counter in memory: stores differ times 2 first at second 3
+  loop 2 no summary: stores are not next to each other times 4 first at second 8
+  loop 2 a way through times 4 first at second 8
+  loop 2 no summary with a counter in memory: registers times 2 first at second 8
+second run because: a loop with a summary
+second run because: a loop with a summary
+armv6m D01 steps 4286
+  run 1 steps 1213 returns 15
+  run 2 steps 2143 returns 26
+  run 3 steps 930 returns 11
+  run 2 kind step seconds 30.3 times 2080
+  run 2 kind loop+plan seconds 6.8 times 9
+  run 3 kind step seconds 6.3 times 896
+  run 3 kind loop+plan seconds 6.3 times 9
+  run 1 kind step seconds 5.5 times 1182
+  run 2 kind tt seconds 2.6 times 71
+  run 2 kind loop+tt seconds 2.0 times 5
+  run 2 kind value seconds 1.9 times 81
+  run 3 kind loop+plan+tt seconds 1.6 times 3
+  run 2 kind loop+plan+tt seconds 1.4 times 2
+  run 2 kind open+tt seconds 1.4 times 13
+  run 1 kind tt seconds 1.4 times 47
+  run 3 kind tt seconds 1.1 times 28
+  run 3 kind open+tt seconds 1.0 times 7
+  loop 1 steps times 6 first at second 3
+  loop 1 a way through times 8 first at second 4
+  loop 1 no summary with a counter in memory: stores differ times 4 first at second 4
+  loop 2 no summary: stores are not next to each other times 4 first at second 9
+  loop 2 a way through times 8 first at second 9
+  loop 2 counter in memory, steps times 4 first at second 9
+  loop 0 second run starts times 2 first at second 59
+  loop 3 a way through times 4 first at second 10
+  loop 3 no summary with a counter in memory: stores differ times 2 first at second 10
+  loop 4 a way through times 44 first at second 11
+  loop 4 no summary with a counter in memory: stores differ times 22 first at second 11
+  loop 5 no summary: table load from i times 2 first at second 14
+  loop 5 a way through times 4 first at second 14
+  loop 5 no summary with a counter in memory: no store times 2 first at second 14
+  loop 6 a way through times 4 first at second 20
+  loop 6 no summary with a counter in memory: no store times 2 first at second 20
