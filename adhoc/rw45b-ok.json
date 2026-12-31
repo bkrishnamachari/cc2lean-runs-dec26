@@ -1,0 +1,15 @@
+{
+ "tool": "wasm2lean",
+ "commit": "3ead617789cc9479a0990b905f292d1298667b74",
+ "script": "scratch/run.sh",
+ "args": [
+  "ok_one",
+  "ok_two",
+  "ok_export",
+  "bad_entry",
+  "bad_contract_one_value",
+  "bad_range"
+ ],
+ "build": true,
+ "minutes": 45
+}
