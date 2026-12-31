@@ -1,0 +1,39 @@
+{
+ "name": "cmd34-summ-armv7m",
+ "tool": "cortexm2lean",
+ "tool_commit": "99d440788fb2f97763390cd6156c301348d43012",
+ "script": "scratch/cm-d34/diag.sh",
+ "stage": "script",
+ "args": [
+  "armv7m",
+  "D34",
+  "400",
+  "CMSUMM=1",
+  "CMADMIT=1",
+  "MeetsContract",
+  "MeetsContractAnyData"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V74 80-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 334.5,
+ "lines_total": 44,
+ "output_bytes_total": 2632,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2351,
+ "cgroup_peak_mb": 2740,
+ "oom_kills": 0,
+ "lines_left_out": 42,
+ "lines_published": 5,
+ "files": [
+  "diag.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53041350990,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53041350990",
+ "runner_result": "success"
+}
