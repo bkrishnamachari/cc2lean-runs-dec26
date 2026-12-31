@@ -1,0 +1,36 @@
+{
+ "name": "rvd31-lists-b2",
+ "tool": "rv2lean",
+ "tool_commit": "302547321dd1de6c7af74d858e6d8007ec0cf8c0",
+ "script": "scratch/old.sh",
+ "stage": "script",
+ "args": [
+  "6f089fc44231e5c9e2390bdffee5c98aebfeb0d8",
+  "shelf",
+  "street"
+ ],
+ "build": true,
+ "minutes": 30,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 85.3,
+ "lines_total": 3,
+ "output_bytes_total": 61,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2341,
+ "cgroup_peak_mb": 2445,
+ "oom_kills": 0,
+ "lines_left_out": 2,
+ "lines_published": 2,
+ "files": [
+  "build.txt",
+  "old.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53037310169,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53037310169",
+ "runner_result": "success"
+}
