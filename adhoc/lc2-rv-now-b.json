@@ -1,0 +1,14 @@
+{
+ "tool": "rv2lean",
+ "commit": "aed178410a33ad30577ffdc9f525ed2a5c4a1b4f",
+ "script": "scratch/run.sh",
+ "args": [
+  "r_count",
+  "q_turns",
+  "ghost",
+  "relay",
+  "ledger"
+ ],
+ "build": true,
+ "minutes": 45
+}
