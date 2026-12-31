@@ -1,0 +1,36 @@
+{
+ "name": "a64d34-route-D04",
+ "tool": "arm2lean",
+ "tool_commit": "0be8cdca346d695765064718344cc0773d885626",
+ "script": "scratch/a64-d34/diag.sh",
+ "stage": "script",
+ "args": [
+  "D04",
+  "285",
+  "MeetsContractAnyData",
+  "MeetsContract"
+ ],
+ "build": true,
+ "minutes": 8,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 31.5,
+ "lines_total": 30,
+ "output_bytes_total": 1856,
+ "memory_limit_mb": 6144,
+ "peak_mb": 335,
+ "cgroup_peak_mb": 484,
+ "oom_kills": 0,
+ "lines_left_out": 28,
+ "lines_published": 4,
+ "files": [
+  "diag.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52944466015,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/52944466015",
+ "runner_result": "success"
+}

@@ -1,0 +1,30 @@
+D04 MeetsContractAnyData: proved (not judged), 15.4 s, 1808 MB, loops message: 8 summaries, 10 trial runs, 1 open conditions
+  run tactic: steps 101, splits 4, omega calls 64, 11.6 s inside the run, 3.8 s outside
+  error lines 0, general cause of the first: none
+  MeetsContractAnyData: steps logged 348, path ends (contract goals) 3, splits logged 3
+  path ends at seconds: first 6.5, last 10.4; by 30 s: 3 0 0 0 0 0 0 0 0 0
+  loop 1: plan with 1 bounds: 2 times
+  loop 2: no summary: bound not proved: 1 times
+  loop 2: plan with 1 bounds: 3 times
+  loop 3: plan with 1 bounds: 4 times
+  loop 1: 1 trial plans, 0.5 s together, longest 0.5 s
+  loop 2: 4 trial plans, 1.4 s together, longest 0.4 s
+  loop 3: 4 trial plans, 6.3 s together, longest 1.6 s
+  restart at 0.8 s: with loop summaries, since: a loop with a summary is due
+  contract goals closed: 6, 2.2 s together, longest 0.7 s, median 0.7 s
+  open goals logged: 0, kinds: 0
+D04 MeetsContract: proved (not judged), 15.4 s, 1807 MB, loops message: 8 summaries, 10 trial runs, 1 open conditions
+  run tactic: steps 101, splits 4, omega calls 64, 11.8 s inside the run, 3.7 s outside
+  error lines 0, general cause of the first: none
+  MeetsContract: steps logged 348, path ends (contract goals) 3, splits logged 3
+  path ends at seconds: first 6.5, last 10.4; by 30 s: 3 0 0 0 0 0 0 0 0 0
+  loop 1: plan with 1 bounds: 2 times
+  loop 2: no summary: bound not proved: 1 times
+  loop 2: plan with 1 bounds: 3 times
+  loop 3: plan with 1 bounds: 4 times
+  loop 1: 1 trial plans, 0.5 s together, longest 0.5 s
+  loop 2: 4 trial plans, 1.4 s together, longest 0.4 s
+  loop 3: 4 trial plans, 6.4 s together, longest 1.6 s
+  restart at 0.8 s: with loop summaries, since: a loop with a summary is due
+  contract goals closed: 6, 2.2 s together, longest 0.7 s, median 0.7 s
+  open goals logged: 0, kinds: 0
