@@ -1,0 +1,26 @@
+{
+ "id": "p_q_turns",
+ "sha256": "ce8039a490ca0c55d46ec1dfbf29217e35a42b6b26af50405718471ca3a1a699",
+ "label": "start-data",
+ "cause": "",
+ "seconds": 4.0,
+ "cpu": 4.5,
+ "rss_mb": 1973.26953125,
+ "all_lengths": false,
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "premises": [
+  "the data segments are in memory as in the file, which an earlier call or the host can change"
+ ],
+ "written": []
+}
+proved P_p_q_turns: 50 cases, 1860 ms before the kernel is done
+assumes the start values of globals [], data segments: true
+steps [(bounds, (2, 1)), (facts, (2, 0)), (hyps, (2, 21)), (absurdQ, (1, 0)), (search, (3, 0))]
+note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 1)
+note any contents of the data segments: leaves 46, only steer: false
+steps [(bounds, (51, 4)), (kernel case, (50, 6)), (absurdQ, (50, 21)), (splitGoal, (28, 18)), (condNorm, (28, 17)), (facts, (51, 3)), (simpTarget, (50, 127)), (hyps, (101, 888)), (exfalso, (28, 34)), (leaf, (50, 307)), (finish, (50, 395)), (kernel run, (50, 1)), (normalize, (50, 88)), (simpHyps, (50, 4)), (search, (52, 1))]
+note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 1)

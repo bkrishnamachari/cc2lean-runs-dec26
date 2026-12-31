@@ -1,0 +1,27 @@
+{
+ "id": "p_relay",
+ "sha256": "1bc201d27b8f15cfe7b111035b75ca881628df159d87711acebcbf8b17694f5c",
+ "label": "start-data",
+ "cause": "",
+ "seconds": 5.0,
+ "cpu": 5.5,
+ "rss_mb": 1984.46875,
+ "all_lengths": false,
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "premises": [
+  "the data segments are in memory as in the file, which an earlier call or the host can change"
+ ],
+ "written": []
+}
+proved P_p_relay: 68 cases, 2793 ms before the kernel is done
+assumes the start values of globals [], data segments: true
+steps [(bounds, (2, 1)), (facts, (2, 0)), (hyps, (2, 23)), (absurdQ, (1, 1)), (search, (3, 0))]
+note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 1)
+note any contents of the data segments: leaves 1, only steer: false
+steps [(bounds, (61, 11)), (kernel case, (60, 16)), (absurdQ, (60, 42)), (splitGoal, (60, 38)), (condNorm, (60, 48)), (facts, (61, 7)), (simpTarget, (60, 283)), (hyps, (121, 1302)), (exfalso, (60, 95)), (leaf, (60, 634)), (finish, (60, 820)), (kernel run, (60, 2)), (normalize, (60, 130)), (simpHyps, (60, 4)), (search, (62, 2))]
+note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 1)
+note time hyps 45 ms
