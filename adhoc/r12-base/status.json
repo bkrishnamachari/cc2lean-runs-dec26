@@ -1,0 +1,35 @@
+{
+ "name": "r12-base",
+ "tool": "arm2lean",
+ "tool_commit": "3769c6f8291d5b311df3c153dbb258aa5b4aa76d",
+ "script": "scratch/r12/run.sh",
+ "stage": "script",
+ "args": [
+  "base",
+  "8fd8150f9a83560f7fb0c2bb20de9fb9376511da"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 282.9,
+ "lines_total": 15,
+ "output_bytes_total": 478,
+ "memory_limit_mb": 6144,
+ "peak_mb": 3262,
+ "cgroup_peak_mb": 3425,
+ "oom_kills": 0,
+ "lines_left_out": 6,
+ "lines_published": 10,
+ "files": [
+  "base.txt",
+  "build-base.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53053146777,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53053146777",
+ "runner_result": "success"
+}
