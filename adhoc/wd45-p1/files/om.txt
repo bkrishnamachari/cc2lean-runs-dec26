@@ -1,0 +1,42 @@
+../scratch/Om.lean:5:44: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  g ≤ -1
+  f ≥ 0
+  e ≥ 0
+  d ≥ 0
+  b ≥ 0
+  b - d - e ≤ 0
+  a ≥ 0
+  a - b ≥ 1
+  a + b - d - e ≥ 1
+where
+ a := ↑M
+ b := ↑y
+ d := ↑M * ↑((x + y) / M)
+ e := ↑(x + y) % ↑M
+ f := ↑(if (x + y) % M < x then 1 else 0)
+ g := ↑(x + y) / ↑M
+../scratch/Om.lean:7:26: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+../scratch/Om.lean:8:26: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+../scratch/Om.lean:12:3: warning: Variable name `hX` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hX
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+../scratch/Om.lean:12:35: warning: Variable name `hC` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hC
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+
+real	0m1.093s
+user	0m1.195s
+sys	0m0.094s
