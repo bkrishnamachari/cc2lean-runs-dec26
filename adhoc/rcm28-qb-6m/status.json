@@ -1,0 +1,38 @@
+{
+ "name": "rcm28-qb-6m",
+ "tool": "cortexm2lean",
+ "tool_commit": "8dd4c2708220c80fb459655b908390be760c4753",
+ "script": "scratch/cm28/run.sh",
+ "stage": "script",
+ "args": [
+  "armv6m",
+  "280",
+  "q_square",
+  "q_small",
+  "q_turns",
+  "q_drop"
+ ],
+ "build": true,
+ "minutes": 30,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 26.1,
+ "lines_total": 1,
+ "output_bytes_total": 38,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2298,
+ "cgroup_peak_mb": 2385,
+ "oom_kills": 0,
+ "lines_left_out": 1,
+ "lines_published": 1,
+ "files": [
+  "rows.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53024101109,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53024101109",
+ "runner_result": "success"
+}
