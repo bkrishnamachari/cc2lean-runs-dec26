@@ -1,0 +1,37 @@
+{
+ "name": "wt2-base1",
+ "tool": "wasm2lean",
+ "tool_commit": "dd760d12815829b99072b466c3e51cf13b29148f",
+ "script": "scratch/run.sh",
+ "stage": "script",
+ "args": [
+  "Touch",
+  "Near",
+  "Cell"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 26.7,
+ "lines_total": 3,
+ "output_bytes_total": 126,
+ "memory_limit_mb": 6144,
+ "peak_mb": 1513,
+ "cgroup_peak_mb": 1683,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 3,
+ "files": [
+  "Cell.txt",
+  "Near.txt",
+  "Touch.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53008321709,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53008321709",
+ "runner_result": "success"
+}

@@ -1,0 +1,32 @@
+{"id": "Near", "sha256": "3721781683693c49a193b0e87e7ae2a2096826fc3dad4e2419863ae6b51eae0d", "label": "unconditional", "cause": "", "seconds": 11.0, "cpu": 11.8, "rss_mb": 2768.49609375, "all_lengths": false, "axioms": ["Classical.choice", "Quot.sound", "propext"], "premises": [], "written": []}
+proved P_Near: 27 cases, 2063 ms before the kernel is done
+assumes the start values of globals [], data segments: false
+steps [(bounds, (15, 3)), (absurdQ, (17, 9)), (kernel case, (14, 1)), (splitGoal, (26, 187)), (condNorm, (26, 22)), (facts, (16, 1)), (simpTarget, (28, 131)), (hyps, (46, 300)), (leaf, (28, 690)), (exfalso, (26, 95)), (kernel run, (14, 0)), (finish, (14, 737)), (normalize, (28, 110)), (simpHyps, (28, 127)), (search, (16, 0))]
+note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 1)
+note any contents of the data segments: leaves 2, only steer: true
+note any contents of the data segments: leaves 2, only steer: true
+note time finish 62 ms
+note any contents of the data segments: leaves 2, only steer: true
+note time finish 53 ms
+note any contents of the data segments: leaves 2, only steer: true
+note time finish 53 ms
+note any contents of the data segments: leaves 2, only steer: true
+note time finish 53 ms
+note any contents of the data segments: leaves 2, only steer: true
+note time finish 54 ms
+note any contents of the data segments: leaves 2, only steer: true
+note time finish 54 ms
+note any contents of the data segments: leaves 2, only steer: true
+note time finish 54 ms
+note any contents of the data segments: leaves 2, only steer: true
+note time finish 55 ms
+note any contents of the data segments: leaves 2, only steer: true
+note time finish 55 ms
+note any contents of the data segments: leaves 2, only steer: true
+note time finish 55 ms
+note any contents of the data segments: leaves 2, only steer: true
+note time finish 55 ms
+note any contents of the data segments: leaves 2, only steer: true
+note time finish 55 ms
+note any contents of the data segments: leaves 2, only steer: true
+note time finish 50 ms

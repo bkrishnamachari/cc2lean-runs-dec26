@@ -1,0 +1,275 @@
+{"id": "Cell", "sha256": "3721781683693c49a193b0e87e7ae2a2096826fc3dad4e2419863ae6b51eae0d", "label": "inconclusive", "cause": "path not excluded (code 2, Wasm2Lean.Contract.T.o32 (Wasm2Lean.IBinOp.add) (Wasm2Lean.Contract.T.o32 (Wasm2Lean.IBinOp.shrU) (Wasm2Lean.Contract.T.v 32 1) (Wasm2Lean.Contract.T.c 9)) (Wasm2Lean.Contract.T.c 13520)): x0 : BitVec 64 ht0 H : x0.toNat < 4294967296 hgt : \u00acx0.toNat \u2264 16 hne\u271d\u00b9\u2074 : \u00acx0.toNat", "seconds": 4.0, "cpu": 4.1, "rss_mb": 1957.828125, "all_lengths": false}
+/tmp/o-Cell/Proof.lean:222:0: error: path not excluded (code 2, Wasm2Lean.Contract.T.o32
+  (Wasm2Lean.IBinOp.add)
+  (Wasm2Lean.Contract.T.o32 (Wasm2Lean.IBinOp.shrU) (Wasm2Lean.Contract.T.v 32 1) (Wasm2Lean.Contract.T.c 9))
+  (Wasm2Lean.Contract.T.c 13520)): x0 : BitVec 64
+ht0 H : x0.toNat < 4294967296
+hgt : ¬x0.toNat ≤ 16
+hne✝¹⁴ : ¬x0.toNat = 4294967295
+hne✝¹³ : ¬x0.toNat = 4294967294
+hne✝¹² : ¬x0.toNat = 4294967293
+hne✝¹¹ : ¬x0.toNat = 4294967292
+hne✝¹⁰ : ¬x0.toNat = 4294967291
+hne✝⁹ : ¬x0.toNat = 4294967290
+hne✝⁸ : ¬x0.toNat = 4294967289
+hne✝⁷ : ¬x0.toNat = 4294967288
+hne✝⁶ : ¬x0.toNat = 4294967287
+hne✝⁵ : ¬x0.toNat = 4294967286
+hne✝⁴ : ¬x0.toNat = 4294967285
+hne✝³ : ¬x0.toNat = 4294967284
+hne✝² : ¬x0.toNat = 4294967283
+hne✝¹ : ¬x0.toNat = 4294967282
+hne✝ : ¬x0.toNat = 4294967281
+hne : ¬x0.toNat = 4294967280
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 79248 ≤ (ps.getD k 0#32).toNat
+hpc : b2n (I32.rel IRelOp.gtU (BitVec.ofNat 32 (x0.toNat % 4294967296)) 98303#32) = 0
+⊢ False
+steps [(bounds, (2, 1)), (facts, (2, 0)), (hyps, (2, 25)), (absurdQ, (1, 0)), (search, (3, 0))]
+note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 2)
+note any contents of the data segments: leaves 1, only steer: false
+steps [(bounds, (36, 3)), (kernel case, (33, 3)), (absurdQ, (34, 18)), (address, (2, 1)), (splitGoal, (19, 256)), (allExcluded, (2, 0)), (condNorm, (19, 142)), (facts, (36, 0)), (simpTarget, (35, 120)), (hyps, (75, 402)), (exfalso, (19, 36)), (leaf, (35, 690)), (finish, (33, 506)), (kernel run, (35, 0)), (normalize, (35, 101)), (simpHyps, (35, 13)), (lastAbsurd, (2, 48)), (absurdT, (2, 128)), (search, (39, 1))]
+note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 2)
+note branch: case isTrue
+ht0 H hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 79248 ≤ (ps.getD k 0#32).toNat
+h✝ : False ∧ False ∧ True
+⊢ False
+note time splitGoal 50 ms
+note time leaf 66 ms
+note time finish 70 ms
+note branch: case isTrue
+ht0 H hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 79248 ≤ (ps.getD k 0#32).toNat
+h✝ : False ∧ False ∧ True
+⊢ False
+note branch: case isTrue
+ht0 H hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 79248 ≤ (ps.getD k 0#32).toNat
+h✝ : False ∧ False ∧ True
+⊢ False
+note branch: case isTrue
+ht0 H hle✝² hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 79248 ≤ (ps.getD k 0#32).toNat
+h✝ : False ∧ False ∧ True
+⊢ False
+note branch: case isTrue
+ht0 H hle✝³ hle✝² hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 79248 ≤ (ps.getD k 0#32).toNat
+h✝ : False ∧ False ∧ True
+⊢ False
+note branch: case isTrue
+ht0 H hle✝⁴ hle✝³ hle✝² hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 79248 ≤ (ps.getD k 0#32).toNat
+h✝ : False ∧ False ∧ True
+⊢ False
+note branch: case isTrue
+ht0 H hle✝⁵ hle✝⁴ hle✝³ hle✝² hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 79248 ≤ (ps.getD k 0#32).toNat
+h✝ : False ∧ False ∧ True
+⊢ False
+note branch: case isTrue
+ht0 H hle✝⁶ hle✝⁵ hle✝⁴ hle✝³ hle✝² hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 79248 ≤ (ps.getD k 0#32).toNat
+h✝ : False ∧ False ∧ True
+⊢ False
+note branch: case isTrue
+ht0 H hle✝⁷ hle✝⁶ hle✝⁵ hle✝⁴ hle✝³ hle✝² hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 79248 ≤ (ps.getD k 0#32).toNat
+h✝ : False ∧ False ∧ True
+⊢ False
+note branch: case isTrue
+ht0 H hle✝⁸ hle✝⁷ hle✝⁶ hle✝⁵ hle✝⁴ hle✝³ hle✝² hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 79248 ≤ (ps.getD k 0#32).toNat
+h✝ : False ∧ False ∧ True
+⊢ False
+note branch: case isTrue
+ht0 H hle✝⁹ hle✝⁸ hle✝⁷ hle✝⁶ hle✝⁵ hle✝⁴ hle✝³ hle✝² hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 79248 ≤ (ps.getD k 0#32).toNat
+h✝ : False ∧ False ∧ True
+⊢ False
+note branch: case isTrue
+ht0 H hle✝¹⁰ hle✝⁹ hle✝⁸ hle✝⁷ hle✝⁶ hle✝⁵ hle✝⁴ hle✝³ hle✝² hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 79248 ≤ (ps.getD k 0#32).toNat
+h✝ : False ∧ False ∧ True
+⊢ False
+note branch: case isTrue
+ht0 H hle✝¹¹ hle✝¹⁰ hle✝⁹ hle✝⁸ hle✝⁷ hle✝⁶ hle✝⁵ hle✝⁴ hle✝³ hle✝² hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 79248 ≤ (ps.getD k 0#32).toNat
+h✝ : False ∧ False ∧ True
+⊢ False
+note branch: case isTrue
+ht0 H hle✝¹² hle✝¹¹ hle✝¹⁰ hle✝⁹ hle✝⁸ hle✝⁷ hle✝⁶ hle✝⁵ hle✝⁴ hle✝³ hle✝² hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 79248 ≤ (ps.getD k 0#32).toNat
+h✝ : False ∧ False ∧ True
+⊢ False
+note branch: case isTrue
+ht0 H hle✝¹³ hle✝¹² hle✝¹¹ hle✝¹⁰ hle✝⁹ hle✝⁸ hle✝⁷ hle✝⁶ hle✝⁵ hle✝⁴ hle✝³ hle✝² hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 79248 ≤ (ps.getD k 0#32).toNat
+h✝ : False ∧ False ∧ True
+⊢ False
+note branch: case isTrue
+ht0 H hle✝¹⁴ hle✝¹³ hle✝¹² hle✝¹¹ hle✝¹⁰ hle✝⁹ hle✝⁸ hle✝⁷ hle✝⁶ hle✝⁵ hle✝⁴ hle✝³ hle✝² hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 79248 ≤ (ps.getD k 0#32).toNat
+h✝ : False ∧ False ∧ True
+⊢ False
+note branch: case isTrue
+ht0 H hle✝¹⁵ hle✝¹⁴ hle✝¹³ hle✝¹² hle✝¹¹ hle✝¹⁰ hle✝⁹ hle✝⁸ hle✝⁷ hle✝⁶ hle✝⁵ hle✝⁴ hle✝³ hle✝² hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 79248 ≤ (ps.getD k 0#32).toNat
+h✝ : False ∧ False ∧ True
+⊢ False
+note branch: case isTrue
+x0 : BitVec 64
+ht0 H : x0.toNat < 4294967296
+hgt : ¬x0.toNat ≤ 16
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 79248 ≤ (ps.getD k 0#32).toNat
+hpc : 98303 < x0.toNat % 4294967296
+h✝ : x0.toNat % 512 % 64 < x0.toNat / 512 / 8
+⊢ x0.toNat < 98304 → 99 = x0.toNat / 512 / 32
+note branch: case isFalse
+x0 : BitVec 64
+ht0 H : x0.toNat < 4294967296
+hgt : ¬x0.toNat ≤ 16
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 79248 ≤ (ps.getD k 0#32).toNat
+hpc : 98303 < x0.toNat % 4294967296
+h✝ : ¬x0.toNat % 512 % 64 < x0.toNat / 512 / 8
+⊢ x0.toNat < 98304 → 99 = 10 + x0.toNat % 512 / 128
+note time splitGoal 43 ms
+note time leaf 104 ms
+note not excluded: x0 : BitVec 64
+ht0 H : x0.toNat < 4294967296
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hgt : 16 < x0.toNat
+hp : True
+hpc : x0.toNat ≤ 98303
+⊢ False
+note time absurdT 43 ms
+note values at the upper end of x0.toNat
+note time condNorm 52 ms
+note branch: case isTrue
+x0 : BitVec 64
+ht0 H : x0.toNat < 4294967296
+hgt : ¬x0.toNat ≤ 16
+hne✝¹⁴ : ¬x0.toNat = 4294967295
+hne✝¹³ : ¬x0.toNat = 4294967294
+hne✝¹² : ¬x0.toNat = 4294967293
+hne✝¹¹ : ¬x0.toNat = 4294967292
+hne✝¹⁰ : ¬x0.toNat = 4294967291
+hne✝⁹ : ¬x0.toNat = 4294967290
+hne✝⁸ : ¬x0.toNat = 4294967289
+hne✝⁷ : ¬x0.toNat = 4294967288
+hne✝⁶ : ¬x0.toNat = 4294967287
+hne✝⁵ : ¬x0.toNat = 4294967286
+hne✝⁴ : ¬x0.toNat = 4294967285
+hne✝³ : ¬x0.toNat = 4294967284
+hne✝² : ¬x0.toNat = 4294967283
+hne✝¹ : ¬x0.toNat = 4294967282
+hne✝ : ¬x0.toNat = 4294967281
+hne : ¬x0.toNat = 4294967280
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 79248 ≤ (ps.getD k 0#32).toNat
+hpc : 98303 < x0.toNat % 4294967296
+h✝ : x0.toNat % 512 % 64 < x0.toNat / 512 / 8
+⊢ x0.toNat < 98304 → 99 = x0.toNat / 512 / 32
+note branch: case isFalse
+x0 : BitVec 64
+ht0 H : x0.toNat < 4294967296
+hgt : ¬x0.toNat ≤ 16
+hne✝¹⁴ : ¬x0.toNat = 4294967295
+hne✝¹³ : ¬x0.toNat = 4294967294
+hne✝¹² : ¬x0.toNat = 4294967293
+hne✝¹¹ : ¬x0.toNat = 4294967292
+hne✝¹⁰ : ¬x0.toNat = 4294967291
+hne✝⁹ : ¬x0.toNat = 4294967290
+hne✝⁸ : ¬x0.toNat = 4294967289
+hne✝⁷ : ¬x0.toNat = 4294967288
+hne✝⁶ : ¬x0.toNat = 4294967287
+hne✝⁵ : ¬x0.toNat = 4294967286
+hne✝⁴ : ¬x0.toNat = 4294967285
+hne✝³ : ¬x0.toNat = 4294967284
+hne✝² : ¬x0.toNat = 4294967283
+hne✝¹ : ¬x0.toNat = 4294967282
+hne✝ : ¬x0.toNat = 4294967281
+hne : ¬x0.toNat = 4294967280
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 79248 ≤ (ps.getD k 0#32).toNat
+hpc : 98303 < x0.toNat % 4294967296
+h✝ : ¬x0.toNat % 512 % 64 < x0.toNat / 512 / 8
+⊢ x0.toNat < 98304 → 99 = 10 + x0.toNat % 512 / 128
+note time splitGoal 72 ms
+note time leaf 150 ms
+note not excluded: x0 : BitVec 64
+ht0 H : x0.toNat < 4294967296
+hne✝¹⁴ : ¬x0.toNat = 4294967295
+hne✝¹³ : ¬x0.toNat = 4294967294
+hne✝¹² : ¬x0.toNat = 4294967293
+hne✝¹¹ : ¬x0.toNat = 4294967292
+hne✝¹⁰ : ¬x0.toNat = 4294967291
+hne✝⁹ : ¬x0.toNat = 4294967290
+hne✝⁸ : ¬x0.toNat = 4294967289
+hne✝⁷ : ¬x0.toNat = 4294967288
+hne✝⁶ : ¬x0.toNat = 4294967287
+hne✝⁵ : ¬x0.toNat = 4294967286
+hne✝⁴ : ¬x0.toNat = 4294967285
+hne✝³ : ¬x0.toNat = 4294967284
+hne✝² : ¬x0.toNat = 4294967283
+hne✝¹ : ¬x0.toNat = 4294967282
+hne✝ : ¬x0.toNat = 4294967281
+hne : ¬x0.toNat = 4294967280
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hgt : 16 < x0.toNat
+hp : True
+hpc : x0.toNat ≤ 98303
+⊢ False
+note time absurdT 85 ms
+note failed: now all lengths at once
+note a return
+note regions done
+note simp done
+note simp 2 done
+note return done
+note no proof with loops: a data segment at a place that is not known
+/tmp/o-Cell/Proof.lean:224:0: error: P_Cell is not proved

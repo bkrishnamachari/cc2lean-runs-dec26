@@ -1,0 +1,26 @@
+{"id": "Touch", "sha256": "3721781683693c49a193b0e87e7ae2a2096826fc3dad4e2419863ae6b51eae0d", "label": "unconditional", "cause": "", "seconds": 10.2, "cpu": 11.2, "rss_mb": 2761.55859375, "all_lengths": false, "axioms": ["Classical.choice", "Quot.sound", "propext"], "premises": [], "written": []}
+proved P_Touch: 20 cases, 1277 ms before the kernel is done
+assumes the start values of globals [], data segments: false
+steps [(bounds, (19, 2)), (absurdQ, (18, 5)), (kernel case, (18, 1)), (splitGoal, (1, 56)), (allExcluded, (1, 0)), (condNorm, (1, 2)), (facts, (19, 3)), (simpTarget, (18, 39)), (hyps, (37, 207)), (leaf, (18, 155)), (exfalso, (1, 2)), (kernel run, (18, 1)), (finish, (18, 201)), (normalize, (18, 46)), (simpHyps, (18, 1)), (lastAbsurd, (1, 16)), (search, (20, 0))]
+note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 2)
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note time splitGoal 56 ms
+note time leaf 70 ms
+note time finish 88 ms
