@@ -1,0 +1,37 @@
+{
+ "name": "rcm22-a",
+ "tool": "cortexm2lean",
+ "tool_commit": "587dd7f01e950f087fe1d17747b6854d4d729bf8",
+ "script": "scratch/run.sh",
+ "stage": "script",
+ "args": [
+  "ma_ok",
+  "ma_nocarry"
+ ],
+ "build": true,
+ "minutes": 40,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V74 80-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 25.9,
+ "lines_total": 4,
+ "output_bytes_total": 126,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2361,
+ "cgroup_peak_mb": 2421,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 4,
+ "files": [
+  "ma_nocarry-armv6m.txt",
+  "ma_nocarry-armv7m.txt",
+  "ma_ok-armv6m.txt",
+  "ma_ok-armv7m.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52947930030,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/52947930030",
+ "runner_result": "success"
+}
