@@ -1,0 +1,182 @@
+485223 note time hyps 55 ms
+485281 note a return
+485281 note regions done
+485297 note no proof by rounds: postcondition: x % 4294967296 % 18446744073709551616 =
+  (if ball_drop.done (x0.toNat, x1.toNat) = true then (x0.toNat, x1.toNat)
+    else ball_drop.final 6 (ball_drop.step (x0.toNat, x1.toNat))).snd
+486335 note time hyps 48 ms
+486379 note round 0
+486402 note round 1
+486410 note round 2
+486440 note round 3
+486467 note round 4
+486499 note round 5
+486505 note round 6
+486511 note round 7
+486517 note round 8
+486524 note round 9
+486530 note round 10
+486541 note round 11
+486548 note round 12
+486555 note round 13
+486563 note round 14
+486570 note round 15
+486578 note round 16
+486586 note round 17
+486594 note round 18
+486602 note round 19
+486611 note round 20
+486620 note round 21
+486629 note round 22
+486641 note round 23
+486650 note round 24
+486660 note round 25
+486670 note round 26
+486680 note round 27
+486691 note round 28
+486702 note round 29
+486714 note round 30
+486725 note round 31
+486736 note round 32
+486748 note round 33
+486761 note round 34
+486773 note round 35
+486786 note round 36
+486799 note round 37
+486813 note round 38
+486826 note round 39
+486843 note no proof by rounds: too many rounds of a loop without a summary
+487921 note round 0
+487939 note round 1
+487956 note round 2
+487975 note round 3
+487982 note round 4
+487991 note round 5
+488000 note round 6
+488009 note round 7
+488019 note round 8
+488031 note round 9
+488042 note round 10
+488054 note round 11
+488067 note round 12
+488083 note round 13
+488097 note round 14
+488111 note round 15
+488127 note round 16
+488143 note round 17
+488160 note round 18
+488180 note round 19
+488199 note round 20
+488220 note round 21
+488241 note round 22
+488263 note round 23
+488287 note round 24
+488310 note round 25
+488336 note round 26
+488362 note round 27
+488393 note round 28
+488422 note round 29
+488452 note round 30
+488485 note round 31
+488518 note round 32
+488554 note round 33
+488591 note round 34
+488630 note round 35
+488670 note round 36
+488718 note round 37
+488762 note round 38
+488809 note round 39
+488862 note no proof by rounds: too many rounds of a loop without a summary
+489924 note time hyps 45 ms
+489972 note a return
+489972 note regions done
+490003 note round 0
+490044 note round 1
+490076 note round 2
+490101 note round 3
+490112 note round 4
+490121 note round 5
+490128 note round 6
+490139 note round 7
+490148 note round 8
+490158 note round 9
+490167 note round 10
+490176 note round 11
+490186 note round 12
+490196 note round 13
+490207 note round 14
+490218 note round 15
+490230 note round 16
+490242 note round 17
+490257 note round 18
+490269 note round 19
+490282 note round 20
+490295 note round 21
+490309 note round 22
+490324 note round 23
+490338 note round 24
+490353 note round 25
+490369 note round 26
+490385 note round 27
+490401 note round 28
+490418 note round 29
+490436 note round 30
+490453 note round 31
+490471 note round 32
+490490 note round 33
+490509 note round 34
+490529 note round 35
+490554 note round 36
+490574 note round 37
+490595 note round 38
+490616 note round 39
+490641 note no proof by rounds: too many rounds of a loop without a summary
+491699 note time hyps 50 ms
+491755 note a return
+491755 note regions done
+491766 note no proof by rounds: postcondition: 0 =
+  (if echo_count.done x1.toNat x2.toNat (x0.toNat, 0) = true then (x0.toNat, 0)
+    else echo_count.final x1.toNat x2.toNat 4 (echo_count.step x1.toNat x2.toNat (x0.toNat, 0))).snd
+492828 note time hyps 63 ms
+492895 note a return
+492901 note regions done
+492923 note no proof by rounds: postcondition: x✝ =
+  (if pond_days.done x1.toNat (x0.toNat, CC2Lean.le [w✝ 0, w✝ 1, w✝ 2, w✝ 3]) = true then
+      (x0.toNat, CC2Lean.le [w✝ 0, w✝ 1, w✝ 2, w✝ 3])
+    else pond_days.final x1.toNat 5 (pond_days.step x1.toNat (x0.toNat, CC2Lean.le [w✝ 0, w✝ 1, w✝ 2, w✝ 3]))).fst
+493993 note time hyps 79 ms
+494040 note time hyps 46 ms
+494074 note a return
+494074 note regions done
+494091 note no proof by rounds: postcondition: x✝ =
+  if scarf_rows.done x0.toNat = true then x0.toNat else scarf_rows.final 8 (scarf_rows.step x0.toNat)
+495181 note time hyps 94 ms
+495243 note time hyps 60 ms
+495280 note a return
+495280 note regions done
+495295 note no proof by rounds: postcondition: x✝ % 4294967296 % 18446744073709551616 =
+  (if tile_square.done (x0.toNat, x1.toNat) = true then (x0.toNat, x1.toNat)
+    else tile_square.final 9 (tile_square.step (x0.toNat, x1.toNat))).fst
+496365 note time hyps 63 ms
+496433 note a return
+496440 note regions done
+496467 note no proof by rounds: postcondition: x✝ =
+  ((if pond_days.done x1.toNat (x0.toNat, CC2Lean.le [w✝ 0, w✝ 1, w✝ 2, w✝ 3]) = true then
+            (x0.toNat, CC2Lean.le [w✝ 0, w✝ 1, w✝ 2, w✝ 3])
+          else
+            pond_days.final x1.toNat 5 (pond_days.step x1.toNat (x0.toNat, CC2Lean.le [w✝ 0, w✝ 1, w✝ 2, w✝ 3]))).fst -
+        (if pond_days.done x1.toNat (x0.toNat, CC2Lean.le [w✝ 0, w✝ 1, w✝ 2, w✝ 3]) = true then
+              (x0.toNat, CC2Lean.le [w✝ 0, w✝ 1, w✝ 2, w✝ 3])
+            else
+              pond_days.final x1.toNat 5
+                (pond_days.step x1.toNat (x0.toNat, CC2Lean.le [w✝ 0, w✝ 1, w✝ 2, w✝ 3]))).fst /
+          8 +
+      x1.toNat) %
+    18446744073709551616
+497554 note time hyps 102 ms
+497624 note time hyps 68 ms
+497662 note a return
+497662 note regions done
+497677 note no proof by rounds: postcondition: x✝ % 4294967296 % 18446744073709551616 =
+  (if tile_square.done (x0.toNat, x1.toNat) = true then (x0.toNat, x1.toNat)
+    else tile_square.final 9 (tile_square.step (x0.toNat, x1.toNat))).fst
