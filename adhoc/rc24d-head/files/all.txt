@@ -1,0 +1,42 @@
+high2_ok armv6m exit 1 seconds 2
+      1 call joined: 2 paths, result equal
+/tmp/tmp.RFVq5YsbGj/Proof/Image_meets.lean:10:70: error: not solved: case refine_3.isTrue
+b : Word
+E : CortexM.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 8 = 0
+x0 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+hbd : BitVec.toNat b + 8192 < 2 ^ 32
+halign :
+  ∀ (k : Nat),
+    (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧
+      (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧
+        (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3#32 = 0#32) ∧ b + BitVec.ofNat 32 k &&& 7#32 = BitVec.ofNat 32 (k % 8)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 : Word
+a1✝ a2✝ a3✝ a12✝ : BitVec 32
+fl✝ : Flags
+h : x0.toNat < 100
+⊢ (a1✝ + 6#32).toNat = 9
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+/tmp/tmp.RFVq5YsbGj/Proof/Image_fails.lean:10:72: error: no counterexample at the edges of the types
+'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+{"seconds": 1.4, "peak_mb": 1537, "label": "inconclusive", "cause": "contract goal not solved", "elf_sha256": "a2c0eb03654fc92798eb3fa2c7f7f5eb07f16f770df5754b016645a84812935e", "bytes_checked": 26, "prover_sha256": "983df1ef9d8bd626dec28d729437b5d137df786264dddcb947c37d4dc553628e", "prover_commit": "16a8ccc9e32270f5bd710bd8a17a1c457c9c19b6", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.RFVq5YsbGj/Proof/Image_meets.lean
+
+----
+high2_ok armv7m exit 0 seconds 5
+loops: 0 summaries, 0 trial runs, at most 0 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; Classical.choice, Quot.sound, propext
+callable; no data; Classical.choice, Quot.sound, propext
+
+{"seconds": 1.4, "peak_mb": 1556, "callable": true, "check_seconds": 2.4, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "40e4b6a3cb428411b527b31efd04e6c71708920abf582e3d55e9dd1305d01a5e", "bytes_checked": 26, "prover_sha256": "983df1ef9d8bd626dec28d729437b5d137df786264dddcb947c37d4dc553628e", "prover_commit": "16a8ccc9e32270f5bd710bd8a17a1c457c9c19b6", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.BkXcT41y9t/Proof/Image_callable.lean
+
+----
