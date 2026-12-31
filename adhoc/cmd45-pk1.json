@@ -1,0 +1,12 @@
+{
+ "tool": "cortexm2lean",
+ "commit": "32a5e6fe2c0037fa366614ea3e659d7eaef4d894",
+ "script": "scratch/peek.sh",
+ "args": [
+  "tank_fill",
+  "armv7m",
+  "scratch/pre.tac"
+ ],
+ "build": true,
+ "minutes": 20
+}
