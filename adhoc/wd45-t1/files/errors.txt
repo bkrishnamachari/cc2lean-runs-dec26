@@ -1,0 +1,13 @@
+error: Wasm2Lean/Contract/Auto.lean:3566:6: Type mismatch
+  atStart.restore
+has type
+  TermElabM Unit
+but is expected to have type
+  MetaM Unit
+Some required targets logged failures:
+- Wasm2Lean.Contract.Auto
+error: build failed
+
+real	0m57.606s
+user	1m32.546s
+sys	0m3.727s
