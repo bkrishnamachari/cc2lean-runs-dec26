@@ -1,0 +1,54 @@
+test_length_kept_in_memory (__main__.Blocks.test_length_kept_in_memory) ... /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/bench/test_blocks.py:59: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpz5b1ukvk/c/Contract.lean' mode='w' encoding='UTF-8'>
+  open(os.path.join(d, 'Contract.lean'), 'w').write(TEXT.format(**f))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/bench/test_blocks.py:61: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpz5b1ukvk/c/contract.json' mode='w' encoding='UTF-8'>
+  json.dump({'id': i, 'params': ps, 'returns': RETURNS.get(i, 'void')}, open(os.path.join(d, 'contract.json'), 'w'))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/wasm2lean/contract.py:118: ResourceWarning: unclosed file <_io.BufferedReader name='/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/bench/contracts/example-lengths/blocks.wasm'>
+  data = open(wasm, 'rb').read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/wasm2lean/contract.py:119: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpz5b1ukvk/c/contract.json' mode='r' encoding='UTF-8'>
+  c = json.load(open(os.path.join(cdir, 'contract.json')))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/wasm2lean/contract.py:165: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpz5b1ukvk/out/Proof.lean' mode='w' encoding='UTF-8'>
+  open(lf, 'w').write(src)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/wasm2lean/contract.py:171: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpz5b1ukvk/out/lean.log' mode='w' encoding='UTF-8'>
+  open(os.path.join(out, 'lean.log'), 'w').write(r['out'])
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/wasm2lean/contract.py:180: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpz5b1ukvk/out/check.log' mode='w' encoding='UTF-8'>
+  open(os.path.join(out, 'check.log'), 'w').write(r['out'])
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/bench/test_blocks.py:74: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpz5b1ukvk/out/lean.log' mode='r' encoding='UTF-8'>
+  r['log'] = open(os.path.join(out, 'lean.log')).read() if os.path.exists(os.path.join(out, 'lean.log')) else ''
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+Frame {'id': 'Frame', 'label': 'unconditional', 'cause': '', 'seconds': 4.4, 'cpu': 5.2, 'rss_mb': 2041.8125, 'all_lengths': True, 'axioms': ['Classical.choice', 'Quot.sound', 'propext'], 'premises': [], 'written': [[1032, 1040]]}
+ok
+test_wrong_length_bytes (__main__.Blocks.test_wrong_length_bytes) ... /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/bench/test_blocks.py:59: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp5h29fsnm/c/Contract.lean' mode='w' encoding='UTF-8'>
+  open(os.path.join(d, 'Contract.lean'), 'w').write(TEXT.format(**f))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/bench/test_blocks.py:61: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp5h29fsnm/c/contract.json' mode='w' encoding='UTF-8'>
+  json.dump({'id': i, 'params': ps, 'returns': RETURNS.get(i, 'void')}, open(os.path.join(d, 'contract.json'), 'w'))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/wasm2lean/contract.py:118: ResourceWarning: unclosed file <_io.BufferedReader name='/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/bench/contracts/example-lengths/blocks.wasm'>
+  data = open(wasm, 'rb').read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/wasm2lean/contract.py:119: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp5h29fsnm/c/contract.json' mode='r' encoding='UTF-8'>
+  c = json.load(open(os.path.join(cdir, 'contract.json')))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/wasm2lean/contract.py:165: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp5h29fsnm/out/Proof.lean' mode='w' encoding='UTF-8'>
+  open(lf, 'w').write(src)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/wasm2lean/contract.py:171: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp5h29fsnm/out/lean.log' mode='w' encoding='UTF-8'>
+  open(os.path.join(out, 'lean.log'), 'w').write(r['out'])
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/bench/test_blocks.py:74: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp5h29fsnm/out/lean.log' mode='r' encoding='UTF-8'>
+  r['log'] = open(os.path.join(out, 'lean.log')).read() if os.path.exists(os.path.join(out, 'lean.log')) else ''
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+Frame {'id': 'Frame', 'label': 'inconclusive', 'cause': 'leaf open: Frame.contract.post { scalars := [16#64], regions := [ofF w✝¹ 16 0, ofF w✝ 18 0] } { ret := 0#64, regions := [[w✝¹ 0, w✝¹ 1, w✝¹ 2, w✝¹ 3, w✝¹ 4, w✝¹ 5, w✝¹ 6, w✝¹ 7, w✝¹ 8, w✝¹ 9, w✝¹ 10, w✝¹ 11, w✝¹ 12, w✝¹ 13, w✝¹ 14, w✝¹ 15], [16#8, 0#8, w✝¹ 0, w✝¹ 1, w✝¹ 2, w✝¹ 3, w✝¹ 4, w✝¹ 5, w✝¹ 6', 'seconds': 2.3, 'cpu': 2.5, 'rss_mb': 1994.95703125, 'all_lengths': False}
+ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 7.531s
+
+OK

@@ -1,0 +1,34 @@
+{
+ "name": "wd19-ex4",
+ "tool": "wasm2lean",
+ "tool_commit": "c9f4e0deb504209614a6280c3b65bbeccbf07b41",
+ "script": "scratch/blocks.sh",
+ "stage": "script",
+ "args": [
+  "Blocks.test_length_kept_in_memory",
+  "Blocks.test_wrong_length_bytes"
+ ],
+ "build": true,
+ "minutes": 15,
+ "cores": "0,2",
+ "cpu": "Intel(R) Xeon(R) 6973P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 7.6,
+ "lines_total": 6,
+ "output_bytes_total": 1317,
+ "memory_limit_mb": 6144,
+ "peak_mb": 691,
+ "cgroup_peak_mb": 772,
+ "oom_kills": 0,
+ "lines_left_out": 4,
+ "lines_published": 3,
+ "files": [
+  "blocks.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52944705474,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/52944705474",
+ "runner_result": "success"
+}
