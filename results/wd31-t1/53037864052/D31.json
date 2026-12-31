@@ -1,0 +1,71 @@
+{
+ "label": "start-data",
+ "sha256": "65a37753d66cd35ba6bb302ea70a5ccb96e9f0cd5366674c8b739759eeba7075",
+ "seconds": 21.2,
+ "cpu": 33.8,
+ "rss_mb": 2697.25,
+ "premises": [
+  "the data segments are in memory as in the file, which an earlier call or the host can change"
+ ],
+ "written": [],
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "all_lengths": false,
+ "stages": {
+  "prove": 7.2,
+  "check": 14.0,
+  "prepare": 1.4
+ },
+ "together": 22.6,
+ "peak_mb": 2697.25,
+ "check_clock": "inside the limit",
+ "id": "D31",
+ "cause": "",
+ "commit": "942a46a01d57ee5a3bfbfa3cc5114ad9f8ba44ad",
+ "limit": 300,
+ "hosted": {
+  "id": "D31",
+  "tool": "wasm2lean",
+  "profile": "wasm",
+  "tool_commit": "942a46a01d57ee5a3bfbfa3cc5114ad9f8ba44ad",
+  "label": "start-data",
+  "judge": "accepted",
+  "seconds": 21.2,
+  "judge_seconds": null,
+  "peak_mb": 2697,
+  "image_sha256": "65a37753d66cd35ba6bb302ea70a5ccb96e9f0cd5366674c8b739759eeba7075",
+  "wall_seconds": 22.8,
+  "cpu": "Intel(R) Xeon(R) 6975P-C",
+  "cores": "0,1",
+  "log_tail": [
+   "-- check.log",
+   "[1 lines with terms left out]",
+   "-- lean.log",
+   "[1 lines with terms left out]",
+   "assumes the start values of globals [], data segments: true",
+   "[1 lines with terms left out]",
+   "note time hyps 97 ms",
+   "note any contents of the data segments: leaves 1, only steer: false",
+   "note the case 0 needs the data segments",
+   "[1 lines with terms left out]",
+   "note constant tables under conditions of the path: 8 leaves",
+   "note table index: at most 8702, table to 8702",
+   "note table index: at most 94718, table to 103422",
+   "note table index: at most 205296, table to 308750",
+   "note time table bound 100 ms",
+   "note table index: at most 87, table to 308847",
+   "note time table bound 245 ms",
+   "note table index: at most 87, table to 308846",
+   "note time table bound 244 ms",
+   "note table index: at most 87, table to 308845",
+   "note time table bound 245 ms",
+   "note block rule: 21 bits",
+   "note time one value 2843 ms",
+   "note time leaf 2849 ms",
+   "note time finish 3737 ms"
+  ]
+ }
+}
