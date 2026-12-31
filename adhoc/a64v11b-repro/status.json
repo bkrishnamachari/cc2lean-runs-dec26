@@ -1,0 +1,37 @@
+{
+ "name": "a64v11b-repro",
+ "tool": "arm2lean",
+ "tool_commit": "f3438d28e8036ddedd2ddae05d5e546d3e87db28",
+ "script": "scratch/a64-v11b/tests.sh",
+ "stage": "script",
+ "args": [
+  "tests.test_prove.Prove.test_start_data_with_a_given_witness",
+  "tests.test_prove.Prove.test_start_data_in_a_row",
+  "tests.test_prove.Prove.test_start_values_of_globals"
+ ],
+ "build": true,
+ "minutes": 15,
+ "cores": "0,2",
+ "cpu": "Intel(R) Xeon(R) 6973P-C",
+ "exit_code": 1,
+ "timed_out": false,
+ "seconds": 27.4,
+ "lines_total": 8,
+ "output_bytes_total": 637,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2329,
+ "cgroup_peak_mb": 2397,
+ "oom_kills": 0,
+ "lines_left_out": 7,
+ "lines_published": 3,
+ "files": [
+  "errors.txt",
+  "tail.txt",
+  "tests.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52967885977,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/52967885977",
+ "runner_result": "success"
+}
