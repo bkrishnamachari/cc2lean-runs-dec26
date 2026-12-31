@@ -1,0 +1,11 @@
+{
+ "tool": "wasm2lean",
+ "commit": "4787696c5c07efa3f5e38e58b1d77b680501b271",
+ "script": "scratch/blocks_trace.sh",
+ "args": [
+  "default",
+  "into_the_regions"
+ ],
+ "build": true,
+ "minutes": 12
+}
