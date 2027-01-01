@@ -1,0 +1,274 @@
+154468 pc 134217728 steps 0
+154499 pc 134217730 steps 1
+154502 pc 134217732 steps 2
+154504 pc 134217738 steps 3
+154517 pc 134217740 steps 4
+154520 pc 134217742 steps 5
+154524 pc 134217748 steps 6
+154538 pc 134217750 steps 7
+154540 pc 134217752 steps 8
+154542 pc 134217754 steps 9
+154544 pc 134217756 steps 10
+154546 pc 134217758 steps 11
+tt: bits 9, nodes 15, facts 3
+154554 tt: nodes done
+tt: bits 9, nodes 14, facts 3
+154557 tt: nodes done
+154562 pc 134217760 steps 12
+154563 pc 134217768 steps 12
+154564 pc 134217762 steps 13
+154566 pc 134217764 steps 14
+154567 pc 134217770 steps 13
+154569 pc 134217766 steps 15
+154569 pc 134217772 steps 14
+154571 pc 134217774 steps 15
+154573 pc 134217776 steps 16
+154575 pc 134217778 steps 17
+tt: bits 9, nodes 19, facts 4
+154582 tt: nodes done
+154590 pc 134217746 steps 16
+154591 pc 134217780 steps 18
+154604 pc 134217736 steps 17
+154607 pc 134217782 steps 19
+154609 pc 134217784 steps 20
+tt: bits 9, nodes 19, facts 4
+154615 tt: nodes done
+154617 pc 0 steps 18
+154619 pc 134217786 steps 21
+154622 pc 134217788 steps 22
+154624 pc 134217790 steps 23
+154627 pc 134217792 steps 24
+tt: bits 9, nodes 19, facts 4
+154632 tt: nodes done
+154637 pc 134217794 steps 25
+154639 pc 134217796 steps 26
+tt: bits 9, nodes 19, facts 4
+154645 tt: nodes done
+tt: bits 9, nodes 18, facts 4
+154648 tt: nodes done
+154650 value 0 0 = x0.toNat / x1.toNat
+154653 pc 134217800 steps 27
+tt: div x0.toNat / x1.toNat
+154668 pc 134217802 steps 28
+open: case refine_3
+b : Word
+E : CortexM.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 8 = 0
+x0 x1 : BitVec 8
+hE : E.Ok image [(b, 8192)]
+hbd : BitVec.toNat b + 8192 < 2 ^ 32
+halign :
+  ∀ (k : Nat),
+    (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧
+      (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧
+        (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3#32 = 0#32) ∧ b + BitVec.ofNat 32 k &&& 7#32 = BitVec.ofNat 32 (k % 8)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 : Word
+right✝¹ : x1.toNat < 16
+left✝ : x0.toNat < 32
+right✝ : 8 ≤ x1.toNat
+h : ¬BitVec.setWidth 32 x1 ≤ BitVec.setWidth 32 x0
+⊢ 0 = x0.toNat / x1.toNat
+154671 pc 134217804 steps 29
+154673 pc 134217806 steps 30
+154675 pc 134217808 steps 31
+tt: bits 9, nodes 19, facts 4
+154680 tt: nodes done
+154685 pc 134217810 steps 32
+154687 pc 134217812 steps 33
+tt: bits 9, nodes 19, facts 4
+154692 tt: nodes done
+154697 pc 134217814 steps 34
+154700 pc 134217816 steps 35
+154702 pc 134217818 steps 36
+154704 pc 134217820 steps 37
+tt: bits 9, nodes 19, facts 4
+154709 tt: nodes done
+154714 pc 134217822 steps 38
+154716 pc 134217824 steps 39
+tt: bits 9, nodes 19, facts 4
+154721 tt: nodes done
+tt: bits 9, nodes 18, facts 4
+154725 tt: nodes done
+154729 pc 134217828 steps 40
+154745 pc 134217830 steps 41
+154748 pc 134217832 steps 42
+154750 pc 134217834 steps 43
+154753 pc 134217836 steps 44
+154755 pc 134217838 steps 45
+tt: bits 9, nodes 19, facts 4
+154761 tt: nodes done
+tt: bits 9, nodes 18, facts 4
+154764 tt: nodes done
+154768 pc 134217842 steps 46
+154786 pc 134217844 steps 47
+154801 pc 134217846 steps 48
+154804 pc 134217848 steps 49
+154818 pc 134217850 steps 50
+154821 pc 134217852 steps 51
+154824 pc 134217854 steps 52
+154827 pc 134217856 steps 53
+154830 pc 134217858 steps 54
+154832 pc 134217860 steps 55
+154835 pc 134217862 steps 56
+154839 pc 134217864 steps 57
+154842 pc 134217866 steps 58
+tt: bits 9, nodes 30, facts 5
+154848 tt: nodes done
+tt: bits 9, nodes 29, facts 5
+154852 tt: nodes done
+154858 pc 134217928 steps 59
+154861 pc 134217930 steps 60
+tt: bits 9, nodes 38, facts 6
+154872 tt: nodes done
+154877 pc 134217932 steps 61
+154879 pc 134217934 steps 62
+154881 pc 134217936 steps 63
+154884 pc 134217938 steps 64
+154890 pc 134217982 steps 65
+154894 pc 134217984 steps 66
+154896 pc 134217986 steps 67
+154899 pc 134217988 steps 68
+154901 pc 134217990 steps 69
+154904 pc 134217992 steps 70
+154907 pc 134217994 steps 71
+154910 pc 134217996 steps 72
+154914 pc 134217998 steps 73
+154918 pc 134218000 steps 74
+tt: bits 9, nodes 48, facts 6
+154928 tt: nodes done
+154934 pc 134218002 steps 75
+154937 pc 134218004 steps 76
+154939 pc 134218006 steps 77
+154941 pc 134218008 steps 78
+154944 pc 134218010 steps 79
+154946 pc 134218052 steps 80
+154948 pc 134218054 steps 81
+154950 pc 134218056 steps 82
+154952 pc 134218058 steps 83
+154956 pc 134218060 steps 84
+154959 pc 134218062 steps 85
+154963 pc 134218064 steps 86
+154968 pc 134218066 steps 87
+154974 pc 134218068 steps 88
+154978 pc 134218070 steps 89
+154982 pc 134218072 steps 90
+155004 pc 134217746 steps 91
+155021 pc 134217736 steps 92
+155037 pc 0 steps 93
+155098 value 0 (2#64 |||       1#64 &&&         BitVec.setWidth 64           ((BitVec.setWidth 32 x0 - BitVec.setWidth 32 x1 <<< 1) <<< 1 - BitVec.setWidth 32 x1 <<< 1 + 1#32)
+tt: div x0.toNat / x1.toNat
+open: case refine_3
+b : Word
+E : CortexM.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 8 = 0
+x0 x1 : BitVec 8
+hE : E.Ok image [(b, 8192)]
+hbd : BitVec.toNat b + 8192 < 2 ^ 32
+halign :
+  ∀ (k : Nat),
+    (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧
+      (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧
+        (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3#32 = 0#32) ∧ b + BitVec.ofNat 32 k &&& 7#32 = BitVec.ofNat 32 (k % 8)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 : Word
+right✝¹ : x1.toNat < 16
+left✝ : x0.toNat < 32
+right✝ : 8 ≤ x1.toNat
+h✝¹ : BitVec.setWidth 32 x1 ≤ BitVec.setWidth 32 x0
+h✝ : BitVec.setWidth 32 x1 ≤ BitVec.setWidth 32 x0 >>> 1
+h : BitVec.setWidth 32 x1 ≤ BitVec.setWidth 32 x0 - BitVec.setWidth 32 x1 <<< 1
+⊢ (2#64 |||
+        1#64 &&&
+          BitVec.setWidth 64
+            ((BitVec.setWidth 32 x0 - BitVec.setWidth 32 x1 <<< 1) <<< 1 - BitVec.setWidth 32 x1 <<< 1 + 1#32)).toNat =
+    x0.toNat / x1.toNat
+156883 path 1 ends
+158101 path 2 ends
+158120 pc 134217868 steps 93
+158124 pc 134217870 steps 94
+158127 pc 134217872 steps 95
+158131 pc 134217874 steps 96
+158134 pc 134217876 steps 97
+158154 pc 134217746 steps 98
+158168 pc 134217736 steps 99
+158181 pc 0 steps 100
+158213 value 0 2 = x0.toNat / x1.toNat
+tt: div x0.toNat / x1.toNat
+open: case refine_3
+b : Word
+E : CortexM.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 8 = 0
+x0 x1 : BitVec 8
+hE : E.Ok image [(b, 8192)]
+hbd : BitVec.toNat b + 8192 < 2 ^ 32
+halign :
+  ∀ (k : Nat),
+    (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧
+      (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧
+        (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3#32 = 0#32) ∧ b + BitVec.ofNat 32 k &&& 7#32 = BitVec.ofNat 32 (k % 8)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 : Word
+right✝¹ : x1.toNat < 16
+left✝ : x0.toNat < 32
+right✝ : 8 ≤ x1.toNat
+h✝¹ : BitVec.setWidth 32 x1 ≤ BitVec.setWidth 32 x0
+h✝ : BitVec.setWidth 32 x1 ≤ BitVec.setWidth 32 x0 >>> 1
+h : ¬BitVec.setWidth 32 x1 ≤ BitVec.setWidth 32 x0 - BitVec.setWidth 32 x1 <<< 1
+⊢ 2 = x0.toNat / x1.toNat
+161110 path 3 ends
+161131 pc 134217840 steps 100
+161133 pc 134217842 steps 101
+161149 pc 134217844 steps 102
+161161 pc 134217846 steps 103
+161163 pc 134217848 steps 104
+161175 pc 134217850 steps 105
+161176 pc 134217852 steps 106
+161178 pc 134217854 steps 107
+161179 pc 134217856 steps 108
+161181 pc 134217858 steps 109
+161182 pc 134217860 steps 110
+161184 pc 134217862 steps 111
+161187 pc 134217864 steps 112
+161188 pc 134217866 steps 113
+tt: bits 9, nodes 27, facts 5
+161194 tt: nodes done
+161198 pc 134217868 steps 114
+161200 pc 134217870 steps 115
+161201 pc 134217872 steps 116
+161203 pc 134217874 steps 117
+161205 pc 134217876 steps 118
+161253 pc 134217746 steps 119
+161267 pc 134217736 steps 120
+161281 pc 0 steps 121
+161310 value 0 1 = x0.toNat / x1.toNat
+tt: div x0.toNat / x1.toNat
+open: case refine_3
+b : Word
+E : CortexM.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 8 = 0
+x0 x1 : BitVec 8
+hE : E.Ok image [(b, 8192)]
+hbd : BitVec.toNat b + 8192 < 2 ^ 32
+halign :
+  ∀ (k : Nat),
+    (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧
+      (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧
+        (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3#32 = 0#32) ∧ b + BitVec.ofNat 32 k &&& 7#32 = BitVec.ofNat 32 (k % 8)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 : Word
+right✝¹ : x1.toNat < 16
+left✝ : x0.toNat < 32
+right✝ : 8 ≤ x1.toNat
+h✝ : BitVec.setWidth 32 x1 ≤ BitVec.setWidth 32 x0
+h : ¬BitVec.setWidth 32 x1 ≤ BitVec.setWidth 32 x0 >>> 1
+⊢ 1 = x0.toNat / x1.toNat
+163608 path 4 ends

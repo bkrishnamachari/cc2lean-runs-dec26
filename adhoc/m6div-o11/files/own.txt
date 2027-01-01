@@ -1,0 +1,8 @@
+model name	: AMD EPYC 9V74 80-Core Processor
+head shelf3_ok exit 0 "seconds": 18.3 "peak_mb": 2526 "label": "unconditional" "seconds": 300  paths 4 second run 0 proof 0 
+head shelf9_ok exit 1 "seconds": 7.0 "peak_mb": 2113 "label": "inconclusive" "cause": "proved "seconds": 300  paths 2 second run 1 proof 1       1 division at 134217748: BitVec.setWidth 32 x0 by BitVec.setWidth 32 x1       1 division at 134217748: signs none       1 division at 134217748: unsigned 
+head shelf5_ok exit 1 "seconds": 8.8 "peak_mb": 2290 "label": "inconclusive" "cause": "proved "seconds": 300  paths 2 second run 1 proof 1       1 division at 134217748: BitVec.setWidth 32 x0 by BitVec.setWidth 32 x1       1 division at 134217748: signs none       1 division at 134217748: unsigned 
+base build 0
+base shelf3_ok exit 0 "seconds": 18.1 "peak_mb": 2531 "label": "unconditional" "seconds": 300  paths 4 second run 0 proof 0 
+base shelf9_ok exit 1 "seconds": 25.2 "peak_mb": 2819 "label": "inconclusive" "cause": "proved "seconds": 300  paths 11 second run 0 proof 0 
+base shelf5_ok exit 1 "seconds": 73.3 "peak_mb": 4416 "label": "inconclusive" "cause": "contract goal not solved" "seconds": 300  paths 8 second run 0 proof 0 

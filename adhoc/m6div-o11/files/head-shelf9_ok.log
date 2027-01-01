@@ -1,0 +1,117 @@
+185476 pc 134217728 steps 0
+185510 pc 134217730 steps 1
+185515 pc 134217732 steps 2
+185519 pc 134217738 steps 3
+185536 pc 134217740 steps 4
+185541 pc 134217742 steps 5
+185549 pc 134217748 steps 6
+185565 pc 134217750 steps 7
+185570 pc 134217752 steps 8
+185574 pc 134217754 steps 9
+185577 pc 134217756 steps 10
+185579 pc 134217758 steps 11
+185609 pc 134217760 steps 12
+185611 pc 134217768 steps 12
+185613 pc 134217762 steps 13
+185615 pc 134217764 steps 14
+185618 pc 134217770 steps 13
+185620 pc 134217772 steps 14
+185621 pc 134217766 steps 15
+185624 pc 134217774 steps 15
+185634 pc 134217776 steps 16
+185638 pc 134217778 steps 17
+185640 pc 134217746 steps 16
+185655 pc 134217780 steps 18
+185660 pc 134217736 steps 17
+185672 pc 134217782 steps 19
+185674 pc 134217784 steps 20
+185675 pc 0 steps 18
+185687 pc 134217786 steps 21
+185689 pc 134217788 steps 22
+185691 pc 134217790 steps 23
+185694 pc 134217792 steps 24
+185706 pc 134217794 steps 25
+185710 pc 134217796 steps 26
+185714 value 0 0 = x0.toNat / 9
+tt: div x0.toNat / 9
+185728 path 1 ends
+185744 pc 134217800 steps 27
+185759 pc 134217802 steps 28
+185762 pc 134217804 steps 29
+185764 pc 134217806 steps 30
+185767 pc 134217808 steps 31
+185780 pc 134217810 steps 32
+185782 pc 134217812 steps 33
+185794 pc 134217814 steps 34
+185797 pc 134217816 steps 35
+185799 pc 134217818 steps 36
+185802 pc 134217820 steps 37
+185832 pc 134217920 steps 38
+185835 pc 134217922 steps 39
+185837 pc 134217924 steps 40
+185841 pc 134217826 steps 41
+185844 pc 134217828 steps 42
+185862 pc 134217830 steps 43
+185865 pc 134217832 steps 44
+185867 pc 134217834 steps 45
+185870 pc 134217836 steps 46
+185872 pc 134217838 steps 47
+185903 pc 134217842 steps 48
+185920 pc 134217844 steps 49
+185934 pc 134217846 steps 50
+185937 pc 134217848 steps 51
+185951 pc 134217850 steps 52
+185953 pc 134217852 steps 53
+185957 pc 134217854 steps 54
+185959 pc 134217856 steps 55
+185962 pc 134217858 steps 56
+185964 pc 134217860 steps 57
+185968 pc 134217862 steps 58
+185971 pc 134217864 steps 59
+185976 pc 134217866 steps 60
+186032 4 splits in the division routine
+186032 the other run starts
+186036 pc 134217728 steps 0
+186060 pc 134217730 steps 1
+186062 pc 134217732 steps 2
+186064 pc 134217738 steps 3
+186080 pc 134217740 steps 4
+186083 pc 134217742 steps 5
+division at 134217748: BitVec.setWidth 32 x0 by BitVec.setWidth 32 x1
+division at 134217748: signs none
+tt: bits 8, nodes 9, facts 1
+186088 tt: nodes done
+division at 134217748: unsigned
+186110 pc 134217746 steps 6
+186204 pc 134217736 steps 7
+186283 pc 0 steps 8
+186327 value 0 x0.toNat / x1.toNat = x0.toNat / 9
+tt: div x0.toNat / x1.toNat
+open: case refine_3
+b : Word
+E : CortexM.Prove.Env
+r : Reg → Word
+f✝ : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 8 = 0
+x0 x1 : BitVec 8
+hE : E.Ok image [(b, 8192)]
+hbd : BitVec.toNat b + 8192 < 2 ^ 32
+halign :
+  ∀ (k : Nat),
+    (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧
+      (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧
+        (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3#32 = 0#32) ∧ b + BitVec.ofNat 32 k &&& 7#32 = BitVec.ofNat 32 (k % 8)
+r0 r1 r2✝ r3✝ r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 : Word
+left✝ : x0.toNat < 96
+right✝ : x1.toNat = 9
+r2 r3 w0 w1 w2 : Word
+f : Flags
+a✝ :
+  (BitVec.setWidth 32 x0).toNat % (BitVec.setWidth 32 x1).toNat < (BitVec.setWidth 32 x1).toNat ∧
+    (BitVec.setWidth 32 x0).toNat / (BitVec.setWidth 32 x1).toNat ≤ (BitVec.setWidth 32 x0).toNat ∧
+      ((BitVec.setWidth 32 x0).toNat % (BitVec.setWidth 32 x1).toNat = 0 ∨
+        2 * ((BitVec.setWidth 32 x0).toNat / (BitVec.setWidth 32 x1).toNat) + 1 ≤ (BitVec.setWidth 32 x0).toNat)
+⊢ x0.toNat / x1.toNat = x0.toNat / 9
+188756 path 1 ends
+188768 the other run has a proof

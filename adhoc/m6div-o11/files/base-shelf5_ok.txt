@@ -1,0 +1,48 @@
+/tmp/tmp.SerqYq8Bvp/Proof/Image_meets.lean:10:71: error: not solved: case refine_3.isTrue
+b : Word
+E : CortexM.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 8 = 0
+x0 : BitVec 8
+hE : E.Ok image [(b, 8192)]
+hbd : BitVec.toNat b + 8192 < 2 ^ 32
+halign :
+  ∀ (k : Nat),
+    (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧
+      (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧
+        (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3#32 = 0#32) ∧ b + BitVec.ofNat 32 k &&& 7#32 = BitVec.ofNat 32 (k % 8)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 : Word
+left✝ : x0.toNat < 256
+h✝⁷ : BitVec.setWidth 32 5#8 ≤ BitVec.setWidth 32 x0
+h✝⁶ : BitVec.setWidth 32 5#8 ≤ BitVec.setWidth 32 x0 >>> 4
+h✝⁵ : BitVec.setWidth 32 5#8 ≤ BitVec.setWidth 32 x0 >>> 5
+h✝⁴ : BitVec.setWidth 32 5#8 ≤ BitVec.setWidth 32 x0 - BitVec.setWidth 32 5#8 <<< 5
+h✝³ : ((BitVec.setWidth 32 x0 - BitVec.setWidth 32 5#8 <<< 5) <<< 1 - BitVec.setWidth 32 5#8 <<< 5 + 1#32).msb = true
+h✝² : ((BitVec.setWidth 32 x0 - BitVec.setWidth 32 5#8 <<< 5) <<< 2 - BitVec.setWidth 32 5#8 <<< 5 + 1#32).msb = false
+h✝¹ :
+  (((BitVec.setWidth 32 x0 - BitVec.setWidth 32 5#8 <<< 5) <<< 2 - BitVec.setWidth 32 5#8 <<< 5 + 1#32) <<< 1 -
+          BitVec.setWidth 32 5#8 <<< 5 +
+        1#32).msb =
+    true
+h✝ :
+  ¬(((BitVec.setWidth 32 x0 - BitVec.setWidth 32 5#8 <<< 5) <<< 2 - BitVec.setWidth 32 5#8 <<< 5 + 1#32) <<< 2 -
+            BitVec.setWidth 32 5#8 <<< 5 +
+          1#32).msb =
+      false
+h :
+  ¬(((BitVec.setWidth 32 x0 - BitVec.setWidth 32 5#8 <<< 5) <<< 2 - BitVec.setWidth 32 5#8 <<< 5 + 1#32) <<< 3 -
+            BitVec.setWidth 32 5#8 <<< 5 +
+          1#32).msb =
+      true
+⊢ (32#64 |||
+        31#64 &&&
+          BitVec.setWidth 64
+            (((BitVec.setWidth 32 x0 + 4294967136#32) <<< 2 + 4294967136#32) <<< 3 + 4294967145#32)).toNat =
+    x0.toNat / 5
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+/tmp/tmp.SerqYq8Bvp/Proof/Image_fails.lean:10:73: error: no counterexample at the edges of the types
+'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
