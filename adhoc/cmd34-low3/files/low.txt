@@ -1,0 +1,20 @@
+h1: m.toNat ≤ 64
+h2: n.toNat ≤ m.toNat
+h3: n.toNat % 256 ≤ 31
+goal: n.toNat % 32 = n.toNat % 256
+core with 4000: true, 13 ms
+core with 20000: true, 6 ms
+core with 200000: true, 6 ms
+scratch/cm-d34/low.lean:25:0: warning: declaration uses `sorry`
+h1: m.toNat ≤ 64
+h2: n.toNat ≤ m.toNat
+h3: n.toNat % 256 ≤ 31
+h0: 1 ≤ n.toNat
+a: (n.toNat + (4294967296 - (4294967295 + n.toNat) % 4294967296)) % 4294967296 = 1
+b: (n.toNat % 256 + (4294967296 - (4294967295 + n.toNat % 256) % 4294967296)) % 4294967296 = 1
+c: (1 + (n.toNat % 32 + (4294967296 - n.toNat % 32)) % 4294967296) % 4294967296 = 1
+goal: n.toNat % 32 = n.toNat % 256
+core with 4000: false, 152 ms
+core with 20000: true, 616 ms
+core with 200000: true, 601 ms
+scratch/cm-d34/low.lean:27:0: warning: declaration uses `sorry`
