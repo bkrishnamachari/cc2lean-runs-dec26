@@ -1,0 +1,39 @@
+{
+ "import": true,
+ "agree": 200,
+ "admitted": 0,
+ "label": "inconclusive",
+ "cause": "symbolic run: memory limit of 6 GB",
+ "seconds": {
+  "build": 0.0,
+  "import": 20.4,
+  "contract": 1.1,
+  "load": 20.8,
+  "compare": 61.9,
+  "prove": 205.8,
+  "together": 295.9,
+  "search": 90.1
+ },
+ "elf_sha256": "3f777476c2f3ce684e809eacafcdaed5e0f6f19d8145f79f5bfb2be875c3c253",
+ "searched": 311,
+ "hosted": {
+  "id": "D24",
+  "tool": "rv2lean",
+  "profile": "rv32imc",
+  "tool_commit": "cc853f18f7d422359a61de48b8eeca4c635a0854",
+  "label": "inconclusive",
+  "judge": "-",
+  "seconds": 295.9,
+  "judge_seconds": null,
+  "peak_mb": 6146,
+  "image_sha256": "3f777476c2f3ce684e809eacafcdaed5e0f6f19d8145f79f5bfb2be875c3c253",
+  "wall_seconds": 400.3,
+  "cpu": "AMD EPYC 7763 64-Core Processor",
+  "cores": "0,2",
+  "log_tail": [
+   "-- import.log",
+   "Build completed successfully (14 jobs).",
+   "[1 lines with terms left out]"
+  ]
+ }
+}

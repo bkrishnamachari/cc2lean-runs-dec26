@@ -1,0 +1,50 @@
+{
+ "import": true,
+ "agree": 200,
+ "admitted": 200,
+ "label": "unconditional",
+ "cause": "",
+ "seconds": {
+  "build": 0.0,
+  "import": 1.1,
+  "contract": 0.4,
+  "load": 0.6,
+  "compare": 0.5,
+  "prove": 9.6,
+  "together": 9.6,
+  "judge": 4.5,
+  "admit": 0.2
+ },
+ "elf_sha256": "ca0317ebcc22f61d024832d4c18debe7b263197a57d2c7b8f6b6c888661f2507",
+ "theorem": "RV2Lean.MeetsD38.meets",
+ "module_sha256": "cc0ee95911da8a4c00ae650862ec0650de8aa7fb9d606eb3a01e35b4639fa72b",
+ "frame": 0,
+ "hosted": {
+  "id": "D38",
+  "tool": "rv2lean",
+  "profile": "rv32imc",
+  "tool_commit": "cc853f18f7d422359a61de48b8eeca4c635a0854",
+  "label": "unconditional",
+  "judge": "accepted",
+  "seconds": 9.6,
+  "judge_seconds": 4.5,
+  "peak_mb": 3464,
+  "image_sha256": "ca0317ebcc22f61d024832d4c18debe7b263197a57d2c7b8f6b6c888661f2507",
+  "wall_seconds": 17.0,
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "cores": "0,2",
+  "log_tail": [
+   "-- D38.log",
+   "contract-run cut 0 frame 0 joined 0 leaf_ms 1425 loop_trials 0 loops 0 ms 1457 named 0 omega 4 omega_ms 11 paths 3 steps 30 tables 0",
+   "[2 lines with terms left out]",
+   "-- D38.probe.log",
+   "contract-run cut 0 frame 0 joined 0 leaf_ms 0 loop_trials 0 loops 0 ms 17 named 0 omega 4 omega_ms 9 paths 3 steps 30 tables 0",
+   "ProbeD38.lean:23: warning: declaration uses `sorry`",
+   "-- import.log",
+   "Build completed successfully (14 jobs).",
+   "[1 lines with terms left out]",
+   "-- judge.log",
+   "accepted unconditional"
+  ]
+ }
+}
