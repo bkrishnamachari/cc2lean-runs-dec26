@@ -1,0 +1,3254 @@
+scratch/t.lean:7:201: error: not solved: b : Word
+x0 x1 x2 : BitVec 32
+E : Env
+hE : E.Ok img [(b, 8192)]
+hb : (BitVec.toNat b + 8192) % 8 = 0
+hbd : BitVec.toNat b + 8192 < 2 ^ 32
+r2' : x2.toNat < 4294967296
+r1' : x1.toNat < 4294967296
+h1 : 0 < x1.toNat
+r0' : x0.toNat < 4294967296
+a :
+  x0.toNat % x1.toNat < x1.toNat ∧
+    x0.toNat / x1.toNat ≤ x0.toNat ∧ (x0.toNat % x1.toNat = 0 ∨ 2 * (x0.toNat / x1.toNat) + 1 ≤ x0.toNat)
+h : x0 % x1 ≤ x2
+⊢ x0.toNat % x1.toNat ≤ x2.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      g ≥ 0
+      0 ≤ f ≤ 4294967295
+      f - 2*g ≥ 1
+      f - g ≥ 0
+      1 ≤ e ≤ 4294967295
+      0 ≤ d ≤ 4294967295
+      c ≥ 0
+      c - d ≥ 1
+      c - e ≤ -1
+    where
+     c := ↑x0.toNat % ↑x1.toNat
+     d := ↑x2.toNat
+     e := ↑x1.toNat
+     f := ↑x0.toNat
+     g := ↑x0.toNat / ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ i ≤ 4294967295
+      g ≥ 0
+      0 ≤ f ≤ 4294967295
+      f - 2*g ≥ 1
+      f - g ≥ 0
+      1 ≤ e ≤ 4294967295
+      0 ≤ d ≤ 4294967295
+      d - i ≥ 0
+      c ≥ 0
+      c - d ≥ 1
+      c - e ≤ -1
+    where
+     c := ↑x0.toNat % ↑x1.toNat
+     d := ↑x2.toNat
+     e := ↑x1.toNat
+     f := ↑x0.toNat
+     g := ↑x0.toNat / ↑x1.toNat
+     i := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ i ≤ 4294967295
+      g ≥ 0
+      0 ≤ f ≤ 4294967295
+      f - 2*g ≥ 1
+      f - g ≥ 0
+      1 ≤ e ≤ 4294967295
+      0 ≤ d ≤ 4294967295
+      d - i ≥ 0
+      c ≥ 0
+      c - d ≥ 1
+      c - e ≤ -1
+    where
+     c := ↑x0.toNat % ↑x1.toNat
+     d := ↑x2.toNat
+     e := ↑x1.toNat
+     f := ↑x0.toNat
+     g := ↑x0.toNat / ↑x1.toNat
+     i := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      1 ≤ d ≤ 4294967295
+      d ≥ 1
+      2 ≤ c ≤ 4294967295
+      c - e ≥ 0
+    where
+     c := ↑x0.toNat
+     d := ↑x1.toNat
+     e := ↑x0.toNat / ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      1 ≤ e ≤ 4294967295
+      e ≥ 1
+      0 ≤ d ≤ 4294967295
+      d - g ≥ 0
+      2 ≤ c ≤ 4294967295
+      c - f ≥ 0
+    where
+     c := ↑x0.toNat
+     d := ↑x2.toNat
+     e := ↑x1.toNat
+     f := ↑x0.toNat / ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      1 ≤ e ≤ 4294967295
+      e ≥ 1
+      0 ≤ d ≤ 4294967295
+      d - g ≥ 0
+      2 ≤ c ≤ 4294967295
+      c - f ≥ 0
+    where
+     c := ↑x0.toNat
+     d := ↑x2.toNat
+     e := ↑x1.toNat
+     f := ↑x0.toNat / ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      1 ≤ d ≤ 4294967295
+      d ≥ 1
+      4 ≤ c ≤ 4294967295
+      c - e ≥ 0
+    where
+     c := ↑x0.toNat
+     d := ↑x1.toNat
+     e := ↑x0.toNat / ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      1 ≤ e ≤ 4294967295
+      e ≥ 1
+      0 ≤ d ≤ 4294967295
+      d - g ≥ 0
+      4 ≤ c ≤ 4294967295
+      c - f ≥ 0
+    where
+     c := ↑x0.toNat
+     d := ↑x2.toNat
+     e := ↑x1.toNat
+     f := ↑x0.toNat / ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      1 ≤ e ≤ 4294967295
+      e ≥ 1
+      0 ≤ d ≤ 4294967295
+      d - g ≥ 0
+      4 ≤ c ≤ 4294967295
+      c - f ≥ 0
+    where
+     c := ↑x0.toNat
+     d := ↑x2.toNat
+     e := ↑x1.toNat
+     f := ↑x0.toNat / ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      1 ≤ d ≤ 4294967295
+      d ≥ 1
+      8 ≤ c ≤ 4294967295
+      c - e ≥ 0
+    where
+     c := ↑x0.toNat
+     d := ↑x1.toNat
+     e := ↑x0.toNat / ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      1 ≤ e ≤ 4294967295
+      e ≥ 1
+      0 ≤ d ≤ 4294967295
+      d - g ≥ 0
+      8 ≤ c ≤ 4294967295
+      c - f ≥ 0
+    where
+     c := ↑x0.toNat
+     d := ↑x2.toNat
+     e := ↑x1.toNat
+     f := ↑x0.toNat / ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      1 ≤ e ≤ 4294967295
+      e ≥ 1
+      0 ≤ d ≤ 4294967295
+      d - g ≥ 0
+      8 ≤ c ≤ 4294967295
+      c - f ≥ 0
+    where
+     c := ↑x0.toNat
+     d := ↑x2.toNat
+     e := ↑x1.toNat
+     f := ↑x0.toNat / ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      1 ≤ d ≤ 4294967295
+      d ≥ 1
+      16 ≤ c ≤ 4294967295
+      c - e ≥ 0
+    where
+     c := ↑x0.toNat
+     d := ↑x1.toNat
+     e := ↑x0.toNat / ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      1 ≤ e ≤ 4294967295
+      e ≥ 1
+      0 ≤ d ≤ 4294967295
+      d - g ≥ 0
+      16 ≤ c ≤ 4294967295
+      c - f ≥ 0
+    where
+     c := ↑x0.toNat
+     d := ↑x2.toNat
+     e := ↑x1.toNat
+     f := ↑x0.toNat / ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      1 ≤ e ≤ 4294967295
+      e ≥ 1
+      0 ≤ d ≤ 4294967295
+      d - g ≥ 0
+      16 ≤ c ≤ 4294967295
+      c - f ≥ 0
+    where
+     c := ↑x0.toNat
+     d := ↑x2.toNat
+     e := ↑x1.toNat
+     f := ↑x0.toNat / ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      1 ≤ d ≤ 4294967295
+      d ≥ 1
+      0 ≤ c ≤ 4294967279
+      c - e ≥ 0
+    where
+     c := ↑x0.toNat
+     d := ↑x1.toNat
+     e := ↑x0.toNat / ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      1 ≤ e ≤ 4294967295
+      e ≥ 1
+      0 ≤ d ≤ 4294967295
+      d - g ≥ 0
+      0 ≤ c ≤ 4294967279
+      c - f ≥ 0
+    where
+     c := ↑x0.toNat
+     d := ↑x2.toNat
+     e := ↑x1.toNat
+     f := ↑x0.toNat / ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      1 ≤ e ≤ 4294967295
+      e ≥ 1
+      0 ≤ d ≤ 4294967295
+      d - g ≥ 0
+      0 ≤ c ≤ 4294967279
+      c - f ≥ 0
+    where
+     c := ↑x0.toNat
+     d := ↑x2.toNat
+     e := ↑x1.toNat
+     f := ↑x0.toNat / ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      1 ≤ d ≤ 4294967295
+      d ≥ 1
+      24 ≤ c ≤ 4294967295
+      c - e ≥ 0
+    where
+     c := ↑x0.toNat
+     d := ↑x1.toNat
+     e := ↑x0.toNat / ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      1 ≤ e ≤ 4294967295
+      e ≥ 1
+      0 ≤ d ≤ 4294967295
+      d - g ≥ 0
+      24 ≤ c ≤ 4294967295
+      c - f ≥ 0
+    where
+     c := ↑x0.toNat
+     d := ↑x2.toNat
+     e := ↑x1.toNat
+     f := ↑x0.toNat / ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      1 ≤ e ≤ 4294967295
+      e ≥ 1
+      0 ≤ d ≤ 4294967295
+      d - g ≥ 0
+      24 ≤ c ≤ 4294967295
+      c - f ≥ 0
+    where
+     c := ↑x0.toNat
+     d := ↑x2.toNat
+     e := ↑x1.toNat
+     f := ↑x0.toNat / ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      1 ≤ d ≤ 4294967295
+      d ≥ 1
+      40 ≤ c ≤ 4294967295
+      c - e ≥ 0
+    where
+     c := ↑x0.toNat
+     d := ↑x1.toNat
+     e := ↑x0.toNat / ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      1 ≤ e ≤ 4294967295
+      e ≥ 1
+      0 ≤ d ≤ 4294967295
+      d - g ≥ 0
+      40 ≤ c ≤ 4294967295
+      c - f ≥ 0
+    where
+     c := ↑x0.toNat
+     d := ↑x2.toNat
+     e := ↑x1.toNat
+     f := ↑x0.toNat / ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      1 ≤ e ≤ 4294967295
+      e ≥ 1
+      0 ≤ d ≤ 4294967295
+      d - g ≥ 0
+      40 ≤ c ≤ 4294967295
+      c - f ≥ 0
+    where
+     c := ↑x0.toNat
+     d := ↑x2.toNat
+     e := ↑x1.toNat
+     f := ↑x0.toNat / ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      1 ≤ d ≤ 4294967295
+      d ≥ 1
+      72 ≤ c ≤ 4294967295
+      c - e ≥ 0
+    where
+     c := ↑x0.toNat
+     d := ↑x1.toNat
+     e := ↑x0.toNat / ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      1 ≤ e ≤ 4294967295
+      e ≥ 1
+      0 ≤ d ≤ 4294967295
+      d - g ≥ 0
+      72 ≤ c ≤ 4294967295
+      c - f ≥ 0
+    where
+     c := ↑x0.toNat
+     d := ↑x2.toNat
+     e := ↑x1.toNat
+     f := ↑x0.toNat / ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      1 ≤ e ≤ 4294967295
+      e ≥ 1
+      0 ≤ d ≤ 4294967295
+      d - g ≥ 0
+      72 ≤ c ≤ 4294967295
+      c - f ≥ 0
+    where
+     c := ↑x0.toNat
+     d := ↑x2.toNat
+     e := ↑x1.toNat
+     f := ↑x0.toNat / ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ d ≤ 4294967295
+      d - e ≥ 0
+      2 ≤ c ≤ 4294967295
+      c ≥ 1
+    where
+     c := ↑x1.toNat
+     d := ↑x0.toNat
+     e := ↑x0.toNat / ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      0 ≤ e ≤ 4294967295
+      e - f ≥ 0
+      0 ≤ d ≤ 4294967295
+      d - g ≥ 0
+      2 ≤ c ≤ 4294967295
+      c ≥ 1
+    where
+     c := ↑x1.toNat
+     d := ↑x2.toNat
+     e := ↑x0.toNat
+     f := ↑x0.toNat / ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      0 ≤ e ≤ 4294967295
+      e - f ≥ 0
+      0 ≤ d ≤ 4294967295
+      d - g ≥ 0
+      2 ≤ c ≤ 4294967295
+      c ≥ 1
+    where
+     c := ↑x1.toNat
+     d := ↑x2.toNat
+     e := ↑x0.toNat
+     f := ↑x0.toNat / ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ d ≤ 4294967295
+      d - e ≥ 0
+      4 ≤ c ≤ 4294967295
+      c ≥ 1
+    where
+     c := ↑x1.toNat
+     d := ↑x0.toNat
+     e := ↑x0.toNat / ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      0 ≤ e ≤ 4294967295
+      e - f ≥ 0
+      0 ≤ d ≤ 4294967295
+      d - g ≥ 0
+      4 ≤ c ≤ 4294967295
+      c ≥ 1
+    where
+     c := ↑x1.toNat
+     d := ↑x2.toNat
+     e := ↑x0.toNat
+     f := ↑x0.toNat / ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      0 ≤ e ≤ 4294967295
+      e - f ≥ 0
+      0 ≤ d ≤ 4294967295
+      d - g ≥ 0
+      4 ≤ c ≤ 4294967295
+      c ≥ 1
+    where
+     c := ↑x1.toNat
+     d := ↑x2.toNat
+     e := ↑x0.toNat
+     f := ↑x0.toNat / ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ d ≤ 4294967295
+      d - e ≥ 0
+      8 ≤ c ≤ 4294967295
+      c ≥ 1
+    where
+     c := ↑x1.toNat
+     d := ↑x0.toNat
+     e := ↑x0.toNat / ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      0 ≤ e ≤ 4294967295
+      e - f ≥ 0
+      0 ≤ d ≤ 4294967295
+      d - g ≥ 0
+      8 ≤ c ≤ 4294967295
+      c ≥ 1
+    where
+     c := ↑x1.toNat
+     d := ↑x2.toNat
+     e := ↑x0.toNat
+     f := ↑x0.toNat / ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      0 ≤ e ≤ 4294967295
+      e - f ≥ 0
+      0 ≤ d ≤ 4294967295
+      d - g ≥ 0
+      8 ≤ c ≤ 4294967295
+      c ≥ 1
+    where
+     c := ↑x1.toNat
+     d := ↑x2.toNat
+     e := ↑x0.toNat
+     f := ↑x0.toNat / ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ d ≤ 4294967295
+      d - e ≥ 0
+      16 ≤ c ≤ 4294967295
+      c ≥ 1
+    where
+     c := ↑x1.toNat
+     d := ↑x0.toNat
+     e := ↑x0.toNat / ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      0 ≤ e ≤ 4294967295
+      e - f ≥ 0
+      0 ≤ d ≤ 4294967295
+      d - g ≥ 0
+      16 ≤ c ≤ 4294967295
+      c ≥ 1
+    where
+     c := ↑x1.toNat
+     d := ↑x2.toNat
+     e := ↑x0.toNat
+     f := ↑x0.toNat / ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      0 ≤ e ≤ 4294967295
+      e - f ≥ 0
+      0 ≤ d ≤ 4294967295
+      d - g ≥ 0
+      16 ≤ c ≤ 4294967295
+      c ≥ 1
+    where
+     c := ↑x1.toNat
+     d := ↑x2.toNat
+     e := ↑x0.toNat
+     f := ↑x0.toNat / ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ d ≤ 4294967295
+      d - e ≥ 0
+      1 ≤ c ≤ 4294967279
+      c ≥ 1
+    where
+     c := ↑x1.toNat
+     d := ↑x0.toNat
+     e := ↑x0.toNat / ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      0 ≤ e ≤ 4294967295
+      e - f ≥ 0
+      0 ≤ d ≤ 4294967295
+      d - g ≥ 0
+      1 ≤ c ≤ 4294967279
+      c ≥ 1
+    where
+     c := ↑x1.toNat
+     d := ↑x2.toNat
+     e := ↑x0.toNat
+     f := ↑x0.toNat / ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      0 ≤ e ≤ 4294967295
+      e - f ≥ 0
+      0 ≤ d ≤ 4294967295
+      d - g ≥ 0
+      1 ≤ c ≤ 4294967279
+      c ≥ 1
+    where
+     c := ↑x1.toNat
+     d := ↑x2.toNat
+     e := ↑x0.toNat
+     f := ↑x0.toNat / ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ d ≤ 4294967295
+      d - e ≥ 0
+      24 ≤ c ≤ 4294967295
+      c ≥ 1
+    where
+     c := ↑x1.toNat
+     d := ↑x0.toNat
+     e := ↑x0.toNat / ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      0 ≤ e ≤ 4294967295
+      e - f ≥ 0
+      0 ≤ d ≤ 4294967295
+      d - g ≥ 0
+      24 ≤ c ≤ 4294967295
+      c ≥ 1
+    where
+     c := ↑x1.toNat
+     d := ↑x2.toNat
+     e := ↑x0.toNat
+     f := ↑x0.toNat / ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      0 ≤ e ≤ 4294967295
+      e - f ≥ 0
+      0 ≤ d ≤ 4294967295
+      d - g ≥ 0
+      24 ≤ c ≤ 4294967295
+      c ≥ 1
+    where
+     c := ↑x1.toNat
+     d := ↑x2.toNat
+     e := ↑x0.toNat
+     f := ↑x0.toNat / ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ d ≤ 4294967295
+      d - e ≥ 0
+      40 ≤ c ≤ 4294967295
+      c ≥ 1
+    where
+     c := ↑x1.toNat
+     d := ↑x0.toNat
+     e := ↑x0.toNat / ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      0 ≤ e ≤ 4294967295
+      e - f ≥ 0
+      0 ≤ d ≤ 4294967295
+      d - g ≥ 0
+      40 ≤ c ≤ 4294967295
+      c ≥ 1
+    where
+     c := ↑x1.toNat
+     d := ↑x2.toNat
+     e := ↑x0.toNat
+     f := ↑x0.toNat / ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      0 ≤ e ≤ 4294967295
+      e - f ≥ 0
+      0 ≤ d ≤ 4294967295
+      d - g ≥ 0
+      40 ≤ c ≤ 4294967295
+      c ≥ 1
+    where
+     c := ↑x1.toNat
+     d := ↑x2.toNat
+     e := ↑x0.toNat
+     f := ↑x0.toNat / ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ d ≤ 4294967295
+      d - e ≥ 0
+      72 ≤ c ≤ 4294967295
+      c ≥ 1
+    where
+     c := ↑x1.toNat
+     d := ↑x0.toNat
+     e := ↑x0.toNat / ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      0 ≤ e ≤ 4294967295
+      e - f ≥ 0
+      0 ≤ d ≤ 4294967295
+      d - g ≥ 0
+      72 ≤ c ≤ 4294967295
+      c ≥ 1
+    where
+     c := ↑x1.toNat
+     d := ↑x2.toNat
+     e := ↑x0.toNat
+     f := ↑x0.toNat / ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      0 ≤ e ≤ 4294967295
+      e - f ≥ 0
+      0 ≤ d ≤ 4294967295
+      d - g ≥ 0
+      72 ≤ c ≤ 4294967295
+      c ≥ 1
+    where
+     c := ↑x1.toNat
+     d := ↑x2.toNat
+     e := ↑x0.toNat
+     f := ↑x0.toNat / ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      2 ≤ c ≤ 4294967295
+    where
+     c := ↑x2.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      0 ≤ e ≤ 4294967295
+      e - f ≥ 0
+      1 ≤ d ≤ 4294967295
+      d ≥ 1
+      2 ≤ c ≤ 4294967295
+      c - g ≥ 0
+    where
+     c := ↑x2.toNat
+     d := ↑x1.toNat
+     e := ↑x0.toNat
+     f := ↑x0.toNat / ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      0 ≤ e ≤ 4294967295
+      e - f ≥ 0
+      1 ≤ d ≤ 4294967295
+      d ≥ 1
+      2 ≤ c ≤ 4294967295
+      c - g ≥ 0
+    where
+     c := ↑x2.toNat
+     d := ↑x1.toNat
+     e := ↑x0.toNat
+     f := ↑x0.toNat / ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      4 ≤ c ≤ 4294967295
+    where
+     c := ↑x2.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      0 ≤ e ≤ 4294967295
+      e - f ≥ 0
+      1 ≤ d ≤ 4294967295
+      d ≥ 1
+      4 ≤ c ≤ 4294967295
+      c - g ≥ 0
+    where
+     c := ↑x2.toNat
+     d := ↑x1.toNat
+     e := ↑x0.toNat
+     f := ↑x0.toNat / ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      0 ≤ e ≤ 4294967295
+      e - f ≥ 0
+      1 ≤ d ≤ 4294967295
+      d ≥ 1
+      4 ≤ c ≤ 4294967295
+      c - g ≥ 0
+    where
+     c := ↑x2.toNat
+     d := ↑x1.toNat
+     e := ↑x0.toNat
+     f := ↑x0.toNat / ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      8 ≤ c ≤ 4294967295
+    where
+     c := ↑x2.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      0 ≤ e ≤ 4294967295
+      e - f ≥ 0
+      1 ≤ d ≤ 4294967295
+      d ≥ 1
+      8 ≤ c ≤ 4294967295
+      c - g ≥ 0
+    where
+     c := ↑x2.toNat
+     d := ↑x1.toNat
+     e := ↑x0.toNat
+     f := ↑x0.toNat / ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      0 ≤ e ≤ 4294967295
+      e - f ≥ 0
+      1 ≤ d ≤ 4294967295
+      d ≥ 1
+      8 ≤ c ≤ 4294967295
+      c - g ≥ 0
+    where
+     c := ↑x2.toNat
+     d := ↑x1.toNat
+     e := ↑x0.toNat
+     f := ↑x0.toNat / ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      16 ≤ c ≤ 4294967295
+    where
+     c := ↑x2.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      0 ≤ e ≤ 4294967295
+      e - f ≥ 0
+      1 ≤ d ≤ 4294967295
+      d ≥ 1
+      16 ≤ c ≤ 4294967295
+      c - g ≥ 0
+    where
+     c := ↑x2.toNat
+     d := ↑x1.toNat
+     e := ↑x0.toNat
+     f := ↑x0.toNat / ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      0 ≤ e ≤ 4294967295
+      e - f ≥ 0
+      1 ≤ d ≤ 4294967295
+      d ≥ 1
+      16 ≤ c ≤ 4294967295
+      c - g ≥ 0
+    where
+     c := ↑x2.toNat
+     d := ↑x1.toNat
+     e := ↑x0.toNat
+     f := ↑x0.toNat / ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ c ≤ 4294967279
+    where
+     c := ↑x2.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      0 ≤ e ≤ 4294967295
+      e - f ≥ 0
+      1 ≤ d ≤ 4294967295
+      d ≥ 1
+      0 ≤ c ≤ 4294967279
+      c - g ≥ 0
+    where
+     c := ↑x2.toNat
+     d := ↑x1.toNat
+     e := ↑x0.toNat
+     f := ↑x0.toNat / ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      0 ≤ e ≤ 4294967295
+      e - f ≥ 0
+      1 ≤ d ≤ 4294967295
+      d ≥ 1
+      0 ≤ c ≤ 4294967279
+      c - g ≥ 0
+    where
+     c := ↑x2.toNat
+     d := ↑x1.toNat
+     e := ↑x0.toNat
+     f := ↑x0.toNat / ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      24 ≤ c ≤ 4294967295
+    where
+     c := ↑x2.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      0 ≤ e ≤ 4294967295
+      e - f ≥ 0
+      1 ≤ d ≤ 4294967295
+      d ≥ 1
+      24 ≤ c ≤ 4294967295
+      c - g ≥ 0
+    where
+     c := ↑x2.toNat
+     d := ↑x1.toNat
+     e := ↑x0.toNat
+     f := ↑x0.toNat / ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      0 ≤ e ≤ 4294967295
+      e - f ≥ 0
+      1 ≤ d ≤ 4294967295
+      d ≥ 1
+      24 ≤ c ≤ 4294967295
+      c - g ≥ 0
+    where
+     c := ↑x2.toNat
+     d := ↑x1.toNat
+     e := ↑x0.toNat
+     f := ↑x0.toNat / ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      40 ≤ c ≤ 4294967295
+    where
+     c := ↑x2.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      0 ≤ e ≤ 4294967295
+      e - f ≥ 0
+      1 ≤ d ≤ 4294967295
+      d ≥ 1
+      40 ≤ c ≤ 4294967295
+      c - g ≥ 0
+    where
+     c := ↑x2.toNat
+     d := ↑x1.toNat
+     e := ↑x0.toNat
+     f := ↑x0.toNat / ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      0 ≤ e ≤ 4294967295
+      e - f ≥ 0
+      1 ≤ d ≤ 4294967295
+      d ≥ 1
+      40 ≤ c ≤ 4294967295
+      c - g ≥ 0
+    where
+     c := ↑x2.toNat
+     d := ↑x1.toNat
+     e := ↑x0.toNat
+     f := ↑x0.toNat / ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      72 ≤ c ≤ 4294967295
+    where
+     c := ↑x2.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      0 ≤ e ≤ 4294967295
+      e - f ≥ 0
+      1 ≤ d ≤ 4294967295
+      d ≥ 1
+      72 ≤ c ≤ 4294967295
+      c - g ≥ 0
+    where
+     c := ↑x2.toNat
+     d := ↑x1.toNat
+     e := ↑x0.toNat
+     f := ↑x0.toNat / ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      0 ≤ e ≤ 4294967295
+      e - f ≥ 0
+      1 ≤ d ≤ 4294967295
+      d ≥ 1
+      72 ≤ c ≤ 4294967295
+      c - g ≥ 0
+    where
+     c := ↑x2.toNat
+     d := ↑x1.toNat
+     e := ↑x0.toNat
+     f := ↑x0.toNat / ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      1024 ≤ i ≤ 536870911
+      0 ≤ f ≤ 4294967295
+      f - g ≥ 0
+      1 ≤ e ≤ 4294967295
+      e ≥ 1
+      0 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - d ≥ 0
+    where
+     c := ↑x2.toNat
+     d := ↑(x0 % x1).toNat
+     e := ↑x1.toNat
+     f := ↑x0.toNat
+     g := ↑x0.toNat / ↑x1.toNat
+     i := ↑(BitVec.toNat b + 8192) / 8
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      1024 ≤ i ≤ 536870911
+      0 ≤ f ≤ 4294967295
+      f - g ≥ 0
+      1 ≤ e ≤ 4294967295
+      e ≥ 1
+      0 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - d ≥ 0
+    where
+     c := ↑x2.toNat
+     d := ↑(x0 % x1).toNat
+     e := ↑x1.toNat
+     f := ↑x0.toNat
+     g := ↑x0.toNat / ↑x1.toNat
+     i := ↑(BitVec.toNat b + 8192) / 8
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ d ≤ 4294967295
+      d - e ≥ 0
+      1 ≤ c ≤ 4294967295
+      c ≥ 1
+    where
+     c := ↑x1.toNat
+     d := ↑x0.toNat
+     e := ↑x0.toNat / ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      0 ≤ e ≤ 4294967295
+      e - f ≥ 0
+      0 ≤ d ≤ 4294967295
+      d - g ≥ 0
+      1 ≤ c ≤ 4294967295
+      c ≥ 1
+    where
+     c := ↑x1.toNat
+     d := ↑x2.toNat
+     e := ↑x0.toNat
+     f := ↑x0.toNat / ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      0 ≤ e ≤ 4294967295
+      e - f ≥ 0
+      0 ≤ d ≤ 4294967295
+      d - g ≥ 0
+      1 ≤ c ≤ 4294967295
+      c ≥ 1
+    where
+     c := ↑x1.toNat
+     d := ↑x2.toNat
+     e := ↑x0.toNat
+     f := ↑x0.toNat / ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      1 ≤ e ≤ 4294967295
+      e ≥ 1
+      0 ≤ c ≤ 4294967295
+      c - d ≥ 0
+    where
+     c := ↑x0.toNat
+     d := ↑x0.toNat / ↑x1.toNat
+     e := ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      1 ≤ f ≤ 4294967295
+      f ≥ 1
+      0 ≤ e ≤ 4294967295
+      e - g ≥ 0
+      0 ≤ c ≤ 4294967295
+      c - d ≥ 0
+    where
+     c := ↑x0.toNat
+     d := ↑x0.toNat / ↑x1.toNat
+     e := ↑x2.toNat
+     f := ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      1 ≤ f ≤ 4294967295
+      f ≥ 1
+      0 ≤ e ≤ 4294967295
+      e - g ≥ 0
+      0 ≤ c ≤ 4294967295
+      c - d ≥ 0
+    where
+     c := ↑x0.toNat
+     d := ↑x0.toNat / ↑x1.toNat
+     e := ↑x2.toNat
+     f := ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ d ≤ 4294967295
+      d - e ≥ 0
+      1 ≤ c ≤ 4294967295
+    where
+     c := ↑x1.toNat
+     d := ↑x0.toNat
+     e := ↑x0.toNat / ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      0 ≤ e ≤ 4294967295
+      e - f ≥ 0
+      1 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - g ≥ 0
+    where
+     c := ↑x2.toNat
+     d := ↑x1.toNat
+     e := ↑x0.toNat
+     f := ↑x0.toNat / ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      0 ≤ e ≤ 4294967295
+      e - f ≥ 0
+      1 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - g ≥ 0
+    where
+     c := ↑x2.toNat
+     d := ↑x1.toNat
+     e := ↑x0.toNat
+     f := ↑x0.toNat / ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      f ≥ 0
+      e ≥ 1
+      0 ≤ d ≤ 4294967295
+      d - 2*f ≥ 1
+      d - f ≥ 0
+      1 ≤ c ≤ 4294967295
+      c - e ≥ 1
+    where
+     c := ↑x1.toNat
+     d := ↑x0.toNat
+     e := ↑x0.toNat % ↑x1.toNat
+     f := ↑x0.toNat / ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ i ≤ 4294967295
+      g ≥ 0
+      f ≥ 1
+      0 ≤ e ≤ 4294967295
+      e - 2*g ≥ 1
+      e - g ≥ 0
+      1 ≤ d ≤ 4294967295
+      d - f ≥ 1
+      0 ≤ c ≤ 4294967295
+      c - i ≥ 0
+    where
+     c := ↑x2.toNat
+     d := ↑x1.toNat
+     e := ↑x0.toNat
+     f := ↑x0.toNat % ↑x1.toNat
+     g := ↑x0.toNat / ↑x1.toNat
+     i := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ i ≤ 4294967295
+      g ≥ 0
+      f ≥ 1
+      0 ≤ e ≤ 4294967295
+      e - 2*g ≥ 1
+      e - g ≥ 0
+      1 ≤ d ≤ 4294967295
+      d - f ≥ 1
+      0 ≤ c ≤ 4294967295
+      c - i ≥ 0
+    where
+     c := ↑x2.toNat
+     d := ↑x1.toNat
+     e := ↑x0.toNat
+     f := ↑x0.toNat % ↑x1.toNat
+     g := ↑x0.toNat / ↑x1.toNat
+     i := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      1 ≤ e ≤ 4294967295
+      e ≥ 1
+      d ≥ 0
+      0 ≤ c ≤ 4294967295
+      c - 2*d ≥ 1
+      c - d ≥ 0
+    where
+     c := ↑x0.toNat
+     d := ↑x0.toNat / ↑x1.toNat
+     e := ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      1 ≤ f ≤ 4294967295
+      f ≥ 1
+      0 ≤ e ≤ 4294967295
+      e - g ≥ 0
+      d ≥ 0
+      0 ≤ c ≤ 4294967295
+      c - 2*d ≥ 1
+      c - d ≥ 0
+    where
+     c := ↑x0.toNat
+     d := ↑x0.toNat / ↑x1.toNat
+     e := ↑x2.toNat
+     f := ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      1 ≤ f ≤ 4294967295
+      f ≥ 1
+      0 ≤ e ≤ 4294967295
+      e - g ≥ 0
+      d ≥ 0
+      0 ≤ c ≤ 4294967295
+      c - 2*d ≥ 1
+      c - d ≥ 0
+    where
+     c := ↑x0.toNat
+     d := ↑x0.toNat / ↑x1.toNat
+     e := ↑x2.toNat
+     f := ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      1 ≤ e ≤ 4294967295
+      e ≥ 1
+      0 ≤ d ≤ 4294967295
+      c ≥ 0
+      c - d ≤ 0
+      2*c - d ≥ 0
+    where
+     c := ↑x0.toNat / ↑x1.toNat
+     d := ↑x0.toNat
+     e := ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      1 ≤ f ≤ 4294967295
+      f ≥ 1
+      0 ≤ e ≤ 4294967295
+      e - g ≥ 0
+      0 ≤ d ≤ 4294967295
+      c ≥ 0
+      c - d ≤ 0
+      2*c - d ≥ 0
+    where
+     c := ↑x0.toNat / ↑x1.toNat
+     d := ↑x0.toNat
+     e := ↑x2.toNat
+     f := ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      1 ≤ f ≤ 4294967295
+      f ≥ 1
+      0 ≤ e ≤ 4294967295
+      e - g ≥ 0
+      0 ≤ d ≤ 4294967295
+      c ≥ 0
+      c - d ≤ 0
+      2*c - d ≥ 0
+    where
+     c := ↑x0.toNat / ↑x1.toNat
+     d := ↑x0.toNat
+     e := ↑x2.toNat
+     f := ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ d ≤ 4294967295
+      d - e ≥ 0
+      1 ≤ c ≤ 4294967295
+      c ≥ 1
+    where
+     c := ↑x1.toNat
+     d := ↑x0.toNat
+     e := ↑x0.toNat / ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      0 ≤ e ≤ 4294967295
+      e - f ≥ 0
+      0 ≤ d ≤ 4294967295
+      d - g ≥ 0
+      1 ≤ c ≤ 4294967295
+      c ≥ 1
+    where
+     c := ↑x1.toNat
+     d := ↑x2.toNat
+     e := ↑x0.toNat
+     f := ↑x0.toNat / ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      0 ≤ e ≤ 4294967295
+      e - f ≥ 0
+      0 ≤ d ≤ 4294967295
+      d - g ≥ 0
+      1 ≤ c ≤ 4294967295
+      c ≥ 1
+    where
+     c := ↑x1.toNat
+     d := ↑x2.toNat
+     e := ↑x0.toNat
+     f := ↑x0.toNat / ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      1 ≤ e ≤ 4294967295
+      e ≥ 1
+      0 ≤ c ≤ 4294967295
+      c - d ≥ 0
+    where
+     c := ↑x0.toNat
+     d := ↑x0.toNat / ↑x1.toNat
+     e := ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      1 ≤ f ≤ 4294967295
+      f ≥ 1
+      0 ≤ e ≤ 4294967295
+      e - g ≥ 0
+      0 ≤ c ≤ 4294967295
+      c - d ≥ 0
+    where
+     c := ↑x0.toNat
+     d := ↑x0.toNat / ↑x1.toNat
+     e := ↑x2.toNat
+     f := ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      1 ≤ f ≤ 4294967295
+      f ≥ 1
+      0 ≤ e ≤ 4294967295
+      e - g ≥ 0
+      0 ≤ c ≤ 4294967295
+      c - d ≥ 0
+    where
+     c := ↑x0.toNat
+     d := ↑x0.toNat / ↑x1.toNat
+     e := ↑x2.toNat
+     f := ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      1 ≤ e ≤ 4294967295
+      e ≥ 1
+      d ≥ 0
+      0 ≤ c ≤ 4294967295
+      c - 2*d ≥ 1
+      c - d ≥ 0
+    where
+     c := ↑x0.toNat
+     d := ↑x0.toNat / ↑x1.toNat
+     e := ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      1 ≤ f ≤ 4294967295
+      f ≥ 1
+      0 ≤ e ≤ 4294967295
+      e - g ≥ 0
+      d ≥ 0
+      0 ≤ c ≤ 4294967295
+      c - 2*d ≥ 1
+      c - d ≥ 0
+    where
+     c := ↑x0.toNat
+     d := ↑x0.toNat / ↑x1.toNat
+     e := ↑x2.toNat
+     f := ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      1 ≤ f ≤ 4294967295
+      f ≥ 1
+      0 ≤ e ≤ 4294967295
+      e - g ≥ 0
+      d ≥ 0
+      0 ≤ c ≤ 4294967295
+      c - 2*d ≥ 1
+      c - d ≥ 0
+    where
+     c := ↑x0.toNat
+     d := ↑x0.toNat / ↑x1.toNat
+     e := ↑x2.toNat
+     f := ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      1 ≤ e ≤ 4294967295
+      e ≥ 1
+      0 ≤ d ≤ 4294967295
+      c ≥ 0
+      c - d ≤ 0
+      2*c - d ≥ 0
+    where
+     c := ↑x0.toNat / ↑x1.toNat
+     d := ↑x0.toNat
+     e := ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      1 ≤ f ≤ 4294967295
+      f ≥ 1
+      0 ≤ e ≤ 4294967295
+      e - g ≥ 0
+      0 ≤ d ≤ 4294967295
+      c ≥ 0
+      c - d ≤ 0
+      2*c - d ≥ 0
+    where
+     c := ↑x0.toNat / ↑x1.toNat
+     d := ↑x0.toNat
+     e := ↑x2.toNat
+     f := ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      1 ≤ f ≤ 4294967295
+      f ≥ 1
+      0 ≤ e ≤ 4294967295
+      e - g ≥ 0
+      0 ≤ d ≤ 4294967295
+      c ≥ 0
+      c - d ≤ 0
+      2*c - d ≥ 0
+    where
+     c := ↑x0.toNat / ↑x1.toNat
+     d := ↑x0.toNat
+     e := ↑x2.toNat
+     f := ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      e ≥ 0
+      0 ≤ d ≤ 4294967295
+      d - 2*e ≥ 1
+      d - e ≥ 0
+      1 ≤ c ≤ 4294967295
+      c ≥ 1
+    where
+     c := ↑x1.toNat
+     d := ↑x0.toNat
+     e := ↑x0.toNat / ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      f ≥ 0
+      0 ≤ e ≤ 4294967295
+      e - 2*f ≥ 1
+      e - f ≥ 0
+      0 ≤ d ≤ 4294967295
+      d - g ≥ 0
+      1 ≤ c ≤ 4294967295
+      c ≥ 1
+    where
+     c := ↑x1.toNat
+     d := ↑x2.toNat
+     e := ↑x0.toNat
+     f := ↑x0.toNat / ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      f ≥ 0
+      0 ≤ e ≤ 4294967295
+      e - 2*f ≥ 1
+      e - f ≥ 0
+      0 ≤ d ≤ 4294967295
+      d - g ≥ 0
+      1 ≤ c ≤ 4294967295
+      c ≥ 1
+    where
+     c := ↑x1.toNat
+     d := ↑x2.toNat
+     e := ↑x0.toNat
+     f := ↑x0.toNat / ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      1 ≤ e ≤ 4294967295
+      e ≥ 1
+      d ≥ 0
+      0 ≤ c ≤ 4294967295
+      c - 2*d ≥ 1
+      c - d ≥ 0
+    where
+     c := ↑x0.toNat
+     d := ↑x0.toNat / ↑x1.toNat
+     e := ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      1 ≤ f ≤ 4294967295
+      f ≥ 1
+      0 ≤ e ≤ 4294967295
+      e - g ≥ 0
+      d ≥ 0
+      0 ≤ c ≤ 4294967295
+      c - 2*d ≥ 1
+      c - d ≥ 0
+    where
+     c := ↑x0.toNat
+     d := ↑x0.toNat / ↑x1.toNat
+     e := ↑x2.toNat
+     f := ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      1 ≤ f ≤ 4294967295
+      f ≥ 1
+      0 ≤ e ≤ 4294967295
+      e - g ≥ 0
+      d ≥ 0
+      0 ≤ c ≤ 4294967295
+      c - 2*d ≥ 1
+      c - d ≥ 0
+    where
+     c := ↑x0.toNat
+     d := ↑x0.toNat / ↑x1.toNat
+     e := ↑x2.toNat
+     f := ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+scratch/t.lean:10:60: error: not solved: b : Word
+x0 x1 x2 : BitVec 32
+E : Env
+hE : E.Ok img [(b, 8192)]
+hb : (BitVec.toNat b + 8192) % 8 = 0
+hbd : BitVec.toNat b + 8192 < 2 ^ 32
+r2' : x2.toNat < 4294967296
+r1' : x1.toNat < 4294967296
+h1 : 0 < x1.toNat
+r0' : x0.toNat < 4294967296
+h : x0 % x1 ≤ x2
+⊢ x0.toNat % x1.toNat ≤ x2.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ f ≤ 4294967295
+      0 ≤ e ≤ 4294967295
+      1 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - f ≥ 0
+      a ≥ 0
+      a - c ≥ 1
+    where
+     a := ↑x0.toNat % ↑x1.toNat
+     c := ↑x2.toNat
+     d := ↑x1.toNat
+     e := ↑x0.toNat
+     f := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ f ≤ 4294967295
+      0 ≤ e ≤ 4294967295
+      1 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - f ≥ 0
+      a ≥ 0
+      a - c ≥ 1
+    where
+     a := ↑x0.toNat % ↑x1.toNat
+     c := ↑x2.toNat
+     d := ↑x1.toNat
+     e := ↑x0.toNat
+     f := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ e ≤ 4294967295
+      1 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - e ≥ 0
+      2 ≤ a ≤ 4294967295
+    where
+     a := ↑x0.toNat
+     c := ↑x2.toNat
+     d := ↑x1.toNat
+     e := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ e ≤ 4294967295
+      1 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - e ≥ 0
+      2 ≤ a ≤ 4294967295
+    where
+     a := ↑x0.toNat
+     c := ↑x2.toNat
+     d := ↑x1.toNat
+     e := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ e ≤ 4294967295
+      1 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - e ≥ 0
+      4 ≤ a ≤ 4294967295
+    where
+     a := ↑x0.toNat
+     c := ↑x2.toNat
+     d := ↑x1.toNat
+     e := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ e ≤ 4294967295
+      1 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - e ≥ 0
+      4 ≤ a ≤ 4294967295
+    where
+     a := ↑x0.toNat
+     c := ↑x2.toNat
+     d := ↑x1.toNat
+     e := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ e ≤ 4294967295
+      1 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - e ≥ 0
+      8 ≤ a ≤ 4294967295
+    where
+     a := ↑x0.toNat
+     c := ↑x2.toNat
+     d := ↑x1.toNat
+     e := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ e ≤ 4294967295
+      1 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - e ≥ 0
+      8 ≤ a ≤ 4294967295
+    where
+     a := ↑x0.toNat
+     c := ↑x2.toNat
+     d := ↑x1.toNat
+     e := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ e ≤ 4294967295
+      1 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - e ≥ 0
+      16 ≤ a ≤ 4294967295
+    where
+     a := ↑x0.toNat
+     c := ↑x2.toNat
+     d := ↑x1.toNat
+     e := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ e ≤ 4294967295
+      1 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - e ≥ 0
+      16 ≤ a ≤ 4294967295
+    where
+     a := ↑x0.toNat
+     c := ↑x2.toNat
+     d := ↑x1.toNat
+     e := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ e ≤ 4294967295
+      1 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - e ≥ 0
+      0 ≤ a ≤ 4294967279
+    where
+     a := ↑x0.toNat
+     c := ↑x2.toNat
+     d := ↑x1.toNat
+     e := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ e ≤ 4294967295
+      1 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - e ≥ 0
+      0 ≤ a ≤ 4294967279
+    where
+     a := ↑x0.toNat
+     c := ↑x2.toNat
+     d := ↑x1.toNat
+     e := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ e ≤ 4294967295
+      1 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - e ≥ 0
+      24 ≤ a ≤ 4294967295
+    where
+     a := ↑x0.toNat
+     c := ↑x2.toNat
+     d := ↑x1.toNat
+     e := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ e ≤ 4294967295
+      1 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - e ≥ 0
+      24 ≤ a ≤ 4294967295
+    where
+     a := ↑x0.toNat
+     c := ↑x2.toNat
+     d := ↑x1.toNat
+     e := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ e ≤ 4294967295
+      1 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - e ≥ 0
+      40 ≤ a ≤ 4294967295
+    where
+     a := ↑x0.toNat
+     c := ↑x2.toNat
+     d := ↑x1.toNat
+     e := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ e ≤ 4294967295
+      1 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - e ≥ 0
+      40 ≤ a ≤ 4294967295
+    where
+     a := ↑x0.toNat
+     c := ↑x2.toNat
+     d := ↑x1.toNat
+     e := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ e ≤ 4294967295
+      1 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - e ≥ 0
+      72 ≤ a ≤ 4294967295
+    where
+     a := ↑x0.toNat
+     c := ↑x2.toNat
+     d := ↑x1.toNat
+     e := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ e ≤ 4294967295
+      1 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - e ≥ 0
+      72 ≤ a ≤ 4294967295
+    where
+     a := ↑x0.toNat
+     c := ↑x2.toNat
+     d := ↑x1.toNat
+     e := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ e ≤ 4294967295
+      0 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - e ≥ 0
+      2 ≤ a ≤ 4294967295
+    where
+     a := ↑x1.toNat
+     c := ↑x2.toNat
+     d := ↑x0.toNat
+     e := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ e ≤ 4294967295
+      0 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - e ≥ 0
+      2 ≤ a ≤ 4294967295
+    where
+     a := ↑x1.toNat
+     c := ↑x2.toNat
+     d := ↑x0.toNat
+     e := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ e ≤ 4294967295
+      0 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - e ≥ 0
+      4 ≤ a ≤ 4294967295
+    where
+     a := ↑x1.toNat
+     c := ↑x2.toNat
+     d := ↑x0.toNat
+     e := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ e ≤ 4294967295
+      0 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - e ≥ 0
+      4 ≤ a ≤ 4294967295
+    where
+     a := ↑x1.toNat
+     c := ↑x2.toNat
+     d := ↑x0.toNat
+     e := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ e ≤ 4294967295
+      0 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - e ≥ 0
+      8 ≤ a ≤ 4294967295
+    where
+     a := ↑x1.toNat
+     c := ↑x2.toNat
+     d := ↑x0.toNat
+     e := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ e ≤ 4294967295
+      0 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - e ≥ 0
+      8 ≤ a ≤ 4294967295
+    where
+     a := ↑x1.toNat
+     c := ↑x2.toNat
+     d := ↑x0.toNat
+     e := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ e ≤ 4294967295
+      0 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - e ≥ 0
+      16 ≤ a ≤ 4294967295
+    where
+     a := ↑x1.toNat
+     c := ↑x2.toNat
+     d := ↑x0.toNat
+     e := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ e ≤ 4294967295
+      0 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - e ≥ 0
+      16 ≤ a ≤ 4294967295
+    where
+     a := ↑x1.toNat
+     c := ↑x2.toNat
+     d := ↑x0.toNat
+     e := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ e ≤ 4294967295
+      0 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - e ≥ 0
+      1 ≤ a ≤ 4294967279
+    where
+     a := ↑x1.toNat
+     c := ↑x2.toNat
+     d := ↑x0.toNat
+     e := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ e ≤ 4294967295
+      0 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - e ≥ 0
+      1 ≤ a ≤ 4294967279
+    where
+     a := ↑x1.toNat
+     c := ↑x2.toNat
+     d := ↑x0.toNat
+     e := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ e ≤ 4294967295
+      0 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - e ≥ 0
+      24 ≤ a ≤ 4294967295
+    where
+     a := ↑x1.toNat
+     c := ↑x2.toNat
+     d := ↑x0.toNat
+     e := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ e ≤ 4294967295
+      0 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - e ≥ 0
+      24 ≤ a ≤ 4294967295
+    where
+     a := ↑x1.toNat
+     c := ↑x2.toNat
+     d := ↑x0.toNat
+     e := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ e ≤ 4294967295
+      0 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - e ≥ 0
+      40 ≤ a ≤ 4294967295
+    where
+     a := ↑x1.toNat
+     c := ↑x2.toNat
+     d := ↑x0.toNat
+     e := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ e ≤ 4294967295
+      0 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - e ≥ 0
+      40 ≤ a ≤ 4294967295
+    where
+     a := ↑x1.toNat
+     c := ↑x2.toNat
+     d := ↑x0.toNat
+     e := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ e ≤ 4294967295
+      0 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - e ≥ 0
+      72 ≤ a ≤ 4294967295
+    where
+     a := ↑x1.toNat
+     c := ↑x2.toNat
+     d := ↑x0.toNat
+     e := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ e ≤ 4294967295
+      0 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - e ≥ 0
+      72 ≤ a ≤ 4294967295
+    where
+     a := ↑x1.toNat
+     c := ↑x2.toNat
+     d := ↑x0.toNat
+     e := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ e ≤ 4294967295
+      0 ≤ d ≤ 4294967295
+      1 ≤ c ≤ 4294967295
+      2 ≤ a ≤ 4294967295
+      a - e ≥ 0
+    where
+     a := ↑x2.toNat
+     c := ↑x1.toNat
+     d := ↑x0.toNat
+     e := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ e ≤ 4294967295
+      0 ≤ d ≤ 4294967295
+      1 ≤ c ≤ 4294967295
+      2 ≤ a ≤ 4294967295
+      a - e ≥ 0
+    where
+     a := ↑x2.toNat
+     c := ↑x1.toNat
+     d := ↑x0.toNat
+     e := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ e ≤ 4294967295
+      0 ≤ d ≤ 4294967295
+      1 ≤ c ≤ 4294967295
+      4 ≤ a ≤ 4294967295
+      a - e ≥ 0
+    where
+     a := ↑x2.toNat
+     c := ↑x1.toNat
+     d := ↑x0.toNat
+     e := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ e ≤ 4294967295
+      0 ≤ d ≤ 4294967295
+      1 ≤ c ≤ 4294967295
+      4 ≤ a ≤ 4294967295
+      a - e ≥ 0
+    where
+     a := ↑x2.toNat
+     c := ↑x1.toNat
+     d := ↑x0.toNat
+     e := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ e ≤ 4294967295
+      0 ≤ d ≤ 4294967295
+      1 ≤ c ≤ 4294967295
+      8 ≤ a ≤ 4294967295
+      a - e ≥ 0
+    where
+     a := ↑x2.toNat
+     c := ↑x1.toNat
+     d := ↑x0.toNat
+     e := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ e ≤ 4294967295
+      0 ≤ d ≤ 4294967295
+      1 ≤ c ≤ 4294967295
+      8 ≤ a ≤ 4294967295
+      a - e ≥ 0
+    where
+     a := ↑x2.toNat
+     c := ↑x1.toNat
+     d := ↑x0.toNat
+     e := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ e ≤ 4294967295
+      0 ≤ d ≤ 4294967295
+      1 ≤ c ≤ 4294967295
+      16 ≤ a ≤ 4294967295
+      a - e ≥ 0
+    where
+     a := ↑x2.toNat
+     c := ↑x1.toNat
+     d := ↑x0.toNat
+     e := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ e ≤ 4294967295
+      0 ≤ d ≤ 4294967295
+      1 ≤ c ≤ 4294967295
+      16 ≤ a ≤ 4294967295
+      a - e ≥ 0
+    where
+     a := ↑x2.toNat
+     c := ↑x1.toNat
+     d := ↑x0.toNat
+     e := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ e ≤ 4294967295
+      0 ≤ d ≤ 4294967295
+      1 ≤ c ≤ 4294967295
+      0 ≤ a ≤ 4294967279
+      a - e ≥ 0
+    where
+     a := ↑x2.toNat
+     c := ↑x1.toNat
+     d := ↑x0.toNat
+     e := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ e ≤ 4294967295
+      0 ≤ d ≤ 4294967295
+      1 ≤ c ≤ 4294967295
+      0 ≤ a ≤ 4294967279
+      a - e ≥ 0
+    where
+     a := ↑x2.toNat
+     c := ↑x1.toNat
+     d := ↑x0.toNat
+     e := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ e ≤ 4294967295
+      0 ≤ d ≤ 4294967295
+      1 ≤ c ≤ 4294967295
+      24 ≤ a ≤ 4294967295
+      a - e ≥ 0
+    where
+     a := ↑x2.toNat
+     c := ↑x1.toNat
+     d := ↑x0.toNat
+     e := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ e ≤ 4294967295
+      0 ≤ d ≤ 4294967295
+      1 ≤ c ≤ 4294967295
+      24 ≤ a ≤ 4294967295
+      a - e ≥ 0
+    where
+     a := ↑x2.toNat
+     c := ↑x1.toNat
+     d := ↑x0.toNat
+     e := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ e ≤ 4294967295
+      0 ≤ d ≤ 4294967295
+      1 ≤ c ≤ 4294967295
+      40 ≤ a ≤ 4294967295
+      a - e ≥ 0
+    where
+     a := ↑x2.toNat
+     c := ↑x1.toNat
+     d := ↑x0.toNat
+     e := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ e ≤ 4294967295
+      0 ≤ d ≤ 4294967295
+      1 ≤ c ≤ 4294967295
+      40 ≤ a ≤ 4294967295
+      a - e ≥ 0
+    where
+     a := ↑x2.toNat
+     c := ↑x1.toNat
+     d := ↑x0.toNat
+     e := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ e ≤ 4294967295
+      0 ≤ d ≤ 4294967295
+      1 ≤ c ≤ 4294967295
+      72 ≤ a ≤ 4294967295
+      a - e ≥ 0
+    where
+     a := ↑x2.toNat
+     c := ↑x1.toNat
+     d := ↑x0.toNat
+     e := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ e ≤ 4294967295
+      0 ≤ d ≤ 4294967295
+      1 ≤ c ≤ 4294967295
+      72 ≤ a ≤ 4294967295
+      a - e ≥ 0
+    where
+     a := ↑x2.toNat
+     c := ↑x1.toNat
+     d := ↑x0.toNat
+     e := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      1024 ≤ f ≤ 536870911
+      1 ≤ e ≤ 4294967295
+      0 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      0 ≤ a ≤ 4294967295
+      a - c ≥ 0
+    where
+     a := ↑x2.toNat
+     c := ↑(x0 % x1).toNat
+     d := ↑x0.toNat
+     e := ↑x1.toNat
+     f := ↑(BitVec.toNat b + 8192) / 8
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      1024 ≤ f ≤ 536870911
+      1 ≤ e ≤ 4294967295
+      0 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      0 ≤ a ≤ 4294967295
+      a - c ≥ 0
+    where
+     a := ↑x2.toNat
+     c := ↑(x0 % x1).toNat
+     d := ↑x0.toNat
+     e := ↑x1.toNat
+     f := ↑(BitVec.toNat b + 8192) / 8
+scratch/t.lean:13:96: error: not solved: case isTrue
+b : Word
+x0 x1 x2 : BitVec 32
+E : Env
+hE : E.Ok img [(b, 8192)]
+h✝ : x0 % x1 ≤ x2
+h : x2.toNat < x0.toNat % x1.toNat
+left✝¹ : x0.toNat % x1.toNat < x1.toNat
+left✝ : x0.toNat / x1.toNat ≤ x0.toNat
+right✝ : x0.toNat % x1.toNat = 0 ∨ 2 * (x0.toNat / x1.toNat) + 1 ≤ x0.toNat
+⊢ (x0 / x1).toNat = x0.toNat / x1.toNat + 1
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ i ≤ 4294967295
+      g ≥ 0
+      0 ≤ f ≤ 4294967295
+      f - 2*g ≥ 1
+      f - g ≥ 0
+      0 ≤ e ≤ 4294967295
+      0 ≤ d ≤ 4294967295
+      d - i ≥ 0
+      c ≥ 0
+      c - d ≥ 1
+      c - e ≤ -1
+    where
+     c := ↑x0.toNat % ↑x1.toNat
+     d := ↑x2.toNat
+     e := ↑x1.toNat
+     f := ↑x0.toNat
+     g := ↑x0.toNat / ↑x1.toNat
+     i := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ i ≤ 4294967295
+      g ≥ 0
+      0 ≤ f ≤ 4294967295
+      f - 2*g ≥ 1
+      f - g ≥ 0
+      0 ≤ e ≤ 4294967295
+      0 ≤ d ≤ 4294967295
+      d - i ≥ 0
+      c ≥ 0
+      c - d ≥ 1
+      c - e ≤ -1
+    where
+     c := ↑x0.toNat % ↑x1.toNat
+     d := ↑x2.toNat
+     e := ↑x1.toNat
+     f := ↑x0.toNat
+     g := ↑x0.toNat / ↑x1.toNat
+     i := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      0 ≤ e ≤ 4294967295
+      e - f ≥ 0
+      1 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c ≥ 0
+      c - g ≥ 0
+    where
+     c := ↑x2.toNat
+     d := ↑x1.toNat
+     e := ↑x0.toNat
+     f := ↑x0.toNat / ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      0 ≤ e ≤ 4294967295
+      e - f ≥ 0
+      1 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c ≥ 0
+      c - g ≥ 0
+    where
+     c := ↑x2.toNat
+     d := ↑x1.toNat
+     e := ↑x0.toNat
+     f := ↑x0.toNat / ↑x1.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      i ≥ 1
+      0 ≤ g ≤ 4294967295
+      0 ≤ f ≤ 4294967295
+      f - g ≥ 0
+      0 ≤ d ≤ 4294967295
+      d - e ≥ 0
+      0 ≤ c ≤ 4294967295
+      c ≥ 1
+    where
+     c := ↑x1.toNat
+     d := ↑x0.toNat
+     e := ↑x0.toNat / ↑x1.toNat
+     f := ↑x2.toNat
+     g := ↑(x0 % x1).toNat
+     i := ↑(if x2.toNat < x0.toNat % x1.toNat then 1 else 0)
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ i ≤ 4294967295
+      0 ≤ g ≤ 4294967295
+      g - i ≥ 0
+      f ≥ 0
+      0 ≤ e ≤ 4294967295
+      e - 2*f ≥ 1
+      e - f ≥ 0
+      d ≥ 0
+      d - g ≥ 1
+      0 ≤ c ≤ 4294967295
+      c - d ≥ 1
+    where
+     c := ↑x1.toNat
+     d := ↑x0.toNat % ↑x1.toNat
+     e := ↑x0.toNat
+     f := ↑x0.toNat / ↑x1.toNat
+     g := ↑x2.toNat
+     i := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ k ≤ 4294967295
+      0 ≤ j ≤ 4294967295
+      j - k ≥ 0
+      i ≥ 0
+      0 ≤ g ≤ 4294967296
+      g - j ≥ 1
+      0 ≤ f ≤ 4294967295
+      f - g ≥ 1
+      0 ≤ d ≤ 4294967295
+      -4294967296 ≤ d - 4294967296*e - g ≤ -1
+      d - 2*i ≥ 1
+      d - i ≥ 0
+      4294967296*c + d - 4294967296*e - g ≥ -4294967296
+    where
+     c := ↑(x1.toNat * (x0.toNat / x1.toNat)) / 4294967296
+     d := ↑x0.toNat
+     e := ↑(x0.toNat + (4294967296 - x0.toNat % x1.toNat)) / 4294967296
+     f := ↑x1.toNat
+     g := ↑x0.toNat % ↑x1.toNat
+     i := ↑x0.toNat / ↑x1.toNat
+     j := ↑x2.toNat
+     k := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ i ≤ 4294967295
+      0 ≤ g ≤ 4294967295
+      g - i ≥ 0
+      f ≥ 0
+      0 ≤ e ≤ 4294967295
+      e - 2*f ≥ 1
+      e - f ≥ 0
+      d ≥ 0
+      d - g ≥ 1
+      0 ≤ c ≤ 4294967295
+      c - d ≥ 1
+    where
+     c := ↑x1.toNat
+     d := ↑x0.toNat % ↑x1.toNat
+     e := ↑x0.toNat
+     f := ↑x0.toNat / ↑x1.toNat
+     g := ↑x2.toNat
+     i := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      g ≥ 0
+      0 ≤ f ≤ 4294967295
+      f - 2*g ≥ 1
+      f - g ≥ 0
+      0 ≤ e ≤ 4294967295
+      d ≥ 0
+      d - e ≤ -1
+      0 ≤ c ≤ 4294967295
+      0 ≤ a ≤ 4294967295
+      a - c ≥ 0
+      a - d ≤ -1
+    where
+     a := ↑x2.toNat
+     c := ↑(x0 % x1).toNat
+     d := ↑x0.toNat % ↑x1.toNat
+     e := ↑x1.toNat
+     f := ↑x0.toNat
+     g := ↑x0.toNat / ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      g ≥ 0
+      0 ≤ f ≤ 4294967295
+      f - 2*g ≥ 1
+      f - g ≥ 0
+      0 ≤ e ≤ 4294967295
+      d ≥ 0
+      d - e ≤ -1
+      0 ≤ c ≤ 4294967295
+      0 ≤ a ≤ 4294967295
+      a - c ≥ 0
+      a - d ≤ -1
+    where
+     a := ↑x2.toNat
+     c := ↑(x0 % x1).toNat
+     d := ↑x0.toNat % ↑x1.toNat
+     e := ↑x1.toNat
+     f := ↑x0.toNat
+     g := ↑x0.toNat / ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      j ≥ 0
+      0 ≤ i ≤ 4294967295
+      0 ≤ g ≤ 4294967296
+      g - i ≤ -1
+      0 ≤ f ≤ 4294967295
+      0 ≤ e ≤ 4294967295
+      e - f ≥ 0
+      e - g ≤ -1
+      0 ≤ c ≤ 4294967295
+      -4294967296 ≤ c - 4294967296*d - g ≤ -1
+      c - 2*j ≥ 1
+      c - j ≥ 0
+      4294967296*a + c - 4294967296*d - g ≥ -4294967296
+    where
+     a := ↑(x1.toNat * (x0.toNat / x1.toNat)) / 4294967296
+     c := ↑x0.toNat
+     d := ↑(x0.toNat + (4294967296 - x0.toNat % x1.toNat)) / 4294967296
+     e := ↑x2.toNat
+     f := ↑(x0 % x1).toNat
+     g := ↑x0.toNat % ↑x1.toNat
+     i := ↑x1.toNat
+     j := ↑x0.toNat / ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      0 ≤ f ≤ 4294967295
+      f - g ≥ 0
+      e ≥ 0
+      e - f ≥ 1
+      0 ≤ d ≤ 4294967295
+      d - e ≥ 1
+      c ≥ 0
+      0 ≤ a ≤ 4294967295
+      a - 2*c ≥ 1
+      a - c ≥ 0
+    where
+     a := ↑x0.toNat
+     c := ↑x0.toNat / ↑x1.toNat
+     d := ↑x1.toNat
+     e := ↑x0.toNat % ↑x1.toNat
+     f := ↑x2.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      0 ≤ f ≤ 4294967295
+      f - g ≥ 0
+      e ≥ 0
+      e - f ≥ 1
+      0 ≤ d ≤ 4294967295
+      d - e ≥ 1
+      c ≥ 0
+      0 ≤ a ≤ 4294967295
+      a - 2*c ≥ 1
+      a - c ≥ 0
+    where
+     a := ↑x0.toNat
+     c := ↑x0.toNat / ↑x1.toNat
+     d := ↑x1.toNat
+     e := ↑x0.toNat % ↑x1.toNat
+     f := ↑x2.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      g ≥ 0
+      0 ≤ f ≤ 4294967295
+      e ≥ 0
+      e - f ≤ -1
+      0 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - d ≥ 0
+      c - e ≤ -1
+      2 ≤ a ≤ 4294967295
+      a - 2*g ≥ 1
+      a - g ≥ 0
+    where
+     a := ↑x0.toNat
+     c := ↑x2.toNat
+     d := ↑(x0 % x1).toNat
+     e := ↑x0.toNat % ↑x1.toNat
+     f := ↑x1.toNat
+     g := ↑x0.toNat / ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      g ≥ 0
+      0 ≤ f ≤ 4294967295
+      e ≥ 0
+      e - f ≤ -1
+      0 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - d ≥ 0
+      c - e ≤ -1
+      2 ≤ a ≤ 4294967295
+      a - 2*g ≥ 1
+      a - g ≥ 0
+    where
+     a := ↑x0.toNat
+     c := ↑x2.toNat
+     d := ↑(x0 % x1).toNat
+     e := ↑x0.toNat % ↑x1.toNat
+     f := ↑x1.toNat
+     g := ↑x0.toNat / ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      g ≥ 0
+      0 ≤ f ≤ 4294967295
+      e ≥ 0
+      e - f ≤ -1
+      0 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - d ≥ 0
+      c - e ≤ -1
+      4 ≤ a ≤ 4294967295
+      a - 2*g ≥ 1
+      a - g ≥ 0
+    where
+     a := ↑x0.toNat
+     c := ↑x2.toNat
+     d := ↑(x0 % x1).toNat
+     e := ↑x0.toNat % ↑x1.toNat
+     f := ↑x1.toNat
+     g := ↑x0.toNat / ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      g ≥ 0
+      0 ≤ f ≤ 4294967295
+      e ≥ 0
+      e - f ≤ -1
+      0 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - d ≥ 0
+      c - e ≤ -1
+      4 ≤ a ≤ 4294967295
+      a - 2*g ≥ 1
+      a - g ≥ 0
+    where
+     a := ↑x0.toNat
+     c := ↑x2.toNat
+     d := ↑(x0 % x1).toNat
+     e := ↑x0.toNat % ↑x1.toNat
+     f := ↑x1.toNat
+     g := ↑x0.toNat / ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      g ≥ 0
+      0 ≤ f ≤ 4294967295
+      e ≥ 0
+      e - f ≤ -1
+      0 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - d ≥ 0
+      c - e ≤ -1
+      8 ≤ a ≤ 4294967295
+      a - 2*g ≥ 1
+      a - g ≥ 0
+    where
+     a := ↑x0.toNat
+     c := ↑x2.toNat
+     d := ↑(x0 % x1).toNat
+     e := ↑x0.toNat % ↑x1.toNat
+     f := ↑x1.toNat
+     g := ↑x0.toNat / ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      g ≥ 0
+      0 ≤ f ≤ 4294967295
+      e ≥ 0
+      e - f ≤ -1
+      0 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - d ≥ 0
+      c - e ≤ -1
+      8 ≤ a ≤ 4294967295
+      a - 2*g ≥ 1
+      a - g ≥ 0
+    where
+     a := ↑x0.toNat
+     c := ↑x2.toNat
+     d := ↑(x0 % x1).toNat
+     e := ↑x0.toNat % ↑x1.toNat
+     f := ↑x1.toNat
+     g := ↑x0.toNat / ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      g ≥ 0
+      0 ≤ f ≤ 4294967295
+      e ≥ 0
+      e - f ≤ -1
+      0 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - d ≥ 0
+      c - e ≤ -1
+      16 ≤ a ≤ 4294967295
+      a - 2*g ≥ 1
+      a - g ≥ 0
+    where
+     a := ↑x0.toNat
+     c := ↑x2.toNat
+     d := ↑(x0 % x1).toNat
+     e := ↑x0.toNat % ↑x1.toNat
+     f := ↑x1.toNat
+     g := ↑x0.toNat / ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      g ≥ 0
+      0 ≤ f ≤ 4294967295
+      e ≥ 0
+      e - f ≤ -1
+      0 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - d ≥ 0
+      c - e ≤ -1
+      16 ≤ a ≤ 4294967295
+      a - 2*g ≥ 1
+      a - g ≥ 0
+    where
+     a := ↑x0.toNat
+     c := ↑x2.toNat
+     d := ↑(x0 % x1).toNat
+     e := ↑x0.toNat % ↑x1.toNat
+     f := ↑x1.toNat
+     g := ↑x0.toNat / ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      g ≥ 0
+      0 ≤ f ≤ 4294967295
+      e ≥ 0
+      e - f ≤ -1
+      0 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - d ≥ 0
+      c - e ≤ -1
+      0 ≤ a ≤ 4294967279
+      a - 2*g ≥ 1
+      a - g ≥ 0
+    where
+     a := ↑x0.toNat
+     c := ↑x2.toNat
+     d := ↑(x0 % x1).toNat
+     e := ↑x0.toNat % ↑x1.toNat
+     f := ↑x1.toNat
+     g := ↑x0.toNat / ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      g ≥ 0
+      0 ≤ f ≤ 4294967295
+      e ≥ 0
+      e - f ≤ -1
+      0 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - d ≥ 0
+      c - e ≤ -1
+      0 ≤ a ≤ 4294967279
+      a - 2*g ≥ 1
+      a - g ≥ 0
+    where
+     a := ↑x0.toNat
+     c := ↑x2.toNat
+     d := ↑(x0 % x1).toNat
+     e := ↑x0.toNat % ↑x1.toNat
+     f := ↑x1.toNat
+     g := ↑x0.toNat / ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      g ≥ 0
+      0 ≤ f ≤ 4294967295
+      e ≥ 0
+      e - f ≤ -1
+      0 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - d ≥ 0
+      c - e ≤ -1
+      24 ≤ a ≤ 4294967295
+      a - 2*g ≥ 1
+      a - g ≥ 0
+    where
+     a := ↑x0.toNat
+     c := ↑x2.toNat
+     d := ↑(x0 % x1).toNat
+     e := ↑x0.toNat % ↑x1.toNat
+     f := ↑x1.toNat
+     g := ↑x0.toNat / ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      g ≥ 0
+      0 ≤ f ≤ 4294967295
+      e ≥ 0
+      e - f ≤ -1
+      0 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - d ≥ 0
+      c - e ≤ -1
+      24 ≤ a ≤ 4294967295
+      a - 2*g ≥ 1
+      a - g ≥ 0
+    where
+     a := ↑x0.toNat
+     c := ↑x2.toNat
+     d := ↑(x0 % x1).toNat
+     e := ↑x0.toNat % ↑x1.toNat
+     f := ↑x1.toNat
+     g := ↑x0.toNat / ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      g ≥ 0
+      0 ≤ f ≤ 4294967295
+      e ≥ 0
+      e - f ≤ -1
+      0 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - d ≥ 0
+      c - e ≤ -1
+      40 ≤ a ≤ 4294967295
+      a - 2*g ≥ 1
+      a - g ≥ 0
+    where
+     a := ↑x0.toNat
+     c := ↑x2.toNat
+     d := ↑(x0 % x1).toNat
+     e := ↑x0.toNat % ↑x1.toNat
+     f := ↑x1.toNat
+     g := ↑x0.toNat / ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      g ≥ 0
+      0 ≤ f ≤ 4294967295
+      e ≥ 0
+      e - f ≤ -1
+      0 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - d ≥ 0
+      c - e ≤ -1
+      40 ≤ a ≤ 4294967295
+      a - 2*g ≥ 1
+      a - g ≥ 0
+    where
+     a := ↑x0.toNat
+     c := ↑x2.toNat
+     d := ↑(x0 % x1).toNat
+     e := ↑x0.toNat % ↑x1.toNat
+     f := ↑x1.toNat
+     g := ↑x0.toNat / ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      g ≥ 0
+      0 ≤ f ≤ 4294967295
+      e ≥ 0
+      e - f ≤ -1
+      0 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - d ≥ 0
+      c - e ≤ -1
+      72 ≤ a ≤ 4294967295
+      a - 2*g ≥ 1
+      a - g ≥ 0
+    where
+     a := ↑x0.toNat
+     c := ↑x2.toNat
+     d := ↑(x0 % x1).toNat
+     e := ↑x0.toNat % ↑x1.toNat
+     f := ↑x1.toNat
+     g := ↑x0.toNat / ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      g ≥ 0
+      0 ≤ f ≤ 4294967295
+      e ≥ 0
+      e - f ≤ -1
+      0 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - d ≥ 0
+      c - e ≤ -1
+      72 ≤ a ≤ 4294967295
+      a - 2*g ≥ 1
+      a - g ≥ 0
+    where
+     a := ↑x0.toNat
+     c := ↑x2.toNat
+     d := ↑(x0 % x1).toNat
+     e := ↑x0.toNat % ↑x1.toNat
+     f := ↑x1.toNat
+     g := ↑x0.toNat / ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      g ≥ 0
+      0 ≤ f ≤ 4294967295
+      f - 2*g ≥ 1
+      f - g ≥ 0
+      e ≥ 0
+      0 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - d ≥ 0
+      c - e ≤ -1
+      2 ≤ a ≤ 4294967295
+      a - e ≥ 1
+    where
+     a := ↑x1.toNat
+     c := ↑x2.toNat
+     d := ↑(x0 % x1).toNat
+     e := ↑x0.toNat % ↑x1.toNat
+     f := ↑x0.toNat
+     g := ↑x0.toNat / ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      g ≥ 0
+      0 ≤ f ≤ 4294967295
+      f - 2*g ≥ 1
+      f - g ≥ 0
+      e ≥ 0
+      0 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - d ≥ 0
+      c - e ≤ -1
+      2 ≤ a ≤ 4294967295
+      a - e ≥ 1
+    where
+     a := ↑x1.toNat
+     c := ↑x2.toNat
+     d := ↑(x0 % x1).toNat
+     e := ↑x0.toNat % ↑x1.toNat
+     f := ↑x0.toNat
+     g := ↑x0.toNat / ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      g ≥ 0
+      0 ≤ f ≤ 4294967295
+      f - 2*g ≥ 1
+      f - g ≥ 0
+      e ≥ 0
+      0 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - d ≥ 0
+      c - e ≤ -1
+      4 ≤ a ≤ 4294967295
+      a - e ≥ 1
+    where
+     a := ↑x1.toNat
+     c := ↑x2.toNat
+     d := ↑(x0 % x1).toNat
+     e := ↑x0.toNat % ↑x1.toNat
+     f := ↑x0.toNat
+     g := ↑x0.toNat / ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      g ≥ 0
+      0 ≤ f ≤ 4294967295
+      f - 2*g ≥ 1
+      f - g ≥ 0
+      e ≥ 0
+      0 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - d ≥ 0
+      c - e ≤ -1
+      4 ≤ a ≤ 4294967295
+      a - e ≥ 1
+    where
+     a := ↑x1.toNat
+     c := ↑x2.toNat
+     d := ↑(x0 % x1).toNat
+     e := ↑x0.toNat % ↑x1.toNat
+     f := ↑x0.toNat
+     g := ↑x0.toNat / ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      g ≥ 0
+      0 ≤ f ≤ 4294967295
+      f - 2*g ≥ 1
+      f - g ≥ 0
+      e ≥ 0
+      0 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - d ≥ 0
+      c - e ≤ -1
+      8 ≤ a ≤ 4294967295
+      a - e ≥ 1
+    where
+     a := ↑x1.toNat
+     c := ↑x2.toNat
+     d := ↑(x0 % x1).toNat
+     e := ↑x0.toNat % ↑x1.toNat
+     f := ↑x0.toNat
+     g := ↑x0.toNat / ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      g ≥ 0
+      0 ≤ f ≤ 4294967295
+      f - 2*g ≥ 1
+      f - g ≥ 0
+      e ≥ 0
+      0 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - d ≥ 0
+      c - e ≤ -1
+      8 ≤ a ≤ 4294967295
+      a - e ≥ 1
+    where
+     a := ↑x1.toNat
+     c := ↑x2.toNat
+     d := ↑(x0 % x1).toNat
+     e := ↑x0.toNat % ↑x1.toNat
+     f := ↑x0.toNat
+     g := ↑x0.toNat / ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      g ≥ 0
+      0 ≤ f ≤ 4294967295
+      f - 2*g ≥ 1
+      f - g ≥ 0
+      e ≥ 0
+      0 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - d ≥ 0
+      c - e ≤ -1
+      16 ≤ a ≤ 4294967295
+      a - e ≥ 1
+    where
+     a := ↑x1.toNat
+     c := ↑x2.toNat
+     d := ↑(x0 % x1).toNat
+     e := ↑x0.toNat % ↑x1.toNat
+     f := ↑x0.toNat
+     g := ↑x0.toNat / ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      g ≥ 0
+      0 ≤ f ≤ 4294967295
+      f - 2*g ≥ 1
+      f - g ≥ 0
+      e ≥ 0
+      0 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - d ≥ 0
+      c - e ≤ -1
+      16 ≤ a ≤ 4294967295
+      a - e ≥ 1
+    where
+     a := ↑x1.toNat
+     c := ↑x2.toNat
+     d := ↑(x0 % x1).toNat
+     e := ↑x0.toNat % ↑x1.toNat
+     f := ↑x0.toNat
+     g := ↑x0.toNat / ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      g ≥ 0
+      0 ≤ f ≤ 4294967295
+      f - 2*g ≥ 1
+      f - g ≥ 0
+      e ≥ 0
+      0 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - d ≥ 0
+      c - e ≤ -1
+      0 ≤ a ≤ 4294967279
+      a - e ≥ 1
+    where
+     a := ↑x1.toNat
+     c := ↑x2.toNat
+     d := ↑(x0 % x1).toNat
+     e := ↑x0.toNat % ↑x1.toNat
+     f := ↑x0.toNat
+     g := ↑x0.toNat / ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      g ≥ 0
+      0 ≤ f ≤ 4294967295
+      f - 2*g ≥ 1
+      f - g ≥ 0
+      e ≥ 0
+      0 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - d ≥ 0
+      c - e ≤ -1
+      0 ≤ a ≤ 4294967279
+      a - e ≥ 1
+    where
+     a := ↑x1.toNat
+     c := ↑x2.toNat
+     d := ↑(x0 % x1).toNat
+     e := ↑x0.toNat % ↑x1.toNat
+     f := ↑x0.toNat
+     g := ↑x0.toNat / ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      g ≥ 0
+      0 ≤ f ≤ 4294967295
+      f - 2*g ≥ 1
+      f - g ≥ 0
+      e ≥ 0
+      0 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - d ≥ 0
+      c - e ≤ -1
+      24 ≤ a ≤ 4294967295
+      a - e ≥ 1
+    where
+     a := ↑x1.toNat
+     c := ↑x2.toNat
+     d := ↑(x0 % x1).toNat
+     e := ↑x0.toNat % ↑x1.toNat
+     f := ↑x0.toNat
+     g := ↑x0.toNat / ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      g ≥ 0
+      0 ≤ f ≤ 4294967295
+      f - 2*g ≥ 1
+      f - g ≥ 0
+      e ≥ 0
+      0 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - d ≥ 0
+      c - e ≤ -1
+      24 ≤ a ≤ 4294967295
+      a - e ≥ 1
+    where
+     a := ↑x1.toNat
+     c := ↑x2.toNat
+     d := ↑(x0 % x1).toNat
+     e := ↑x0.toNat % ↑x1.toNat
+     f := ↑x0.toNat
+     g := ↑x0.toNat / ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      g ≥ 0
+      0 ≤ f ≤ 4294967295
+      f - 2*g ≥ 1
+      f - g ≥ 0
+      e ≥ 0
+      0 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - d ≥ 0
+      c - e ≤ -1
+      40 ≤ a ≤ 4294967295
+      a - e ≥ 1
+    where
+     a := ↑x1.toNat
+     c := ↑x2.toNat
+     d := ↑(x0 % x1).toNat
+     e := ↑x0.toNat % ↑x1.toNat
+     f := ↑x0.toNat
+     g := ↑x0.toNat / ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      g ≥ 0
+      0 ≤ f ≤ 4294967295
+      f - 2*g ≥ 1
+      f - g ≥ 0
+      e ≥ 0
+      0 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - d ≥ 0
+      c - e ≤ -1
+      40 ≤ a ≤ 4294967295
+      a - e ≥ 1
+    where
+     a := ↑x1.toNat
+     c := ↑x2.toNat
+     d := ↑(x0 % x1).toNat
+     e := ↑x0.toNat % ↑x1.toNat
+     f := ↑x0.toNat
+     g := ↑x0.toNat / ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      g ≥ 0
+      0 ≤ f ≤ 4294967295
+      f - 2*g ≥ 1
+      f - g ≥ 0
+      e ≥ 0
+      0 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - d ≥ 0
+      c - e ≤ -1
+      72 ≤ a ≤ 4294967295
+      a - e ≥ 1
+    where
+     a := ↑x1.toNat
+     c := ↑x2.toNat
+     d := ↑(x0 % x1).toNat
+     e := ↑x0.toNat % ↑x1.toNat
+     f := ↑x0.toNat
+     g := ↑x0.toNat / ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      g ≥ 0
+      0 ≤ f ≤ 4294967295
+      f - 2*g ≥ 1
+      f - g ≥ 0
+      e ≥ 0
+      0 ≤ d ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - d ≥ 0
+      c - e ≤ -1
+      72 ≤ a ≤ 4294967295
+      a - e ≥ 1
+    where
+     a := ↑x1.toNat
+     c := ↑x2.toNat
+     d := ↑(x0 % x1).toNat
+     e := ↑x0.toNat % ↑x1.toNat
+     f := ↑x0.toNat
+     g := ↑x0.toNat / ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      0 ≤ f ≤ 4294967295
+      f - g ≥ 0
+      e ≥ 0
+      e - f ≥ 1
+      0 ≤ d ≤ 4294967295
+      d - e ≥ 1
+      c ≥ 0
+      0 ≤ a ≤ 4294967295
+      a - 2*c ≥ 1
+      a - c ≥ 0
+    where
+     a := ↑x0.toNat
+     c := ↑x0.toNat / ↑x1.toNat
+     d := ↑x1.toNat
+     e := ↑x0.toNat % ↑x1.toNat
+     f := ↑x2.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      0 ≤ f ≤ 4294967295
+      f - g ≥ 0
+      e ≥ 0
+      e - f ≥ 1
+      0 ≤ d ≤ 4294967295
+      d - e ≥ 1
+      c ≥ 0
+      0 ≤ a ≤ 4294967295
+      a - 2*c ≥ 1
+      a - c ≥ 0
+    where
+     a := ↑x0.toNat
+     c := ↑x0.toNat / ↑x1.toNat
+     d := ↑x1.toNat
+     e := ↑x0.toNat % ↑x1.toNat
+     f := ↑x2.toNat
+     g := ↑(x0 % x1).toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      f ≥ 0
+      f - g ≤ -1
+      0 ≤ e ≤ 4294967295
+      0 ≤ d ≤ 4294967295
+      d - e ≥ 0
+      d - f ≤ -1
+      c ≥ 0
+      0 ≤ a ≤ 4294967295
+      a - 2*c ≥ 1
+      a - c ≥ 0
+    where
+     a := ↑x0.toNat
+     c := ↑x0.toNat / ↑x1.toNat
+     d := ↑x2.toNat
+     e := ↑(x0 % x1).toNat
+     f := ↑x0.toNat % ↑x1.toNat
+     g := ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      f ≥ 0
+      f - g ≤ -1
+      0 ≤ e ≤ 4294967295
+      0 ≤ d ≤ 4294967295
+      d - e ≥ 0
+      d - f ≤ -1
+      c ≥ 0
+      0 ≤ a ≤ 4294967295
+      a - 2*c ≥ 1
+      a - c ≥ 0
+    where
+     a := ↑x0.toNat
+     c := ↑x0.toNat / ↑x1.toNat
+     d := ↑x2.toNat
+     e := ↑(x0 % x1).toNat
+     f := ↑x0.toNat % ↑x1.toNat
+     g := ↑x1.toNat
+1067202 value 0 x0.toNat % x1.toNat ≤ x2.toNat
+tt: mod x0.toNat % x1.toNat
+open: b : Word
+x0 x1 x2 : BitVec 32
+E : Env
+hE : E.Ok img [(b, 8192)]
+hb : (BitVec.toNat b + 8192) % 8 = 0
+hbd : BitVec.toNat b + 8192 < 2 ^ 32
+r2' : x2.toNat < 4294967296
+r1' : x1.toNat < 4294967296
+h1 : 0 < x1.toNat
+r0' : x0.toNat < 4294967296
+a :
+  x0.toNat % x1.toNat < x1.toNat ∧
+    x0.toNat / x1.toNat ≤ x0.toNat ∧ (x0.toNat % x1.toNat = 0 ∨ 2 * (x0.toNat / x1.toNat) + 1 ≤ x0.toNat)
+h : x0 % x1 ≤ x2
+⊢ x0.toNat % x1.toNat ≤ x2.toNat
+tt: too many input bits: (x0.umod x1).toNat
+tt: mod x0.toNat % x1.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x1.toNat
+1067613 value 0 x0.toNat % x1.toNat ≤ x2.toNat
+tt: mod x0.toNat % x1.toNat
+open: b : Word
+x0 x1 x2 : BitVec 32
+E : Env
+hE : E.Ok img [(b, 8192)]
+hb : (BitVec.toNat b + 8192) % 8 = 0
+hbd : BitVec.toNat b + 8192 < 2 ^ 32
+r2' : x2.toNat < 4294967296
+r1' : x1.toNat < 4294967296
+h1 : 0 < x1.toNat
+r0' : x0.toNat < 4294967296
+h : x0 % x1 ≤ x2
+⊢ x0.toNat % x1.toNat ≤ x2.toNat
+tt: too many input bits: (x0.umod x1).toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x1.toNat
+tt: too many input bits: x1.toNat
+1067793 value 0 (x0 / x1).toNat = x0.toNat / x1.toNat + if x2.toNat < x0.toNat % x1.toNat then 1 else 0
+tt: too many input bits: (x0.udiv x1).toNat
+open: b : Word
+x0 x1 x2 : BitVec 32
+E : Env
+hE : E.Ok img [(b, 8192)]
+a :
+  x0.toNat % x1.toNat < x1.toNat ∧
+    x0.toNat / x1.toNat ≤ x0.toNat ∧ (x0.toNat % x1.toNat = 0 ∨ 2 * (x0.toNat / x1.toNat) + 1 ≤ x0.toNat)
+h : x0 % x1 ≤ x2
+⊢ (x0 / x1).toNat = x0.toNat / x1.toNat + if x2.toNat < x0.toNat % x1.toNat then 1 else 0
+1067844 value 1 (x0 / x1).toNat = x0.toNat / x1.toNat + 1
+tt: too many input bits: (x0.udiv x1).toNat
+open: case isTrue
+b : Word
+x0 x1 x2 : BitVec 32
+E : Env
+hE : E.Ok img [(b, 8192)]
+h✝ : x0 % x1 ≤ x2
+h : x2.toNat < x0.toNat % x1.toNat
+left✝¹ : x0.toNat % x1.toNat < x1.toNat
+left✝ : x0.toNat / x1.toNat ≤ x0.toNat
+right✝ : x0.toNat % x1.toNat = 0 ∨ 2 * (x0.toNat / x1.toNat) + 1 ≤ x0.toNat
+⊢ (x0 / x1).toNat = x0.toNat / x1.toNat + 1
+tt: mod x0.toNat % x1.toNat
+tt: div x0.toNat / x1.toNat
+tt: mod x0.toNat % x1.toNat
+tt: too many input bits: x2.toNat
+tt: mod x0.toNat % x1.toNat
+tt: div x0.toNat / x1.toNat
+tt: mod x0.toNat % x1.toNat
+tt: too many input bits: x2.toNat
