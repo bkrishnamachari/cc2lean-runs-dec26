@@ -1,0 +1,13 @@
+{
+ "tool": "cortexm2lean",
+ "commit": "9d137ed3141842b205c76bd14059b276a212f23a",
+ "script": "scratch/all/run.sh",
+ "args": [
+  "water_plan_wrong",
+  "jam_shelf_wrong",
+  "kite_tail_wrong",
+  "hive_round_wrong"
+ ],
+ "build": true,
+ "minutes": 45
+}
