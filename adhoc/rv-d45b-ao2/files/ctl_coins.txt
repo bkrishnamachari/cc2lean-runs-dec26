@@ -1,0 +1,119 @@
+⚠ [20/31] Replayed RV2Lean.RoundMatch
+warning: RV2Lean/RoundMatch.lean:56:58: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [21/31] Replayed RV2Lean.ContractRounds
+warning: RV2Lean/ContractRounds.lean:31:21: This simp argument is unused:
+  Nat.testBit_two_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [c, hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Build completed successfully (31 jobs).
+rounds: ok
+== build/rounds/ctl_coins/out/ctl_coins.probe.log
+note 487195 steps 3 paths 0 omega 2: open branch at 131334, time 1, facts 0
+note 487196 steps 3 paths 0 omega 2: plan for the loop at 131332, asked at 131334
+note 487197 steps 5 paths 0 omega 4: open branch at 131334, time 1, facts 0, trial
+note 487203 steps 7 paths 0 omega 6: open branch at 131334, time 1, facts 0, trial
+note 487229 steps 9 paths 0 omega 11: open branch at 131334, time 1, facts 0, trial
+note 487235 steps 11 paths 0 omega 14: open branch at 131334, time 1, facts 0, trial
+note 487237 steps 3 paths 0 omega 15: plan none
+note 487240 steps 5 paths 0 omega 17: plan for the loop at 131332, asked at 131334
+note 487240 steps 5 paths 0 omega 17: open branch at 131334, time 2, facts 1
+note 487241 steps 7 paths 0 omega 19: open branch at 131334, time 1, facts 0, trial
+note 487246 steps 9 paths 0 omega 21: open branch at 131334, time 1, facts 0, trial
+note 487265 steps 11 paths 0 omega 26: open branch at 131334, time 1, facts 0, trial
+note 487272 steps 13 paths 0 omega 29: open branch at 131334, time 1, facts 0, trial
+note 487274 steps 5 paths 0 omega 30: plan none
+note 487278 steps 7 paths 0 omega 32: plan for the loop at 131332, asked at 131334
+note 487278 steps 7 paths 0 omega 32: open branch at 131334, time 3, facts 2
+note 487279 steps 9 paths 0 omega 34: open branch at 131334, time 1, facts 0, trial
+note 487283 steps 11 paths 0 omega 36: open branch at 131334, time 1, facts 0, trial
+note 487303 steps 13 paths 0 omega 41: open branch at 131334, time 1, facts 0, trial
+note 487309 steps 15 paths 0 omega 44: open branch at 131334, time 1, facts 0, trial
+note 487311 steps 7 paths 0 omega 45: plan none
+note 487316 steps 9 paths 0 omega 47: plan for the loop at 131332, asked at 131334
+note 487316 steps 9 paths 0 omega 47: open branch at 131334, time 4, facts 3
+note 487317 steps 11 paths 0 omega 49: open branch at 131334, time 1, facts 0, trial
+note 487322 steps 13 paths 0 omega 51: open branch at 131334, time 1, facts 0, trial
+note 487342 steps 15 paths 0 omega 56: open branch at 131334, time 1, facts 0, trial
+note 487348 steps 17 paths 0 omega 59: open branch at 131334, time 1, facts 0, trial
+note 487350 steps 9 paths 0 omega 60: plan none
+note 487356 steps 11 paths 0 omega 62: open branch at 131334, time 5, facts 4
+note 487363 steps 13 paths 0 omega 64: open branch at 131334, time 6, facts 5
+note 487371 steps 15 paths 0 omega 66: open branch at 131334, time 7, facts 6
+note 487380 steps 17 paths 0 omega 68: open branch at 131334, time 8, facts 7
+note 487391 steps 19 paths 0 omega 70: open branch at 131334, time 9, facts 8
+note 487403 steps 21 paths 0 omega 72: open branch at 131334, time 10, facts 9
+note 487416 steps 23 paths 0 omega 74: open branch at 131334, time 11, facts 10
+note 487432 steps 25 paths 0 omega 76: open branch at 131334, time 12, facts 11
+note 487448 steps 27 paths 0 omega 78: open branch at 131334, time 13, facts 12
+note 487467 steps 29 paths 0 omega 80: open branch at 131334, time 14, facts 13
+note 487488 steps 31 paths 0 omega 82: open branch at 131334, time 15, facts 14
+note 487511 steps 33 paths 0 omega 84: open branch at 131334, time 16, facts 15
+note 487536 steps 35 paths 0 omega 86: open branch at 131334, time 17, facts 16
+note 487565 steps 37 paths 0 omega 88: open branch at 131334, time 18, facts 17
+note 487597 steps 39 paths 0 omega 90: open branch at 131334, time 19, facts 18
+note 487632 steps 41 paths 0 omega 92: open branch at 131334, time 20, facts 19
+note 487672 steps 43 paths 0 omega 94: open branch at 131334, time 21, facts 20
+note 487716 steps 45 paths 0 omega 96: open branch at 131334, time 22, facts 21
+note 487765 steps 47 paths 0 omega 98: open branch at 131334, time 23, facts 22
+note 487818 steps 49 paths 0 omega 100: open branch at 131334, time 24, facts 23
+note 487878 steps 51 paths 0 omega 102: open branch at 131334, time 25, facts 24
+note 487943 steps 53 paths 0 omega 104: open branch at 131334, time 26, facts 25
+note 488014 steps 55 paths 0 omega 106: open branch at 131334, time 27, facts 26
+note 488093 steps 57 paths 0 omega 108: open branch at 131334, time 28, facts 27
+note 488181 steps 59 paths 0 omega 110: open branch at 131334, time 29, facts 28
+note 488276 steps 61 paths 0 omega 112: open branch at 131334, time 30, facts 29
+note 488380 steps 63 paths 0 omega 114: open branch at 131334, time 31, facts 30
+note 488495 steps 65 paths 0 omega 116: open branch at 131334, time 32, facts 31
+note 488620 steps 67 paths 0 omega 118: open branch at 131334, time 33, facts 32
+note 488758 steps 69 paths 0 omega 120: open branch at 131334, time 34, facts 33
+note 488908 steps 71 paths 0 omega 122: open branch at 131334, time 35, facts 34
+note 489071 steps 73 paths 0 omega 124: open branch at 131334, time 36, facts 35
+note 489249 steps 75 paths 0 omega 126: open branch at 131334, time 37, facts 36
+note 489441 steps 77 paths 0 omega 128: open branch at 131334, time 38, facts 37
+note 489649 steps 79 paths 0 omega 130: open branch at 131334, time 39, facts 38
+note 489879 steps 81 paths 0 omega 132: open branch at 131334, time 40, facts 39
+note 490125 steps 83 paths 0 omega 134: open branch at 131334, time 41, facts 40
+note 490392 steps 85 paths 0 omega 136: open branch at 131334, time 42, facts 41
+note 490680 steps 87 paths 0 omega 138: open branch at 131334, time 43, facts 42
+note 490994 steps 89 paths 0 omega 140: open branch at 131334, time 44, facts 43
+note 491331 steps 91 paths 0 omega 142: open branch at 131334, time 45, facts 44
+note 491693 steps 93 paths 0 omega 144: open branch at 131334, time 46, facts 45
+note 492087 steps 95 paths 0 omega 146: open branch at 131334, time 47, facts 46
+note 492507 steps 97 paths 0 omega 148: open branch at 131334, time 48, facts 47
+note 492962 steps 99 paths 0 omega 150: open branch at 131334, time 49, facts 48
+note 493446 steps 101 paths 0 omega 152: open branch at 131334, time 50, facts 49
+note 493968 steps 103 paths 0 omega 154: open branch at 131334, time 51, facts 50
+note 494529 steps 105 paths 0 omega 156: open branch at 131334, time 52, facts 51
+note 495131 steps 107 paths 0 omega 158: open branch at 131334, time 53, facts 52
+note 495772 steps 109 paths 0 omega 160: open branch at 131334, time 54, facts 53
+note 496456 steps 111 paths 0 omega 162: open branch at 131334, time 55, facts 54
+note 497194 steps 113 paths 0 omega 164: open branch at 131334, time 56, facts 55
+note 497979 steps 115 paths 0 omega 166: open branch at 131334, time 57, facts 56
+note 498817 steps 117 paths 0 omega 168: open branch at 131334, time 58, facts 57
+note 499706 steps 119 paths 0 omega 170: open branch at 131334, time 59, facts 58
+note 500657 steps 121 paths 0 omega 172: open branch at 131334, time 60, facts 59
+note 501668 steps 123 paths 0 omega 174: open branch at 131334, time 61, facts 60
+note 502735 steps 125 paths 0 omega 176: open branch at 131334, time 62, facts 61
+note 503876 steps 127 paths 0 omega 178: open branch at 131334, time 63, facts 62
+note 505082 steps 129 paths 0 omega 180: open branch at 131334, time 64, facts 63
+note 506362 steps 131 paths 0 omega 182: open branch at 131334, time 65, facts 64
+note 507718 steps 133 paths 0 omega 184: open branch at 131334, time 66, facts 65
+note 509147 steps 135 paths 0 omega 186: open branch at 131334, time 67, facts 66
+note 510675 steps 137 paths 0 omega 188: open branch at 131334, time 68, facts 67
+note 512269 steps 139 paths 0 omega 190: open branch at 131334, time 69, facts 68
+note 513949 steps 141 paths 0 omega 192: open branch at 131334, time 70, facts 69
+note 515718 steps 143 paths 0 omega 194: open branch at 131334, time 71, facts 70
+note 517579 steps 145 paths 0 omega 196: open branch at 131334, time 72, facts 71
+note 519550 steps 147 paths 0 omega 198: open branch at 131334, time 73, facts 72
+note 521625 steps 149 paths 0 omega 200: open branch at 131334, time 74, facts 73
+note 523824 steps 151 paths 0 omega 202: open branch at 131334, time 75, facts 74
+note 526153 steps 153 paths 0 omega 204: open branch at 131334, time 76, facts 75
+== build/rounds/ctl_coins/out/*.rounds.log

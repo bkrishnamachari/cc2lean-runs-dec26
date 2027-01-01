@@ -1,0 +1,35 @@
+⚠ [20/31] Replayed RV2Lean.RoundMatch
+warning: RV2Lean/RoundMatch.lean:56:58: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [21/31] Replayed RV2Lean.ContractRounds
+warning: RV2Lean/ContractRounds.lean:31:21: This simp argument is unused:
+  Nat.testBit_two_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [c, hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Build completed successfully (31 jobs).
+rounds: ok
+== build/rounds/wrong_pond_late/out/pond_days.probe.log
+note 608939 steps 2 paths 0 omega 2: open branch at 131172, time 1, facts 0
+note 608945 steps 6 paths 0 omega 4: open branch at 131196, time 1, facts 1
+note 608946 steps 7 paths 0 omega 4: end of a path at 131182, facts 2, names 0
+note 608983 steps 23 paths 1 omega 8: open branch at 131252, time 1, facts 2
+note 608983 steps 23 paths 1 omega 8: plan for the loop at 131210, asked at 131252
+note 609008 steps 35 paths 1 omega 10: open branch at 131252, time 1, facts 2, trial
+note 609055 steps 38 paths 1 omega 12: open branch at 131272, time 1, facts 3, trial
+note 609111 steps 55 paths 1 omega 15: open branch at 131252, time 1, facts 2, trial
+note 609184 steps 58 paths 1 omega 17: open branch at 131272, time 1, facts 3, trial
+note 609207 steps 63 paths 1 omega 19: open branch at 131272, time 1, facts 3, trial
+note 609236 steps 23 paths 1 omega 20: plan none
+note 609281 steps 26 paths 1 omega 23: plan for the loop at 131210, asked at 131272
+note 609281 steps 26 paths 1 omega 23: open branch at 131272, time 1, facts 4
+note 609306 steps 38 paths 1 omega 25: open branch at 131252, time 1, facts 2, trial
+note 609349 steps 41 paths 1 omega 27: open branch at 131272, time 1, facts 3, trial
+note 609403 steps 58 paths 1 omega 30: open branch at 131252, time 1, facts 2, trial
+== build/rounds/wrong_pond_late/out/*.rounds.log
