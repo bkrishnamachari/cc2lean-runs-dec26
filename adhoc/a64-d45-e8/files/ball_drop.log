@@ -1,0 +1,785 @@
+288002 pc 268435456 steps 0
+288014 pc 268435460 steps 1
+288018 pc 268435464 steps 2
+288132 pc 268435468 steps 3
+288133 pc 268435480 steps 3
+288135 pc 0 steps 4
+288138 pc 268435472 steps 4
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b
+288148 pc 268435476 steps 5
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+x0 x1 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 u1 : BitVec 32
+hbd : BitVec.toNat b + 8192 < 2 ^ 64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+hpre :
+  2147483648 ≤ x0.toNat ∨
+    2147483648 ≤ (x0.toNat + x1.toNat + 4294967286) % 4294967296 ∨
+      2147483648 ≤
+          ((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 + 4294967286) %
+            4294967296 ∨
+        2147483648 ≤
+            (((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 + 4294967286) %
+                    4294967296 +
+                  (x1.toNat + 4294967286 + 4294967286) % 4294967296 +
+                4294967286) %
+              4294967296 ∨
+          2147483648 ≤
+              ((((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 + 4294967286) %
+                            4294967296 +
+                          (x1.toNat + 4294967286 + 4294967286) % 4294967296 +
+                        4294967286) %
+                      4294967296 +
+                    (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                  4294967286) %
+                4294967296 ∨
+            2147483648 ≤
+                (((((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 +
+                                      4294967286) %
+                                    4294967296 +
+                                  (x1.toNat + 4294967286 + 4294967286) % 4294967296 +
+                                4294967286) %
+                              4294967296 +
+                            (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                          4294967286) %
+                        4294967296 +
+                      (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                    4294967286) %
+                  4294967296 ∨
+              2147483648 ≤
+                  ((((((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 +
+                                              4294967286) %
+                                            4294967296 +
+                                          (x1.toNat + 4294967286 + 4294967286) % 4294967296 +
+                                        4294967286) %
+                                      4294967296 +
+                                    (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                                  4294967286) %
+                                4294967296 +
+                              (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                            4294967286) %
+                          4294967296 +
+                        (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                      4294967286) %
+                    4294967296 ∨
+                2147483648 ≤
+                  (((((((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 +
+                                                    4294967286) %
+                                                  4294967296 +
+                                                (x1.toNat + 4294967286 + 4294967286) % 4294967296 +
+                                              4294967286) %
+                                            4294967296 +
+                                          (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                                        4294967286) %
+                                      4294967296 +
+                                    (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                                  4294967286) %
+                                4294967296 +
+                              (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                            4294967286) %
+                          4294967296 +
+                        (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286 + 4294967286 + 4294967286) %
+                          4294967296 +
+                      4294967286) %
+                    4294967296
+h : x0.toNat / 2147483648 % 2 = 1
+⊢ ball_drop.contract.post { scalars := [BitVec.setWidth 64 x0, BitVec.setWidth 64 x1], regions := [] }
+      { ret := BitVec.setWidth 64 x1, regions := [] } =
+    true
+288289 value 0 x1.toNat =   (if 2147483648 ≤ x0.toNat then (x0.toNat, x1.toNat)     else       if 2147483648 ≤ (x0.toNat + x1.toNat + 4294967286) % 4294967296 then         ((x
+288357 pc 268435480 steps 6
+288361 pc 0 steps 7
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+288388 value 0 x1.toNat = x1.toNat
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+x0 x1 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 u1 : BitVec 32
+hbd : BitVec.toNat b + 8192 < 2 ^ 64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+hpre :
+  2147483648 ≤ x0.toNat ∨
+    2147483648 ≤ (x0.toNat + x1.toNat + 4294967286) % 4294967296 ∨
+      2147483648 ≤
+          ((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 + 4294967286) %
+            4294967296 ∨
+        2147483648 ≤
+            (((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 + 4294967286) %
+                    4294967296 +
+                  (x1.toNat + 4294967286 + 4294967286) % 4294967296 +
+                4294967286) %
+              4294967296 ∨
+          2147483648 ≤
+              ((((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 + 4294967286) %
+                            4294967296 +
+                          (x1.toNat + 4294967286 + 4294967286) % 4294967296 +
+                        4294967286) %
+                      4294967296 +
+                    (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                  4294967286) %
+                4294967296 ∨
+            2147483648 ≤
+                (((((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 +
+                                      4294967286) %
+                                    4294967296 +
+                                  (x1.toNat + 4294967286 + 4294967286) % 4294967296 +
+                                4294967286) %
+                              4294967296 +
+                            (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                          4294967286) %
+                        4294967296 +
+                      (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                    4294967286) %
+                  4294967296 ∨
+              2147483648 ≤
+                  ((((((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 +
+                                              4294967286) %
+                                            4294967296 +
+                                          (x1.toNat + 4294967286 + 4294967286) % 4294967296 +
+                                        4294967286) %
+                                      4294967296 +
+                                    (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                                  4294967286) %
+                                4294967296 +
+                              (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                            4294967286) %
+                          4294967296 +
+                        (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                      4294967286) %
+                    4294967296 ∨
+                2147483648 ≤
+                  (((((((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 +
+                                                    4294967286) %
+                                                  4294967296 +
+                                                (x1.toNat + 4294967286 + 4294967286) % 4294967296 +
+                                              4294967286) %
+                                            4294967296 +
+                                          (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                                        4294967286) %
+                                      4294967296 +
+                                    (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                                  4294967286) %
+                                4294967296 +
+                              (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                            4294967286) %
+                          4294967296 +
+                        (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286 + 4294967286 + 4294967286) %
+                          4294967296 +
+                      4294967286) %
+                    4294967296
+h✝ : ¬x0.toNat / 2147483648 % 2 = 1
+h : ¬(x0 + x1 + 4294967286#32).msb = false
+⊢ ball_drop.contract.post { scalars := [BitVec.setWidth 64 x0, BitVec.setWidth 64 x1], regions := [] }
+      { ret := BitVec.setWidth 64 (x1 + 4294967286#32), regions := [] } =
+    true
+288563 value 0 (x1 + 4294967286#32).toNat =   (if 2147483648 ≤ x0.toNat then (x0.toNat, x1.toNat)     else       if 2147483648 ≤ (x0.toNat + x1.toNat + 4294967286) % 429496729
+288689 value 0 (x1 + 4294967286#32).toNat =   (if 2147483648 ≤ (x0.toNat + x1.toNat + 4294967286) % 4294967296 then       ((x0.toNat + x1.toNat + 4294967286) % 4294967296, (x1
+288814 value 0 (x1 + 4294967286#32).toNat = (x1.toNat + 4294967286) % 4294967296
+tt: too many input bits: x1.toNat
+tt: too many input bits: x1.toNat
+omega 7277 ms ¬(x1 + BitVec.setWidth 32 t8 - 10#32 * BitVec.setWidth 32 i + 4294967276#32).msb = false
+328726 pc 268435456 steps 0
+328737 pc 268435460 steps 1
+328792 rounds: 38 inputs, 43 words, 40 values
+328829 rounds: condition 2147483648 ≤ x0.toNat: none
+328831 rounds: premise of size 107 now 177
+328832 pc 268435464 steps 2
+328886 rounds: arrival 0, 0 names
+328887 pc 268435468 steps 3
+328888 pc 268435480 steps 3
+328889 pc 0 steps 4
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+328894 pc 268435472 steps 4
+tt: too many input bits: BitVec.toNat b
+rounds: name n := x0 + x1 + 4294967286#32
+328929 rounds: 39 inputs, 53 words, 43 values
+328934 rounds: 38 inputs, 40 words, 38 values
+328949 rounds: condition 2147483648 ≤ x0.toNat: (some false)
+328952 rounds: number x0.toNat + x1.toNat: (some false)
+328954 rounds: number x0.toNat + x1.toNat: (some false)
+328955 rounds: number x0.toNat + x1.toNat + 4294967296: (some false)
+328956 rounds: number x0.toNat + x1.toNat + 4294967296: (some false)
+328957 rounds: number x0.toNat + x1.toNat + 4294967296 - 10: (some false)
+328960 rounds: number x0.toNat + x1.toNat + 4294967286: (some false)
+328961 rounds: number (x0.toNat + x1.toNat + 4294967286) % 4294967296: (some true)
+328966 rounds: condition 2147483648 ≤ x0.toNat: (some true)
+328969 rounds: conclusion of size 149 now 1, 0 words
+329009 rounds: proved: ∀ (x0 x1 n : BitVec 32),   Arm64.Prove.Held (n = x0 + x1 + 4294967286#32) → (x0.toNat + x1.toNat + 4294967286) % 4294967296 = n.toNat
+329013 rounds: number x1.toNat + 4294967296: (some false)
+329014 rounds: number x1.toNat + 4294967296: (some false)
+329014 rounds: number x1.toNat + 4294967296 - 10: (some false)
+329016 rounds: number x1.toNat + 4294967286: (some false)
+329017 rounds: number (x1.toNat + 4294967286) % 4294967296: (some true)
+329051 rounds: proved: ∀ (x1 : BitVec 32),   (x1.toNat + 4294967286) % 4294967296 = (BitVec.setWidth 32 (BitVec.setWidth 64 (x1 + 4294967286#32))).toNat
+329183 rounds: condition 2147483648 ≤ n.toNat: none
+329183 rounds: premise of size 177 now 181
+329185 pc 268435476 steps 5
+329240 rounds: arrival 1, 1 names
+329241 pc 268435480 steps 6
+329241 pc 268435468 steps 6
+329243 pc 0 steps 7
+tt: too many input bits: n.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b
+329247 pc 268435472 steps 7
+rounds: name n := x1 + n✝ + 4294967276#32
+329285 rounds: 40 inputs, 56 words, 45 values
+329288 rounds: 39 inputs, 45 words, 41 values
+329288 rounds: number x0.toNat + x1.toNat: (some false)
+329289 rounds: number x0.toNat + x1.toNat: (some false)
+329290 rounds: number x0.toNat + x1.toNat + 4294967296: (some false)
+329292 rounds: number x0.toNat + x1.toNat + 4294967296: (some false)
+329293 rounds: number x0.toNat + x1.toNat + 4294967296 - 10: (some false)
+329295 rounds: number x0.toNat + x1.toNat + 4294967286: (some false)
+329296 rounds: number (x0.toNat + x1.toNat + 4294967286) % 4294967296: (some true)
+329298 rounds: number x1.toNat + 4294967296: (some false)
+329299 rounds: number x1.toNat + 4294967296: (some false)
+329300 rounds: number x1.toNat + 4294967296 - 10: (some false)
+329301 rounds: number x1.toNat + 4294967286: (some false)
+329302 rounds: number (x1.toNat + 4294967286) % 4294967296: (some false)
+329304 rounds: number (x1.toNat + 4294967286) % 4294967296: (some false)
+329309 rounds: condition 2147483648 ≤ x0.toNat: (some false)
+329312 rounds: number x0.toNat + x1.toNat: (some false)
+329313 rounds: number x0.toNat + x1.toNat: (some false)
+329314 rounds: number x0.toNat + x1.toNat + 4294967296: (some false)
+329315 rounds: number x0.toNat + x1.toNat + 4294967296: (some false)
+329316 rounds: number x0.toNat + x1.toNat + 4294967296 - 10: (some false)
+329317 rounds: condition 2147483648 ≤ n✝.toNat: (some false)
+329318 rounds: number x0.toNat + x1.toNat + 4294967286: (some false)
+329319 rounds: number n✝.toNat + (x1.toNat + 4294967286) % 4294967296: (some false)
+329319 rounds: number (x0.toNat + x1.toNat + 4294967286) % 4294967296: (some true)
+329320 rounds: number n✝.toNat + (x1.toNat + 4294967286) % 4294967296: (some false)
+329321 rounds: number x1.toNat + 4294967296: (some false)
+329321 rounds: number x1.toNat + 4294967296: (some false)
+329321 rounds: number n✝.toNat + (x1.toNat + 4294967286) % 4294967296 + 4294967296: (some false)
+329322 rounds: number x1.toNat + 4294967296 - 10: (some false)
+329323 rounds: number n✝.toNat + (x1.toNat + 4294967286) % 4294967296 + 4294967296: (some false)
+329324 rounds: number x1.toNat + 4294967286: (some false)
+329324 rounds: number n✝.toNat + (x1.toNat + 4294967286) % 4294967296 + 4294967296 - 10: (some false)
+329325 rounds: number (x1.toNat + 4294967286) % 4294967296: (some true)
+329326 rounds: number n✝.toNat + (x1.toNat + 4294967286) % 4294967296 + 4294967286: (some false)
+329328 rounds: number (n✝.toNat + (x1.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296: (some true)
+329352 rounds: proved: ∀ (x1 : BitVec 32), (x1.toNat + 4294967286) % 4294967296 = (BitVec.setWidth 64 (x1 + 4294967286#32)).toNat
+329379 rounds: condition 2147483648 ≤ n.toNat: (some true)
+329378 rounds: proved: ∀ (x1 n n_1 : BitVec 32),   Arm64.Prove.Held (n_1 = x1 + n + 4294967276#32) →     (n.toNat + (x1.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296 = n_1.toNat
+329381 rounds: conclusion of size 235 now 1, 2 words
+329382 rounds: number (x1.toNat + 4294967286) % 4294967296 + 4294967296: (some false)
+329384 rounds: number (x1.toNat + 4294967286) % 4294967296 + 4294967296: (some false)
+329385 rounds: number (x1.toNat + 4294967286) % 4294967296 + 4294967296 - 10: (some false)
+329388 rounds: number (x1.toNat + 4294967286) % 4294967296 + 4294967286: (some false)
+329389 rounds: number ((x1.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296: (some true)
+329430 rounds: proved: ∀ (x1 : BitVec 32),   ((x1.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296 =     (BitVec.setWidth 32 (BitVec.setWidth 64 (x1 + 4294967276#32))).toNat
+329561 rounds: condition 2147483648 ≤ n.toNat: none
+329562 rounds: premise of size 181 now 185
+329562 pc 268435476 steps 8
+329616 rounds: arrival 2, 2 names
+329616 pc 268435468 steps 9
+329616 pc 268435480 steps 9
+329618 pc 0 steps 10
+tt: too many input bits: n.toNat
+tt: too many input bits: n✝.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+329622 pc 268435472 steps 10
+rounds: name n := x1 + n✝ + 4294967266#32
+329663 rounds: 41 inputs, 59 words, 47 values
+329667 rounds: number x0.toNat + x1.toNat: (some false)
+329667 rounds: 40 inputs, 48 words, 43 values
+329668 rounds: number x0.toNat + x1.toNat: (some false)
+329669 rounds: number x0.toNat + x1.toNat + 4294967296: (some false)
+329670 rounds: number x0.toNat + x1.toNat + 4294967296: (some false)
+329671 rounds: number x0.toNat + x1.toNat + 4294967296 - 10: (some false)
+329673 rounds: number x0.toNat + x1.toNat + 4294967286: (some false)
+329675 rounds: number (x0.toNat + x1.toNat + 4294967286) % 4294967296: (some true)
+329676 rounds: number x1.toNat + 4294967296: (some false)
+329677 rounds: number x1.toNat + 4294967296: (some false)
+329678 rounds: number x1.toNat + 4294967296 - 10: (some false)
+329680 rounds: number x1.toNat + 4294967286: (some false)
+329681 rounds: number (x1.toNat + 4294967286) % 4294967296: (some false)
+329682 rounds: number (x1.toNat + 4294967286) % 4294967296: (some false)
+329684 rounds: number n✝¹.toNat + (x1.toNat + 4294967286) % 4294967296: (some false)
+329685 rounds: number n✝¹.toNat + (x1.toNat + 4294967286) % 4294967296: (some false)
+329686 rounds: number n✝¹.toNat + (x1.toNat + 4294967286) % 4294967296 + 4294967296: (some false)
+329688 rounds: number n✝¹.toNat + (x1.toNat + 4294967286) % 4294967296 + 4294967296: (some false)
+329689 rounds: condition 2147483648 ≤ x0.toNat: (some false)
+329689 rounds: number n✝¹.toNat + (x1.toNat + 4294967286) % 4294967296 + 4294967296 - 10: (some false)
+329691 rounds: number x0.toNat + x1.toNat: (some false)
+329692 rounds: number n✝¹.toNat + (x1.toNat + 4294967286) % 4294967296 + 4294967286: (some false)
+329692 rounds: number x0.toNat + x1.toNat: (some false)
+329693 rounds: number x0.toNat + x1.toNat + 4294967296: (some false)
+329693 rounds: number (n✝¹.toNat + (x1.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296: (some true)
+329694 rounds: number x0.toNat + x1.toNat + 4294967296: (some false)
+329695 rounds: number (x1.toNat + 4294967286) % 4294967296 + 4294967296: (some false)
+329696 rounds: number x0.toNat + x1.toNat + 4294967296 - 10: (some false)
+329696 rounds: number (x1.toNat + 4294967286) % 4294967296 + 4294967296: (some false)
+329697 rounds: number (x1.toNat + 4294967286) % 4294967296 + 4294967296 - 10: (some false)
+329698 rounds: number x0.toNat + x1.toNat + 4294967286: (some false)
+329699 rounds: number (x0.toNat + x1.toNat + 4294967286) % 4294967296: (some true)
+329699 rounds: number (x1.toNat + 4294967286) % 4294967296 + 4294967286: (some false)
+329700 rounds: number x1.toNat + 4294967296: (some false)
+329700 rounds: number ((x1.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296: (some false)
+329701 rounds: number x1.toNat + 4294967296: (some false)
+329702 rounds: number x1.toNat + 4294967296 - 10: (some false)
+329702 rounds: number x1.toNat + 4294967286 + 4294967286: (some false)
+329703 rounds: number (x1.toNat + 4294967286 + 4294967286) % 4294967296: (some false)
+329704 rounds: number x1.toNat + 4294967286: (some false)
+329705 rounds: number (x1.toNat + 4294967286) % 4294967296: (some false)
+329706 rounds: number (x1.toNat + 4294967286) % 4294967296: (some false)
+329717 rounds: condition 2147483648 ≤ n✝.toNat: (some false)
+329719 rounds: condition 2147483648 ≤ n✝.toNat: (some false)
+329719 rounds: number n✝.toNat + (x1.toNat + 4294967286 + 4294967286) % 4294967296: (some false)
+329720 rounds: number n✝.toNat + (x1.toNat + 4294967286) % 4294967296: (some false)
+329720 rounds: number n✝.toNat + (x1.toNat + 4294967286 + 4294967286) % 4294967296: (some false)
+329722 rounds: number n✝.toNat + (x1.toNat + 4294967286) % 4294967296: (some false)
+329722 rounds: number n✝.toNat + (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967296: (some false)
+329723 rounds: number n✝.toNat + (x1.toNat + 4294967286) % 4294967296 + 4294967296: (some false)
+329723 rounds: number n✝.toNat + (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967296: (some false)
+329724 rounds: number n✝.toNat + (x1.toNat + 4294967286) % 4294967296 + 4294967296: (some false)
+329725 rounds: number n✝.toNat + (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967296 - 10: (some false)
+329726 rounds: number n✝.toNat + (x1.toNat + 4294967286) % 4294967296 + 4294967296 - 10: (some false)
+329727 rounds: number n✝.toNat + (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967286: (some false)
+329728 rounds: number n✝.toNat + (x1.toNat + 4294967286) % 4294967296 + 4294967286: (some false)
+329729 rounds: number (n✝.toNat + (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967286) % 4294967296: (some true)
+329730 rounds: number (n✝.toNat + (x1.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296: (some true)
+329731 rounds: number (x1.toNat + 4294967286) % 4294967296 + 4294967296: (some false)
+329732 rounds: number (x1.toNat + 4294967286) % 4294967296 + 4294967296: (some false)
+329733 rounds: number (x1.toNat + 4294967286) % 4294967296 + 4294967296 - 10: (some false)
+329735 rounds: number (x1.toNat + 4294967286) % 4294967296 + 4294967286: (some false)
+329737 rounds: number ((x1.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296: (some true)
+329770 rounds: proved: ∀ (x1 : BitVec 32),   ((x1.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296 = (BitVec.setWidth 64 (x1 + 4294967276#32)).toNat
+329780 rounds: proved: ∀ (x1 n n_1 : BitVec 32),   Arm64.Prove.Held (n_1 = x1 + n + 4294967266#32) →     (n.toNat + (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967286) % 4294967296 = n_1.toNat
+329785 rounds: number (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967296: (some false)
+329786 rounds: number (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967296: (some false)
+329787 rounds: number (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967296 - 10: (some false)
+329789 rounds: number (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967286: (some false)
+329791 rounds: number ((x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967286) % 4294967296: (some true)
+329799 rounds: condition 2147483648 ≤ n.toNat: (some true)
+329801 rounds: conclusion of size 235 now 1, 3 words
+329835 rounds: proved: ∀ (x1 : BitVec 32),   ((x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967286) % 4294967296 =     (BitVec.setWidth 32 (BitVec.setWidth 64 (x1 + 4294967266#32))).toNat
+329969 rounds: condition 2147483648 ≤ n.toNat: none
+329970 rounds: premise of size 185 now 189
+329971 pc 268435476 steps 11
+330025 rounds: arrival 3, 3 names
+330025 pc 268435468 steps 12
+330025 pc 268435480 steps 12
+330028 pc 0 steps 13
+tt: too many input bits: n.toNat
+tt: too many input bits: n✝.toNat
+tt: too many input bits: n✝¹.toNat
+tt: too many input bits: x0.toNat
+330031 pc 268435472 steps 13
+rounds: name n := x1 + n✝ + 4294967256#32
+330081 rounds: 42 inputs, 62 words, 49 values
+330081 rounds: 41 inputs, 51 words, 45 values
+330085 rounds: number x0.toNat + x1.toNat: (some false)
+330086 rounds: number x0.toNat + x1.toNat: (some false)
+330087 rounds: number x0.toNat + x1.toNat + 4294967296: (some false)
+330089 rounds: number x0.toNat + x1.toNat + 4294967296: (some false)
+330090 rounds: number x0.toNat + x1.toNat + 4294967296 - 10: (some false)
+330092 rounds: number x0.toNat + x1.toNat + 4294967286: (some false)
+330093 rounds: number (x0.toNat + x1.toNat + 4294967286) % 4294967296: (some true)
+330095 rounds: number x1.toNat + 4294967296: (some false)
+330095 rounds: number x1.toNat + 4294967296: (some false)
+330096 rounds: number x1.toNat + 4294967296 - 10: (some false)
+330098 rounds: number x1.toNat + 4294967286: (some false)
+330099 rounds: number (x1.toNat + 4294967286) % 4294967296: (some false)
+330101 rounds: number (x1.toNat + 4294967286) % 4294967296: (some false)
+330102 rounds: number n✝².toNat + (x1.toNat + 4294967286) % 4294967296: (some false)
+330104 rounds: number n✝².toNat + (x1.toNat + 4294967286) % 4294967296: (some false)
+330104 rounds: condition 2147483648 ≤ x0.toNat: (some false)
+330105 rounds: number n✝².toNat + (x1.toNat + 4294967286) % 4294967296 + 4294967296: (some false)
+330106 rounds: number x0.toNat + x1.toNat: (some false)
+330106 rounds: number n✝².toNat + (x1.toNat + 4294967286) % 4294967296 + 4294967296: (some false)
+330107 rounds: number x0.toNat + x1.toNat: (some false)
+330108 rounds: number n✝².toNat + (x1.toNat + 4294967286) % 4294967296 + 4294967296 - 10: (some false)
+330108 rounds: number x0.toNat + x1.toNat + 4294967296: (some false)
+330110 rounds: number x0.toNat + x1.toNat + 4294967296: (some false)
+330110 rounds: number n✝².toNat + (x1.toNat + 4294967286) % 4294967296 + 4294967286: (some false)
+330111 rounds: number x0.toNat + x1.toNat + 4294967296 - 10: (some false)
+330112 rounds: number (n✝².toNat + (x1.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296: (some true)
+330113 rounds: number x0.toNat + x1.toNat + 4294967286: (some false)
+330113 rounds: number (x1.toNat + 4294967286) % 4294967296 + 4294967296: (some false)
+330114 rounds: number (x0.toNat + x1.toNat + 4294967286) % 4294967296: (some true)
+330114 rounds: number (x1.toNat + 4294967286) % 4294967296 + 4294967296: (some false)
+330115 rounds: number x1.toNat + 4294967296: (some false)
+330116 rounds: number (x1.toNat + 4294967286) % 4294967296 + 4294967296 - 10: (some false)
+330116 rounds: number x1.toNat + 4294967296: (some false)
+330117 rounds: number x1.toNat + 4294967296 - 10: (some false)
+330118 rounds: number (x1.toNat + 4294967286) % 4294967296 + 4294967286: (some false)
+330119 rounds: number x1.toNat + 4294967286: (some false)
+330119 rounds: number ((x1.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296: (some false)
+330120 rounds: number (x1.toNat + 4294967286) % 4294967296: (some false)
+330120 rounds: number x1.toNat + 4294967286 + 4294967286: (some false)
+330121 rounds: number (x1.toNat + 4294967286) % 4294967296: (some false)
+330121 rounds: number (x1.toNat + 4294967286 + 4294967286) % 4294967296: (some false)
+330123 rounds: number n✝¹.toNat + (x1.toNat + 4294967286 + 4294967286) % 4294967296: (some false)
+330125 rounds: number n✝¹.toNat + (x1.toNat + 4294967286 + 4294967286) % 4294967296: (some false)
+330126 rounds: number n✝¹.toNat + (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967296: (some false)
+330128 rounds: number n✝¹.toNat + (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967296: (some false)
+330129 rounds: number n✝¹.toNat + (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967296 - 10: (some false)
+330132 rounds: number n✝¹.toNat + (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967286: (some false)
+330133 rounds: number (n✝¹.toNat + (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967286) % 4294967296: (some true)
+330135 rounds: condition 2147483648 ≤ n✝¹.toNat: (some false)
+330135 rounds: number (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967296: (some false)
+330136 rounds: number n✝¹.toNat + (x1.toNat + 4294967286) % 4294967296: (some false)
+330136 rounds: number (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967296: (some false)
+330138 rounds: number n✝¹.toNat + (x1.toNat + 4294967286) % 4294967296: (some false)
+330138 rounds: number (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967296 - 10: (some false)
+330139 rounds: number n✝¹.toNat + (x1.toNat + 4294967286) % 4294967296 + 4294967296: (some false)
+330140 rounds: number (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967286: (some false)
+330140 rounds: number n✝¹.toNat + (x1.toNat + 4294967286) % 4294967296 + 4294967296: (some false)
+330141 rounds: number ((x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967286) % 4294967296: (some false)
+330142 rounds: number n✝¹.toNat + (x1.toNat + 4294967286) % 4294967296 + 4294967296 - 10: (some false)
+330143 rounds: number x1.toNat + 4294967286 + 4294967286 + 4294967286: (some false)
+330144 rounds: number (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296: (some false)
+330144 rounds: number n✝¹.toNat + (x1.toNat + 4294967286) % 4294967296 + 4294967286: (some false)
+330146 rounds: number (n✝¹.toNat + (x1.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296: (some true)
+330147 rounds: number (x1.toNat + 4294967286) % 4294967296 + 4294967296: (some false)
+330148 rounds: number (x1.toNat + 4294967286) % 4294967296 + 4294967296: (some false)
+330149 rounds: number (x1.toNat + 4294967286) % 4294967296 + 4294967296 - 10: (some false)
+330152 rounds: number (x1.toNat + 4294967286) % 4294967296 + 4294967286: (some false)
+330153 rounds: number ((x1.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296: (some false)
+330154 rounds: number x1.toNat + 4294967286 + 4294967286: (some false)
+330155 rounds: number (x1.toNat + 4294967286 + 4294967286) % 4294967296: (some false)
+330159 rounds: condition 2147483648 ≤ n✝.toNat: (some false)
+330160 rounds: number n✝.toNat + (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296: (some false)
+330162 rounds: number n✝.toNat + (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296: (some false)
+330163 rounds: number n✝.toNat + (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967296: (some false)
+330165 rounds: number n✝.toNat + (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967296: (some false)
+330167 rounds: number n✝.toNat + (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967296 - 10: (some false)
+330169 rounds: condition 2147483648 ≤ n✝.toNat: (some false)
+330169 rounds: number n✝.toNat + (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967286: (some false)
+330170 rounds: number n✝.toNat + (x1.toNat + 4294967286 + 4294967286) % 4294967296: (some false)
+330171 rounds: number (n✝.toNat + (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967286) % 4294967296: (some true)
+330172 rounds: number n✝.toNat + (x1.toNat + 4294967286 + 4294967286) % 4294967296: (some false)
+330173 rounds: number n✝.toNat + (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967296: (some false)
+330174 rounds: number n✝.toNat + (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967296: (some false)
+330176 rounds: number n✝.toNat + (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967296 - 10: (some false)
+330178 rounds: number n✝.toNat + (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967286: (some false)
+330180 rounds: number (n✝.toNat + (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967286) % 4294967296: (some true)
+330182 rounds: number (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967296: (some false)
+330183 rounds: number (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967296: (some false)
+330184 rounds: number (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967296 - 10: (some false)
+330186 rounds: number (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967286: (some false)
+330187 rounds: number ((x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967286) % 4294967296: (some true)
+330223 rounds: proved: ∀ (x1 : BitVec 32),   ((x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967286) % 4294967296 =     (BitVec.setWidth 64 (x1 + 4294967266#32)).toNat
+330223 rounds: proved: ∀ (x1 n n_1 : BitVec 32),   Arm64.Prove.Held (n_1 = x1 + n + 4294967256#32) →     (n.toNat + (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967286) % 4294967296 = n_1.toNat
+330228 rounds: number (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967296: (some false)
+330229 rounds: number (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967296: (some false)
+330230 rounds: number (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967296 - 10: (some false)
+330233 rounds: number (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967286: (some false)
+330234 rounds: number ((x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967286) % 4294967296: (some true)
+330253 rounds: condition 2147483648 ≤ n.toNat: (some true)
+330255 rounds: conclusion of size 235 now 1, 4 words
+330280 rounds: proved: ∀ (x1 : BitVec 32),   ((x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967286) % 4294967296 =     (BitVec.setWidth 32 (BitVec.setWidth 64 (x1 + 4294967256#32))).toNat
+330415 rounds: condition 2147483648 ≤ n.toNat: none
+330416 rounds: premise of size 189 now 193
+330417 pc 268435476 steps 14
+330479 rounds: arrival 4, 4 names
+330479 pc 268435468 steps 15
+330480 pc 268435480 steps 15
+330482 pc 0 steps 16
+tt: too many input bits: n.toNat
+tt: too many input bits: n✝.toNat
+tt: too many input bits: n✝¹.toNat
+tt: too many input bits: n✝².toNat
+330486 pc 268435472 steps 16
+rounds: name n := x1 + n✝ + 4294967246#32
+330539 rounds: 42 inputs, 54 words, 47 values
+330557 rounds: 43 inputs, 65 words, 51 values
+330562 rounds: condition 2147483648 ≤ x0.toNat: (some false)
+330563 rounds: number x0.toNat + x1.toNat: (some false)
+330564 rounds: number x0.toNat + x1.toNat: (some false)
+330565 rounds: number x0.toNat + x1.toNat: (some false)
+330565 rounds: number x0.toNat + x1.toNat: (some false)
+330566 rounds: number x0.toNat + x1.toNat + 4294967296: (some false)
+330566 rounds: number x0.toNat + x1.toNat + 4294967296: (some false)
+330567 rounds: number x0.toNat + x1.toNat + 4294967296: (some false)
+330568 rounds: number x0.toNat + x1.toNat + 4294967296: (some false)
+330569 rounds: number x0.toNat + x1.toNat + 4294967296 - 10: (some false)
+330569 rounds: number x0.toNat + x1.toNat + 4294967296 - 10: (some false)
+330571 rounds: number x0.toNat + x1.toNat + 4294967286: (some false)
+330571 rounds: number x0.toNat + x1.toNat + 4294967286: (some false)
+330572 rounds: number (x0.toNat + x1.toNat + 4294967286) % 4294967296: (some true)
+330572 rounds: number (x0.toNat + x1.toNat + 4294967286) % 4294967296: (some true)
+330573 rounds: number x1.toNat + 4294967296: (some false)
+330574 rounds: number x1.toNat + 4294967296: (some false)
+330574 rounds: number x1.toNat + 4294967296: (some false)
+330575 rounds: number x1.toNat + 4294967296: (some false)
+330575 rounds: number x1.toNat + 4294967296 - 10: (some false)
+330576 rounds: number x1.toNat + 4294967296 - 10: (some false)
+330577 rounds: number x1.toNat + 4294967286: (some false)
+330578 rounds: number (x1.toNat + 4294967286) % 4294967296: (some false)
+330578 rounds: number x1.toNat + 4294967286: (some false)
+330579 rounds: number (x1.toNat + 4294967286) % 4294967296: (some false)
+330579 rounds: number (x1.toNat + 4294967286) % 4294967296: (some false)
+330580 rounds: number (x1.toNat + 4294967286) % 4294967296: (some false)
+330582 rounds: number n✝³.toNat + (x1.toNat + 4294967286) % 4294967296: (some false)
+330583 rounds: number n✝³.toNat + (x1.toNat + 4294967286) % 4294967296: (some false)
+330585 rounds: number n✝³.toNat + (x1.toNat + 4294967286) % 4294967296 + 4294967296: (some false)
+330586 rounds: number n✝³.toNat + (x1.toNat + 4294967286) % 4294967296 + 4294967296: (some false)
+330588 rounds: number n✝³.toNat + (x1.toNat + 4294967286) % 4294967296 + 4294967296 - 10: (some false)
+330590 rounds: number n✝³.toNat + (x1.toNat + 4294967286) % 4294967296 + 4294967286: (some false)
+330591 rounds: number (n✝³.toNat + (x1.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296: (some true)
+330593 rounds: number (x1.toNat + 4294967286) % 4294967296 + 4294967296: (some false)
+330593 rounds: condition 2147483648 ≤ n✝².toNat: (some false)
+330594 rounds: number (x1.toNat + 4294967286) % 4294967296 + 4294967296: (some false)
+330595 rounds: number n✝².toNat + (x1.toNat + 4294967286) % 4294967296: (some false)
+330595 rounds: number (x1.toNat + 4294967286) % 4294967296 + 4294967296 - 10: (some false)
+330596 rounds: number n✝².toNat + (x1.toNat + 4294967286) % 4294967296: (some false)
+330597 rounds: number (x1.toNat + 4294967286) % 4294967296 + 4294967286: (some false)
+330597 rounds: number n✝².toNat + (x1.toNat + 4294967286) % 4294967296 + 4294967296: (some false)
+330599 rounds: number ((x1.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296: (some false)
+330599 rounds: number n✝².toNat + (x1.toNat + 4294967286) % 4294967296 + 4294967296: (some false)
+330600 rounds: number x1.toNat + 4294967286 + 4294967286: (some false)
+330600 rounds: number n✝².toNat + (x1.toNat + 4294967286) % 4294967296 + 4294967296 - 10: (some false)
+330601 rounds: number (x1.toNat + 4294967286 + 4294967286) % 4294967296: (some false)
+330603 rounds: number n✝².toNat + (x1.toNat + 4294967286) % 4294967296 + 4294967286: (some false)
+330603 rounds: number n✝².toNat + (x1.toNat + 4294967286 + 4294967286) % 4294967296: (some false)
+330604 rounds: number (n✝².toNat + (x1.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296: (some true)
+330604 rounds: number n✝².toNat + (x1.toNat + 4294967286 + 4294967286) % 4294967296: (some false)
+330606 rounds: number (x1.toNat + 4294967286) % 4294967296 + 4294967296: (some false)
+330606 rounds: number n✝².toNat + (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967296: (some false)
+330607 rounds: number (x1.toNat + 4294967286) % 4294967296 + 4294967296: (some false)
+330607 rounds: number n✝².toNat + (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967296: (some false)
+330608 rounds: number (x1.toNat + 4294967286) % 4294967296 + 4294967296 - 10: (some false)
+330609 rounds: number n✝².toNat + (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967296 - 10: (some false)
+330610 rounds: number (x1.toNat + 4294967286) % 4294967296 + 4294967286: (some false)
+330611 rounds: number ((x1.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296: (some false)
+330611 rounds: number n✝².toNat + (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967286: (some false)
+330613 rounds: number x1.toNat + 4294967286 + 4294967286: (some false)
+330613 rounds: number (n✝².toNat + (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967286) % 4294967296: (some true)
+330613 rounds: number (x1.toNat + 4294967286 + 4294967286) % 4294967296: (some false)
+330615 rounds: number (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967296: (some false)
+330616 rounds: number (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967296: (some false)
+330617 rounds: number (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967296 - 10: (some false)
+330620 rounds: number (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967286: (some false)
+330621 rounds: number ((x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967286) % 4294967296: (some false)
+330622 rounds: number x1.toNat + 4294967286 + 4294967286 + 4294967286: (some false)
+330624 rounds: number (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296: (some false)
+330625 rounds: number n✝¹.toNat + (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296: (some false)
+330627 rounds: number n✝¹.toNat + (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296: (some false)
+330628 rounds: condition 2147483648 ≤ n✝¹.toNat: (some false)
+330628 rounds: number n✝¹.toNat + (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967296: (some false)
+330629 rounds: number n✝¹.toNat + (x1.toNat + 4294967286 + 4294967286) % 4294967296: (some false)
+330630 rounds: number n✝¹.toNat + (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967296: (some false)
+330630 rounds: number n✝¹.toNat + (x1.toNat + 4294967286 + 4294967286) % 4294967296: (some false)
+330631 rounds: number n✝¹.toNat + (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967296 - 10: (some false)
+330632 rounds: number n✝¹.toNat + (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967296: (some false)
+330633 rounds: number n✝¹.toNat + (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967296: (some false)
+330634 rounds: number n✝¹.toNat + (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967286: (some false)
+330635 rounds: number n✝¹.toNat + (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967296 - 10: (some false)
+330636 rounds: number (n✝¹.toNat + (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967286) % 4294967296: (some true)
+330637 rounds: number n✝¹.toNat + (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967286: (some false)
+330638 rounds: number (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967296: (some false)
+330639 rounds: number (n✝¹.toNat + (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967286) % 4294967296: (some true)
+330639 rounds: number (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967296: (some false)
+330640 rounds: number (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967296: (some false)
+330640 rounds: number (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967296 - 10: (some false)
+330642 rounds: number (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967296: (some false)
+330643 rounds: number (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967286: (some false)
+330643 rounds: number (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967296 - 10: (some false)
+330644 rounds: number ((x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967286) % 4294967296: (some false)
+330645 rounds: number (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967286: (some false)
+330646 rounds: number x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286: (some false)
+330646 rounds: number ((x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967286) % 4294967296: (some false)
+330647 rounds: number (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296: (some false)
+330648 rounds: number x1.toNat + 4294967286 + 4294967286 + 4294967286: (some false)
+330649 rounds: number (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296: (some false)
+330663 rounds: condition 2147483648 ≤ n✝.toNat: (some false)
+330663 rounds: condition 2147483648 ≤ n✝.toNat: (some false)
+330664 rounds: number n✝.toNat + (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296: (some false)
+330665 rounds: number n✝.toNat + (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296: (some false)
+330666 rounds: number n✝.toNat + (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296: (some false)
+330666 rounds: number n✝.toNat + (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296: (some false)
+330667 rounds: number n✝.toNat + (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967296: (some false)
+330668 rounds: number n✝.toNat + (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967296: (some false)
+330669 rounds: number n✝.toNat + (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967296: (some false)
+330669 rounds: number n✝.toNat + (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967296: (some false)
+330671 rounds: number n✝.toNat + (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967296 - 10: (some false)
+330671 rounds: number n✝.toNat + (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967296 - 10: (some false)
+330673 rounds: number n✝.toNat + (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967286: (some false)
+330674 rounds: number n✝.toNat + (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967286: (some false)
+330675 rounds: number (n✝.toNat + (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967286) % 4294967296: (some true)
+330675 rounds: number (n✝.toNat + (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967286) % 4294967296: (some true)
+330677 rounds: number (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967296: (some false)
+330678 rounds: number (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967296: (some false)
+330679 rounds: number (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967296 - 10: (some false)
+330682 rounds: number (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967286: (some false)
+330683 rounds: number ((x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967286) % 4294967296: (some true)
+330720 rounds: proved: ∀ (x1 : BitVec 32),   ((x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967286) % 4294967296 =     (BitVec.setWidth 64 (x1 + 4294967256#32)).toNat
+330730 rounds: proved: ∀ (x1 n n_1 : BitVec 32),   Arm64.Prove.Held (n_1 = x1 + n + 4294967246#32) →     (n.toNat + (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967286) % 4294967296 =       n_1.toNat
+330734 rounds: number (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967296: (some false)
+330735 rounds: number (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967296: (some false)
+330737 rounds: number (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967296 - 10: (some false)
+330740 rounds: number (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967286: (some false)
+330741 rounds: number ((x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967286) % 4294967296: (some true)
+330752 rounds: condition 2147483648 ≤ n.toNat: (some true)
+330753 rounds: conclusion of size 235 now 1, 5 words
+330788 rounds: proved: ∀ (x1 : BitVec 32),   ((x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967286) % 4294967296 =     (BitVec.setWidth 32 (BitVec.setWidth 64 (x1 + 4294967246#32))).toNat
+330927 rounds: condition 2147483648 ≤ n.toNat: none
+330928 rounds: premise of size 193 now 197
+330929 pc 268435476 steps 17
+330986 rounds: arrival 5, 5 names
+330986 pc 268435468 steps 18
+330986 pc 268435480 steps 18
+330988 pc 0 steps 19
+tt: too many input bits: n.toNat
+tt: too many input bits: n✝.toNat
+tt: too many input bits: n✝¹.toNat
+tt: too many input bits: n✝².toNat
+330991 pc 268435472 steps 19
+rounds: name n := x1 + n✝ + 4294967236#32
+331040 rounds: 44 inputs, 68 words, 53 values
+331044 rounds: number x0.toNat + x1.toNat: (some false)
+331045 rounds: number x0.toNat + x1.toNat: (some false)
+331046 rounds: number x0.toNat + x1.toNat + 4294967296: (some false)
+331047 rounds: 43 inputs, 57 words, 49 values
+331048 rounds: number x0.toNat + x1.toNat + 4294967296: (some false)
+331049 rounds: number x0.toNat + x1.toNat + 4294967296 - 10: (some false)
+331051 rounds: number x0.toNat + x1.toNat + 4294967286: (some false)
+331052 rounds: number (x0.toNat + x1.toNat + 4294967286) % 4294967296: (some true)
+331054 rounds: number x1.toNat + 4294967296: (some false)
+331055 rounds: number x1.toNat + 4294967296: (some false)
+331055 rounds: number x1.toNat + 4294967296 - 10: (some false)
+331057 rounds: number x1.toNat + 4294967286: (some false)
+331058 rounds: number (x1.toNat + 4294967286) % 4294967296: (some false)
+331060 rounds: number (x1.toNat + 4294967286) % 4294967296: (some false)
+331061 rounds: number n✝⁴.toNat + (x1.toNat + 4294967286) % 4294967296: (some false)
+331063 rounds: number n✝⁴.toNat + (x1.toNat + 4294967286) % 4294967296: (some false)
+331064 rounds: number n✝⁴.toNat + (x1.toNat + 4294967286) % 4294967296 + 4294967296: (some false)
+331068 rounds: number n✝⁴.toNat + (x1.toNat + 4294967286) % 4294967296 + 4294967296: (some false)
+331069 rounds: number n✝⁴.toNat + (x1.toNat + 4294967286) % 4294967296 + 4294967296 - 10: (some false)
+331072 rounds: condition 2147483648 ≤ x0.toNat: (some false)
+331074 rounds: number x0.toNat + x1.toNat: (some false)
+331075 rounds: number x0.toNat + x1.toNat: (some false)
+331075 rounds: number n✝⁴.toNat + (x1.toNat + 4294967286) % 4294967296 + 4294967286: (some false)
+331076 rounds: number x0.toNat + x1.toNat + 4294967296: (some false)
+331077 rounds: number x0.toNat + x1.toNat + 4294967296: (some false)
+331077 rounds: number (n✝⁴.toNat + (x1.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296: (some true)
+331078 rounds: number x0.toNat + x1.toNat + 4294967296 - 10: (some false)
+331079 rounds: number (x1.toNat + 4294967286) % 4294967296 + 4294967296: (some false)
+331080 rounds: number (x1.toNat + 4294967286) % 4294967296 + 4294967296: (some false)
+331080 rounds: number x0.toNat + x1.toNat + 4294967286: (some false)
+331082 rounds: number (x1.toNat + 4294967286) % 4294967296 + 4294967296 - 10: (some false)
+331082 rounds: number (x0.toNat + x1.toNat + 4294967286) % 4294967296: (some true)
+331083 rounds: number x1.toNat + 4294967296: (some false)
+331084 rounds: number x1.toNat + 4294967296: (some false)
+331084 rounds: number (x1.toNat + 4294967286) % 4294967296 + 4294967286: (some false)
+331085 rounds: number x1.toNat + 4294967296 - 10: (some false)
+331085 rounds: number ((x1.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296: (some false)
+331087 rounds: number x1.toNat + 4294967286: (some false)
+331086 rounds: number x1.toNat + 4294967286 + 4294967286: (some false)
+331087 rounds: number (x1.toNat + 4294967286) % 4294967296: (some false)
+331087 rounds: number (x1.toNat + 4294967286 + 4294967286) % 4294967296: (some false)
+331089 rounds: number (x1.toNat + 4294967286) % 4294967296: (some false)
+331089 rounds: number n✝³.toNat + (x1.toNat + 4294967286 + 4294967286) % 4294967296: (some false)
+331091 rounds: number n✝³.toNat + (x1.toNat + 4294967286 + 4294967286) % 4294967296: (some false)
+331092 rounds: number n✝³.toNat + (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967296: (some false)
+331094 rounds: number n✝³.toNat + (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967296: (some false)
+331095 rounds: number n✝³.toNat + (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967296 - 10: (some false)
+331098 rounds: number n✝³.toNat + (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967286: (some false)
+331099 rounds: number (n✝³.toNat + (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967286) % 4294967296: (some true)
+331101 rounds: number (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967296: (some false)
+331102 rounds: number (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967296: (some false)
+331104 rounds: condition 2147483648 ≤ n✝³.toNat: (some false)
+331104 rounds: number (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967296 - 10: (some false)
+331105 rounds: number n✝³.toNat + (x1.toNat + 4294967286) % 4294967296: (some false)
+331106 rounds: number (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967286: (some false)
+331106 rounds: number n✝³.toNat + (x1.toNat + 4294967286) % 4294967296: (some false)
+331107 rounds: number ((x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967286) % 4294967296: (some false)
+331108 rounds: number n✝³.toNat + (x1.toNat + 4294967286) % 4294967296 + 4294967296: (some false)
+331109 rounds: number x1.toNat + 4294967286 + 4294967286 + 4294967286: (some false)
+331109 rounds: number n✝³.toNat + (x1.toNat + 4294967286) % 4294967296 + 4294967296: (some false)
+331110 rounds: number (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296: (some false)
+331110 rounds: number n✝³.toNat + (x1.toNat + 4294967286) % 4294967296 + 4294967296 - 10: (some false)
+331112 rounds: number n✝².toNat + (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296: (some false)
+331113 rounds: number n✝³.toNat + (x1.toNat + 4294967286) % 4294967296 + 4294967286: (some false)
+331113 rounds: number n✝².toNat + (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296: (some false)
+331114 rounds: number (n✝³.toNat + (x1.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296: (some true)
+331115 rounds: number n✝².toNat + (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967296: (some false)
+331116 rounds: number (x1.toNat + 4294967286) % 4294967296 + 4294967296: (some false)
+331116 rounds: number n✝².toNat + (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967296: (some false)
+331117 rounds: number (x1.toNat + 4294967286) % 4294967296 + 4294967296: (some false)
+331118 rounds: number (x1.toNat + 4294967286) % 4294967296 + 4294967296 - 10: (some false)
+331118 rounds: number n✝².toNat + (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967296 - 10: (some false)
+331120 rounds: number (x1.toNat + 4294967286) % 4294967296 + 4294967286: (some false)
+331121 rounds: number n✝².toNat + (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967286: (some false)
+331121 rounds: number ((x1.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296: (some false)
+331122 rounds: number (n✝².toNat + (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967286) % 4294967296: (some true)
+331123 rounds: number x1.toNat + 4294967286 + 4294967286: (some false)
+331124 rounds: number (x1.toNat + 4294967286 + 4294967286) % 4294967296: (some false)
+331124 rounds: number (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967296: (some false)
+331125 rounds: number (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967296: (some false)
+331127 rounds: number (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967296 - 10: (some false)
+331129 rounds: number (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967286: (some false)
+331131 rounds: number ((x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967286) % 4294967296: (some false)
+331133 rounds: number x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286: (some false)
+331134 rounds: number (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296: (some false)
+331136 rounds: number n✝¹.toNat + (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296: (some false)
+331137 rounds: number n✝¹.toNat + (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296: (some false)
+331139 rounds: condition 2147483648 ≤ n✝².toNat: (some false)
+331139 rounds: number n✝¹.toNat + (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967296: (some false)
+331140 rounds: number n✝².toNat + (x1.toNat + 4294967286 + 4294967286) % 4294967296: (some false)
+331141 rounds: number n✝¹.toNat + (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967296: (some false)
+331142 rounds: number n✝².toNat + (x1.toNat + 4294967286 + 4294967286) % 4294967296: (some false)
+331142 rounds: number n✝¹.toNat + (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967296 - 10: (some false)
+331143 rounds: number n✝².toNat + (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967296: (some false)
+331144 rounds: number n✝².toNat + (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967296: (some false)
+331145 rounds: number n✝¹.toNat + (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967286: (some false)
+331146 rounds: number n✝².toNat + (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967296 - 10: (some false)
+331147 rounds: number (n✝¹.toNat + (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967286) % 4294967296: (some true)
+331148 rounds: number n✝².toNat + (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967286: (some false)
+331149 rounds: number (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967296: (some false)
+331150 rounds: number (n✝².toNat + (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967286) % 4294967296: (some true)
+331150 rounds: number (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967296: (some false)
+331152 rounds: number (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967296: (some false)
+331152 rounds: number (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967296 - 10: (some false)
+331153 rounds: number (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967296: (some false)
+331154 rounds: number (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967296 - 10: (some false)
+331154 rounds: number (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967286: (some false)
+331156 rounds: number ((x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 + 4294967286) % 4294967296: (some false)
+331156 rounds: number (x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967286: (some false)
+331157 rounds: number x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286 + 4294967286: (some false)
+331158 rounds: number ((x1.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967286) % 4294967296: (some false)
+331159 rounds: number (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296: (some false)
+331159 rounds: nu

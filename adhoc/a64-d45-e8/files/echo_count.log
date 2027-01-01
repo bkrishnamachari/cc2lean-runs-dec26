@@ -1,0 +1,797 @@
+339467 pc 268435456 steps 0
+339478 pc 268435460 steps 1
+fnf of: ¬x2.toNat ≤ x0.toNat
+fnf goal: ¬↑x2.toNat ≤ ↑x0.toNat
+omega 1402 ms ¬x2 ≤ x0
+fnf of: x2.toNat ≤ x0.toNat
+fnf goal: ↑x2.toNat ≤ ↑x0.toNat
+omega 1343 ms x2 ≤ x0
+342318 pc 268435464 steps 2
+342318 pc 268435472 steps 2
+342322 pc 268435468 steps 3
+342323 pc 268435476 steps 3
+342323 pc 268435496 steps 4
+342326 pc 268435500 steps 5
+342327 pc 268435480 steps 4
+342327 pc 0 steps 6
+342330 pc 268435484 steps 5
+tt: too many input bits: x2.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b
+fnf of: False
+342340 pc 268435488 steps 6
+342346 pc 268435492 steps 7
+fnf of: ¬x2.toNat ≤ (x0.toNat * x1.toNat % 4294967296) >>> 8
+fnf goal: ¬↑x2.toNat ≤ -16777216 * (↑x0.toNat * ↑x1.toNat / 4294967296) + ↑x0.toNat * ↑x1.toNat / 256
+omega 1400 ms ¬x2 ≤ (x0 * x1) >>> 8
+fnf of: x2.toNat ≤ (x0.toNat * x1.toNat % 4294967296) >>> 8
+fnf goal: False
+omega 1454 ms False
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+x0 x1 x2 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 u1 u2 : BitVec 32
+hbd : BitVec.toNat b + 8192 < 2 ^ 64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+hpre :
+  x0.toNat < x2.toNat ∨
+    x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat ∨
+      x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat ∨
+        x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat ∨
+          x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 *
+                    x1.toNat %
+                  4294967296 /
+                256 <
+              x2.toNat ∨
+            x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 *
+                          x1.toNat %
+                        4294967296 /
+                      256 *
+                    x1.toNat %
+                  4294967296 /
+                256 <
+              x2.toNat
+h : ¬x2 ≤ x0
+⊢ echo_count.contract.post
+      { scalars := [BitVec.setWidth 64 x0, BitVec.setWidth 64 x1, BitVec.setWidth 64 x2], regions := [] }
+      { ret := 0#64, regions := [] } =
+    true
+343869 value 0 0 =   (if x0.toNat < x2.toNat then (x0.toNat, 0)     else       if x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat then (x0.toNat * x1.toNat % 4294967296 / 25
+fnf of: ¬x0.toNat < x2.toNat
+fnf goal: ↑x2.toNat ≤ -16777216 * (↑x0.toNat * ↑x1.toNat / 4294967296) + ↑x0.toNat * ↑x1.toNat / 256
+omega 1424 ms x2 ≤ (x0 * x1) >>> 8
+fnf goal: ¬↑x0.toNat < ↑x2.toNat
+345264 pc 268435496 steps 8
+345269 pc 268435500 steps 9
+345271 pc 0 steps 10
+tt: too many input bits: x2.toNat
+tt: too many input bits: x2.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+omega 1374 ms ¬x0.toNat < x2.toNat
+fnf of: False
+fnf of: x0.toNat < x2.toNat
+fnf goal: ↑x0.toNat < ↑x2.toNat
+omega 1379 ms x0.toNat < x2.toNat
+fnf goal: False
+omega 1508 ms False
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+x0 x1 x2 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 u1 u2 : BitVec 32
+hbd : BitVec.toNat b + 8192 < 2 ^ 64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+hpre :
+  x0.toNat < x2.toNat ∨
+    x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat ∨
+      x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat ∨
+        x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat ∨
+          x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 *
+                    x1.toNat %
+                  4294967296 /
+                256 <
+              x2.toNat ∨
+            x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 *
+                          x1.toNat %
+                        4294967296 /
+                      256 *
+                    x1.toNat %
+                  4294967296 /
+                256 <
+              x2.toNat
+h✝ : x2 ≤ x0
+h : ¬x2 ≤ (x0 * x1) >>> 8
+⊢ echo_count.contract.post
+      { scalars := [BitVec.setWidth 64 x0, BitVec.setWidth 64 x1, BitVec.setWidth 64 x2], regions := [] }
+      { ret := 1#64, regions := [] } =
+    true
+fnf of: ¬x2.toNat ≤ (x1.toNat * (x0.toNat * x1.toNat % 4294967296) >>> 8 % 4294967296) >>> 8
+346846 value 0 1 =   (if x0.toNat < x2.toNat then (x0.toNat, 0)     else       if x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat then (x0.toNat * x1.toNat % 4294967296 / 25
+fnf of: ¬x0.toNat < x2.toNat
+fnf goal: ¬↑x0.toNat < ↑x2.toNat
+omega 1380 ms ¬x0.toNat < x2.toNat
+348265 value 0 1 =   (if x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat then (x0.toNat * x1.toNat % 4294967296 / 256, 1)     else       if x0.toNat * x1.toNat % 4294967296 
+fnf of: ¬x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat
+fnf goal: ¬↑x2.toNat ≤
+    -16777216 *
+          ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+              ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+            4294967296) +
+        ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256 +
+      16711680 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))
+omega 1689 ms ¬x2 ≤ ((x0 * x1) >>> 8 * x1) >>> 8
+fnf of: x2.toNat ≤ (x1.toNat * (x0.toNat * x1.toNat % 4294967296) >>> 8 % 4294967296) >>> 8
+fnf goal: ¬-16777216 * (↑x0.toNat * ↑x1.toNat / 4294967296) + ↑x0.toNat * ↑x1.toNat / 256 < ↑x2.toNat
+omega 1419 ms ¬x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat
+fnf of: x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat
+fnf goal: ↑x2.toNat ≤
+  -16777216 *
+        ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) + ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+          4294967296) +
+      ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256 +
+    16711680 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))
+omega 1729 ms x2 ≤ ((x0 * x1) >>> 8 * x1) >>> 8
+fnf of: ¬x2.toNat ≤ (x1.toNat * (t0.toNat % 4294967296) % 4294967296) >>> 8
+fnf goal: -16777216 * (↑x0.toNat * ↑x1.toNat / 4294967296) + ↑x0.toNat * ↑x1.toNat / 256 < ↑x2.toNat
+omega 1418 ms x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat
+fnf goal: ¬↑x2.toNat ≤
+    -16777216 * (↑x1.toNat * ↑(t0.toNat % 4294967296) / 4294967296) + ↑x1.toNat * ↑(t0.toNat % 4294967296) / 256
+omega 1733 ms ¬x2 ≤ (BitVec.setWidth 32 t0 * x1) >>> 8
+fnf of: x2.toNat ≤ (x1.toNat * (t0.toNat % 4294967296) % 4294967296) >>> 8
+fnf goal: ↑x2.toNat ≤ -16777216 * (↑x1.toNat * ↑(t0.toNat % 4294967296) / 4294967296) + ↑x1.toNat * ↑(t0.toNat % 4294967296) / 256
+omega 1664 ms x2 ≤ (BitVec.setWidth 32 t0 * x1) >>> 8
+loop 268435476: no summary: a condition on data: x2 ≤ (BitVec.setWidth 32 t0 * x1) >>> 8
+353783 pc 268435476 steps 8
+353788 pc 268435480 steps 9
+353791 pc 268435484 steps 10
+353799 pc 268435488 steps 11
+353804 pc 268435492 steps 12
+fnf of: ¬x2.toNat ≤ (x1.toNat * (x0.toNat * x1.toNat % 4294967296) >>> 8 % 4294967296) >>> 8
+fnf goal: ¬↑x2.toNat ≤
+    -16777216 *
+          ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+              ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+            4294967296) +
+        ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256 +
+      16711680 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))
+omega 1725 ms ¬x2 ≤ ((x0 * x1) >>> 8 * x1) >>> 8
+fnf of: x2.toNat ≤ (x1.toNat * (x0.toNat * x1.toNat % 4294967296) >>> 8 % 4294967296) >>> 8
+fnf goal: ↑x2.toNat ≤
+  -16777216 *
+        ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) + ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+          4294967296) +
+      ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256 +
+    16711680 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))
+omega 1768 ms x2 ≤ ((x0 * x1) >>> 8 * x1) >>> 8
+357508 pc 268435496 steps 13
+357513 pc 268435500 steps 14
+357515 pc 0 steps 15
+tt: too many input bits: x2.toNat
+tt: too many input bits: x2.toNat
+tt: too many input bits: x2.toNat
+tt: too many input bits: x0.toNat
+fnf of: False
+fnf of: ¬x2.toNat ≤ (x1.toNat * (x1.toNat * (x0.toNat * x1.toNat % 4294967296) >>> 8 % 4294967296) >>> 8 % 4294967296) >>> 8
+fnf goal: False
+omega 1850 ms False
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+x0 x1 x2 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 u1 u2 : BitVec 32
+hbd : BitVec.toNat b + 8192 < 2 ^ 64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+hpre :
+  x0.toNat < x2.toNat ∨
+    x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat ∨
+      x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat ∨
+        x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat ∨
+          x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 *
+                    x1.toNat %
+                  4294967296 /
+                256 <
+              x2.toNat ∨
+            x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 *
+                          x1.toNat %
+                        4294967296 /
+                      256 *
+                    x1.toNat %
+                  4294967296 /
+                256 <
+              x2.toNat
+h✝¹ : x2 ≤ x0
+h✝ : x2 ≤ (x0 * x1) >>> 8
+h : ¬x2 ≤ ((x0 * x1) >>> 8 * x1) >>> 8
+⊢ echo_count.contract.post
+      { scalars := [BitVec.setWidth 64 x0, BitVec.setWidth 64 x1, BitVec.setWidth 64 x2], regions := [] }
+      { ret := 2#64, regions := [] } =
+    true
+359435 value 0 2 =   (if x0.toNat < x2.toNat then (x0.toNat, 0)     else       if x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat then (x0.toNat * x1.toNat % 4294967296 / 25
+fnf of: ¬x0.toNat < x2.toNat
+fnf goal: ¬↑x2.toNat ≤
+    -16777216 *
+            ((4278190080 *
+                    (↑x1.toNat *
+                      ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                          ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                        4294967296)) +
+                  ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+                16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+              4294967296) +
+          ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256 +
+        16711680 *
+          (↑x1.toNat *
+            ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+              4294967296)) +
+      65280 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))
+omega 2188 ms ¬x2 ≤ (((x0 * x1) >>> 8 * x1) >>> 8 * x1) >>> 8
+fnf of: x2.toNat ≤ (x1.toNat * (x1.toNat * (x0.toNat * x1.toNat % 4294967296) >>> 8 % 4294967296) >>> 8 % 4294967296) >>> 8
+fnf goal: ¬↑x0.toNat < ↑x2.toNat
+omega 1677 ms ¬x0.toNat < x2.toNat
+361156 value 0 2 =   (if x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat then (x0.toNat * x1.toNat % 4294967296 / 256, 1)     else       if x0.toNat * x1.toNat % 4294967296 
+fnf of: ¬x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat
+fnf goal: ↑x2.toNat ≤
+  -16777216 *
+          ((4278190080 *
+                  (↑x1.toNat *
+                    ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                        ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                      4294967296)) +
+                ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+              16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+            4294967296) +
+        ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256 +
+      16711680 *
+        (↑x1.toNat *
+          ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+              ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+            4294967296)) +
+    65280 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))
+omega 2192 ms x2 ≤ (((x0 * x1) >>> 8 * x1) >>> 8 * x1) >>> 8
+fnf of: ¬x2.toNat ≤ (x1.toNat * (t0.toNat % 4294967296) % 4294967296) >>> 8
+fnf goal: ¬-16777216 * (↑x0.toNat * ↑x1.toNat / 4294967296) + ↑x0.toNat * ↑x1.toNat / 256 < ↑x2.toNat
+omega 1722 ms ¬x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat
+362897 value 0 2 =   (if x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat then       (x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 429496
+fnf of: ¬x1.toNat * (x0.toNat * x1.toNat % 4294967296 / 256) % 4294967296 / 256 < x2.toNat
+fnf goal: ¬↑x2.toNat ≤
+    -16777216 * (↑x1.toNat * ↑(t0.toNat % 4294967296) / 4294967296) + ↑x1.toNat * ↑(t0.toNat % 4294967296) / 256
+omega 2034 ms ¬x2 ≤ (BitVec.setWidth 32 t0 * x1) >>> 8
+fnf of: x2.toNat ≤ (x1.toNat * (t0.toNat % 4294967296) % 4294967296) >>> 8
+fnf goal: ¬-16777216 *
+          ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+              ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+            4294967296) +
+        ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256 +
+      16711680 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) <
+    ↑x2.toNat
+omega 1751 ms ¬x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat
+fnf of: x1.toNat * (x0.toNat * x1.toNat % 4294967296 / 256) % 4294967296 / 256 < x2.toNat
+fnf goal: ↑x2.toNat ≤ -16777216 * (↑x1.toNat * ↑(t0.toNat % 4294967296) / 4294967296) + ↑x1.toNat * ↑(t0.toNat % 4294967296) / 256
+omega 2020 ms x2 ≤ (BitVec.setWidth 32 t0 * x1) >>> 8
+loop 268435476: no summary: a condition on data: x2 ≤ (BitVec.setWidth 32 t0 * x1) >>> 8
+366168 pc 268435476 steps 13
+366175 pc 268435480 steps 14
+366177 pc 268435484 steps 15
+366184 pc 268435488 steps 16
+366190 pc 268435492 steps 17
+fnf of: ¬x2.toNat ≤ (x1.toNat * (x1.toNat * (x0.toNat * x1.toNat % 4294967296) >>> 8 % 4294967296) >>> 8 % 4294967296) >>> 8
+fnf goal: -16777216 *
+        ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) + ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+          4294967296) +
+      ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256 +
+    16711680 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) <
+  ↑x2.toNat
+omega 1728 ms x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat
+fnf goal: ¬↑x2.toNat ≤
+    -16777216 *
+            ((4278190080 *
+                    (↑x1.toNat *
+                      ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                          ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                        4294967296)) +
+                  ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+                16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+              4294967296) +
+          ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256 +
+        16711680 *
+          (↑x1.toNat *
+            ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+              4294967296)) +
+      65280 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))
+omega 2135 ms ¬x2 ≤ (((x0 * x1) >>> 8 * x1) >>> 8 * x1) >>> 8
+fnf of: x2.toNat ≤ (x1.toNat * (x1.toNat * (x0.toNat * x1.toNat % 4294967296) >>> 8 % 4294967296) >>> 8 % 4294967296) >>> 8
+fnf goal: ↑x2.toNat ≤
+  -16777216 *
+          ((4278190080 *
+                  (↑x1.toNat *
+                    ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                        ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                      4294967296)) +
+                ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+              16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+            4294967296) +
+        ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256 +
+      16711680 *
+        (↑x1.toNat *
+          ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+              ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+            4294967296)) +
+    65280 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))
+omega 2173 ms x2 ≤ (((x0 * x1) >>> 8 * x1) >>> 8 * x1) >>> 8
+370789 pc 268435496 steps 18
+370794 pc 268435500 steps 19
+370796 pc 0 steps 20
+tt: too many input bits: x2.toNat
+tt: too many input bits: x2.toNat
+tt: too many input bits: x2.toNat
+tt: too many input bits: x2.toNat
+fnf of: False
+fnf of: ¬x2.toNat ≤
+    (x1.toNat *
+          (x1.toNat * (x1.toNat * (x0.toNat * x1.toNat % 4294967296) >>> 8 % 4294967296) >>> 8 % 4294967296) >>> 8 %
+        4294967296) >>>
+      8
+fnf goal: False
+omega 2154 ms False
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+x0 x1 x2 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 u1 u2 : BitVec 32
+hbd : BitVec.toNat b + 8192 < 2 ^ 64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+hpre :
+  x0.toNat < x2.toNat ∨
+    x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat ∨
+      x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat ∨
+        x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat ∨
+          x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 *
+                    x1.toNat %
+                  4294967296 /
+                256 <
+              x2.toNat ∨
+            x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 *
+                          x1.toNat %
+                        4294967296 /
+                      256 *
+                    x1.toNat %
+                  4294967296 /
+                256 <
+              x2.toNat
+h✝² : x2 ≤ x0
+h✝¹ : x2 ≤ (x0 * x1) >>> 8
+h✝ : x2 ≤ ((x0 * x1) >>> 8 * x1) >>> 8
+h : ¬x2 ≤ (((x0 * x1) >>> 8 * x1) >>> 8 * x1) >>> 8
+⊢ echo_count.contract.post
+      { scalars := [BitVec.setWidth 64 x0, BitVec.setWidth 64 x1, BitVec.setWidth 64 x2], regions := [] }
+      { ret := 3#64, regions := [] } =
+    true
+373025 value 0 3 =   (if x0.toNat < x2.toNat then (x0.toNat, 0)     else       if x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat then (x0.toNat * x1.toNat % 4294967296 / 25
+fnf of: ¬x0.toNat < x2.toNat
+fnf goal: ¬↑x2.toNat ≤
+    -16777216 *
+              ((4278190080 *
+                        (↑x1.toNat *
+                          ((4278190080 *
+                                  (↑x1.toNat *
+                                    ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                                        ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                                      4294967296)) +
+                                ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+                              16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+                            4294967296)) +
+                      ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256) +
+                    16711680 *
+                      (↑x1.toNat * ↑x1.toNat *
+                        ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                            ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                          4294967296)) +
+                  65280 * (↑x1.toNat * ↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+                4294967296) +
+            ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256) / 256 +
+          16711680 *
+            (↑x1.toNat *
+              ((4278190080 *
+                      (↑x1.toNat *
+                        ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                            ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                          4294967296)) +
+                    ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+                  16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+                4294967296)) +
+        65280 *
+          (↑x1.toNat * ↑x1.toNat *
+            ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+              4294967296)) +
+      255 * (↑x1.toNat * ↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))
+omega 2589 ms ¬x2 ≤ ((((x0 * x1) >>> 8 * x1) >>> 8 * x1) >>> 8 * x1) >>> 8
+fnf of: x2.toNat ≤
+  (x1.toNat * (x1.toNat * (x1.toNat * (x0.toNat * x1.toNat % 4294967296) >>> 8 % 4294967296) >>> 8 % 4294967296) >>> 8 %
+      4294967296) >>>
+    8
+fnf goal: ¬↑x0.toNat < ↑x2.toNat
+omega 1957 ms ¬x0.toNat < x2.toNat
+375030 value 0 3 =   (if x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat then (x0.toNat * x1.toNat % 4294967296 / 256, 1)     else       if x0.toNat * x1.toNat % 4294967296 
+fnf of: ¬x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat
+fnf goal: ↑x2.toNat ≤
+  -16777216 *
+            ((4278190080 *
+                      (↑x1.toNat *
+                        ((4278190080 *
+                                (↑x1.toNat *
+                                  ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                                      ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                                    4294967296)) +
+                              ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+                            16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+                          4294967296)) +
+                    ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256) +
+                  16711680 *
+                    (↑x1.toNat * ↑x1.toNat *
+                      ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                          ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                        4294967296)) +
+                65280 * (↑x1.toNat * ↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+              4294967296) +
+          ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256) / 256 +
+        16711680 *
+          (↑x1.toNat *
+            ((4278190080 *
+                    (↑x1.toNat *
+                      ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                          ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                        4294967296)) +
+                  ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+                16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+              4294967296)) +
+      65280 *
+        (↑x1.toNat * ↑x1.toNat *
+          ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+              ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+            4294967296)) +
+    255 * (↑x1.toNat * ↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))
+omega 2598 ms x2 ≤ ((((x0 * x1) >>> 8 * x1) >>> 8 * x1) >>> 8 * x1) >>> 8
+fnf of: ¬x2.toNat ≤ (x1.toNat * (t0.toNat % 4294967296) % 4294967296) >>> 8
+fnf goal: ¬-16777216 * (↑x0.toNat * ↑x1.toNat / 4294967296) + ↑x0.toNat * ↑x1.toNat / 256 < ↑x2.toNat
+omega 2044 ms ¬x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat
+377093 value 0 3 =   (if x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat then       (x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 429496
+fnf of: ¬x1.toNat * (x0.toNat * x1.toNat % 4294967296 / 256) % 4294967296 / 256 < x2.toNat
+fnf goal: ¬↑x2.toNat ≤
+    -16777216 * (↑x1.toNat * ↑(t0.toNat % 4294967296) / 4294967296) + ↑x1.toNat * ↑(t0.toNat % 4294967296) / 256
+omega 2421 ms ¬x2 ≤ (BitVec.setWidth 32 t0 * x1) >>> 8
+fnf of: x2.toNat ≤ (x1.toNat * (t0.toNat % 4294967296) % 4294967296) >>> 8
+fnf goal: ¬-16777216 *
+          ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+              ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+            4294967296) +
+        ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256 +
+      16711680 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) <
+    ↑x2.toNat
+omega 2029 ms ¬x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat
+379141 value 0 3 =   (if x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat then       (x0.toNat * x1.toNat % 429496
+fnf of: ¬x1.toNat * (x1.toNat * (x0.toNat * x1.toNat % 4294967296 / 256) % 4294967296 / 256) % 4294967296 / 256 < x2.toNat
+380278 pc 268435456 steps 0
+380343 rounds: 40 inputs, 48 words, 44 values
+380383 rounds: condition x0.toNat < x2.toNat: none
+380384 rounds: premise of size 145 now 341
+380385 pc 268435460 steps 1
+380422 pc 268435464 steps 2
+380422 pc 268435472 steps 2
+380425 pc 268435468 steps 3
+380425 rounds: arrival 0, 0 names
+380426 pc 268435476 steps 3
+380426 pc 268435496 steps 4
+380429 pc 268435500 steps 5
+380430 pc 268435480 steps 4
+380430 pc 0 steps 6
+tt: too many input bits: x2.toNat
+380434 pc 268435484 steps 5
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b
+380441 pc 268435488 steps 6
+rounds: name n := x0 * x1
+rounds: name n := n✝ >>> 8
+380471 rounds: 42 inputs, 50 words, 45 values
+380474 rounds: 40 inputs, 43 words, 40 values
+380485 rounds: condition x0.toNat < x2.toNat: (some false)
+380488 rounds: number x0.toNat * x1.toNat: (some false)
+380490 rounds: number x0.toNat * x1.toNat: (some false)
+380491 rounds: number x0.toNat * x1.toNat % 4294967296: (some true)
+380495 rounds: proved: ∀ (x0 x1 : BitVec 32) (n : Half), Arm64.Prove.Held (n = x0 * x1) → x0.toNat * x1.toNat % 4294967296 = BitVec.toNat n
+380497 rounds: number BitVec.toNat n✝ / 256: (some true)
+380501 rounds: condition x0.toNat < x2.toNat: (some true)
+380504 rounds: conclusion of size 185 now 1, 0 words
+380513 rounds: proved: ∀ (n : Half) (n_1 : BitVec 32), Arm64.Prove.Held (n_1 = n >>> 8) → BitVec.toNat n / 256 = n_1.toNat
+380579 rounds: condition n.toNat < x2.toNat: none
+380580 rounds: premise of size 341 now 489
+380581 pc 268435492 steps 7
+380612 rounds: arrival 1, 2 names
+380612 pc 268435496 steps 8
+380612 pc 268435476 steps 8
+380615 pc 268435500 steps 9
+380616 pc 0 steps 10
+380617 pc 268435480 steps 9
+tt: too many input bits: x2.toNat
+tt: too many input bits: x2.toNat
+tt: too many input bits: BitVec.toNat b
+380618 pc 268435484 steps 10
+tt: too many input bits: BitVec.toNat b
+380624 pc 268435488 steps 11
+rounds: name n := n✝ * x1
+rounds: name n := n✝ >>> 8
+380655 rounds: 44 inputs, 54 words, 47 values
+380658 rounds: number x0.toNat * x1.toNat: (some false)
+380660 rounds: 42 inputs, 47 words, 42 values
+380659 rounds: number x0.toNat * x1.toNat: (some false)
+380661 rounds: number x0.toNat * x1.toNat % 4294967296: (some true)
+380662 rounds: number BitVec.toNat n✝² / 256: (some true)
+380675 rounds: condition x0.toNat < x2.toNat: (some false)
+380676 rounds: condition n✝¹.toNat < x2.toNat: (some false)
+380677 rounds: number n✝¹.toNat * x1.toNat: (some false)
+380677 rounds: number x0.toNat * x1.toNat: (some false)
+380678 rounds: number n✝¹.toNat * x1.toNat: (some false)
+380678 rounds: number x0.toNat * x1.toNat: (some false)
+380679 rounds: number n✝¹.toNat * x1.toNat % 4294967296: (some true)
+380679 rounds: number x0.toNat * x1.toNat % 4294967296: (some true)
+380680 rounds: number BitVec.toNat n✝ / 256: (some true)
+380682 rounds: proved: ∀ (x1 n : BitVec 32) (n_1 : Half), Arm64.Prove.Held (n_1 = n * x1) → n.toNat * x1.toNat % 4294967296 = BitVec.toNat n_1
+380684 rounds: number BitVec.toNat n✝ / 256: (some true)
+380704 rounds: condition n.toNat < x2.toNat: (some true)
+380706 rounds: conclusion of size 185 now 1, 2 words
+380754 rounds: condition n.toNat < x2.toNat: none
+380755 rounds: premise of size 489 now 637
+380756 pc 268435492 steps 12
+380788 rounds: arrival 2, 4 names
+380788 pc 268435476 steps 13
+380788 pc 268435496 steps 13
+380791 pc 268435500 steps 14
+380792 pc 0 steps 15
+380793 pc 268435480 steps 14
+tt: too many input bits: x2.toNat
+tt: too many input bits: x2.toNat
+380794 pc 268435484 steps 15
+tt: too many input bits: x2.toNat
+tt: too many input bits: BitVec.toNat b
+380800 pc 268435488 steps 16
+rounds: name n := n✝ * x1
+rounds: name n := n✝ >>> 8
+380834 rounds: 46 inputs, 58 words, 49 values
+380838 rounds: number x0.toNat * x1.toNat: (some false)
+380839 rounds: number x0.toNat * x1.toNat: (some false)
+380839 rounds: 44 inputs, 51 words, 44 values
+380840 rounds: number x0.toNat * x1.toNat % 4294967296: (some true)
+380841 rounds: number BitVec.toNat n✝⁴ / 256: (some true)
+380843 rounds: number n✝³.toNat * x1.toNat: (some false)
+380844 rounds: number n✝³.toNat * x1.toNat: (some false)
+380845 rounds: number n✝³.toNat * x1.toNat % 4294967296: (some true)
+380846 rounds: number BitVec.toNat n✝² / 256: (some true)
+380855 rounds: condition x0.toNat < x2.toNat: (some false)
+380857 rounds: number x0.toNat * x1.toNat: (some false)
+380858 rounds: number x0.toNat * x1.toNat: (some false)
+380859 rounds: number x0.toNat * x1.toNat % 4294967296: (some true)
+380860 rounds: condition n✝¹.toNat < x2.toNat: (some false)
+380861 rounds: number BitVec.toNat n✝² / 256: (some true)
+380861 rounds: number n✝¹.toNat * x1.toNat: (some false)
+380862 rounds: number n✝¹.toNat * x1.toNat: (some false)
+380863 rounds: number n✝¹.toNat * x1.toNat % 4294967296: (some true)
+380864 rounds: number BitVec.toNat n✝ / 256: (some true)
+380872 rounds: condition n✝¹.toNat < x2.toNat: (some false)
+380874 rounds: number n✝¹.toNat * x1.toNat: (some false)
+380875 rounds: number n✝¹.toNat * x1.toNat: (some false)
+380876 rounds: number n✝¹.toNat * x1.toNat % 4294967296: (some true)
+380877 rounds: number BitVec.toNat n✝ / 256: (some true)
+380901 rounds: condition n.toNat < x2.toNat: (some true)
+380903 rounds: conclusion of size 185 now 1, 4 words
+380934 rounds: condition n.toNat < x2.toNat: none
+380935 rounds: premise of size 637 now 785
+380936 pc 268435492 steps 17
+380969 rounds: arrival 3, 6 names
+380969 pc 268435476 steps 18
+380970 pc 268435496 steps 18
+380974 pc 268435500 steps 19
+380974 pc 268435480 steps 19
+380974 pc 0 steps 20
+380975 pc 268435484 steps 20
+tt: too many input bits: x2.toNat
+tt: too many input bits: x2.toNat
+tt: too many input bits: x2.toNat
+tt: too many input bits: x2.toNat
+380981 pc 268435488 steps 21
+rounds: name n := n✝ * x1
+rounds: name n := n✝ >>> 8
+381018 rounds: 48 inputs, 62 words, 51 values
+381022 rounds: number x0.toNat * x1.toNat: (some false)
+381023 rounds: number x0.toNat * x1.toNat: (some false)
+381024 rounds: number x0.toNat * x1.toNat % 4294967296: (some true)
+381026 rounds: number BitVec.toNat n✝⁶ / 256: (some true)
+381026 rounds: 46 inputs, 55 words, 46 values
+381027 rounds: number n✝⁵.toNat * x1.toNat: (some false)
+381028 rounds: number n✝⁵.toNat * x1.toNat: (some false)
+381029 rounds: number n✝⁵.toNat * x1.toNat % 4294967296: (some true)
+381030 rounds: number BitVec.toNat n✝⁴ / 256: (some true)
+381032 rounds: number n✝³.toNat * x1.toNat: (some false)
+381033 rounds: number n✝³.toNat * x1.toNat: (some false)
+381034 rounds: number n✝³.toNat * x1.toNat % 4294967296: (some true)
+381035 rounds: number BitVec.toNat n✝² / 256: (some true)
+381042 rounds: condition x0.toNat < x2.toNat: (some false)
+381044 rounds: number x0.toNat * x1.toNat: (some false)
+381045 rounds: number x0.toNat * x1.toNat: (some false)
+381047 rounds: number x0.toNat * x1.toNat % 4294967296: (some true)
+381048 rounds: number BitVec.toNat n✝⁴ / 256: (some true)
+381049 rounds: condition n✝¹.toNat < x2.toNat: (some false)
+381051 rounds: number n✝¹.toNat * x1.toNat: (some false)
+381052 rounds: number n✝¹.toNat * x1.toNat: (some false)
+381053 rounds: number n✝¹.toNat * x1.toNat % 4294967296: (some true)
+381054 rounds: number BitVec.toNat n✝ / 256: (some true)
+381060 rounds: condition n✝³.toNat < x2.toNat: (some false)
+381061 rounds: number n✝³.toNat * x1.toNat: (some false)
+381062 rounds: number n✝³.toNat * x1.toNat: (some false)
+381063 rounds: number n✝³.toNat * x1.toNat % 4294967296: (some true)
+381064 rounds: number BitVec.toNat n✝² / 256: (some true)
+381076 rounds: condition n✝¹.toNat < x2.toNat: (some false)
+381078 rounds: number n✝¹.toNat * x1.toNat: (some false)
+381079 rounds: number n✝¹.toNat * x1.toNat: (some false)
+381080 rounds: number n✝¹.toNat * x1.toNat % 4294967296: (some true)
+381081 rounds: number BitVec.toNat n✝ / 256: (some true)
+381106 rounds: condition n.toNat < x2.toNat: (some true)
+381108 rounds: conclusion of size 185 now 1, 6 words
+381130 rounds: condition n.toNat < x2.toNat: none
+381131 rounds: premise of size 785 now 933
+381131 pc 268435492 steps 22
+381165 rounds: arrival 4, 8 names
+381166 pc 268435476 steps 23
+381166 pc 268435496 steps 23
+381169 pc 268435500 steps 24
+381170 pc 0 steps 25
+381170 pc 268435480 steps 24
+tt: too many input bits: x2.toNat
+tt: too many input bits: x2.toNat
+381172 pc 268435484 steps 25
+tt: too many input bits: x2.toNat
+tt: too many input bits: x2.toNat
+381177 pc 268435488 steps 26
+rounds: name n := n✝ * x1
+rounds: name n := n✝ >>> 8
+381217 rounds: 50 inputs, 66 words, 53 values
+381221 rounds: number x0.toNat * x1.toNat: (some false)
+381223 rounds: number x0.toNat * x1.toNat: (some false)
+381224 rounds: number x0.toNat * x1.toNat % 4294967296: (some true)
+381225 rounds: 48 inputs, 59 words, 48 values
+381225 rounds: number BitVec.toNat n✝⁸ / 256: (some true)
+381227 rounds: number n✝⁷.toNat * x1.toNat: (some false)
+381228 rounds: number n✝⁷.toNat * x1.toNat: (some false)
+381229 rounds: number n✝⁷.toNat * x1.toNat % 4294967296: (some true)
+381230 rounds: number BitVec.toNat n✝⁶ / 256: (some true)
+381231 rounds: number n✝⁵.toNat * x1.toNat: (some false)
+381232 rounds: number n✝⁵.toNat * x1.toNat: (some false)
+381233 rounds: number n✝⁵.toNat * x1.toNat % 4294967296: (some true)
+381235 rounds: number BitVec.toNat n✝⁴ / 256: (some true)
+381236 rounds: number n✝³.toNat * x1.toNat: (some false)
+381237 rounds: number n✝³.toNat * x1.toNat: (some false)
+381238 rounds: number n✝³.toNat * x1.toNat % 4294967296: (some true)
+381239 rounds: number BitVec.toNat n✝² / 256: (some true)
+381242 rounds: condition x0.toNat < x2.toNat: (some false)
+381244 rounds: number x0.toNat * x1.toNat: (some false)
+381245 rounds: number x0.toNat * x1.toNat: (some false)
+381246 rounds: number x0.toNat * x1.toNat % 4294967296: (some true)
+381247 rounds: number BitVec.toNat n✝⁶ / 256: (some true)
+381254 rounds: condition n✝¹.toNat < x2.toNat: (some false)
+381256 rounds: number n✝¹.toNat * x1.toNat: (some false)
+381257 rounds: number n✝¹.toNat * x1.toNat: (some false)
+381258 rounds: number n✝¹.toNat * x1.toNat % 4294967296: (some true)
+381259 rounds: number BitVec.toNat n✝ / 256: (some true)
+381260 rounds: condition n✝⁵.toNat < x2.toNat: (some false)
+381261 rounds: premise of size 933 now 33
+381261 rounds: number n✝⁵.toNat * x1.toNat: (some false)
+381262 pc 268435492 steps 27
+381262 rounds: number n✝⁵.toNat * x1.toNat: (some false)
+381263 rounds: number n✝⁵.toNat * x1.toNat % 4294967296: (some true)
+381264 rounds: number BitVec.toNat n✝⁴ / 256: (some true)
+381276 pc 268435496 steps 28
+381277 rounds: condition n✝³.toNat < x2.toNat: (some false)
+381278 rounds: number n✝³.toNat * x1.toNat: (some false)
+381279 pc 268435500 steps 29
+381279 rounds: number n✝³.toNat * x1.toNat: (some false)
+381280 pc 0 steps 30
+381280 rounds: number n✝³.toNat * x1.toNat % 4294967296: (some true)
+tt: too many input bits: n.toNat
+381281 rounds: number BitVec.toNat n✝² / 256: (some true)
+tt: too many input bits: x2.toNat
+tt: too many input bits: x2.toNat
+tt: too many input bits: x2.toNat
+381294 rounds: condition n✝¹.toNat < x2.toNat: (some false)
+381295 rounds: number n✝¹.toNat * x1.toNat: (some false)
+381296 rounds: number n✝¹.toNat * x1.toNat: (some false)
+381297 rounds: number n✝¹.toNat * x1.toNat % 4294967296: (some true)
+381298 rounds: number BitVec.toNat n✝ / 256: (some true)
+381325 rounds: condition n.toNat < x2.toNat: (some true)
+381326 rounds: conclusion of size 185 now 1, 8 words
+381337 rounds: 50 inputs, 63 words, 50 values
+381354 rounds: condition x0.toNat < x2.toNat: (some false)
+381356 rounds: number x0.toNat * x1.toNat: (some false)
+381357 rounds: number x0.toNat * x1.toNat: (some false)
+381358 rounds: number x0.toNat * x1.toNat % 4294967296: (some true)
+381360 rounds: number BitVec.toNat n✝⁸ / 256: (some true)
+381373 rounds: condition n✝⁷.toNat < x2.toNat: (some false)
+381374 rounds: number n✝⁷.toNat * x1.toNat: (some false)
+381375 rounds: number n✝⁷.toNat * x1.toNat: (some false)
+381376 rounds: number n✝⁷.toNat * x1.toNat % 4294967296: (some true)
+381378 rounds: number BitVec.toNat n✝⁶ / 256: (some true)
+381391 rounds: condition n✝⁵.toNat < x2.toNat: (some false)
+381393 rounds: number n✝⁵.toNat * x1.toNat: (some false)
+381394 rounds: number n✝⁵.toNat * x1.toNat: (some false)
+381395 rounds: number n✝⁵.toNat * x1.toNat % 4294967296: (some true)
+381396 rounds: number BitVec.toNat n✝⁴ / 256: (some true)
+381409 rounds: condition n✝³.toNat < x2.toNat: (some false)
+381411 rounds: number n✝³.toNat * x1.toNat: (some false)
+381412 rounds: number n✝³.toNat * x1.toNat: (some false)
+381413 rounds: number n✝³.toNat * x1.toNat % 4294967296: (some true)
+381414 rounds: number BitVec.toNat n✝² / 256: (some true)
+381427 rounds: condition n✝¹.toNat < x2.toNat: (some false)
+381429 rounds: number n✝¹.toNat * x1.toNat: (some false)
+381430 rounds: number n✝¹.toNat * x1.toNat: (some false)
+381431 rounds: number n✝¹.toNat * x1.toNat % 4294967296: (some true)
+381432 rounds: number BitVec.toNat n✝ / 256: (some true)
+381434 rounds: conclusion of size 185 now 1, 10 words

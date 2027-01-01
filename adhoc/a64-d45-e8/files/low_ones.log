@@ -1,0 +1,358 @@
+420066 pc 268435456 steps 0
+420172 pc 268435460 steps 1
+420173 pc 268435468 steps 1
+420177 pc 268435464 steps 2
+420178 pc 0 steps 3
+420184 pc 268435472 steps 2
+tt: bits 8, nodes 42, facts 1
+420188 pc 268435476 steps 3
+420188 tt: nodes done
+tt: bits 8, nodes 42, facts 1
+420192 tt: nodes done
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b
+420194 pc 268435480 steps 4
+420200 pc 268435484 steps 5
+420208 pc 268435488 steps 6
+420210 pc 268435492 steps 7
+tt: bits 8, nodes 37, facts 1
+420217 tt: nodes done
+tt: bits 8, nodes 36, facts 1
+420220 tt: nodes done
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+x0 : BitVec 8
+hE : E.Ok image [(b, 8192)]
+u0 : BitVec 56
+hbd : BitVec.toNat b + 8192 < 2 ^ 64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+hpre :
+  x0.toNat % 2 = 0 ∨
+    x0.toNat / 2 % 2 = 0 ∨
+      x0.toNat / 2 / 2 % 2 = 0 ∨
+        x0.toNat / 2 / 2 / 2 % 2 = 0 ∨ x0.toNat / 2 / 2 / 2 / 2 % 2 = 0 ∨ x0.toNat / 2 / 2 / 2 / 2 / 2 % 2 = 0
+h : ¬(u0 ++ x0).toNat / 1 % 2 = 1
+⊢ low_ones.contract.post { scalars := [BitVec.setWidth 64 x0], regions := [] } { ret := 0#64, regions := [] } = true
+tt: bits 8, nodes 55, facts 2
+420239 tt: nodes done
+420299 pc 268435496 steps 8
+420300 pc 0 steps 9
+tt: bits 8, nodes 43, facts 2
+420306 tt: nodes done
+tt: bits 8, nodes 43, facts 2
+420310 tt: nodes done
+tt: bits 8, nodes 43, facts 2
+420313 tt: nodes done
+tt: too many input bits: BitVec.toNat b
+tt: bits 8, nodes 42, facts 2
+420321 tt: nodes done
+tt: bits 8, nodes 41, facts 2
+420323 tt: nodes done
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+x0 : BitVec 8
+hE : E.Ok image [(b, 8192)]
+u0 : BitVec 56
+hbd : BitVec.toNat b + 8192 < 2 ^ 64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+hpre :
+  x0.toNat % 2 = 0 ∨
+    x0.toNat / 2 % 2 = 0 ∨
+      x0.toNat / 2 / 2 % 2 = 0 ∨
+        x0.toNat / 2 / 2 / 2 % 2 = 0 ∨ x0.toNat / 2 / 2 / 2 / 2 % 2 = 0 ∨ x0.toNat / 2 / 2 / 2 / 2 / 2 % 2 = 0
+h✝ : (u0 ++ x0).toNat / 1 % 2 = 1
+h : ¬x0.toNat / 2 % 2 = 1
+⊢ low_ones.contract.post { scalars := [BitVec.setWidth 64 x0], regions := [] } { ret := 1#64, regions := [] } = true
+tt: bits 8, nodes 56, facts 3
+420369 tt: nodes done
+loop 268435480: no summary: a condition on data: (BitVec.setWidth 32 t8).toNat / 2 % 2 = 1
+420555 pc 268435480 steps 8
+420561 pc 268435484 steps 9
+420567 pc 268435488 steps 10
+420569 pc 268435492 steps 11
+tt: bits 8, nodes 42, facts 2
+420576 tt: nodes done
+tt: bits 8, nodes 41, facts 2
+420578 tt: nodes done
+420706 pc 268435496 steps 12
+420707 pc 0 steps 13
+tt: bits 8, nodes 48, facts 3
+420713 tt: nodes done
+tt: bits 8, nodes 48, facts 3
+420717 tt: nodes done
+tt: bits 8, nodes 48, facts 3
+420721 tt: nodes done
+tt: bits 8, nodes 48, facts 3
+420725 tt: nodes done
+tt: bits 8, nodes 47, facts 3
+420728 tt: nodes done
+tt: bits 8, nodes 46, facts 3
+420731 tt: nodes done
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+x0 : BitVec 8
+hE : E.Ok image [(b, 8192)]
+u0 : BitVec 56
+hbd : BitVec.toNat b + 8192 < 2 ^ 64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+hpre :
+  x0.toNat % 2 = 0 ∨
+    x0.toNat / 2 % 2 = 0 ∨
+      x0.toNat / 2 / 2 % 2 = 0 ∨
+        x0.toNat / 2 / 2 / 2 % 2 = 0 ∨ x0.toNat / 2 / 2 / 2 / 2 % 2 = 0 ∨ x0.toNat / 2 / 2 / 2 / 2 / 2 % 2 = 0
+h✝¹ : (u0 ++ x0).toNat / 1 % 2 = 1
+h✝ : x0.toNat / 2 % 2 = 1
+h : ¬(x0 >>> 1).toNat / 2 % 2 = 1
+⊢ low_ones.contract.post { scalars := [BitVec.setWidth 64 x0], regions := [] } { ret := 2#64, regions := [] } = true
+tt: bits 8, nodes 61, facts 4
+420798 tt: nodes done
+loop 268435480: no summary: a condition on data: (BitVec.setWidth 32 t8).toNat / 2 % 2 = 1
+421066 pc 268435480 steps 12
+421072 pc 268435484 steps 13
+421079 pc 268435488 steps 14
+421080 pc 268435492 steps 15
+tt: bits 8, nodes 47, facts 3
+421087 tt: nodes done
+tt: bits 8, nodes 46, facts 3
+421090 tt: nodes done
+421323 pc 268435496 steps 16
+421324 pc 0 steps 17
+tt: bits 8, nodes 53, facts 4
+421331 tt: nodes done
+tt: bits 8, nodes 53, facts 4
+421335 tt: nodes done
+tt: bits 8, nodes 53, facts 4
+421339 tt: nodes done
+tt: bits 8, nodes 52, facts 4
+tt: bits 8, nodes 53, facts 4
+421344 tt: nodes done
+421344 tt: nodes done
+tt: bits 8, nodes 51, facts 4
+421347 tt: nodes done
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+x0 : BitVec 8
+hE : E.Ok image [(b, 8192)]
+u0 : BitVec 56
+hbd : BitVec.toNat b + 8192 < 2 ^ 64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+hpre :
+  x0.toNat % 2 = 0 ∨
+    x0.toNat / 2 % 2 = 0 ∨
+      x0.toNat / 2 / 2 % 2 = 0 ∨
+        x0.toNat / 2 / 2 / 2 % 2 = 0 ∨ x0.toNat / 2 / 2 / 2 / 2 % 2 = 0 ∨ x0.toNat / 2 / 2 / 2 / 2 / 2 % 2 = 0
+h✝² : (u0 ++ x0).toNat / 1 % 2 = 1
+h✝¹ : x0.toNat / 2 % 2 = 1
+h✝ : (x0 >>> 1).toNat / 2 % 2 = 1
+h : ¬(x0 >>> 2).toNat / 2 % 2 = 1
+⊢ low_ones.contract.post { scalars := [BitVec.setWidth 64 x0], regions := [] } { ret := 3#64, regions := [] } = true
+tt: bits 8, nodes 15, facts 0
+421436 tt: nodes done
+tt: bits 8, nodes 66, facts 5
+421442 tt: nodes done
+loop 268435480: no summary: a condition on data: (BitVec.setWidth 32 t8).toNat / 2 % 2 = 1
+421464 pc 268435480 steps 16
+421470 pc 268435484 steps 17
+421476 pc 268435488 steps 18
+421478 pc 268435492 steps 19
+tt: bits 8, nodes 52, facts 4
+421485 tt: nodes done
+tt: bits 8, nodes 51, facts 4
+421488 tt: nodes done
+421490 pc 268435496 steps 20
+421491 pc 0 steps 21
+tt: bits 8, nodes 58, facts 5
+421498 tt: nodes done
+tt: bits 8, nodes 58, facts 5
+421502 tt: nodes done
+tt: bits 8, nodes 58, facts 5
+421507 tt: nodes done
+tt: bits 8, nodes 58, facts 5
+tt: bits 8, nodes 57, facts 5
+421512 tt: nodes done
+421513 tt: nodes done
+tt: bits 8, nodes 56, facts 5
+421516 tt: nodes done
+loop 268435480: no summary: a condition on data: (BitVec.setWidth 32 t8).toNat / 2 % 2 = 1
+421632 pc 268435480 steps 20
+421638 pc 268435484 steps 21
+421645 pc 268435488 steps 22
+421647 pc 268435492 steps 23
+tt: bits 8, nodes 57, facts 5
+421654 tt: nodes done
+tt: bits 8, nodes 56, facts 5
+421658 tt: nodes done
+421660 pc 268435496 steps 24
+421661 pc 0 steps 25
+tt: bits 8, nodes 63, facts 6
+421668 tt: nodes done
+tt: bits 8, nodes 63, facts 6
+421673 tt: nodes done
+tt: bits 8, nodes 63, facts 6
+421678 tt: nodes done
+tt: bits 8, nodes 63, facts 6
+421683 tt: nodes done
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+x0 : BitVec 8
+hE : E.Ok image [(b, 8192)]
+u0 : BitVec 56
+hbd : BitVec.toNat b + 8192 < 2 ^ 64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+hpre :
+  x0.toNat % 2 = 0 ∨
+    x0.toNat / 2 % 2 = 0 ∨
+      x0.toNat / 2 / 2 % 2 = 0 ∨
+        x0.toNat / 2 / 2 / 2 % 2 = 0 ∨ x0.toNat / 2 / 2 / 2 / 2 % 2 = 0 ∨ x0.toNat / 2 / 2 / 2 / 2 / 2 % 2 = 0
+h✝³ : (u0 ++ x0).toNat / 1 % 2 = 1
+h✝² : x0.toNat / 2 % 2 = 1
+h✝¹ : (x0 >>> 1).toNat / 2 % 2 = 1
+h✝ : (x0 >>> 2).toNat / 2 % 2 = 1
+h : ¬(x0 >>> 3).toNat / 2 % 2 = 1
+⊢ low_ones.contract.post { scalars := [BitVec.setWidth 64 x0], regions := [] } { ret := 4#64, regions := [] } = true
+tt: bits 8, nodes 15, facts 0
+421702 tt: nodes done
+tt: bits 8, nodes 71, facts 6
+421708 tt: nodes done
+421714 pc 268435480 steps 24
+421721 pc 268435484 steps 25
+421728 pc 268435488 steps 26
+421729 pc 268435492 steps 27
+tt: bits 8, nodes 62, facts 6
+421737 tt: nodes done
+tt: bits 8, nodes 61, facts 6
+421741 tt: nodes done
+421743 pc 268435496 steps 28
+421744 pc 0 steps 29
+tt: bits 8, nodes 68, facts 7
+421751 tt: nodes done
+421756 pc 268435480 steps 28
+421762 pc 268435484 steps 29
+421769 pc 268435488 steps 30
+421771 pc 268435492 steps 31
+tt: bits 8, nodes 67, facts 7
+421779 tt: nodes done
+tt: bits 8, nodes 66, facts 7
+421783 tt: nodes done
+421785 pc 268435496 steps 32
+421786 pc 0 steps 33
+tt: bits 8, nodes 73, facts 8
+421794 tt: nodes done
+421798 pc 268435480 steps 32
+421807 pc 268435484 steps 33
+421811 pc 268435488 steps 34
+421813 pc 268435492 steps 35
+tt: bits 8, nodes 72, facts 8
+421821 tt: nodes done
+421825 pc 268435496 steps 36
+421825 pc 0 steps 37
+tt: bits 8, nodes 72, facts 8
+421833 tt: nodes done
+omega 666 ms False
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+x0 : BitVec 8
+hE : E.Ok image [(b, 8192)]
+u0 : BitVec 56
+hbd : BitVec.toNat b + 8192 < 2 ^ 64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+hpre :
+  x0.toNat % 2 = 0 ∨
+    x0.toNat / 2 % 2 = 0 ∨
+      x0.toNat / 2 / 2 % 2 = 0 ∨
+        x0.toNat / 2 / 2 / 2 % 2 = 0 ∨ x0.toNat / 2 / 2 / 2 / 2 % 2 = 0 ∨ x0.toNat / 2 / 2 / 2 / 2 / 2 % 2 = 0
+h✝⁴ : (u0 ++ x0).toNat / 1 % 2 = 1
+h✝³ : x0.toNat / 2 % 2 = 1
+h✝² : (x0 >>> 1).toNat / 2 % 2 = 1
+h✝¹ : (x0 >>> 2).toNat / 2 % 2 = 1
+h✝ : (x0 >>> 3).toNat / 2 % 2 = 1
+h : ¬(x0 >>> 4).toNat / 2 % 2 = 1
+⊢ low_ones.contract.post { scalars := [BitVec.setWidth 64 x0], regions := [] } { ret := 5#64, regions := [] } = true
+tt: bits 8, nodes 15, facts 0
+422379 tt: nodes done
+tt: bits 8, nodes 76, facts 7
+422385 tt: nodes done

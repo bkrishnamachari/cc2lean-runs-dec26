@@ -1,0 +1,1022 @@
+205607 pc 268435456 steps 0
+205616 pc 268435460 steps 1
+omega 19909 ms ¬¬x0 &&& 9223372036854775809#64 = 0#64
+246266 rounds: arrival 0, 0 names
+246267 pc 268435456 steps 0
+rounds: name n := x0 &&& 9223372036854775809#64
+246325 rounds: 36 inputs, 40 words, 36 values
+246328 rounds: number x0.toNat % 2: none
+246330 rounds: number x0.toNat / 9223372036854775808: none
+246331 rounds: number x0.toNat / 9223372036854775808: none
+246332 rounds: number x0.toNat / 9223372036854775808 % 2: none
+246333 rounds: number x0.toNat / 9223372036854775808 % 2: none
+246392 rounds: condition x0.toNat % 2 = 1 ∨ x0.toNat / 9223372036854775808 % 2 = 1: none
+246393 rounds: premise of size 69 now 49
+246394 pc 268435460 steps 1
+246443 pc 268435464 steps 2
+246444 pc 268435476 steps 2
+246445 pc 0 steps 3
+246447 pc 268435468 steps 3
+tt: too many input bits: n.toNat
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b
+246450 pc 268435472 steps 4
+rounds: name n := x0 <<< 1
+rounds: name n := n✝ ^^^ x0 >>> 1
+246454 rounds: arrival 1, 3 names
+246454 pc 268435456 steps 5
+rounds: name n := n✝ &&& 9223372036854775809#64
+246477 rounds: 39 inputs, 46 words, 40 values
+246478 rounds: number x0.toNat % 2: none
+246480 rounds: number x0.toNat / 9223372036854775808: none
+246481 rounds: number x0.toNat / 9223372036854775808: none
+246482 rounds: number x0.toNat / 9223372036854775808 % 2: none
+246483 rounds: number x0.toNat / 9223372036854775808 % 2: none
+246485 rounds: 36 inputs, 37 words, 35 values
+246487 rounds: number x0.toNat % 2: none
+246489 rounds: number x0.toNat / 9223372036854775808: none
+246490 rounds: number x0.toNat / 9223372036854775808: none
+246491 rounds: number x0.toNat / 9223372036854775808 % 2: none
+246492 rounds: number x0.toNat / 9223372036854775808 % 2: none
+246564 rounds: condition x0.toNat % 2 = 1 ∨ x0.toNat / 9223372036854775808 % 2 = 1: (some false)
+246566 rounds: number 2 * x0.toNat: (some false)
+246568 rounds: number 2 * x0.toNat % 18446744073709551616: (some true)
+246599 rounds: proved: ∀ (x0 n : BitVec 64), Arm64.Prove.Held (n = x0 <<< 1) → 2 * x0.toNat % 18446744073709551616 = n.toNat
+246602 rounds: number x0.toNat / 2: (some true)
+246614 rounds: proved: ∀ (x0 : BitVec 64), x0.toNat / 2 = (x0 >>> 1).toNat
+246616 rounds: number n✝¹.toNat ^^^ (x0 >>> 1).toNat: (some true)
+246619 rounds: proved: ∀ (n n_1 u : BitVec 64), Arm64.Prove.Held (n_1 = n ^^^ u) → n.toNat ^^^ u.toNat = n_1.toNat
+246621 rounds: number n✝.toNat % 2: none
+246622 rounds: number n✝.toNat % 2: none
+246624 rounds: number n✝.toNat / 9223372036854775808: none
+246625 rounds: number n✝.toNat / 9223372036854775808: none
+246626 rounds: number n✝.toNat / 9223372036854775808 % 2: none
+246627 rounds: number n✝.toNat / 9223372036854775808 % 2: none
+246636 rounds: condition x0.toNat % 2 = 1 ∨ x0.toNat / 9223372036854775808 % 2 = 1: (some true)
+246638 rounds: conclusion of size 67 now 1, 0 words
+247220 rounds: condition n✝.toNat % 2 = 1 ∨ n✝.toNat / 9223372036854775808 % 2 = 1: none
+247222 rounds: premise of size 49 now 53
+247223 pc 268435460 steps 6
+247272 pc 268435464 steps 7
+247273 pc 268435476 steps 7
+247274 pc 268435468 steps 8
+247275 pc 0 steps 8
+247276 pc 268435472 steps 9
+tt: too many input bits: n.toNat
+tt: too many input bits: n✝².toNat
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b
+rounds: name n := n✝¹ <<< 1
+rounds: name n := n✝ ^^^ n✝² >>> 1
+247279 rounds: arrival 2, 6 names
+247279 pc 268435456 steps 10
+rounds: name n := n✝ &&& 9223372036854775809#64
+247306 rounds: 42 inputs, 53 words, 43 values
+247307 rounds: number 2 * x0.toNat: (some false)
+247308 rounds: number 2 * x0.toNat % 18446744073709551616: (some true)
+247310 rounds: number x0.toNat / 2: (some true)
+247311 rounds: number n✝⁴.toNat ^^^ (x0 >>> 1).toNat: (some true)
+247312 rounds: number n✝³.toNat % 2: none
+247313 rounds: number n✝³.toNat % 2: none
+247315 rounds: number n✝³.toNat / 9223372036854775808: none
+247317 rounds: number n✝³.toNat / 9223372036854775808: none
+247318 rounds: number n✝³.toNat / 9223372036854775808 % 2: none
+247319 rounds: number n✝³.toNat / 9223372036854775808 % 2: none
+247341 rounds: 39 inputs, 44 words, 39 values
+247343 rounds: number x0.toNat % 2: none
+247345 rounds: number x0.toNat / 9223372036854775808: none
+247346 rounds: number x0.toNat / 9223372036854775808: none
+247347 rounds: number x0.toNat / 9223372036854775808 % 2: none
+247348 rounds: number x0.toNat / 9223372036854775808 % 2: none
+247401 rounds: condition n✝³.toNat % 2 = 1 ∨ n✝³.toNat / 9223372036854775808 % 2 = 1: (some false)
+247402 rounds: number 2 * n✝³.toNat: (some false)
+247403 rounds: number 2 * n✝³.toNat: (some false)
+247404 rounds: number 2 * n✝³.toNat % 18446744073709551616: (some true)
+247405 rounds: number n✝³.toNat / 2: (some true)
+247406 rounds: number n✝¹.toNat ^^^ (n✝³ >>> 1).toNat: (some true)
+247408 rounds: number n✝.toNat % 2: none
+247409 rounds: number n✝.toNat % 2: none
+247411 rounds: number n✝.toNat / 9223372036854775808: none
+247412 rounds: number n✝.toNat / 9223372036854775808: none
+247413 rounds: number n✝.toNat / 9223372036854775808 % 2: none
+247414 rounds: number n✝.toNat / 9223372036854775808 % 2: none
+247426 rounds: condition x0.toNat % 2 = 1 ∨ x0.toNat / 9223372036854775808 % 2 = 1: (some false)
+247428 rounds: number 2 * x0.toNat: (some false)
+247429 rounds: number 2 * x0.toNat % 18446744073709551616: (some true)
+247430 rounds: number x0.toNat / 2: (some true)
+247431 rounds: number n✝¹.toNat ^^^ (x0 >>> 1).toNat: (some true)
+247432 rounds: number n✝.toNat % 2: none
+247433 rounds: number n✝.toNat % 2: none
+247436 rounds: number n✝.toNat / 9223372036854775808: none
+247436 rounds: number n✝.toNat / 9223372036854775808: none
+247437 rounds: number n✝.toNat / 9223372036854775808 % 2: none
+247439 rounds: number n✝.toNat / 9223372036854775808 % 2: none
+247575 rounds: condition n✝.toNat % 2 = 1 ∨ n✝.toNat / 9223372036854775808 % 2 = 1: (some true)
+247577 rounds: conclusion of size 67 now 1, 3 words
+248035 rounds: condition n✝.toNat % 2 = 1 ∨ n✝.toNat / 9223372036854775808 % 2 = 1: none
+248037 rounds: premise of size 53 now 57
+248039 pc 268435460 steps 11
+248088 pc 268435464 steps 12
+248089 pc 268435476 steps 12
+248090 pc 268435468 steps 13
+248090 pc 0 steps 13
+248092 pc 268435472 steps 14
+tt: too many input bits: n.toNat
+tt: too many input bits: n✝².toNat
+tt: too many input bits: n✝⁵.toNat
+tt: too many input bits: BitVec.toNat b
+rounds: name n := n✝¹ <<< 1
+rounds: name n := n✝ ^^^ n✝² >>> 1
+248095 rounds: arrival 3, 9 names
+248095 pc 268435456 steps 15
+rounds: name n := n✝ &&& 9223372036854775809#64
+248127 rounds: 45 inputs, 60 words, 47 values
+248128 rounds: number 2 * x0.toNat: (some false)
+248129 rounds: number 2 * x0.toNat % 18446744073709551616: (some true)
+248131 rounds: number x0.toNat / 2: (some true)
+248132 rounds: number n✝⁷.toNat ^^^ (x0 >>> 1).toNat: (some true)
+248133 rounds: number 2 * n✝⁶.toNat: (some false)
+248134 rounds: number 2 * n✝⁶.toNat: (some false)
+248135 rounds: number 2 * n✝⁶.toNat % 18446744073709551616: (some true)
+248136 rounds: number n✝⁶.toNat / 2: (some true)
+248137 rounds: number n✝⁴.toNat ^^^ (n✝⁶ >>> 1).toNat: (some true)
+248139 rounds: number n✝³.toNat % 2: none
+248140 rounds: number n✝³.toNat % 2: none
+248142 rounds: number n✝³.toNat / 9223372036854775808: none
+248143 rounds: number n✝³.toNat / 9223372036854775808: none
+248144 rounds: number n✝³.toNat / 9223372036854775808 % 2: none
+248145 rounds: number n✝³.toNat / 9223372036854775808 % 2: none
+248162 rounds: 42 inputs, 51 words, 42 values
+248164 rounds: number x0.toNat % 2: none
+248166 rounds: number x0.toNat / 9223372036854775808: none
+248167 rounds: number x0.toNat / 9223372036854775808: none
+248168 rounds: number x0.toNat / 9223372036854775808 % 2: none
+248170 rounds: number x0.toNat / 9223372036854775808 % 2: none
+248235 rounds: condition n✝³.toNat % 2 = 1 ∨ n✝³.toNat / 9223372036854775808 % 2 = 1: (some false)
+248237 rounds: number 2 * n✝³.toNat: (some false)
+248238 rounds: number 2 * n✝³.toNat: (some false)
+248239 rounds: number 2 * n✝³.toNat % 18446744073709551616: (some true)
+248240 rounds: number n✝³.toNat / 2: (some true)
+248241 rounds: number n✝¹.toNat ^^^ (n✝³ >>> 1).toNat: (some true)
+248242 rounds: number n✝.toNat % 2: none
+248243 rounds: number n✝.toNat % 2: none
+248246 rounds: number n✝.toNat / 9223372036854775808: none
+248247 rounds: number n✝.toNat / 9223372036854775808: none
+248248 rounds: number n✝.toNat / 9223372036854775808 % 2: none
+248249 rounds: number n✝.toNat / 9223372036854775808 % 2: none
+248254 rounds: condition x0.toNat % 2 = 1 ∨ x0.toNat / 9223372036854775808 % 2 = 1: (some false)
+248256 rounds: number 2 * x0.toNat: (some false)
+248257 rounds: number 2 * x0.toNat % 18446744073709551616: (some true)
+248258 rounds: number x0.toNat / 2: (some true)
+248259 rounds: number n✝⁴.toNat ^^^ (x0 >>> 1).toNat: (some true)
+248260 rounds: number n✝³.toNat % 2: none
+248261 rounds: number n✝³.toNat % 2: none
+248263 rounds: number n✝³.toNat / 9223372036854775808: none
+248264 rounds: number n✝³.toNat / 9223372036854775808: none
+248265 rounds: number n✝³.toNat / 9223372036854775808 % 2: none
+248267 rounds: number n✝³.toNat / 9223372036854775808 % 2: none
+248351 rounds: condition n✝³.toNat % 2 = 1 ∨ n✝³.toNat / 9223372036854775808 % 2 = 1: (some false)
+248352 rounds: number 2 * n✝³.toNat: (some false)
+248353 rounds: number 2 * n✝³.toNat: (some false)
+248354 rounds: number 2 * n✝³.toNat % 18446744073709551616: (some true)
+248355 rounds: number n✝³.toNat / 2: (some true)
+248356 rounds: number n✝¹.toNat ^^^ (n✝³ >>> 1).toNat: (some true)
+248357 rounds: number n✝.toNat % 2: none
+248358 rounds: number n✝.toNat % 2: none
+248360 rounds: number n✝.toNat / 9223372036854775808: none
+248361 rounds: number n✝.toNat / 9223372036854775808: none
+248362 rounds: number n✝.toNat / 9223372036854775808 % 2: none
+248364 rounds: number n✝.toNat / 9223372036854775808 % 2: none
+248508 rounds: condition n✝.toNat % 2 = 1 ∨ n✝.toNat / 9223372036854775808 % 2 = 1: (some true)
+248510 rounds: conclusion of size 67 now 1, 6 words
+248898 rounds: condition n✝.toNat % 2 = 1 ∨ n✝.toNat / 9223372036854775808 % 2 = 1: none
+248899 rounds: premise of size 57 now 61
+248901 pc 268435460 steps 16
+248951 pc 268435464 steps 17
+248952 pc 268435476 steps 17
+248953 pc 268435468 steps 18
+248954 pc 0 steps 18
+248955 pc 268435472 steps 19
+tt: too many input bits: n.toNat
+tt: too many input bits: n✝².toNat
+tt: too many input bits: n✝⁵.toNat
+tt: too many input bits: n✝⁸.toNat
+rounds: name n := n✝¹ <<< 1
+rounds: name n := n✝ ^^^ n✝² >>> 1
+248958 rounds: arrival 4, 12 names
+248959 pc 268435456 steps 20
+rounds: name n := n✝ &&& 9223372036854775809#64
+248996 rounds: 48 inputs, 67 words, 51 values
+248997 rounds: number 2 * x0.toNat: (some false)
+248998 rounds: number 2 * x0.toNat % 18446744073709551616: (some true)
+248999 rounds: number x0.toNat / 2: (some true)
+249001 rounds: number n✝¹⁰.toNat ^^^ (x0 >>> 1).toNat: (some true)
+249002 rounds: number 2 * n✝⁹.toNat: (some false)
+249003 rounds: number 2 * n✝⁹.toNat: (some false)
+249004 rounds: number 2 * n✝⁹.toNat % 18446744073709551616: (some true)
+249005 rounds: number n✝⁹.toNat / 2: (some true)
+249006 rounds: number n✝⁷.toNat ^^^ (n✝⁹ >>> 1).toNat: (some true)
+249008 rounds: number 2 * n✝⁶.toNat: (some false)
+249008 rounds: number 2 * n✝⁶.toNat: (some false)
+249009 rounds: number 2 * n✝⁶.toNat % 18446744073709551616: (some true)
+249011 rounds: number n✝⁶.toNat / 2: (some true)
+249012 rounds: number n✝⁴.toNat ^^^ (n✝⁶ >>> 1).toNat: (some true)
+249013 rounds: number n✝³.toNat % 2: none
+249014 rounds: number n✝³.toNat % 2: none
+249017 rounds: number n✝³.toNat / 9223372036854775808: none
+249018 rounds: number n✝³.toNat / 9223372036854775808: none
+249019 rounds: number n✝³.toNat / 9223372036854775808 % 2: none
+249020 rounds: number n✝³.toNat / 9223372036854775808 % 2: none
+249035 rounds: 45 inputs, 58 words, 46 values
+249037 rounds: number x0.toNat % 2: none
+249039 rounds: number x0.toNat / 9223372036854775808: none
+249040 rounds: number x0.toNat / 9223372036854775808: none
+249041 rounds: number x0.toNat / 9223372036854775808 % 2: none
+249042 rounds: number x0.toNat / 9223372036854775808 % 2: none
+249116 rounds: condition n✝³.toNat % 2 = 1 ∨ n✝³.toNat / 9223372036854775808 % 2 = 1: (some false)
+249118 rounds: number 2 * n✝³.toNat: (some false)
+249119 rounds: number 2 * n✝³.toNat: (some false)
+249120 rounds: number 2 * n✝³.toNat % 18446744073709551616: (some true)
+249121 rounds: number n✝³.toNat / 2: (some true)
+249122 rounds: number n✝¹.toNat ^^^ (n✝³ >>> 1).toNat: (some true)
+249123 rounds: number n✝.toNat % 2: none
+249124 rounds: number n✝.toNat % 2: none
+249127 rounds: number n✝.toNat / 9223372036854775808: none
+249128 rounds: number n✝.toNat / 9223372036854775808: none
+249129 rounds: number n✝.toNat / 9223372036854775808 % 2: none
+249130 rounds: number n✝.toNat / 9223372036854775808 % 2: none
+249133 rounds: condition x0.toNat % 2 = 1 ∨ x0.toNat / 9223372036854775808 % 2 = 1: (some false)
+249135 rounds: number 2 * x0.toNat: (some false)
+249136 rounds: number 2 * x0.toNat % 18446744073709551616: (some true)
+249137 rounds: number x0.toNat / 2: (some true)
+249138 rounds: number n✝⁷.toNat ^^^ (x0 >>> 1).toNat: (some true)
+249139 rounds: number n✝⁶.toNat % 2: none
+249140 rounds: number n✝⁶.toNat % 2: none
+249142 rounds: number n✝⁶.toNat / 9223372036854775808: none
+249143 rounds: number n✝⁶.toNat / 9223372036854775808: none
+249144 rounds: number n✝⁶.toNat / 9223372036854775808 % 2: none
+249145 rounds: number n✝⁶.toNat / 9223372036854775808 % 2: none
+249235 rounds: condition n✝⁶.toNat % 2 = 1 ∨ n✝⁶.toNat / 9223372036854775808 % 2 = 1: (some false)
+249236 rounds: number 2 * n✝⁶.toNat: (some false)
+249237 rounds: number 2 * n✝⁶.toNat: (some false)
+249238 rounds: number 2 * n✝⁶.toNat % 18446744073709551616: (some true)
+249239 rounds: number n✝⁶.toNat / 2: (some true)
+249240 rounds: number n✝⁴.toNat ^^^ (n✝⁶ >>> 1).toNat: (some true)
+249241 rounds: number n✝³.toNat % 2: none
+249242 rounds: number n✝³.toNat % 2: none
+249244 rounds: number n✝³.toNat / 9223372036854775808: none
+249245 rounds: number n✝³.toNat / 9223372036854775808: none
+249246 rounds: number n✝³.toNat / 9223372036854775808 % 2: none
+249248 rounds: number n✝³.toNat / 9223372036854775808 % 2: none
+249338 rounds: condition n✝³.toNat % 2 = 1 ∨ n✝³.toNat / 9223372036854775808 % 2 = 1: (some false)
+249340 rounds: number 2 * n✝³.toNat: (some false)
+249341 rounds: number 2 * n✝³.toNat: (some false)
+249342 rounds: number 2 * n✝³.toNat % 18446744073709551616: (some true)
+249343 rounds: number n✝³.toNat / 2: (some true)
+249344 rounds: number n✝¹.toNat ^^^ (n✝³ >>> 1).toNat: (some true)
+249345 rounds: number n✝.toNat % 2: none
+249346 rounds: number n✝.toNat % 2: none
+249348 rounds: number n✝.toNat / 9223372036854775808: none
+249349 rounds: number n✝.toNat / 9223372036854775808: none
+249350 rounds: number n✝.toNat / 9223372036854775808 % 2: none
+249351 rounds: number n✝.toNat / 9223372036854775808 % 2: none
+249503 rounds: condition n✝.toNat % 2 = 1 ∨ n✝.toNat / 9223372036854775808 % 2 = 1: (some true)
+249505 rounds: conclusion of size 67 now 1, 9 words
+249809 rounds: condition n✝.toNat % 2 = 1 ∨ n✝.toNat / 9223372036854775808 % 2 = 1: none
+249811 rounds: premise of size 61 now 65
+249813 pc 268435460 steps 21
+249866 pc 268435464 steps 22
+249867 pc 268435476 steps 22
+249868 pc 268435468 steps 23
+249868 pc 0 steps 23
+249869 pc 268435472 steps 24
+tt: too many input bits: n.toNat
+tt: too many input bits: n✝².toNat
+tt: too many input bits: n✝⁵.toNat
+tt: too many input bits: n✝⁸.toNat
+rounds: name n := n✝¹ <<< 1
+rounds: name n := n✝ ^^^ n✝² >>> 1
+249873 rounds: arrival 5, 15 names
+249873 pc 268435456 steps 25
+rounds: name n := n✝ &&& 9223372036854775809#64
+249915 rounds: 51 inputs, 74 words, 54 values
+249917 rounds: number 2 * x0.toNat: (some false)
+249918 rounds: number 2 * x0.toNat % 18446744073709551616: (some true)
+249919 rounds: number x0.toNat / 2: (some true)
+249920 rounds: number n✝¹³.toNat ^^^ (x0 >>> 1).toNat: (some true)
+249922 rounds: number 2 * n✝¹².toNat: (some false)
+249922 rounds: number 2 * n✝¹².toNat: (some false)
+249923 rounds: number 2 * n✝¹².toNat % 18446744073709551616: (some true)
+249925 rounds: number n✝¹².toNat / 2: (some true)
+249926 rounds: number n✝¹⁰.toNat ^^^ (n✝¹² >>> 1).toNat: (some true)
+249927 rounds: number 2 * n✝⁹.toNat: (some false)
+249928 rounds: number 2 * n✝⁹.toNat: (some false)
+249929 rounds: number 2 * n✝⁹.toNat % 18446744073709551616: (some true)
+249930 rounds: number n✝⁹.toNat / 2: (some true)
+249931 rounds: number n✝⁷.toNat ^^^ (n✝⁹ >>> 1).toNat: (some true)
+249933 rounds: number 2 * n✝⁶.toNat: (some false)
+249933 rounds: number 2 * n✝⁶.toNat: (some false)
+249934 rounds: number 2 * n✝⁶.toNat % 18446744073709551616: (some true)
+249936 rounds: number n✝⁶.toNat / 2: (some true)
+249937 rounds: number n✝⁴.toNat ^^^ (n✝⁶ >>> 1).toNat: (some true)
+249938 rounds: number n✝³.toNat % 2: none
+249939 rounds: number n✝³.toNat % 2: none
+249942 rounds: number n✝³.toNat / 9223372036854775808: none
+249943 rounds: number n✝³.toNat / 9223372036854775808: none
+249944 rounds: number n✝³.toNat / 9223372036854775808 % 2: none
+249945 rounds: number n✝³.toNat / 9223372036854775808 % 2: none
+249956 rounds: 48 inputs, 65 words, 50 values
+249958 rounds: number x0.toNat % 2: none
+249960 rounds: number x0.toNat / 9223372036854775808: none
+249961 rounds: number x0.toNat / 9223372036854775808: none
+249962 rounds: number x0.toNat / 9223372036854775808 % 2: none
+249963 rounds: number x0.toNat / 9223372036854775808 % 2: none
+250049 rounds: condition n✝³.toNat % 2 = 1 ∨ n✝³.toNat / 9223372036854775808 % 2 = 1: (some false)
+250051 rounds: number 2 * n✝³.toNat: (some false)
+250052 rounds: number 2 * n✝³.toNat: (some false)
+250053 rounds: number 2 * n✝³.toNat % 18446744073709551616: (some true)
+250054 rounds: number n✝³.toNat / 2: (some true)
+250055 rounds: number n✝¹.toNat ^^^ (n✝³ >>> 1).toNat: (some true)
+250056 rounds: number n✝.toNat % 2: none
+250057 rounds: number n✝.toNat % 2: none
+250059 rounds: number n✝.toNat / 9223372036854775808: none
+250060 rounds: number n✝.toNat / 9223372036854775808: none
+250061 rounds: number n✝.toNat / 9223372036854775808 % 2: none
+250062 rounds: condition x0.toNat % 2 = 1 ∨ x0.toNat / 9223372036854775808 % 2 = 1: (some false)
+250063 rounds: number n✝.toNat / 9223372036854775808 % 2: none
+250063 rounds: number 2 * x0.toNat: (some false)
+250064 rounds: number 2 * x0.toNat % 18446744073709551616: (some true)
+250065 rounds: number x0.toNat / 2: (some true)
+250067 rounds: number n✝¹⁰.toNat ^^^ (x0 >>> 1).toNat: (some true)
+250068 rounds: number n✝⁹.toNat % 2: none
+250069 rounds: number n✝⁹.toNat % 2: none
+250071 rounds: number n✝⁹.toNat / 9223372036854775808: none
+250072 rounds: number n✝⁹.toNat / 9223372036854775808: none
+250073 rounds: number n✝⁹.toNat / 9223372036854775808 % 2: none
+250074 rounds: number n✝⁹.toNat / 9223372036854775808 % 2: none
+250170 rounds: condition n✝⁹.toNat % 2 = 1 ∨ n✝⁹.toNat / 9223372036854775808 % 2 = 1: (some false)
+250171 rounds: number 2 * n✝⁹.toNat: (some false)
+250172 rounds: number 2 * n✝⁹.toNat: (some false)
+250173 rounds: number 2 * n✝⁹.toNat % 18446744073709551616: (some true)
+250174 rounds: number n✝⁹.toNat / 2: (some true)
+250176 rounds: number n✝⁷.toNat ^^^ (n✝⁹ >>> 1).toNat: (some true)
+250177 rounds: number n✝⁶.toNat % 2: none
+250178 rounds: number n✝⁶.toNat % 2: none
+250180 rounds: number n✝⁶.toNat / 9223372036854775808: none
+250181 rounds: number n✝⁶.toNat / 9223372036854775808: none
+250182 rounds: number n✝⁶.toNat / 9223372036854775808 % 2: none
+250183 rounds: number n✝⁶.toNat / 9223372036854775808 % 2: none
+250279 rounds: condition n✝⁶.toNat % 2 = 1 ∨ n✝⁶.toNat / 9223372036854775808 % 2 = 1: (some false)
+250281 rounds: number 2 * n✝⁶.toNat: (some false)
+250282 rounds: number 2 * n✝⁶.toNat: (some false)
+250284 rounds: number 2 * n✝⁶.toNat % 18446744073709551616: (some true)
+250285 rounds: number n✝⁶.toNat / 2: (some true)
+250286 rounds: number n✝⁴.toNat ^^^ (n✝⁶ >>> 1).toNat: (some true)
+250287 rounds: number n✝³.toNat % 2: none
+250288 rounds: number n✝³.toNat % 2: none
+250291 rounds: number n✝³.toNat / 9223372036854775808: none
+250292 rounds: number n✝³.toNat / 9223372036854775808: none
+250293 rounds: number n✝³.toNat / 9223372036854775808 % 2: none
+250294 rounds: number n✝³.toNat / 9223372036854775808 % 2: none
+250390 rounds: condition n✝³.toNat % 2 = 1 ∨ n✝³.toNat / 9223372036854775808 % 2 = 1: (some false)
+250391 rounds: number 2 * n✝³.toNat: (some false)
+250392 rounds: number 2 * n✝³.toNat: (some false)
+250393 rounds: number 2 * n✝³.toNat % 18446744073709551616: (some true)
+250394 rounds: number n✝³.toNat / 2: (some true)
+250396 rounds: number n✝¹.toNat ^^^ (n✝³ >>> 1).toNat: (some true)
+250397 rounds: number n✝.toNat % 2: none
+250398 rounds: number n✝.toNat % 2: none
+250400 rounds: number n✝.toNat / 9223372036854775808: none
+250401 rounds: number n✝.toNat / 9223372036854775808: none
+250402 rounds: number n✝.toNat / 9223372036854775808 % 2: none
+250403 rounds: number n✝.toNat / 9223372036854775808 % 2: none
+250563 rounds: condition n✝.toNat % 2 = 1 ∨ n✝.toNat / 9223372036854775808 % 2 = 1: (some true)
+250565 rounds: conclusion of size 67 now 1, 12 words
+250765 rounds: condition n✝.toNat % 2 = 1 ∨ n✝.toNat / 9223372036854775808 % 2 = 1: none
+250767 rounds: premise of size 65 now 69
+250769 pc 268435460 steps 26
+250822 pc 268435464 steps 27
+250823 pc 268435476 steps 27
+250824 pc 268435468 steps 28
+250825 pc 0 steps 28
+250826 pc 268435472 steps 29
+tt: too many input bits: n.toNat
+tt: too many input bits: n✝².toNat
+tt: too many input bits: n✝⁵.toNat
+tt: too many input bits: n✝⁸.toNat
+rounds: name n := n✝¹ <<< 1
+rounds: name n := n✝ ^^^ n✝² >>> 1
+250830 rounds: arrival 6, 18 names
+250830 pc 268435456 steps 30
+rounds: name n := n✝ &&& 9223372036854775809#64
+250877 rounds: 54 inputs, 81 words, 57 values
+250879 rounds: number 2 * x0.toNat: (some false)
+250880 rounds: number 2 * x0.toNat % 18446744073709551616: (some true)
+250881 rounds: number x0.toNat / 2: (some true)
+250882 rounds: number n✝¹⁶.toNat ^^^ (x0 >>> 1).toNat: (some true)
+250884 rounds: number 2 * n✝¹⁵.toNat: (some false)
+250885 rounds: number 2 * n✝¹⁵.toNat: (some false)
+250886 rounds: number 2 * n✝¹⁵.toNat % 18446744073709551616: (some true)
+250887 rounds: number n✝¹⁵.toNat / 2: (some true)
+250888 rounds: number n✝¹³.toNat ^^^ (n✝¹⁵ >>> 1).toNat: (some true)
+250889 rounds: number 2 * n✝¹².toNat: (some false)
+250890 rounds: number 2 * n✝¹².toNat: (some false)
+250891 rounds: number 2 * n✝¹².toNat % 18446744073709551616: (some true)
+250892 rounds: number n✝¹².toNat / 2: (some true)
+250894 rounds: number n✝¹⁰.toNat ^^^ (n✝¹² >>> 1).toNat: (some true)
+250895 rounds: number 2 * n✝⁹.toNat: (some false)
+250896 rounds: number 2 * n✝⁹.toNat: (some false)
+250897 rounds: number 2 * n✝⁹.toNat % 18446744073709551616: (some true)
+250898 rounds: number n✝⁹.toNat / 2: (some true)
+250899 rounds: number n✝⁷.toNat ^^^ (n✝⁹ >>> 1).toNat: (some true)
+250900 rounds: number 2 * n✝⁶.toNat: (some false)
+250901 rounds: number 2 * n✝⁶.toNat: (some false)
+250902 rounds: number 2 * n✝⁶.toNat % 18446744073709551616: (some true)
+250904 rounds: number n✝⁶.toNat / 2: (some true)
+250905 rounds: number n✝⁴.toNat ^^^ (n✝⁶ >>> 1).toNat: (some true)
+250906 rounds: number n✝³.toNat % 2: none
+250907 rounds: number n✝³.toNat % 2: none
+250910 rounds: number n✝³.toNat / 9223372036854775808: none
+250911 rounds: number n✝³.toNat / 9223372036854775808: none
+250912 rounds: number n✝³.toNat / 9223372036854775808 % 2: none
+250913 rounds: number n✝³.toNat / 9223372036854775808 % 2: none
+250920 rounds: 51 inputs, 72 words, 53 values
+250922 rounds: number x0.toNat % 2: none
+250924 rounds: number x0.toNat / 9223372036854775808: none
+250925 rounds: number x0.toNat / 9223372036854775808: none
+250926 rounds: number x0.toNat / 9223372036854775808 % 2: none
+250927 rounds: number x0.toNat / 9223372036854775808 % 2: none
+251023 rounds: condition n✝³.toNat % 2 = 1 ∨ n✝³.toNat / 9223372036854775808 % 2 = 1: (some false)
+251024 rounds: number 2 * n✝³.toNat: (some false)
+251025 rounds: number 2 * n✝³.toNat: (some false)
+251026 rounds: number 2 * n✝³.toNat % 18446744073709551616: (some true)
+251027 rounds: number n✝³.toNat / 2: (some true)
+251029 rounds: number n✝¹.toNat ^^^ (n✝³ >>> 1).toNat: (some true)
+251030 rounds: number n✝.toNat % 2: none
+251031 rounds: number n✝.toNat % 2: none
+251031 rounds: condition x0.toNat % 2 = 1 ∨ x0.toNat / 9223372036854775808 % 2 = 1: (some false)
+251033 rounds: number 2 * x0.toNat: (some false)
+251033 rounds: number n✝.toNat / 9223372036854775808: none
+251034 rounds: number n✝.toNat / 9223372036854775808: none
+251034 rounds: number 2 * x0.toNat % 18446744073709551616: (some true)
+251035 rounds: number x0.toNat / 2: (some true)
+251035 rounds: number n✝.toNat / 9223372036854775808 % 2: none
+251037 rounds: number n✝.toNat / 9223372036854775808 % 2: none
+251037 rounds: number n✝¹³.toNat ^^^ (x0 >>> 1).toNat: (some true)
+251038 rounds: number n✝¹².toNat % 2: none
+251039 rounds: number n✝¹².toNat % 2: none
+251041 rounds: number n✝¹².toNat / 9223372036854775808: none
+251042 rounds: number n✝¹².toNat / 9223372036854775808: none
+251043 rounds: number n✝¹².toNat / 9223372036854775808 % 2: none
+251044 rounds: number n✝¹².toNat / 9223372036854775808 % 2: none
+251147 rounds: condition n✝¹².toNat % 2 = 1 ∨ n✝¹².toNat / 9223372036854775808 % 2 = 1: (some false)
+251148 rounds: number 2 * n✝¹².toNat: (some false)
+251149 rounds: number 2 * n✝¹².toNat: (some false)
+251150 rounds: number 2 * n✝¹².toNat % 18446744073709551616: (some true)
+251151 rounds: number n✝¹².toNat / 2: (some true)
+251152 rounds: number n✝¹⁰.toNat ^^^ (n✝¹² >>> 1).toNat: (some true)
+251154 rounds: number n✝⁹.toNat % 2: none
+251155 rounds: number n✝⁹.toNat % 2: none
+251157 rounds: number n✝⁹.toNat / 9223372036854775808: none
+251158 rounds: number n✝⁹.toNat / 9223372036854775808: none
+251159 rounds: number n✝⁹.toNat / 9223372036854775808 % 2: none
+251160 rounds: number n✝⁹.toNat / 9223372036854775808 % 2: none
+251262 rounds: condition n✝⁹.toNat % 2 = 1 ∨ n✝⁹.toNat / 9223372036854775808 % 2 = 1: (some false)
+251264 rounds: number 2 * n✝⁹.toNat: (some false)
+251265 rounds: number 2 * n✝⁹.toNat: (some false)
+251266 rounds: number 2 * n✝⁹.toNat % 18446744073709551616: (some true)
+251267 rounds: number n✝⁹.toNat / 2: (some true)
+251268 rounds: number n✝⁷.toNat ^^^ (n✝⁹ >>> 1).toNat: (some true)
+251269 rounds: number n✝⁶.toNat % 2: none
+251270 rounds: number n✝⁶.toNat % 2: none
+251273 rounds: number n✝⁶.toNat / 9223372036854775808: none
+251274 rounds: number n✝⁶.toNat / 9223372036854775808: none
+251275 rounds: number n✝⁶.toNat / 9223372036854775808 % 2: none
+251276 rounds: number n✝⁶.toNat / 9223372036854775808 % 2: none
+251379 rounds: condition n✝⁶.toNat % 2 = 1 ∨ n✝⁶.toNat / 9223372036854775808 % 2 = 1: (some false)
+251381 rounds: number 2 * n✝⁶.toNat: (some false)
+251382 rounds: number 2 * n✝⁶.toNat: (some false)
+251382 rounds: number 2 * n✝⁶.toNat % 18446744073709551616: (some true)
+251384 rounds: number n✝⁶.toNat / 2: (some true)
+251385 rounds: number n✝⁴.toNat ^^^ (n✝⁶ >>> 1).toNat: (some true)
+251386 rounds: number n✝³.toNat % 2: none
+251387 rounds: number n✝³.toNat % 2: none
+251389 rounds: number n✝³.toNat / 9223372036854775808: none
+251390 rounds: number n✝³.toNat / 9223372036854775808: none
+251391 rounds: number n✝³.toNat / 9223372036854775808 % 2: none
+251392 rounds: number n✝³.toNat / 9223372036854775808 % 2: none
+251496 rounds: condition n✝³.toNat % 2 = 1 ∨ n✝³.toNat / 9223372036854775808 % 2 = 1: (some false)
+251497 rounds: number 2 * n✝³.toNat: (some false)
+251498 rounds: number 2 * n✝³.toNat: (some false)
+251499 rounds: number 2 * n✝³.toNat % 18446744073709551616: (some true)
+251500 rounds: number n✝³.toNat / 2: (some true)
+251502 rounds: number n✝¹.toNat ^^^ (n✝³ >>> 1).toNat: (some true)
+251503 rounds: number n✝.toNat % 2: none
+251504 rounds: number n✝.toNat % 2: none
+251506 rounds: number n✝.toNat / 9223372036854775808: none
+251507 rounds: number n✝.toNat / 9223372036854775808: none
+251508 rounds: number n✝.toNat / 9223372036854775808 % 2: none
+251509 rounds: number n✝.toNat / 9223372036854775808 % 2: none
+251683 rounds: condition n✝.toNat % 2 = 1 ∨ n✝.toNat / 9223372036854775808 % 2 = 1: (some true)
+251685 rounds: conclusion of size 67 now 1, 15 words
+251766 rounds: condition n✝.toNat % 2 = 1 ∨ n✝.toNat / 9223372036854775808 % 2 = 1: none
+251768 rounds: premise of size 69 now 73
+251771 pc 268435460 steps 31
+251825 pc 268435464 steps 32
+251826 pc 268435476 steps 32
+251827 pc 268435468 steps 33
+251827 pc 0 steps 33
+251828 pc 268435472 steps 34
+tt: too many input bits: n.toNat
+tt: too many input bits: n✝².toNat
+tt: too many input bits: n✝⁵.toNat
+tt: too many input bits: n✝⁸.toNat
+rounds: name n := n✝¹ <<< 1
+rounds: name n := n✝ ^^^ n✝² >>> 1
+251832 rounds: arrival 7, 21 names
+251832 pc 268435456 steps 35
+rounds: name n := n✝ &&& 9223372036854775809#64
+251885 rounds: 57 inputs, 88 words, 61 values
+251887 rounds: number 2 * x0.toNat: (some false)
+251888 rounds: number 2 * x0.toNat % 18446744073709551616: (some true)
+251889 rounds: number x0.toNat / 2: (some true)
+251890 rounds: number n✝¹⁹.toNat ^^^ (x0 >>> 1).toNat: (some true)
+251892 rounds: number 2 * n✝¹⁸.toNat: (some false)
+251893 rounds: number 2 * n✝¹⁸.toNat: (some false)
+251893 rounds: number 2 * n✝¹⁸.toNat % 18446744073709551616: (some true)
+251895 rounds: number n✝¹⁸.toNat / 2: (some true)
+251896 rounds: number n✝¹⁶.toNat ^^^ (n✝¹⁸ >>> 1).toNat: (some true)
+251897 rounds: number 2 * n✝¹⁵.toNat: (some false)
+251898 rounds: number 2 * n✝¹⁵.toNat: (some false)
+251899 rounds: number 2 * n✝¹⁵.toNat % 18446744073709551616: (some true)
+251900 rounds: number n✝¹⁵.toNat / 2: (some true)
+251902 rounds: number n✝¹³.toNat ^^^ (n✝¹⁵ >>> 1).toNat: (some true)
+251903 rounds: number 2 * n✝¹².toNat: (some false)
+251904 rounds: number 2 * n✝¹².toNat: (some false)
+251905 rounds: number 2 * n✝¹².toNat % 18446744073709551616: (some true)
+251906 rounds: number n✝¹².toNat / 2: (some true)
+251907 rounds: number n✝¹⁰.toNat ^^^ (n✝¹² >>> 1).toNat: (some true)
+251909 rounds: number 2 * n✝⁹.toNat: (some false)
+251910 rounds: number 2 * n✝⁹.toNat: (some false)
+251910 rounds: number 2 * n✝⁹.toNat % 18446744073709551616: (some true)
+251912 rounds: number n✝⁹.toNat / 2: (some true)
+251913 rounds: number n✝⁷.toNat ^^^ (n✝⁹ >>> 1).toNat: (some true)
+251914 rounds: number 2 * n✝⁶.toNat: (some false)
+251915 rounds: number 2 * n✝⁶.toNat: (some false)
+251916 rounds: number 2 * n✝⁶.toNat % 18446744073709551616: (some true)
+251917 rounds: number n✝⁶.toNat / 2: (some true)
+251919 rounds: number n✝⁴.toNat ^^^ (n✝⁶ >>> 1).toNat: (some true)
+251920 rounds: number n✝³.toNat % 2: none
+251921 rounds: number n✝³.toNat % 2: none
+251924 rounds: number n✝³.toNat / 9223372036854775808: none
+251925 rounds: number n✝³.toNat / 9223372036854775808: none
+251926 rounds: number n✝³.toNat / 9223372036854775808 % 2: none
+251927 rounds: number n✝³.toNat / 9223372036854775808 % 2: none
+251930 rounds: 54 inputs, 79 words, 56 values
+251932 rounds: number x0.toNat % 2: none
+251934 rounds: number x0.toNat / 9223372036854775808: none
+251935 rounds: number x0.toNat / 9223372036854775808: none
+251936 rounds: number x0.toNat / 9223372036854775808 % 2: none
+251937 rounds: number x0.toNat / 9223372036854775808 % 2: none
+252043 rounds: condition n✝³.toNat % 2 = 1 ∨ n✝³.toNat / 9223372036854775808 % 2 = 1: (some false)
+252045 rounds: number 2 * n✝³.toNat: (some false)
+252046 rounds: number 2 * n✝³.toNat: (some false)
+252047 rounds: number 2 * n✝³.toNat % 18446744073709551616: (some true)
+252048 rounds: number n✝³.toNat / 2: (some true)
+252048 rounds: condition x0.toNat % 2 = 1 ∨ x0.toNat / 9223372036854775808 % 2 = 1: (some false)
+252050 rounds: number 2 * x0.toNat: (some false)
+252049 rounds: number n✝¹.toNat ^^^ (n✝³ >>> 1).toNat: (some true)
+252051 rounds: number n✝.toNat % 2: none
+252051 rounds: number 2 * x0.toNat % 18446744073709551616: (some true)
+252052 rounds: number n✝.toNat % 2: none
+252052 rounds: number x0.toNat / 2: (some true)
+252053 rounds: number n✝¹⁶.toNat ^^^ (x0 >>> 1).toNat: (some true)
+252054 rounds: number n✝.toNat / 9223372036854775808: none
+252054 rounds: number n✝¹⁵.toNat % 2: none
+252055 rounds: number n✝.toNat / 9223372036854775808: none
+252055 rounds: number n✝¹⁵.toNat % 2: none
+252056 rounds: number n✝.toNat / 9223372036854775808 % 2: none
+252057 rounds: number n✝¹⁵.toNat / 9223372036854775808: none
+252057 rounds: number n✝.toNat / 9223372036854775808 % 2: none
+252058 rounds: number n✝¹⁵.toNat / 9223372036854775808: none
+252059 rounds: number n✝¹⁵.toNat / 9223372036854775808 % 2: none
+252061 rounds: number n✝¹⁵.toNat / 9223372036854775808 % 2: none
+252169 rounds: condition n✝¹⁵.toNat % 2 = 1 ∨ n✝¹⁵.toNat / 9223372036854775808 % 2 = 1: (some false)
+252171 rounds: number 2 * n✝¹⁵.toNat: (some false)
+252172 rounds: number 2 * n✝¹⁵.toNat: (some false)
+252173 rounds: number 2 * n✝¹⁵.toNat % 18446744073709551616: (some true)
+252174 rounds: number n✝¹⁵.toNat / 2: (some true)
+252175 rounds: number n✝¹³.toNat ^^^ (n✝¹⁵ >>> 1).toNat: (some true)
+252176 rounds: number n✝¹².toNat % 2: none
+252177 rounds: number n✝¹².toNat % 2: none
+252179 rounds: number n✝¹².toNat / 9223372036854775808: none
+252180 rounds: number n✝¹².toNat / 9223372036854775808: none
+252181 rounds: number n✝¹².toNat / 9223372036854775808 % 2: none
+252183 rounds: number n✝¹².toNat / 9223372036854775808 % 2: none
+252293 rounds: condition n✝¹².toNat % 2 = 1 ∨ n✝¹².toNat / 9223372036854775808 % 2 = 1: (some false)
+252294 rounds: number 2 * n✝¹².toNat: (some false)
+252295 rounds: number 2 * n✝¹².toNat: (some false)
+252296 rounds: number 2 * n✝¹².toNat % 18446744073709551616: (some true)
+252297 rounds: number n✝¹².toNat / 2: (some true)
+252299 rounds: number n✝¹⁰.toNat ^^^ (n✝¹² >>> 1).toNat: (some true)
+252300 rounds: number n✝⁹.toNat % 2: none
+252301 rounds: number n✝⁹.toNat % 2: none
+252303 rounds: number n✝⁹.toNat / 9223372036854775808: none
+252304 rounds: number n✝⁹.toNat / 9223372036854775808: none
+252305 rounds: number n✝⁹.toNat / 9223372036854775808 % 2: none
+252306 rounds: number n✝⁹.toNat / 9223372036854775808 % 2: none
+252416 rounds: condition n✝⁹.toNat % 2 = 1 ∨ n✝⁹.toNat / 9223372036854775808 % 2 = 1: (some false)
+252417 rounds: number 2 * n✝⁹.toNat: (some false)
+252418 rounds: number 2 * n✝⁹.toNat: (some false)
+252419 rounds: number 2 * n✝⁹.toNat % 18446744073709551616: (some true)
+252420 rounds: number n✝⁹.toNat / 2: (some true)
+252421 rounds: number n✝⁷.toNat ^^^ (n✝⁹ >>> 1).toNat: (some true)
+252423 rounds: number n✝⁶.toNat % 2: none
+252424 rounds: number n✝⁶.toNat % 2: none
+252426 rounds: number n✝⁶.toNat / 9223372036854775808: none
+252427 rounds: number n✝⁶.toNat / 9223372036854775808: none
+252428 rounds: number n✝⁶.toNat / 9223372036854775808 % 2: none
+252429 rounds: number n✝⁶.toNat / 9223372036854775808 % 2: none
+252539 rounds: condition n✝⁶.toNat % 2 = 1 ∨ n✝⁶.toNat / 9223372036854775808 % 2 = 1: (some false)
+252541 rounds: number 2 * n✝⁶.toNat: (some false)
+252541 rounds: number 2 * n✝⁶.toNat: (some false)
+252542 rounds: number 2 * n✝⁶.toNat % 18446744073709551616: (some true)
+252543 rounds: number n✝⁶.toNat / 2: (some true)
+252545 rounds: number n✝⁴.toNat ^^^ (n✝⁶ >>> 1).toNat: (some true)
+252546 rounds: number n✝³.toNat % 2: none
+252547 rounds: number n✝³.toNat % 2: none
+252549 rounds: number n✝³.toNat / 9223372036854775808: none
+252550 rounds: number n✝³.toNat / 9223372036854775808: none
+252551 rounds: number n✝³.toNat / 9223372036854775808 % 2: none
+252552 rounds: number n✝³.toNat / 9223372036854775808 % 2: none
+252661 rounds: condition n✝³.toNat % 2 = 1 ∨ n✝³.toNat / 9223372036854775808 % 2 = 1: (some false)
+252663 rounds: number 2 * n✝³.toNat: (some false)
+252664 rounds: number 2 * n✝³.toNat: (some false)
+252665 rounds: number 2 * n✝³.toNat % 18446744073709551616: (some true)
+252669 rounds: number n✝³.toNat / 2: (some true)
+252670 rounds: number n✝¹.toNat ^^^ (n✝³ >>> 1).toNat: (some true)
+252673 rounds: number n✝.toNat % 2: none
+252674 rounds: number n✝.toNat % 2: none
+252678 rounds: number n✝.toNat / 9223372036854775808: none
+252679 rounds: number n✝.toNat / 9223372036854775808: none
+252680 rounds: number n✝.toNat / 9223372036854775808 % 2: none
+252681 rounds: number n✝.toNat / 9223372036854775808 % 2: none
+252809 rounds: condition n✝.toNat % 2 = 1 ∨ n✝.toNat / 9223372036854775808 % 2 = 1: none
+252810 rounds: premise of size 73 now 77
+252813 pc 268435460 steps 36
+252856 rounds: condition n✝.toNat % 2 = 1 ∨ n✝.toNat / 9223372036854775808 % 2 = 1: (some true)
+252858 rounds: conclusion of size 67 now 1, 18 words
+252870 pc 268435464 steps 37
+252871 pc 268435468 steps 38
+252873 pc 268435472 steps 39
+rounds: name n := n✝¹ <<< 1
+rounds: name n := n✝ ^^^ n✝² >>> 1
+252877 rounds: arrival 8, 24 names
+252877 pc 268435456 steps 40
+rounds: name n := n✝ &&& 9223372036854775809#64
+252886 pc 268435476 steps 37
+252887 pc 0 steps 38
+tt: too many input bits: n.toNat
+tt: too many input bits: n✝².toNat
+tt: too many input bits: n✝⁵.toNat
+tt: too many input bits: n✝⁸.toNat
+252935 rounds: 60 inputs, 95 words, 64 values
+252936 rounds: number 2 * x0.toNat: (some false)
+252937 rounds: number 2 * x0.toNat % 18446744073709551616: (some true)
+252939 rounds: number x0.toNat / 2: (some true)
+252940 rounds: number n✝²².toNat ^^^ (x0 >>> 1).toNat: (some true)
+252941 rounds: number 2 * n✝²¹.toNat: (some false)
+252942 rounds: number 2 * n✝²¹.toNat: (some false)
+252943 rounds: number 2 * n✝²¹.toNat % 18446744073709551616: (some true)
+252944 rounds: number n✝²¹.toNat / 2: (some true)
+252946 rounds: number n✝¹⁹.toNat ^^^ (n✝²¹ >>> 1).toNat: (some true)
+252947 rounds: number 2 * n✝¹⁸.toNat: (some false)
+252948 rounds: number 2 * n✝¹⁸.toNat: (some false)
+252949 rounds: number 2 * n✝¹⁸.toNat % 18446744073709551616: (some true)
+252950 rounds: number n✝¹⁸.toNat / 2: (some true)
+252951 rounds: number n✝¹⁶.toNat ^^^ (n✝¹⁸ >>> 1).toNat: (some true)
+252953 rounds: number 2 * n✝¹⁵.toNat: (some false)
+252954 rounds: number 2 * n✝¹⁵.toNat: (some false)
+252955 rounds: number 2 * n✝¹⁵.toNat % 18446744073709551616: (some true)
+252956 rounds: number n✝¹⁵.toNat / 2: (some true)
+252957 rounds: number n✝¹³.toNat ^^^ (n✝¹⁵ >>> 1).toNat: (some true)
+252958 rounds: number 2 * n✝¹².toNat: (some false)
+252959 rounds: number 2 * n✝¹².toNat: (some false)
+252960 rounds: number 2 * n✝¹².toNat % 18446744073709551616: (some true)
+252962 rounds: number n✝¹².toNat / 2: (some true)
+252963 rounds: number n✝¹⁰.toNat ^^^ (n✝¹² >>> 1).toNat: (some true)
+252964 rounds: number 2 * n✝⁹.toNat: (some false)
+252965 rounds: number 2 * n✝⁹.toNat: (some false)
+252966 rounds: number 2 * n✝⁹.toNat % 18446744073709551616: (some true)
+252967 rounds: number n✝⁹.toNat / 2: (some true)
+252969 rounds: number n✝⁷.toNat ^^^ (n✝⁹ >>> 1).toNat: (some true)
+252970 rounds: number 2 * n✝⁶.toNat: (some false)
+252971 rounds: number 2 * n✝⁶.toNat: (some false)
+252972 rounds: number 2 * n✝⁶.toNat % 18446744073709551616: (some true)
+252973 rounds: number n✝⁶.toNat / 2: (some true)
+252974 rounds: number n✝⁴.toNat ^^^ (n✝⁶ >>> 1).toNat: (some true)
+252976 rounds: number n✝³.toNat % 2: none
+252977 rounds: number n✝³.toNat % 2: none
+252979 rounds: number n✝³.toNat / 9223372036854775808: none
+252981 rounds: number n✝³.toNat / 9223372036854775808: none
+252982 rounds: number n✝³.toNat / 9223372036854775808 % 2: none
+252983 rounds: number n✝³.toNat / 9223372036854775808 % 2: none
+252996 rounds: 57 inputs, 86 words, 60 values
+252998 rounds: number x0.toNat % 2: none
+253000 rounds: number x0.toNat / 9223372036854775808: none
+253001 rounds: number x0.toNat / 9223372036854775808: none
+253002 rounds: number x0.toNat / 9223372036854775808 % 2: none
+253004 rounds: number x0.toNat / 9223372036854775808 % 2: none
+253107 rounds: condition n✝³.toNat % 2 = 1 ∨ n✝³.toNat / 9223372036854775808 % 2 = 1: (some false)
+253109 rounds: number 2 * n✝³.toNat: (some false)
+253110 rounds: number 2 * n✝³.toNat: (some false)
+253111 rounds: number 2 * n✝³.toNat % 18446744073709551616: (some true)
+253112 rounds: number n✝³.toNat / 2: (some true)
+253113 rounds: number n✝¹.toNat ^^^ (n✝³ >>> 1).toNat: (some true)
+253114 rounds: number n✝.toNat % 2: none
+253116 rounds: number n✝.toNat % 2: none
+253118 rounds: number n✝.toNat / 9223372036854775808: none
+253119 rounds: number n✝.toNat / 9223372036854775808: none
+253120 rounds: number n✝.toNat / 9223372036854775808 % 2: none
+253121 rounds: condition x0.toNat % 2 = 1 ∨ x0.toNat / 9223372036854775808 % 2 = 1: (some false)
+253121 rounds: number n✝.toNat / 9223372036854775808 % 2: none
+253122 rounds: number 2 * x0.toNat: (some false)
+253123 rounds: number 2 * x0.toNat % 18446744073709551616: (some true)
+253125 rounds: number x0.toNat / 2: (some true)
+253126 rounds: number n✝¹⁹.toNat ^^^ (x0 >>> 1).toNat: (some true)
+253127 rounds: number n✝¹⁸.toNat % 2: none
+253128 rounds: number n✝¹⁸.toNat % 2: none
+253130 rounds: number n✝¹⁸.toNat / 9223372036854775808: none
+253131 rounds: number n✝¹⁸.toNat / 9223372036854775808: none
+253132 rounds: number n✝¹⁸.toNat / 9223372036854775808 % 2: none
+253134 rounds: number n✝¹⁸.toNat / 9223372036854775808 % 2: none
+253249 rounds: condition n✝¹⁸.toNat % 2 = 1 ∨ n✝¹⁸.toNat / 9223372036854775808 % 2 = 1: (some false)
+253250 rounds: number 2 * n✝¹⁸.toNat: (some false)
+253251 rounds: number 2 * n✝¹⁸.toNat: (some false)
+253252 rounds: number 2 * n✝¹⁸.toNat % 18446744073709551616: (some true)
+253253 rounds: number n✝¹⁸.toNat / 2: (some true)
+253254 rounds: number n✝¹⁶.toNat ^^^ (n✝¹⁸ >>> 1).toNat: (some true)
+253256 rounds: number n✝¹⁵.toNat % 2: none
+253257 rounds: number n✝¹⁵.toNat % 2: none
+253259 rounds: number n✝¹⁵.toNat / 9223372036854775808: none
+253260 rounds: number n✝¹⁵.toNat / 9223372036854775808: none
+253261 rounds: number n✝¹⁵.toNat / 9223372036854775808 % 2: none
+253262 rounds: number n✝¹⁵.toNat / 9223372036854775808 % 2: none
+253378 rounds: condition n✝¹⁵.toNat % 2 = 1 ∨ n✝¹⁵.toNat / 9223372036854775808 % 2 = 1: (some false)
+253380 rounds: number 2 * n✝¹⁵.toNat: (some false)
+253381 rounds: number 2 * n✝¹⁵.toNat: (some false)
+253382 rounds: number 2 * n✝¹⁵.toNat % 18446744073709551616: (some true)
+253383 rounds: number n✝¹⁵.toNat / 2: (some true)
+253384 rounds: number n✝¹³.toNat ^^^ (n✝¹⁵ >>> 1).toNat: (some true)
+253385 rounds: number n✝¹².toNat % 2: none
+253386 rounds: number n✝¹².toNat % 2: none
+253388 rounds: number n✝¹².toNat / 9223372036854775808: none
+253389 rounds: number n✝¹².toNat / 9223372036854775808: none
+253390 rounds: number n✝¹².toNat / 9223372036854775808 % 2: none
+253392 rounds: number n✝¹².toNat / 9223372036854775808 % 2: none
+253508 rounds: condition n✝¹².toNat % 2 = 1 ∨ n✝¹².toNat / 9223372036854775808 % 2 = 1: (some false)
+253510 rounds: number 2 * n✝¹².toNat: (some false)
+253510 rounds: number 2 * n✝¹².toNat: (some false)
+253511 rounds: number 2 * n✝¹².toNat % 18446744073709551616: (some true)
+253513 rounds: number n✝¹².toNat / 2: (some true)
+253514 rounds: number n✝¹⁰.toNat ^^^ (n✝¹² >>> 1).toNat: (some true)
+253515 rounds: number n✝⁹.toNat % 2: none
+253516 rounds: number n✝⁹.toNat % 2: none
+253518 rounds: number n✝⁹.toNat / 9223372036854775808: none
+253519 rounds: number n✝⁹.toNat / 9223372036854775808: none
+253520 rounds: number n✝⁹.toNat / 9223372036854775808 % 2: none
+253522 rounds: number n✝⁹.toNat / 9223372036854775808 % 2: none
+253638 rounds: condition n✝⁹.toNat % 2 = 1 ∨ n✝⁹.toNat / 9223372036854775808 % 2 = 1: (some false)
+253639 rounds: number 2 * n✝⁹.toNat: (some false)
+253640 rounds: number 2 * n✝⁹.toNat: (some false)
+253641 rounds: number 2 * n✝⁹.toNat % 18446744073709551616: (some true)
+253642 rounds: number n✝⁹.toNat / 2: (some true)
+253644 rounds: number n✝⁷.toNat ^^^ (n✝⁹ >>> 1).toNat: (some true)
+253645 rounds: number n✝⁶.toNat % 2: none
+253646 rounds: number n✝⁶.toNat % 2: none
+253648 rounds: number n✝⁶.toNat / 9223372036854775808: none
+253649 rounds: number n✝⁶.toNat / 9223372036854775808: none
+253650 rounds: number n✝⁶.toNat / 9223372036854775808 % 2: none
+253652 rounds: number n✝⁶.toNat / 9223372036854775808 % 2: none
+253775 rounds: condition n✝⁶.toNat % 2 = 1 ∨ n✝⁶.toNat / 9223372036854775808 % 2 = 1: (some false)
+253777 rounds: number 2 * n✝⁶.toNat: (some false)
+253778 rounds: number 2 * n✝⁶.toNat: (some false)
+253778 rounds: number 2 * n✝⁶.toNat % 18446744073709551616: (some true)
+253780 rounds: number n✝⁶.toNat / 2: (some true)
+253781 rounds: number n✝⁴.toNat ^^^ (n✝⁶ >>> 1).toNat: (some true)
+253782 rounds: number n✝³.toNat % 2: none
+253783 rounds: number n✝³.toNat % 2: none
+253785 rounds: number n✝³.toNat / 9223372036854775808: none
+253786 rounds: number n✝³.toNat / 9223372036854775808: none
+253787 rounds: number n✝³.toNat / 9223372036854775808 % 2: none
+253789 rounds: number n✝³.toNat / 9223372036854775808 % 2: none
+253904 rounds: condition n✝.toNat % 2 = 1 ∨ n✝.toNat / 9223372036854775808 % 2 = 1: none
+253906 rounds: premise of size 77 now 81
+253906 rounds: condition n✝³.toNat % 2 = 1 ∨ n✝³.toNat / 9223372036854775808 % 2 = 1: (some false)
+253907 rounds: number 2 * n✝³.toNat: (some false)
+253908 rounds: number 2 * n✝³.toNat: (some false)
+253909 pc 268435460 steps 41
+253909 rounds: number 2 * n✝³.toNat % 18446744073709551616: (some true)
+253910 rounds: number n✝³.toNat / 2: (some true)
+253911 rounds: number n✝¹.toNat ^^^ (n✝³ >>> 1).toNat: (some true)
+253913 rounds: number n✝.toNat % 2: none
+253914 rounds: number n✝.toNat % 2: none
+253916 rounds: number n✝.toNat / 9223372036854775808: none
+253917 rounds: number n✝.toNat / 9223372036854775808: none
+253918 rounds: number n✝.toNat / 9223372036854775808 % 2: none
+253919 rounds: number n✝.toNat / 9223372036854775808 % 2: none
+253966 pc 268435464 steps 42
+253968 pc 268435468 steps 43
+253969 pc 268435472 steps 44
+rounds: name n := n✝¹ <<< 1
+rounds: name n := n✝ ^^^ n✝² >>> 1
+253973 rounds: arrival 9, 27 names
+253973 pc 268435456 steps 45
+rounds: name n := n✝ &&& 9223372036854775809#64
+254036 rounds: 63 inputs, 102 words, 68 values
+254037 rounds: number 2 * x0.toNat: (some false)
+254039 rounds: number 2 * x0.toNat % 18446744073709551616: (some true)
+254040 rounds: number x0.toNat / 2: (some true)
+254041 rounds: number n✝²⁵.toNat ^^^ (x0 >>> 1).toNat: (some true)
+254042 rounds: number 2 * n✝²⁴.toNat: (some false)
+254043 rounds: number 2 * n✝²⁴.toNat: (some false)
+254044 rounds: number 2 * n✝²⁴.toNat % 18446744073709551616: (some true)
+254046 rounds: number n✝²⁴.toNat / 2: (some true)
+254047 rounds: number n✝²².toNat ^^^ (n✝²⁴ >>> 1).toNat: (some true)
+254048 rounds: number 2 * n✝²¹.toNat: (some false)
+254049 rounds: number 2 * n✝²¹.toNat: (some false)
+254050 rounds: number 2 * n✝²¹.toNat % 18446744073709551616: (some true)
+254051 rounds: number n✝²¹.toNat / 2: (some true)
+254053 rounds: number n✝¹⁹.toNat ^^^ (n✝²¹ >>> 1).toNat: (some true)
+254054 rounds: number 2 * n✝¹⁸.toNat: (some false)
+254055 rounds: number 2 * n✝¹⁸.toNat: (some false)
+254056 rounds: number 2 * n✝¹⁸.toNat % 18446744073709551616: (some true)
+254057 rounds: number n✝¹⁸.toNat / 2: (some true)
+254058 rounds: number n✝¹⁶.toNat ^^^ (n✝¹⁸ >>> 1).toNat: (some true)
+254059 rounds: number 2 * n✝¹⁵.toNat: (some false)
+254060 rounds: number 2 * n✝¹⁵.toNat: (some false)
+254061 rounds: number 2 * n✝¹⁵.toNat % 18446744073709551616: (some true)
+254063 rounds: number n✝¹⁵.toNat / 2: (some true)
+254064 rounds: number n✝¹³.toNat ^^^ (n✝¹⁵ >>> 1).toNat: (some true)
+254065 rounds: number 2 * n✝¹².toNat: (some false)
+254066 rounds: number 2 * n✝¹².toNat: (some false)
+254067 rounds: number 2 * n✝¹².toNat % 18446744073709551616: (some true)
+254068 rounds: number n✝¹².toNat / 2: (some true)
+254070 rounds: number n✝¹⁰.toNat ^^^ (n✝¹² >>> 1).toNat: (some true)
+254071 rounds: number 2 * n✝⁹.toNat: (some false)
+254072 rounds: number 2 * n✝⁹.toNat: (some false)
+254073 rounds: number 2 * n✝⁹.toNat % 18446744073709551616: (some true)
+254074 rounds: number n✝⁹.toNat / 2: (some true)
+254075 rounds: number n✝⁷.toNat ^^^ (n✝⁹ >>> 1).toNat: (some true)
+254077 rounds: number 2 * n✝⁶.toNat: (some false)
+254078 rounds: number 2 * n✝⁶.toNat: (some false)
+254079 rounds: number 2 * n✝⁶.toNat % 18446744073709551616: (some true)
+254080 rounds: number n✝⁶.toNat / 2: (some true)
+254081 rounds: number n✝⁴.toNat ^^^ (n✝⁶ >>> 1).toNat: (some true)
+254082 rounds: number n✝³.toNat % 2: none
+254084 rounds: number n✝³.toNat % 2: none
+254086 rounds: number n✝³.toNat / 9223372036854775808: none
+254087 rounds: number n✝³.toNat / 9223372036854775808: none
+254088 rounds: number n✝³.toNat / 9223372036854775808 % 2: none
+254090 rounds: number n✝³.toNat / 9223372036854775808 % 2: none
+254101 rounds: condition n✝.toNat % 2 = 1 ∨ n✝.toNat / 9223372036854775808 % 2 = 1: (some true)
+254103 rounds: conclusion of size 67 now 1, 21 words
+254133 pc 268435476 steps 42
+254135 pc 0 steps 43
+tt: too many input bits: n.toNat
+tt: too many input bits: n✝².toNat
+tt: too many input bits: n✝⁵.toNat
+tt: too many input bits: n✝⁸.toNat
+254222 rounds: condition n✝³.toNat % 2 = 1 ∨ n✝³.toNat / 9223372036854775808 % 2 = 1: (some false)
+254224 rounds: number 2 * n✝³.toNat: (some false)
+254225 rounds: number 2 * n✝³.toNat: (some false)
+254226 rounds: number 2 * n✝³.toNat % 18446744073709551616: (some true)
+254227 rounds: number n✝³.toNat / 2: (some true)
+254229 rounds: number n✝¹.toNat ^^^ (n✝³ >>> 1).toNat: (some true)
+254230 rounds: number n✝.toNat % 2: none
+254231 rounds: number n✝.toNat % 2: none
+254234 rounds: number n✝.toNat / 9223372036854775808: none
+254235 rounds: number n✝.toNat / 9223372036854775808: none
+254236 rounds: number n✝.toNat / 9223372036854775808 % 2: none
+254237 rounds: number n✝.toNat / 9223372036854775808 % 2: none
+254241 rounds: premise of size 81 now 129
+254251 rounds: 60 inputs, 93 words, 63 values
+254253 rounds: number x0.toNat % 2: none
+254255 rounds: number x0.toNat / 9223372036854775808: none
+254256 rounds: number x0.toNat / 9223372036854775808: none
+254257 rounds: number x0.toNat / 9223372036854775808 % 2: none
+254258 rounds: number x0.toNat / 9223372036854775808 % 2: none
+254384 rounds: condition x0.toNat % 2 = 1 ∨ x0.toNat / 9223372036854775808 % 2 = 1: (some false)
+254386 rounds: number 2 * x0.toNat: (some false)
+254387 rounds: number 2 * x0.toNat % 18446744073709551616: (some true)
+254388 rounds: number x0.toNat / 2: (some true)
+254389 rounds: number n✝²².toNat ^^^ (x0 >>> 1).toNat: (some true)
+254390 rounds: number n✝²¹.toNat % 2: none
+254391 rounds: number n✝²¹.toNat % 2: none
+254394 rounds: number n✝²¹.toNat / 9223372036854775808: none
+254395 rounds: number n✝²¹.toNat / 9223372036854775808: none
+254396 rounds: number n✝²¹.toNat / 9223372036854775808 % 2: none
+254397 rounds: number n✝²¹.toNat / 9223372036854775808 % 2: none
+254520 rounds: condition n✝²¹.toNat % 2 = 1 ∨ n✝²¹.toNat / 9223372036854775808 % 2 = 1: (some false)
+254521 rounds: number 2 * n✝²¹.toNat: (some false)
+254522 rounds: number 2 * n✝²¹.toNat: (some false)
+254523 rounds: number 2 * n✝²¹.toNat % 18446744073709551616: (some true)
+254524 rounds: number n✝²¹.toNat / 2: (some true)
+254526 rounds: number n✝¹⁹.toNat ^^^ (n✝²¹ >>> 1).toNat: (some true)
+254527 rounds: number n✝¹⁸.toNat % 2: none
+254528 rounds: number n✝¹⁸.toNat % 2: none
+254530 rounds: number n✝¹⁸.toNat / 9223372036854775808: none
+254531 rounds: number n✝¹⁸.toNat / 9223372036854775808: none
+254532 rounds: number n✝¹⁸.toNat / 9223372036854775808 % 2: none
+254533 rounds: number n✝¹⁸.toNat / 9223372036854775808 % 2: none
+254656 rounds: condition n✝¹⁸.toNat % 2 = 1 ∨ n✝¹⁸.toNat / 9223372036854775808 % 2 = 1: (some false)
+254658 rounds: number 2 * n✝¹⁸.toNat: (some false)
+254659 rounds: number 2 * n✝¹⁸.toNat: (some false)
+254660 rounds: number 2 * n✝¹⁸.toNat % 18446744073709551616: (some true)
+254661 rounds: number n✝¹⁸.toNat / 2: (some true)
+254662 rounds: number n✝¹⁶.toNat ^^^ (n✝¹⁸ >>> 1).toNat: (some true)
+254663 rounds: number n✝¹⁵.toNat % 2: none
+254664 rounds: number n✝¹⁵.toNat % 2: none
+254667 rounds: number n✝¹⁵.toNat / 9223372036854775808: none
+254668 rounds: number n✝¹⁵.toNat / 9223372036854775808: none
+254669 rounds: number n✝¹⁵.toNat / 9223372036854775808 % 2: none
+254670 rounds: number n✝¹⁵.toNat / 9223372036854775808 % 2: none
+254801 rounds: condition n✝¹⁵.toNat % 2 = 1 ∨ n✝¹⁵.toNat / 9223372036854775808 % 2 = 1: (some false)
+254802 rounds: number 2 * n✝¹⁵.toNat: (some false)
+254803 rounds: number 2 * n✝¹⁵.toNat: (some false)
+254804 rounds: number 2 * n✝¹⁵.toNat % 18446744073709551616: (some true)
+254806 rounds: number n✝¹⁵.toNat / 2: (some true)
+254807 rounds: number n✝¹³.toNat ^^^ (n✝¹⁵ >>> 1).toNat: (some true)
+254808 rounds: number n✝¹².toNat % 2: none
+254809 rounds: number n✝¹².toNat % 2: none
+254812 rounds: number n✝¹².toNat / 9223372036854775808: none
+254813 rounds: number n✝¹².toNat / 9223372036854775808: none
+254814 rounds: number n✝¹².toNat / 9223372036854775808 % 2: none
+254815 rounds: number n✝¹².toNat / 9223372036854775808 % 2: none
+254943 rounds: condition n✝¹².toNat % 2 = 1 ∨ n✝¹².toNat / 9223372036854775808 % 2 = 1: (some false)
+254945 rounds: number 2 * n✝¹².toNat: (some false)
+254946 rounds: number 2 * n✝¹².toNat: (some false)
+254947 rounds: number 2 * n✝¹².toNat % 18446744073709551616: (some true)
+254948 rounds: number n✝¹².toNat / 2: (some true)
+254949 rounds: number n✝¹⁰.toNat ^^^ (n✝¹² >>> 1).toNat: (some true)
+254951 rounds: number n✝⁹.toNat % 2: none
+254952 rounds: number n✝⁹.toNat % 2: none
+254954 rounds: number n✝⁹.toNat / 9223372036854775808: none
+254955 rounds: number n✝⁹.toNat / 9223372036854775808: none
+254956 rounds: number n✝⁹.toNat / 9223372036854775808 % 2: none
+254957 rounds: number n✝⁹.toNat / 9223372036854775808 % 2: none
+255041 pc 268435460 steps 46
+255046 pc 268435476 steps 47
+255047 pc 0 steps 48
+tt: too many input bits: n.toNat
+tt: too many input bits: n✝.toNat
+tt: too many input bits: n✝².toNat
+tt: too many input bits: n✝⁵.toNat
+255081 rounds: condition n✝⁹.toNat % 2 = 1 ∨ n✝⁹.toNat / 9223372036854775808 % 2 = 1: (some false)
+255083 rounds: number 2 * n✝⁹.toNat: (some false)
+255084 rounds: number 2 * n✝⁹.toNat: (some false)
+255085 rounds: number 2 * n✝⁹.toNat % 18446744073709551616: (some true)
+255086 rounds: number n✝⁹.toNat / 2: (some true)
+255087 rounds: number n✝⁷.toNat ^^^ (n✝⁹ >>> 1).toNat: (some true)
+255088 rounds: number n✝⁶.toNat % 2: none
+255090 rounds: number n✝⁶.toNat % 2: none
+255092 rounds: number n✝⁶.toNat / 9223372036854775808: none
+255093 rounds: number n✝⁶.toNat / 9223372036854775808: none
+255094 rounds: number n✝⁶.toNat / 9223372036854775808 % 2: none
+255095 rounds: number n✝⁶.toNat / 9223372036854775808 % 2: none
+255175 rounds: 63 inputs, 100 words, 67 values
+255177 rounds: number x0.toNat % 2: none
+255179 rounds: number x0.toNat / 9223372036854775808: none
+255180 rounds: number x0.toNat / 9223372036854775808: none
+255181 rounds: number x0.toNat / 9223372036854775808 % 2: none
+255182 rounds: number x0.toNat / 9223372036854775808 % 2: none
+255218 rounds: condition n✝⁶.toNat % 2 = 1 ∨ n✝⁶.toNat / 9223372036854775808 % 2 = 1: (some false)
+255220 rounds: number 2 * n✝⁶.toNat: (some false)
+255221 rounds: number 2 * n✝⁶.toNat: (some false)
+255222 rounds: number 2 * n✝⁶.toNat % 18446744073709551616: (some true)
+255223 rounds: number n✝⁶.toNat / 2: (some true)
+255224 rounds: number n✝⁴.toNat ^^^ (n✝⁶ >>> 1).toNat: (some true)
+255225 rounds: number n✝³.toNat % 2: none
+255226 rounds: number n✝³.toNat % 2: none
+255228 rounds: number n✝³.toNat / 9223372036854775808: none
+255229 rounds: number n✝³.toNat / 9223372036854775808: none
+255230 rounds: number n✝³.toNat / 9223372036854775808 % 2: none
+255232 rounds: number n✝³.toNat / 9223372036854775808 % 2: none
+255319 rounds: condition x0.toNat % 2 = 1 ∨ x0.toNat / 9223372036854775808 % 2 = 1: (some false)
+255321 rounds: number 2 * x0.toNat: (some false)
+255322 rounds: number 2 * x0.toNat % 18446744073709551616: (some true)
+255323 rounds: number x0.toNat / 2: (some true)
+255325 rounds: number n✝²⁵.toNat ^^^ (x0 >>> 1).toNat: (some true)
+255326 rounds: number n✝²⁴.toNat % 2: none
+255327 rounds: number n✝²⁴.toNat % 2: none
+255329 rounds: number n✝²⁴.toNat / 9223372036854775808: none
+255331 rounds: number n✝²⁴.toNat / 9223372036854775808: none
+255332 rounds: number n✝²⁴.toNat / 9223372036854775808 % 2: none
+255333 rounds: number n✝²⁴.toNat / 9223372036854775808 % 2: none
+255367 rounds: condition n✝³.toNat % 2 = 1 ∨ n✝³.toNat / 9223372036854775808 % 2 = 1: (some false)
+255369 rounds: number 2 * n✝³.toNat: (some false)
+255370 rounds: number 2 * n✝³.toNat: (some false)
+255371 rounds: number 2 * n✝³.toNat % 18446744073709551616: (some true)
+255372 rounds: number n✝³.toNat / 2: (some true)
+255373 rounds: number n✝¹.toNat ^^^ (n✝³ >>> 1).toNat: (some true)
+255375 rounds: number n✝.toNa
