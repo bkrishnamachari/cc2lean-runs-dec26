@@ -1,0 +1,70 @@
+theorem 1 0.015 s
+theorem 2 0.033 s
+theorem 3 0.012 s
+theorem 4 0.009 s
+theorem 5 0.009 s
+theorem 6 0.015 s
+theorem 7 0.009 s
+theorem 8 0.016 s
+theorem 9 0.014 s
+theorem 10 0.012 s
+theorem 11 0.085 s
+theorem 12 0.03 s
+theorem 13 0.094 s
+theorem 14 0.048 s
+theorem 15 0.024 s
+theorem 16 0.108 s
+theorem 17 0.389 s
+theorem 18 0.078 s
+theorem 19 0.367 s
+theorem 20 0.077 s
+theorem 21 0.363 s
+theorem 22 0.074 s
+theorem 23 0.016 s
+theorem 24 0.124 s
+theorem 25 0.012 s
+theorem 26 0.169 s
+theorem 27 0.381 s
+theorem 28 0.387 s
+theorem 29 0.385 s
+theorem 30 0.029 s
+theorem 31 0.649 s
+theorem 32 0.022 s
+theorem 33 0.018 s
+theorem 34 0.031 s
+theorem 35 0.031 s
+theorem 36 0.011 s
+theorem 37 0.077 s
+theorem 38 0.031 s
+theorem 39 0.011 s
+theorem 40 0.065 s
+theorem 41 0.049 s
+theorem 42 0.04 s
+theorem 43 0.022 s
+theorem 44 0.025 s
+theorem 45 0.01 s
+CortexM/Prove/SoftDivA.lean:441:8: error: `CortexM.Prove.moves` has already been declared
+CLOCK 46 142383
+cumulative profiling times:
+	attribute application 21.2ms
+	compilation (IR) 5.79ms
+	compilation (LCNF base) 93.6ms
+	compilation (LCNF impure) 22.4ms
+	compilation (LCNF mono) 39.6ms
+	congr simp thm 1.29ms
+	do element elaborator 51.9ms
+	elaboration 2.14s
+	fix level params 1.75ms
+	import 302ms
+	initialization 30.3ms
+	instantiate metavars 4.17ms
+	interpretation 16.8ms
+	let-to-have transformation 0.884ms
+	linting 41.4ms
+	parsing 34.4ms
+	process pre-definitions 103ms
+	share common exprs 13.7ms
+	simp 20.1ms
+	tactic execution 1.14s
+	type checking 809ms
+	typeclass inference 234ms
