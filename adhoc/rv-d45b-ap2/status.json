@@ -1,0 +1,41 @@
+{
+ "name": "rv-d45b-ap2",
+ "tool": "rv2lean",
+ "tool_commit": "322ce475cfaf7fe8284af48a3b200f4fd3721326",
+ "script": "scratch/rounds.sh",
+ "stage": "script",
+ "args": [
+  "wrong_ball_bound",
+  "ctl_peel",
+  "crest",
+  "ridge",
+  "back"
+ ],
+ "build": true,
+ "minutes": 30,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V74 80-Core Processor",
+ "exit_code": 1,
+ "timed_out": false,
+ "seconds": 302.1,
+ "lines_total": 11,
+ "output_bytes_total": 935,
+ "memory_limit_mb": 6144,
+ "peak_mb": 4621,
+ "cgroup_peak_mb": 4698,
+ "oom_kills": 0,
+ "lines_left_out": 10,
+ "lines_published": 3,
+ "files": [
+  "back.txt",
+  "crest.txt",
+  "ctl_peel.txt",
+  "ridge.txt",
+  "wrong_ball_bound.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53082739866,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53082739866",
+ "runner_result": "success"
+}

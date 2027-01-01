@@ -1,0 +1,57 @@
+⚠ [20/31] Replayed RV2Lean.RoundMatch
+warning: RV2Lean/RoundMatch.lean:56:58: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [21/31] Replayed RV2Lean.ContractRounds
+warning: RV2Lean/ContractRounds.lean:31:21: This simp argument is unused:
+  Nat.testBit_two_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [c, hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Build completed successfully (31 jobs).
+accepted {"frame": 0, "elf_sha256": "0d5425397931662ddd8d69745fe3c658ee33e69f01b40bd5d9fdbef206aafeb1", "class": "unconditional"}
+rounds: ok
+== build/rounds/crest/out/crest.probe.log
+note 420675 steps 9 paths 0 omega 10: open branch at 131350, time 1, facts 0
+note 420676 steps 9 paths 0 omega 10: plan for the loop at 131346, asked at 131350
+note 420690 steps 16 paths 0 omega 18: open branch at 131350, time 1, facts 0, trial
+note 420698 steps 18 paths 0 omega 20: open branch at 131358, time 1, facts 1, trial
+note 420706 steps 21 paths 0 omega 22: open branch at 131358, time 1, facts 1, trial
+note 420722 steps 9 paths 0 omega 23: plan none
+note 420724 steps 13 paths 0 omega 25: open branch at 131350, time 1, facts 1
+note 420724 steps 13 paths 0 omega 25: plan for the loop at 131346, asked at 131350
+note 420737 steps 20 paths 0 omega 33: open branch at 131350, time 1, facts 0, trial
+note 420746 steps 22 paths 0 omega 35: open branch at 131358, time 1, facts 1, trial
+note 420755 steps 25 paths 0 omega 37: open branch at 131358, time 1, facts 1, trial
+note 420767 steps 13 paths 0 omega 38: plan none
+note 420769 steps 17 paths 0 omega 40: open branch at 131350, time 1, facts 2
+note 420769 steps 17 paths 0 omega 40: plan for the loop at 131346, asked at 131350
+note 420783 steps 24 paths 0 omega 48: open branch at 131350, time 1, facts 0, trial
+note 420792 steps 26 paths 0 omega 50: open branch at 131358, time 1, facts 1, trial
+note 420801 steps 29 paths 0 omega 52: open branch at 131358, time 1, facts 1, trial
+note 420814 steps 17 paths 0 omega 53: plan none
+note 420814 steps 21 paths 0 omega 53: end of a path at 131364, facts 3, names 0
+note 420815 steps 26 paths 1 omega 53: end of a path at 131364, facts 3, names 0
+note 420817 steps 31 paths 2 omega 55: open branch at 131350, time 1, facts 2
+note 420817 steps 31 paths 2 omega 55: plan for the loop at 131346, asked at 131350
+note 420830 steps 38 paths 2 omega 63: open branch at 131350, time 1, facts 0, trial
+note 420839 steps 40 paths 2 omega 65: open branch at 131358, time 1, facts 1, trial
+note 420848 steps 43 paths 2 omega 67: open branch at 131358, time 1, facts 1, trial
+note 420861 steps 31 paths 2 omega 68: plan none
+note 420861 steps 35 paths 2 omega 68: end of a path at 131364, facts 3, names 0
+note 420861 steps 40 paths 3 omega 68: end of a path at 131364, facts 3, names 0
+note 420863 steps 45 paths 4 omega 70: open branch at 131350, time 1, facts 1
+note 420865 steps 49 paths 4 omega 72: open branch at 131350, time 1, facts 2
+note 420865 steps 53 paths 4 omega 72: end of a path at 131364, facts 3, names 0
+note 420866 steps 58 paths 5 omega 72: end of a path at 131364, facts 3, names 0
+note 420867 steps 63 paths 6 omega 74: open branch at 131350, time 1, facts 2
+note 420868 steps 67 paths 6 omega 74: end of a path at 131364, facts 3, names 0
+note 420868 steps 72 paths 7 omega 74: end of a path at 131364, facts 3, names 0
+contract-run {"cut":0,"frame":0,"joined":0,"leaf_ms":0,"loaded":[],"loop_trials":4,"loops":0,"ms":211,"named":0,"omega":74,"omega_ms":185,"paths":8,"steps":72,"tables":0,"written":[]}
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/build/rounds/crest/out/Probecrest.lean:23:8: warning: declaration uses `sorry`
+== build/rounds/crest/out/*.rounds.log
