@@ -1,0 +1,38 @@
+{
+ "name": "a64-d45-p9",
+ "tool": "arm2lean",
+ "tool_commit": "fb0ab7f2f4207bc1c59418e90f7b907e14668853",
+ "script": "scratch/pair.sh",
+ "stage": "script",
+ "args": [
+  "0a77ba7ad6a3a4ef7185c4d31512359bee130ba3",
+  "4f2bb5184176bb940062c7b1729fbecb3b735a93",
+  "D04",
+  "D19",
+  "D22",
+  "D25"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 1064.6,
+ "lines_total": 19,
+ "output_bytes_total": 927,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2543,
+ "cgroup_peak_mb": 4292,
+ "oom_kills": 0,
+ "lines_left_out": 1,
+ "lines_published": 19,
+ "files": [
+  "pair.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53068871016,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53068871016",
+ "runner_result": "success"
+}
