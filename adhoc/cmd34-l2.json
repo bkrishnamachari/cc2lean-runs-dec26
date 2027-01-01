@@ -1,0 +1,12 @@
+{
+ "tool": "cortexm2lean",
+ "commit": "f874eecca36389005381476c048f13d52c4708b2",
+ "script": "scratch/late3/run.sh",
+ "args": [
+  "wire:lift_trip",
+  "drop:lift_trip",
+  "none:lift_trip_wrong,water_plan_wrong"
+ ],
+ "build": true,
+ "minutes": 45
+}
