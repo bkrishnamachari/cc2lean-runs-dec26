@@ -1,0 +1,37 @@
+{
+ "name": "j2-echo_count-armv7m",
+ "tool": "cortexm2lean",
+ "tool_commit": "d6cf8cabddd3b7cfd8610c7b48387143d929fe47",
+ "script": "scratch/many.sh",
+ "stage": "script",
+ "args": [
+  "290",
+  "echo_count:armv7m"
+ ],
+ "build": false,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 50.4,
+ "lines_total": 3,
+ "output_bytes_total": 107,
+ "memory_limit_mb": 6144,
+ "peak_mb": 524,
+ "cgroup_peak_mb": 962,
+ "oom_kills": 0,
+ "lines_left_out": 1,
+ "lines_published": 2,
+ "files": [
+  "build.txt",
+  "echo_count-armv7m.dbg.txt",
+  "echo_count-armv7m.key.txt",
+  "echo_count-armv7m.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53077034584,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53077034584",
+ "runner_result": "success"
+}
