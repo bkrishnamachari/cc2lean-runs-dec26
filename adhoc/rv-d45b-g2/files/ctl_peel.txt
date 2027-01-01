@@ -1,0 +1,27 @@
+⚠ [20/30] Replayed RV2Lean.RoundMatch
+warning: RV2Lean/RoundMatch.lean:56:58: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Build completed successfully (30 jobs).
+accepted {"frame": 0, "conditional": false, "elf_sha256": "2a2bc5aabe45d1fd9907f552ebdc1a08a53a643265f9ef391b9dce490d209f6c"}
+rounds: ok
+== build/rounds/ctl_peel/out/ctl_peel.probe.log
+note 1707777 steps 5 paths 0 omega 2: plan for the loop at 131318, asked at 131326
+note 1707777 steps 5 paths 0 omega 2: open branch at 131326, time 1, facts 0
+note 1707783 steps 9 paths 0 omega 4: open branch at 131326, time 1, facts 0, trial
+note 1707788 steps 13 paths 0 omega 6: open branch at 131326, time 1, facts 0, trial
+note 1707793 steps 5 paths 0 omega 7: plan none
+note 1707813 steps 9 paths 0 omega 9: open branch at 131326, time 1, facts 1
+note 1707813 steps 9 paths 0 omega 9: plan for the loop at 131318, asked at 131326
+note 1707818 steps 13 paths 0 omega 11: open branch at 131326, time 1, facts 0, trial
+note 1707822 steps 17 paths 0 omega 13: open branch at 131326, time 1, facts 0, trial
+note 1707826 steps 9 paths 0 omega 14: plan none
+note 1707861 steps 14 paths 0 omega 16: end of a path at 131328, facts 2, names 0
+note 1707862 steps 15 paths 1 omega 16: end of a path at 131328, facts 2, names 0
+note 1707862 steps 16 paths 2 omega 16: end of a path at 131328, facts 1, names 0
+contract-run {"cut":0,"frame":0,"joined":0,"leaf_ms":0,"loaded":[],"loop_trials":2,"loops":0,"ms":96,"named":0,"omega":16,"omega_ms":87,"paths":3,"steps":16,"tables":0,"written":[]}
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/build/rounds/ctl_peel/out/Probectl_peel.lean:23:8: warning: declaration uses `sorry`
+== build/rounds/ctl_peel/out/*.rounds.log
