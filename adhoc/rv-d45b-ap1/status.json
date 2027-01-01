@@ -1,0 +1,39 @@
+{
+ "name": "rv-d45b-ap1",
+ "tool": "rv2lean",
+ "tool_commit": "322ce475cfaf7fe8284af48a3b200f4fd3721326",
+ "script": "scratch/rounds.sh",
+ "stage": "script",
+ "args": [
+  "echo_count",
+  "wrong_echo",
+  "ball_drop",
+  "scarf_rows"
+ ],
+ "build": true,
+ "minutes": 30,
+ "cores": "0,2",
+ "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 361.4,
+ "lines_total": 4,
+ "output_bytes_total": 324,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2149,
+ "cgroup_peak_mb": 2220,
+ "oom_kills": 0,
+ "lines_left_out": 4,
+ "lines_published": 1,
+ "files": [
+  "ball_drop.txt",
+  "echo_count.txt",
+  "scarf_rows.txt",
+  "wrong_echo.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53082733892,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53082733892",
+ "runner_result": "success"
+}

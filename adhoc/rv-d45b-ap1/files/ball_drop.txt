@@ -1,0 +1,472 @@
+⚠ [20/31] Replayed RV2Lean.RoundMatch
+warning: RV2Lean/RoundMatch.lean:56:58: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [21/31] Replayed RV2Lean.ContractRounds
+warning: RV2Lean/ContractRounds.lean:31:21: This simp argument is unused:
+  Nat.testBit_two_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [c, hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Build completed successfully (31 jobs).
+accepted {"frame": 0, "elf_sha256": "feea300cff583a06249bbdcd8afeb5efd26d2606533963c10f4f2cebc47ca674", "class": "unconditional"}
+rounds: ok
+== build/rounds/ball_drop/out/ball_drop.probe.log
+note 429353 steps 1 paths 0 omega 2: open branch at 131278, time 1, facts 0
+note 429354 steps 3 paths 0 omega 2: end of a path at 131292, facts 1, names 0
+note 429355 steps 3 paths 1 omega 2: head of a loop at 131282: names for 0 registers
+note 429365 steps 6 paths 1 omega 4: open branch at 131286, time 1, facts 1
+note 429365 steps 6 paths 1 omega 4: plan for the loop at 131282, asked at 131286
+note 429374 steps 9 paths 1 omega 6: open branch at 131286, time 1, facts 1, trial
+note 429388 steps 12 paths 1 omega 8: open branch at 131286, time 1, facts 1, trial
+note 429453 steps 6 paths 1 omega 9: plan none
+note 429454 steps 6 paths 1 omega 9: head of a loop at 131282: names for 1 registers
+note 429468 steps 9 paths 1 omega 11: open branch at 131286, time 2, facts 2
+note 429468 steps 9 paths 1 omega 11: plan for the loop at 131282, asked at 131286
+note 429478 steps 12 paths 1 omega 13: open branch at 131286, time 1, facts 1, trial
+note 429491 steps 15 paths 1 omega 15: open branch at 131286, time 1, facts 1, trial
+note 429550 steps 9 paths 1 omega 16: plan none
+note 429550 steps 9 paths 1 omega 16: head of a loop at 131282: names for 1 registers
+note 429570 steps 12 paths 1 omega 18: open branch at 131286, time 3, facts 3
+note 429570 steps 12 paths 1 omega 18: plan for the loop at 131282, asked at 131286
+note 429580 steps 15 paths 1 omega 20: open branch at 131286, time 1, facts 1, trial
+note 429592 steps 18 paths 1 omega 22: open branch at 131286, time 1, facts 1, trial
+note 429653 steps 12 paths 1 omega 23: plan none
+note 429654 steps 12 paths 1 omega 23: head of a loop at 131282: names for 1 registers
+note 429680 steps 15 paths 1 omega 25: plan for the loop at 131282, asked at 131286
+note 429680 steps 15 paths 1 omega 25: open branch at 131286, time 4, facts 4
+note 429691 steps 18 paths 1 omega 27: open branch at 131286, time 1, facts 1, trial
+note 429704 steps 21 paths 1 omega 29: open branch at 131286, time 1, facts 1, trial
+note 429765 steps 15 paths 1 omega 30: plan none
+note 429766 steps 15 paths 1 omega 30: head of a loop at 131282: names for 1 registers
+note 429799 steps 18 paths 1 omega 32: open branch at 131286, time 5, facts 5
+note 429800 steps 18 paths 1 omega 32: head of a loop at 131282: names for 1 registers
+note 429842 steps 21 paths 1 omega 34: open branch at 131286, time 6, facts 6
+note 429843 steps 21 paths 1 omega 34: head of a loop at 131282: names for 1 registers
+note 429897 steps 24 paths 1 omega 36: open branch at 131286, time 7, facts 7
+note 429898 steps 24 paths 1 omega 36: head of a loop at 131282: names for 1 registers
+note 429964 steps 27 paths 1 omega 38: open branch at 131286, time 8, facts 8
+note 429965 steps 27 paths 1 omega 38: head of a loop at 131282: names for 1 registers
+note 430047 steps 30 paths 1 omega 40: open branch at 131286, time 9, facts 9
+note 430048 steps 30 paths 1 omega 40: head of a loop at 131282: names for 1 registers
+note 430149 steps 33 paths 1 omega 42: open branch at 131286, time 10, facts 10
+note 430150 steps 33 paths 1 omega 42: head of a loop at 131282: names for 1 registers
+note 430271 steps 36 paths 1 omega 44: open branch at 131286, time 11, facts 11
+note 430272 steps 36 paths 1 omega 44: head of a loop at 131282: names for 1 registers
+note 430422 steps 39 paths 1 omega 46: open branch at 131286, time 12, facts 12
+note 430423 steps 39 paths 1 omega 46: head of a loop at 131282: names for 1 registers
+note 430604 steps 42 paths 1 omega 48: open branch at 131286, time 13, facts 13
+note 430605 steps 42 paths 1 omega 48: head of a loop at 131282: names for 1 registers
+note 430824 steps 45 paths 1 omega 50: open branch at 131286, time 14, facts 14
+note 430825 steps 45 paths 1 omega 50: head of a loop at 131282: names for 1 registers
+note 431087 steps 48 paths 1 omega 52: open branch at 131286, time 15, facts 15
+note 431087 steps 48 paths 1 omega 52: head of a loop at 131282: names for 1 registers
+note 431403 steps 51 paths 1 omega 54: open branch at 131286, time 16, facts 16
+note 431404 steps 51 paths 1 omega 54: head of a loop at 131282: names for 1 registers
+note 431404 steps 53 paths 1 omega 54: end of a path at 131292, facts 17, names 15
+note 431405 steps 55 paths 2 omega 54: end of a path at 131292, facts 16, names 14
+note 431405 steps 57 paths 3 omega 54: end of a path at 131292, facts 15, names 13
+note 431405 steps 59 paths 4 omega 54: end of a path at 131292, facts 14, names 12
+note 431405 steps 61 paths 5 omega 54: end of a path at 131292, facts 13, names 11
+note 431406 steps 63 paths 6 omega 54: end of a path at 131292, facts 12, names 10
+note 431406 steps 65 paths 7 omega 54: end of a path at 131292, facts 11, names 9
+note 431406 steps 67 paths 8 omega 54: end of a path at 131292, facts 10, names 8
+note 431406 steps 69 paths 9 omega 54: end of a path at 131292, facts 9, names 7
+note 431407 steps 71 paths 10 omega 54: end of a path at 131292, facts 8, names 6
+note 431407 steps 73 paths 11 omega 54: end of a path at 131292, facts 7, names 5
+note 431407 steps 75 paths 12 omega 54: end of a path at 131292, facts 6, names 4
+note 431407 steps 77 paths 13 omega 54: end of a path at 131292, facts 5, names 3
+note 431408 steps 79 paths 14 omega 54: end of a path at 131292, facts 4, names 2
+note 431408 steps 81 paths 15 omega 54: end of a path at 131292, facts 3, names 1
+note 431408 steps 83 paths 16 omega 54: end of a path at 131292, facts 2, names 0
+contract-run {"cut":0,"frame":0,"joined":0,"leaf_ms":0,"loaded":[],"loop_trials":4,"loops":0,"ms":2063,"named":16,"omega":54,"omega_ms":2022,"paths":17,"steps":83,"tables":0,"written":[]}
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/build/rounds/ball_drop/out/Probeball_drop.lean:23:8: warning: declaration uses `sorry`
+== build/rounds/ball_drop/out/ball_drop.rounds.log
+note 432284 steps 1 paths 0 omega 2: open branch at 131278, time 1, facts 0
+note 432287 steps 3 paths 0 omega 2: end of a path at 131292, facts 1, names 0
+note 432290 leaf: start, 1 goals
+note 432314 leaf: unfolded once, 1 goals
+note 432413 leaf: unfolded, 1 goals
+note 432414 rounds: 0 names, 2 inputs
+note 432451 rounds: 2 words with values
+note 432453 rounds: a match, depth 9
+note 432467 rounds: the match said: ∀ (v1 : BitVec 64), v1.toNat % 4294967296 % 18446744073709551616 = v1.toNat `simp` made no progress
+note 432467 rounds: not proved
+note 432474 rounds: 0 replaced, 0 words named
+note 432474 leaf: rounds done, 1 goals
+note 432478 tests: v0✝.toNat < 4294967296 ;; v1✝.toNat < 4294967296 ;; look s✝ 2 % 16 = 0 ;; look s✝ 2 ≤ s✝.memory.length ;; s✝.memory.length ≤ 4294967296 ;; V.lts v0✝.toNat 0 ;; ByRounds ;; v0✝.toNat < 4294967296 ;; v1✝.toNat < 4294967296 ;; True
+note 432486 rounds: 0 names, 2 inputs
+note 432491 rounds: 2 words with values
+note 432492 rounds: a match, depth 9
+note 432492 rounds: not proved
+note 432498 rounds: 0 replaced, 0 words named
+note 432505 leaf: conditionals asked, 1 goals
+note 432534 leaf: the rules, 1 goals
+note 432535 shared: 0 goals left
+note 432539 steps 3 paths 1 omega 2: head of a loop at 131282: names for 0 registers
+note 432550 steps 6 paths 1 omega 4: open branch at 131286, time 1, facts 1
+note 432550 steps 6 paths 1 omega 4: plan for the loop at 131282, asked at 131286
+note 432561 steps 9 paths 1 omega 6: open branch at 131286, time 1, facts 1, trial
+note 432575 steps 12 paths 1 omega 8: open branch at 131286, time 1, facts 1, trial
+note 432643 steps 6 paths 1 omega 9: plan none
+note 432644 steps 6 paths 1 omega 9: head of a loop at 131282: names for 1 registers
+note 432659 steps 9 paths 1 omega 11: open branch at 131286, time 2, facts 2
+note 432659 steps 9 paths 1 omega 11: plan for the loop at 131282, asked at 131286
+note 432670 steps 12 paths 1 omega 13: open branch at 131286, time 1, facts 1, trial
+note 432683 steps 15 paths 1 omega 15: open branch at 131286, time 1, facts 1, trial
+note 432745 steps 9 paths 1 omega 16: plan none
+note 432746 steps 9 paths 1 omega 16: head of a loop at 131282: names for 1 registers
+note 432746 steps 9 paths 1 omega 16: ask the premises at the head 131282
+note 432746 steps 9 paths 1 omega 16: end of a path at 131282, facts 3, names 2, for a contradiction
+note 432748 leaf: start, 1 goals
+note 432761 leaf: unfolded once, 1 goals
+note 432810 leaf: unfolded, 1 goals
+note 432811 rounds: 2 names, 2 inputs
+note 432841 rounds: 6 words with values
+note 432843 rounds: a match, depth 11
+note 432868 rounds: proved and replaced
+note 432870 rounds: a match, depth 14
+note 432893 rounds: proved and replaced
+note 432898 rounds: 2 replaced, 0 words named
+note 432898 leaf: rounds done, 1 goals
+note 432905 tests: n1✝ < 4294967296 ;; n2✝ < 4294967296 ;; v0✝.toNat < 4294967296 ;; v1✝.toNat < 4294967296 ;; look s✝ 2 % 16 = 0 ;; look s✝ 2 ≤ s✝.memory.length ;; s✝.memory.length ≤ 4294967296 ;; ¬V.lts v0✝.toNat 0 ;; ¬V.lts n1✝ 0 ;; ¬V.lts n2✝ 0 ;; ByRounds ;; v0✝.toNat < 4294967296 ;; v1✝.toNat < 4294967296 ;; True
+note 432938 case 1: false false terms 0 Nat
+note 432939 case 1: false false terms 0 instLENat
+note 432939 case 2: false false terms 0 Bool
+note 432941 case 2: false false terms 0 decide (2147483648 ≤ n1✝)
+note 432942 case 3: false false terms 0 Bool
+note 432943 case 3: false false terms 0 decide (2147483648 ≤ n2✝)
+note 432944 case 4: false false terms 0 Nat
+note 432945 case 4: false false terms 0 instLENat
+note 432972 refute: left v0✝ v1✝ : BitVec 64 s✝ : Machine.RiscV.State n1✝ n2✝ : Nat f✝¹⁴ : n1✝ < 4294967296 f✝¹³ : n1✝ = V.add (V.add v0✝.toNat v1✝.toNat) 4294967286 f✝¹² : n2✝ < 4294967296 f✝¹¹ : n2✝ = V.add (V.add n1✝ v1✝.toNat) 4294967276 f✝¹⁰ : v0✝.toNat < 4294967296 f✝⁹ : v1✝.toNat < 4294967296 f✝⁸ :   2147483648 ≤ v0✝.toNat ∨     decide (2147483648 ≤ n1✝) = true ∨       decide (2147483648 ≤ n2✝) = true ∨         2147483648 ≤ (n2✝ + (v1✝.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967286) % 4294967296 ∨           2147483648 ≤               ((n2✝ + (v1✝.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967286) % 4294967296 +                     (v1✝.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 +                   4294967286) %                 4294967296 ∨             2147483648 ≤                 (((n2✝ + (v1✝.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967286) % 4294967296 +                             (v1✝.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 +                           4294967286) %                         4294967296 +                       (v1✝.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +                     4294967286) %                   4294967296 ∨               2147483648 ≤                   ((((n2✝ + (v1✝.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967286) % 4294967296 +                                     (v1✝.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 +                                   4294967286) %                                 4294967296 +                               (v1✝.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +                             4294967286) %                           4294967296 +                         (v1✝.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +                       4294967286) %                     4294967296 ∨                 2147483648 ≤                   (((((n2✝ + (v1✝.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967286) % 4294967296 +                                           (v1✝.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 +                                         4294967286) %                                       4294967296 +                                     (v1✝.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +                                   4294967286) %                                 4294967296 +                               (v1✝.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286 + 4294967286) %                                 4294967296 +                             4294967286) %                           4294967296 +                         (v1✝.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286 + 4294967286 + 4294967286) %                           4294967296 +                       4294967286) %                     4294967296 f✝⁷ : look s✝ 2 % 16 = 0 f✝⁶ : look s✝ 2 ≤  .... 294967296 + 4294967286) % 4294967296 +                                     (v1✝.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 +                                   4294967286) %                                 4294967296 +                               (v1✝.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +                             4294967286) %                           4294967296 +                         (v1✝.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +                       4294967286) %                     4294967296 ∨                 2147483648 ≤                   (((((n2✝ + (v1✝.toNat + 4294967286 + 4294967286) % 4294967296 + 4294967286) % 4294967296 +                                           (v1✝.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 +                                         4294967286) %                                       4294967296 +                                     (v1✝.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +                                   4294967286) %                                 4294967296 +                               (v1✝.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286 + 4294967286) %                                 4294967296 +                             4294967286) %                           4294967296 +                         (v1✝.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286 + 4294967286 + 4294967286) %                           4294967296 +                       4294967286) %                     4294967296 f✝⁷ : look s✝ 2 % 16 = 0 f✝⁶ : look s✝ 2 ≤ s✝.memory.length f✝⁵ : s✝.memory.length ≤ 4294967296 f✝⁴ : ¬V.lts v0✝.toNat 0 f✝³ : ¬V.lts n1✝ 0 f✝² : ¬V.lts n2✝ 0 f✝¹ : ByRounds hpre✝ :   (v0✝.toNat < 4294967296 ∧ v1✝.toNat < 4294967296) ∧     (2147483648 ≤ v0✝.toNat ∨       decide (2147483648 ≤ n1✝) = true ∨         decide (2147483648 ≤ n2✝) = true ∨           decide                 (2147483648 ≤                   (n2✝ + ((v1✝.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296 + 4294967286) % 4294967296) =               true ∨             decide                   (2147483648 ≤                     ((n2✝ + ((v1✝.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296 + 4294967286) %                             4294967296 +                           (((v1✝.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296 + 4294967286) %                             4294967296 +                         4294967286) %                       4294967296) =                 true ∨               decide                     (2147483648 ≤                       (((n2✝ + ((v1✝.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296 + 4294967286) %                                     4294967296 +                                   (((v1✝.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296 + 4294967286) %                                     4294967296 +                                 4294967286) %                               4294967296 +                             ((((v1✝.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296 + 4294967286) %                                   4294967296 +                                 4294967286) %                               4294967296 +                           4294967286) %                         4294967296) =                   true ∨                 decide                       (2147483648 ≤                         ((((n2✝ + ((v1✝.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296 + 4294967286) %                                             4294967296 +                                           (((v1✝.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296 +                                               4294967286) %                                             4294967296 +                                         4294967286) %                                       4294967296 +                                     ((((v1✝.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296 + 4294967286) %                                           4294967296 +                                         4294967286) %                                       4294967296 +                                   4294967286) %                                 4294967296 +                               (((((v1✝.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296 + 4294967286) %                                         4294967296 +                                       4294967286) %                                     4294967296 +                                   4294967286) %                                 4294967296 +                             4294967286) %                           4294967296) =                     true ∨                   decide                       (2147483648 ≤                         (((((n2✝ + ((v1✝.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296 + 4294967286) %                                                   4294967296 +                                                 (((v1✝.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296 +                                                     4294967286) %                                                   4294967296 +                                               4294967286) %                                             4294967296 +                                           ((((v1✝.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296 +                                                   4294967286) %                                                 4294967296 +                                               4294967286) %                                             4294967296 +                                         4294967286) %                                       4294967296 +                                     (((((v1✝.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296 + 4294967286) %                                               4294967296 +                                             4294967286) %                                           4294967296 +                                         4294967286) %                                       4294967296 +                                   4294967286) %                                 4294967296 +                               ((((((v1✝.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296 + 4294967286) %                                             4294967296 +                                           4294967286) %                                         4294967296 +                                       4294967286) %                                     4294967296 +                                   4294967286) %                                 4294967296 +                             4294967286) %                           4294967296) =                     true) f✝ : True ⊢ False
+note 432974 steps 9 paths 1 omega 16: the leaf said: leaf at end of path 1 open: contract_refute: no premise against the tests of the path
+note 432974 steps 9 paths 1 omega 16: not excluded, 5 conditionals left
+note 432997 steps 12 paths 1 omega 18: open branch at 131286, time 3, facts 3
+note 432997 steps 12 paths 1 omega 18: plan for the loop at 131282, asked at 131286
+note 433008 steps 15 paths 1 omega 20: open branch at 131286, time 1, facts 1, trial
+note 433023 steps 18 paths 1 omega 22: open branch at 131286, time 1, facts 1, trial
+note 433087 steps 12 paths 1 omega 23: plan none
+note 433088 steps 12 paths 1 omega 23: head of a loop at 131282: names for 1 registers
+note 433116 steps 15 paths 1 omega 25: open branch at 131286, time 4, facts 4
+note 433116 steps 15 paths 1 omega 25: plan for the loop at 131282, asked at 131286
+note 433127 steps 18 paths 1 omega 27: open branch at 131286, time 1, facts 1, trial
+note 433141 steps 21 paths 1 omega 29: open branch at 131286, time 1, facts 1, trial
+note 433207 steps 15 paths 1 omega 30: plan none
+note 433208 steps 15 paths 1 omega 30: head of a loop at 131282: names for 1 registers
+note 433244 steps 18 paths 1 omega 32: open branch at 131286, time 5, facts 5
+note 433245 steps 18 paths 1 omega 32: head of a loop at 131282: names for 1 registers
+note 433290 steps 21 paths 1 omega 34: open branch at 131286, time 6, facts 6
+note 433290 steps 21 paths 1 omega 34: head of a loop at 131282: names for 1 registers
+note 433290 steps 21 paths 1 omega 34: ask the premises at the head 131282
+note 433290 steps 21 paths 1 omega 34: end of a path at 131282, facts 7, names 6, for a contradiction
+note 433293 leaf: start, 1 goals
+note 433308 leaf: unfolded once, 1 goals
+note 433364 leaf: unfolded, 1 goals
+note 433364 rounds: 6 names, 2 inputs
+note 433403 rounds: 14 words with values
+note 433404 rounds: a match, depth 11
+note 433405 rounds: proved and replaced
+note 433407 rounds: a match, depth 14
+note 433407 rounds: proved and replaced
+note 433409 rounds: a match, depth 16
+note 433436 rounds: proved and replaced
+note 433438 rounds: a match, depth 18
+note 433469 rounds: proved and replaced
+note 433471 rounds: a match, depth 18
+note 433495 rounds: proved and replaced
+note 433497 rounds: a match, depth 20
+note 433524 rounds: proved and replaced
+note 433526 rounds: a match, depth 22
+note 433554 rounds: proved and replaced
+note 433556 rounds: a match, depth 22
+note 433582 rounds: proved and replaced
+note 433584 rounds: a match, depth 26
+note 433618 rounds: proved and replaced
+note 433621 rounds: a match, depth 30
+note 433657 rounds: proved and replaced
+note 433659 rounds: 10 replaced, 0 words named
+note 433660 leaf: rounds done, 1 goals
+note 433668 tests: n1✝ < 4294967296 ;; n2✝ < 4294967296 ;; n3✝ < 4294967296 ;; n4✝ < 4294967296 ;; n5✝ < 4294967296 ;; n6✝ < 4294967296 ;; v0✝.toNat < 4294967296 ;; v1✝.toNat < 4294967296 ;; look s✝ 2 % 16 = 0 ;; look s✝ 2 ≤ s✝.memory.length ;; s✝.memory.length ≤ 4294967296 ;; ¬V.lts v0✝.toNat 0 ;; ¬V.lts n1✝ 0 ;; ¬V.lts n2✝ 0 ;; ¬V.lts n3✝ 0 ;; ¬V.lts n4✝ 0 ;; ¬V.lts n5✝ 0 ;; ¬V.lts n6✝ 0 ;; ByRounds ;; v0✝.toNat < 4294967296 ;; v1✝.toNat < 4294967296 ;; True
+note 433739 case 1: false false terms 0 Nat
+note 433741 case 1: false false terms 0 instLENat
+note 433742 case 2: false false terms 0 Bool
+note 433744 case 2: false false terms 0 decide (2147483648 ≤ n1✝)
+note 433745 case 3: false false terms 0 Bool
+note 433747 case 3: false false terms 0 decide (2147483648 ≤ n2✝)
+note 433748 case 4: false false terms 0 Nat
+note 433750 case 4: false false terms 0 instLENat
+note 433763 refute: left v0✝ v1✝ : BitVec 64 s✝ : Machine.RiscV.State n1✝ n2✝ n3✝ n4✝ n5✝ n6✝ : Nat f✝²⁶ : n1✝ < 4294967296 f✝²⁵ : n1✝ = V.add (V.add v0✝.toNat v1✝.toNat) 4294967286 f✝²⁴ : n2✝ < 4294967296 f✝²³ : n2✝ = V.add (V.add n1✝ v1✝.toNat) 4294967276 f✝²² : n3✝ < 4294967296 f✝²¹ : n3✝ = V.add (V.add n2✝ v1✝.toNat) 4294967266 f✝²⁰ : n4✝ < 4294967296 f✝¹⁹ : n4✝ = V.add (V.add n3✝ v1✝.toNat) 4294967256 f✝¹⁸ : n5✝ < 4294967296 f✝¹⁷ : n5✝ = V.add (V.add n4✝ v1✝.toNat) 4294967246 f✝¹⁶ : n6✝ < 4294967296 f✝¹⁵ : n6✝ = V.add (V.add n5✝ v1✝.toNat) 4294967236 f✝¹⁴ : v0✝.toNat < 4294967296 f✝¹³ : v1✝.toNat < 4294967296 f✝¹² :   2147483648 ≤ v0✝.toNat ∨     decide (2147483648 ≤ n1✝) = true ∨       decide (2147483648 ≤ n2✝) = true ∨         2147483648 ≤ n3✝ ∨           2147483648 ≤ n4✝ ∨             2147483648 ≤ n5✝ ∨               2147483648 ≤ n6✝ ∨                 2147483648 ≤                   (n6✝ +                         (v1✝.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286 + 4294967286 + 4294967286) %                           4294967296 +                       4294967286) %                     4294967296 f✝¹¹ : look s✝ 2 % 16 = 0 f✝¹⁰ : look s✝ 2 ≤ s✝.memory.length f✝⁹ : s✝.memory.length ≤ 4294967296 f✝⁸ : ¬V.lts v0✝.toNat 0 f✝⁷ : ¬V.lts n1✝ 0 f✝⁶ : ¬V.lts n2✝ 0 f✝⁵ : ¬V.lts n3✝ 0 f✝⁴ : ¬V.lts n4✝ 0 f✝³ : ¬V.lts n5✝ 0 f✝² : ¬V.lts n6✝ 0 f✝¹ : ByRounds hpre✝ :   (v0✝.toNat < 4294967296 ∧ v1✝.toNat < 4294967296) ∧     (2147483648 ≤ v0✝.toNat ∨       decide (2147483648 ≤ n1✝) = true ∨         decide (2147483648 ≤ n2✝) = true ∨           decide (2147483648 ≤ n3✝) = true ∨             decide (2147483648 ≤ n4✝) = true ∨               decide (2147483648 ≤ n5✝) = true ∨                 decide (2147483648 ≤ n6✝) = true ∨                   decide                       (2147483648 ≤                         (n6✝ +                               ((((((v1✝.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296 + 4294967286) %                                             4294967296 +                                           4294967286) %                                         4294967296 +                                       4294967286) %                                     4294967296 +                                   4294967286) %                                 4294967296 +                             4294967286) %                           4294967296) =                     true) f✝ : True ⊢ False .... v0✝ v1✝ : BitVec 64 s✝ : Machine.RiscV.State n1✝ n2✝ n3✝ n4✝ n5✝ n6✝ : Nat f✝²⁶ : n1✝ < 4294967296 f✝²⁵ : n1✝ = V.add (V.add v0✝.toNat v1✝.toNat) 4294967286 f✝²⁴ : n2✝ < 4294967296 f✝²³ : n2✝ = V.add (V.add n1✝ v1✝.toNat) 4294967276 f✝²² : n3✝ < 4294967296 f✝²¹ : n3✝ = V.add (V.add n2✝ v1✝.toNat) 4294967266 f✝²⁰ : n4✝ < 4294967296 f✝¹⁹ : n4✝ = V.add (V.add n3✝ v1✝.toNat) 4294967256 f✝¹⁸ : n5✝ < 4294967296 f✝¹⁷ : n5✝ = V.add (V.add n4✝ v1✝.toNat) 4294967246 f✝¹⁶ : n6✝ < 4294967296 f✝¹⁵ : n6✝ = V.add (V.add n5✝ v1✝.toNat) 4294967236 f✝¹⁴ : v0✝.toNat < 4294967296 f✝¹³ : v1✝.toNat < 4294967296 f✝¹² :   2147483648 ≤ v0✝.toNat ∨     decide (2147483648 ≤ n1✝) = true ∨       decide (2147483648 ≤ n2✝) = true ∨         2147483648 ≤ n3✝ ∨           2147483648 ≤ n4✝ ∨             2147483648 ≤ n5✝ ∨               2147483648 ≤ n6✝ ∨                 2147483648 ≤                   (n6✝ +                         (v1✝.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286 + 4294967286 + 4294967286) %                           4294967296 +                       4294967286) %                     4294967296 f✝¹¹ : look s✝ 2 % 16 = 0 f✝¹⁰ : look s✝ 2 ≤ s✝.memory.length f✝⁹ : s✝.memory.length ≤ 4294967296 f✝⁸ : ¬V.lts v0✝.toNat 0 f✝⁷ : ¬V.lts n1✝ 0 f✝⁶ : ¬V.lts n2✝ 0 f✝⁵ : ¬V.lts n3✝ 0 f✝⁴ : ¬V.lts n4✝ 0 f✝³ : ¬V.lts n5✝ 0 f✝² : ¬V.lts n6✝ 0 f✝¹ : ByRounds hpre✝ :   (v0✝.toNat < 4294967296 ∧ v1✝.toNat < 4294967296) ∧     (2147483648 ≤ v0✝.toNat ∨       decide (2147483648 ≤ n1✝) = true ∨         decide (2147483648 ≤ n2✝) = true ∨           decide (2147483648 ≤ n3✝) = true ∨             decide (2147483648 ≤ n4✝) = true ∨               decide (2147483648 ≤ n5✝) = true ∨                 decide (2147483648 ≤ n6✝) = true ∨                   decide                       (2147483648 ≤                         (n6✝ +                               ((((((v1✝.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296 + 4294967286) %                                             4294967296 +                                           4294967286) %                                         4294967296 +                                       4294967286) %                                     4294967296 +                                   4294967286) %                                 4294967296 +                             4294967286) %                           4294967296) =                     true) f✝ : True ⊢ False
+note 433764 steps 21 paths 1 omega 34: the leaf said: leaf at end of path 1 open: contract_refute: no premise against the tests of the path
+note 433765 steps 21 paths 1 omega 34: not excluded, 1 conditionals left
+note 433822 steps 24 paths 1 omega 36: open branch at 131286, time 7, facts 7
+note 433823 steps 24 paths 1 omega 36: head of a loop at 131282: names for 1 registers
+note 433823 steps 24 paths 1 omega 36: ask the premises at the head 131282
+note 433823 steps 24 paths 1 omega 36: end of a path at 131282, facts 8, names 7, for a contradiction
+note 433826 leaf: start, 1 goals
+note 433842 leaf: unfolded once, 1 goals
+note 433899 leaf: unfolded, 1 goals
+note 433900 rounds: 7 names, 2 inputs
+note 433941 rounds: 16 words with values
+note 433942 rounds: a match, depth 11
+note 433943 rounds: proved and replaced
+note 433945 rounds: a match, depth 14
+note 433946 rounds: proved and replaced
+note 433947 rounds: a match, depth 16
+note 433948 rounds: proved and replaced
+note 433950 rounds: a match, depth 18
+note 433951 rounds: proved and replaced
+note 433952 rounds: a match, depth 18
+note 433953 rounds: proved and replaced
+note 433955 rounds: a match, depth 20
+note 433955 rounds: proved and replaced
+note 433957 rounds: a match, depth 22
+note 433958 rounds: proved and replaced
+note 433960 rounds: a match, depth 22
+note 433960 rounds: proved and replaced
+note 433962 rounds: a match, depth 24
+note 433989 rounds: proved and replaced
+note 433991 rounds: a match, depth 26
+note 433991 rounds: proved and replaced
+note 433993 rounds: a match, depth 30
+note 433994 rounds: proved and replaced
+note 433996 rounds: a match, depth 34
+note 434033 rounds: proved and replaced
+note 434034 rounds: 12 replaced, 0 words named
+note 434034 leaf: rounds done, 1 goals
+note 434044 tests: n1✝ < 4294967296 ;; n2✝ < 4294967296 ;; n3✝ < 4294967296 ;; n4✝ < 4294967296 ;; n5✝ < 4294967296 ;; n6✝ < 4294967296 ;; n7✝ < 4294967296 ;; v0✝.toNat < 4294967296 ;; v1✝.toNat < 4294967296 ;; look s✝ 2 % 16 = 0 ;; look s✝ 2 ≤ s✝.memory.length ;; s✝.memory.length ≤ 4294967296 ;; ¬V.lts v0✝.toNat 0 ;; ¬V.lts n1✝ 0 ;; ¬V.lts n2✝ 0 ;; ¬V.lts n3✝ 0 ;; ¬V.lts n4✝ 0 ;; ¬V.lts n5✝ 0 ;; ¬V.lts n6✝ 0 ;; ¬V.lts n7✝ 0 ;; ByRounds ;; v0✝.toNat < 4294967296 ;; v1✝.toNat < 4294967296 ;; True
+note 434076 steps 24 paths 1 omega 36: excluded
+note 434077 steps 26 paths 1 omega 36: end of a path at 131292, facts 8, names 6
+note 434080 leaf: start, 1 goals
+note 434109 leaf: unfolded once, 1 goals
+note 434205 leaf: unfolded, 1 goals
+note 434205 rounds: 6 names, 2 inputs
+note 434257 rounds: 17 words with values
+note 434259 rounds: a match, depth 11
+note 434260 rounds: proved and replaced
+note 434262 rounds: a match, depth 14
+note 434263 rounds: proved and replaced
+note 434265 rounds: a match, depth 16
+note 434266 rounds: proved and replaced
+note 434268 rounds: a match, depth 18
+note 434269 rounds: proved and replaced
+note 434271 rounds: a match, depth 18
+note 434272 rounds: proved and replaced
+note 434274 rounds: a match, depth 20
+note 434275 rounds: proved and replaced
+note 434277 rounds: a match, depth 22
+note 434278 rounds: proved and replaced
+note 434280 rounds: a match, depth 22
+note 434281 rounds: proved and replaced
+note 434283 rounds: a match, depth 24
+note 434305 rounds: proved and replaced
+note 434307 rounds: a match, depth 26
+note 434308 rounds: proved and replaced
+note 434311 rounds: a match, depth 30
+note 434312 rounds: proved and replaced
+note 434314 rounds: a match, depth 33
+note 434344 rounds: proved and replaced
+note 434346 rounds: a match, depth 34
+note 434381 rounds: proved and replaced
+note 434385 rounds: named V.add v1✝.toNat 4294967226
+note 434386 rounds: named V.add (V.add n6✝ v1✝.toNat) 4294967226
+note 434386 rounds: 13 replaced, 2 words named
+note 434387 leaf: rounds done, 1 goals
+note 434396 tests: n1✝ < 4294967296 ;; n2✝ < 4294967296 ;; n3✝ < 4294967296 ;; n4✝ < 4294967296 ;; n5✝ < 4294967296 ;; n6✝ < 4294967296 ;; w✝ < 4294967296 ;; w < 4294967296 ;; v0✝.toNat < 4294967296 ;; v1✝.toNat < 4294967296 ;; look s✝ 2 % 16 = 0 ;; look s✝ 2 ≤ s✝.memory.length ;; s✝.memory.length ≤ 4294967296 ;; ¬V.lts v0✝.toNat 0 ;; ¬V.lts n1✝ 0 ;; ¬V.lts n2✝ 0 ;; ¬V.lts n3✝ 0 ;; ¬V.lts n4✝ 0 ;; ¬V.lts n5✝ 0 ;; ¬V.lts n6✝ 0 ;; V.lts w 0 ;; ByRounds ;; v0✝.toNat < 4294967296 ;; v1✝.toNat < 4294967296 ;; True
+note 434438 rounds: 8 names, 2 inputs
+note 434449 rounds: 17 words with values
+note 434450 rounds: 0 replaced, 0 words named
+note 434458 leaf: conditionals asked, 1 goals
+note 434473 leaf: the rules, 1 goals
+note 434479 shared: 0 goals left
+note 434486 steps 28 paths 2 omega 36: end of a path at 131292, facts 7, names 5
+note 434489 leaf: start, 1 goals
+note 434516 leaf: unfolded once, 1 goals
+note 434610 leaf: unfolded, 1 goals
+note 434610 rounds: 5 names, 2 inputs
+note 434661 rounds: 15 words with values
+note 434663 rounds: a match, depth 11
+note 434664 rounds: proved and replaced
+note 434666 rounds: a match, depth 14
+note 434667 rounds: proved and replaced
+note 434669 rounds: a match, depth 16
+note 434670 rounds: proved and replaced
+note 434672 rounds: a match, depth 18
+note 434673 rounds: proved and replaced
+note 434675 rounds: a match, depth 18
+note 434676 rounds: proved and replaced
+note 434678 rounds: a match, depth 19
+note 434692 rounds: proved and replaced
+note 434694 rounds: a match, depth 20
+note 434695 rounds: proved and replaced
+note 434697 rounds: a match, depth 22
+note 434698 rounds: proved and replaced
+note 434701 rounds: a match, depth 22
+note 434720 rounds: proved and replaced
+note 434723 rounds: a match, depth 26
+note 434724 rounds: proved and replaced
+note 434726 rounds: a match, depth 29
+note 434752 rounds: proved and replaced
+note 434754 rounds: a match, depth 30
+note 434785 rounds: proved and replaced
+note 434789 rounds: named V.add v1✝.toNat 4294967236
+note 434790 rounds: named V.add (V.add n5✝ v1✝.toNat) 4294967236
+note 434790 rounds: 12 replaced, 2 words named
+note 434791 leaf: rounds done, 1 goals
+note 434799 tests: n1✝ < 4294967296 ;; n2✝ < 4294967296 ;; n3✝ < 4294967296 ;; n4✝ < 4294967296 ;; n5✝ < 4294967296 ;; w✝ < 4294967296 ;; w < 4294967296 ;; v0✝.toNat < 4294967296 ;; v1✝.toNat < 4294967296 ;; look s✝ 2 % 16 = 0 ;; look s✝ 2 ≤ s✝.memory.length ;; s✝.memory.length ≤ 4294967296 ;; ¬V.lts v0✝.toNat 0 ;; ¬V.lts n1✝ 0 ;; ¬V.lts n2✝ 0 ;; ¬V.lts n3✝ 0 ;; ¬V.lts n4✝ 0 ;; ¬V.lts n5✝ 0 ;; V.lts w 0 ;; ByRounds ;; v0✝.toNat < 4294967296 ;; v1✝.toNat < 4294967296 ;; True
+note 434838 rounds: 7 names, 2 inputs
+note 434848 rounds: 15 words with values
+note 434849 rounds: 0 replaced, 0 words named
+note 434857 leaf: conditionals asked, 1 goals
+note 434873 leaf: the rules, 1 goals
+note 434879 shared: 0 goals left
+note 434886 steps 30 paths 3 omega 36: end of a path at 131292, facts 6, names 4
+note 434888 leaf: start, 1 goals
+note 434917 leaf: unfolded once, 1 goals
+note 435014 leaf: unfolded, 1 goals
+note 435014 rounds: 4 names, 2 inputs
+note 435062 rounds: 13 words with values
+note 435064 rounds: a match, depth 11
+note 435065 rounds: proved and replaced
+note 435067 rounds: a match, depth 14
+note 435068 rounds: proved and replaced
+note 435070 rounds: a match, depth 16
+note 435071 rounds: proved and replaced
+note 435073 rounds: a match, depth 17
+note 435087 rounds: proved and replaced
+note 435089 rounds: a match, depth 18
+note 435090 rounds: proved and replaced
+note 435092 rounds: a match, depth 18
+note 435093 rounds: proved and replaced
+note 435095 rounds: a match, depth 20
+note 435116 rounds: proved and replaced
+note 435118 rounds: a match, depth 22
+note 435120 rounds: proved and replaced
+note 435122 rounds: a match, depth 25
+note 435146 rounds: proved and replaced
+note 435148 rounds: a match, depth 26
+note 435175 rounds: proved and replaced
+note 435179 rounds: named V.add v1✝.toNat 4294967246
+note 435180 rounds: named V.add (V.add n4✝ v1✝.toNat) 4294967246
+note 435181 rounds: 10 replaced, 2 words named
+note 435181 leaf: rounds done, 1 goals
+note 435188 tests: n1✝ < 4294967296 ;; n2✝ < 4294967296 ;; n3✝ < 4294967296 ;; n4✝ < 4294967296 ;; w✝ < 4294967296 ;; w < 4294967296 ;; v0✝.toNat < 4294967296 ;; v1✝.toNat < 4294967296 ;; look s✝ 2 % 16 = 0 ;; look s✝ 2 ≤ s✝.memory.length ;; s✝.memory.length ≤ 4294967296 ;; ¬V.lts v0✝.toNat 0 ;; ¬V.lts n1✝ 0 ;; ¬V.lts n2✝ 0 ;; ¬V.lts n3✝ 0 ;; ¬V.lts n4✝ 0 ;; V.lts w 0 ;; ByRounds ;; v0✝.toNat < 4294967296 ;; v1✝.toNat < 4294967296 ;; True
+note 435221 rounds: 6 names, 2 inputs
+note 435230 rounds: 13 words with values
+note 435232 rounds: 0 replaced, 0 words named
+note 435240 leaf: conditionals asked, 1 goals
+note 435257 leaf: the rules, 1 goals
+note 435263 shared: 0 goals left
+note 435270 steps 32 paths 4 omega 36: end of a path at 131292, facts 5, names 3
+note 435272 leaf: start, 1 goals
+note 435300 leaf: unfolded once, 1 goals
+note 435395 leaf: unfolded, 1 goals
+note 435395 rounds: 3 names, 2 inputs
+note 435439 rounds: 11 words with values
+note 435442 rounds: a match, depth 11
+note 435443 rounds: proved and replaced
+note 435445 rounds: a match, depth 14
+note 435445 rounds: proved and replaced
+note 435448 rounds: a match, depth 15
+note 435460 rounds: proved and replaced
+note 435462 rounds: a match, depth 16
+note 435463 rounds: proved and replaced
+note 435465 rounds: a match, depth 18
+note 435483 rounds: proved and replaced
+note 435486 rounds: a match, depth 18
+note 435487 rounds: proved and replaced
+note 435490 rounds: a match, depth 21
+note 435509 rounds: proved and replaced
+note 435512 rounds: a match, depth 22
+note 435535 rounds: proved and replaced
+note 435539 rounds: named V.add v1✝.toNat 4294967256
+note 435541 rounds: named V.add (V.add n3✝ v1✝.toNat) 4294967256
+note 435541 rounds: 8 replaced, 2 words named
+note 435541 leaf: rounds done, 1 goals
+note 435548 tests: n1✝ < 4294967296 ;; n2✝ < 4294967296 ;; n3✝ < 4294967296 ;; w✝ < 4294967296 ;; w < 4294967296 ;; v0✝.toNat < 4294967296 ;; v1✝.toNat < 4294967296 ;; look s✝ 2 % 16 = 0 ;; look s✝ 2 ≤ s✝.memory.length ;; s✝.memory.length ≤ 4294967296 ;; ¬V.lts v0✝.toNat 0 ;; ¬V.lts n1✝ 0 ;; ¬V.lts n2✝ 0 ;; ¬V.lts n3✝ 0 ;; V.lts w 0 ;; ByRounds ;; v0✝.toNat < 4294967296 ;; v1✝.toNat < 4294967296 ;; True
+note 435575 rounds: 5 names, 2 inputs
+note 435583 rounds: 11 words with values
+note 435585 rounds: 0 replaced, 0 words named
+note 435593 leaf: conditionals asked, 1 goals
+note 435611 leaf: the rules, 1 goals
+note 435617 shared: 0 goals left
+note 435623 steps 34 paths 5 omega 36: end of a path at 131292, facts 4, names 2
+note 435626 leaf: start, 1 goals
+note 435653 leaf: unfolded once, 1 goals
+note 435746 rounds: 2 names, 2 inputs
+note 435746 leaf: unfolded, 1 goals
+note 435790 rounds: 9 words with values
+note 435792 rounds: a match, depth 11
+note 435793 rounds: proved and replaced
+note 435795 rounds: a match, depth 13
+note 435807 rounds: proved and replaced
+note 435809 rounds: a match, depth 14
+note 435810 rounds: proved and replaced
+note 435812 rounds: a match, depth 16
+note 435830 rounds: proved and replaced
+note 435833 rounds: a match, depth 17
+note 435849 rounds: proved and replaced
+note 435852 rounds: a match, depth 18
+note 435873 rounds: proved and replaced
+note 435878 rounds: named V.add v1✝.toNat 4294967266
+note 435879 rounds: named V.add (V.add n2✝ v1✝.toNat) 4294967266
+note 435879 rounds: 6 replaced, 2 words named
+note 435880 leaf: rounds done, 1 goals
+note 435886 tests: n1✝ < 4294967296 ;; n2✝ < 4294967296 ;; w✝ < 4294967296 ;; w < 4294967296 ;; v0✝.toNat < 4294967296 ;; v1✝.toNat < 4294967296 ;; look s✝ 2 % 16 = 0 ;; look s✝ 2 ≤ s✝.memory.length ;; s✝.memory.length ≤ 4294967296 ;; ¬V.lts v0✝.toNat 0 ;; ¬V.lts n1✝ 0 ;; ¬V.lts n2✝ 0 ;; V.lts w 0 ;; ByRounds ;; v0✝.toNat < 4294967296 ;; v1✝.toNat < 4294967296 ;; True
+note 435907 rounds: 4 names, 2 inputs
+note 435914 rounds: 9 words with values
+note 435918 rounds: 0 replaced, 0 words named
+note 435925 leaf: conditionals asked, 1 goals
+note 435945 leaf: the rules, 1 goals
+note 435951 shared: 0 goals left
+note 435958 steps 36 paths 6 omega 36: end of a path at 131292, facts 3, names 1
+note 435960 leaf: start, 1 goals
+note 435987 leaf: unfolded once, 1 goals
+note 436079 leaf: unfolded, 1 goals
+note 436080 rounds: 1 names, 2 inputs
+note 436121 rounds: 7 words with values
+note 436123 rounds: a match, depth 11
+note 436135 rounds: proved and replaced
+note 436137 rounds: a match, depth 11
+note 436138 rounds: proved and replaced
+note 436140 rounds: a match, depth 13
+note 436155 rounds: proved and replaced
+note 436157 rounds: a match, depth 14
+note 436175 rounds: proved and replaced
+note 436181 rounds: named V.add v1✝.toNat 4294967276
+note 436183 rounds: named V.add (V.add n1✝ v1✝.toNat) 4294967276
+note 436183 rounds: 4 replaced, 2 words named
+note 436184 leaf: rounds done, 1 goals
+note 436189 tests: n1✝ < 4294967296 ;; w✝ < 4294967296 ;; w < 4294967296 ;; v0✝.toNat < 4294967296 ;; v1✝.toNat < 4294967296 ;; look s✝ 2 % 16 = 0 ;; look s✝ 2 ≤ s✝.memory.length ;; s✝.memory.length ≤ 4294967296 ;; ¬V.lts v0✝.toNat 0 ;; ¬V.lts n1✝ 0 ;; V.lts w 0 ;; ByRounds ;; v0✝.toNat < 4294967296 ;; v1✝.toNat < 4294967296 ;; True
+note 436207 rounds: 3 names, 2 inputs
+note 436213 rounds: 7 words with values
+note 436217 rounds: 0 replaced, 0 words named
+note 436225 leaf: conditionals asked, 1 goals
+note 436248 leaf: the rules, 1 goals
+note 436254 shared: 0 goals left
+note 436260 steps 38 paths 7 omega 36: end of a path at 131292, facts 2, names 0
+note 436262 leaf: start, 1 goals
+note 436295 leaf: unfolded once, 1 goals
+note 436390 leaf: unfolded, 1 goals
+note 436390 rounds: 0 names, 2 inputs
+note 436430 rounds: 5 words with values
+note 436431 rounds: a match, depth 9
+note 436438 rounds: proved and replaced
+note 436440 rounds: a match, depth 11
+note 436460 rounds: proved and replaced
+note 436471 rounds: named V.add v1✝.toNat 4294967286
+note 436473 rounds: named V.add (V.add v0✝.toNat v1✝.toNat) 4294967286
+note 436473 rounds: 2 replaced, 2 words named
+note 436473 leaf: rounds done, 1 goals
+note 436478 tests: w✝ < 4294967296 ;; w < 4294967296 ;; v0✝.toNat < 4294967296 ;; v1✝.toNat < 4294967296 ;; look s✝ 2 % 16 = 0 ;; look s✝ 2 ≤ s✝.memory.length ;; s✝.memory.length ≤ 4294967296 ;; ¬V.lts v0✝.toNat 0 ;; V.lts w 0 ;; ByRounds ;; v0✝.toNat < 4294967296 ;; v1✝.toNat < 4294967296 ;; True
+note 436490 rounds: 2 names, 2 inputs
+note 436496 rounds: 5 words with values
+note 436501 rounds: 0 replaced, 0 words named
+note 436509 leaf: conditionals asked, 1 goals
+note 436534 leaf: the rules, 1 goals
+note 436539 shared: 0 goals left
+contract-run {"cut":1,"frame":0,"joined":0,"leaf_ms":2948,"loaded":[],"loop_trials":4,"loops":0,"ms":4269,"named":7,"omega":36,"omega_ms":563,"paths":8,"steps":38,"tables":0,"written":[]}
