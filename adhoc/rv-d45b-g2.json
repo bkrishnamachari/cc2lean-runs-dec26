@@ -1,0 +1,13 @@
+{
+ "tool": "rv2lean",
+ "commit": "d7ce0535ea85ddd1ac29f6f64c6838fa8af9450e",
+ "script": "scratch/rounds.sh",
+ "args": [
+  "ball_drop",
+  "echo_count",
+  "ctl_peel",
+  "ctl_coins"
+ ],
+ "build": true,
+ "minutes": 30
+}
