@@ -1,0 +1,7 @@
+Build completed successfully (26 jobs).
+accepted {"frame": 0, "conditional": false, "elf_sha256": "0d5425397931662ddd8d69745fe3c658ee33e69f01b40bd5d9fdbef206aafeb1"}
+rounds: ok
+== build/rounds/crest/out/crest.probe.log
+contract-run {"frame":0,"leaf_ms":0,"loaded":[],"loop_trials":4,"loops":0,"ms":232,"omega":74,"omega_ms":207,"paths":8,"steps":72,"tables":0,"written":[]}
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/build/rounds/crest/out/Probecrest.lean:23:8: warning: declaration uses `sorry`
+== build/rounds/crest/out/*.rounds.log

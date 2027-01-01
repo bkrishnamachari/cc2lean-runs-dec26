@@ -1,0 +1,39 @@
+{
+ "name": "rv-d45b-g4",
+ "tool": "rv2lean",
+ "tool_commit": "e8bf8d0c5fd79cf6804ddb79d963894f16ddfaea",
+ "script": "scratch/rounds.sh",
+ "stage": "script",
+ "args": [
+  "ctl_peel",
+  "ctl_coins",
+  "crest",
+  "ridge"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 1,
+ "timed_out": false,
+ "seconds": 330.1,
+ "lines_total": 8,
+ "output_bytes_total": 712,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2132,
+ "cgroup_peak_mb": 2248,
+ "oom_kills": 0,
+ "lines_left_out": 8,
+ "lines_published": 1,
+ "files": [
+  "crest.txt",
+  "ctl_coins.txt",
+  "ctl_peel.txt",
+  "ridge.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53059225974,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53059225974",
+ "runner_result": "success"
+}
