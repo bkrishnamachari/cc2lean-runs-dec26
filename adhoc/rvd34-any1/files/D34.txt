@@ -1,0 +1,220 @@
+D34 ['RVSUMM=1'] inconclusive 174.0
+stages [('D34.contract.log', 0.5, 0), ('D34.probe.log', 173.5, 'memory limit of 6 GB')]
+probe None
+run None
+writable segments 1 data segments 2
+D34.probe.log bytes 0 open leaves 0 leaves 0 leaf ms 0 longest []
+D34.log bytes 0 open leaves 0 leaves 0 leaf ms 0 longest []
+events 473 paths 428 loops 16 picks 1
+0 pick L0
+0 plan L1 28 ms: several stores
+0 plan L2 14 ms: nothing
+0 PATH steps 199 index 0 facts 4
+1 plan L1 24 ms: several stores
+1 plan L2 14 ms: nothing
+1 PATH steps 288 index 0 facts 4
+1 plan L3 397 ms: plan short true small false
+1 START L3
+2 plan L1 26 ms: several stores
+2 plan L2 366 ms: a read at an unknown place
+9 PATH steps 603 index 1 facts 7
+9 PATH steps 613 index 1 facts 7
+9 PATH steps 623 index 1 facts 7
+9 PATH steps 633 index 1 facts 7
+9 PATH steps 643 index 1 facts 7
+9 PATH steps 653 index 1 facts 7
+9 PATH steps 663 index 1 facts 7
+9 PATH steps 673 index 1 facts 7
+9 PATH steps 683 index 1 facts 7
+9 PATH steps 693 index 1 facts 7
+9 PATH steps 703 index 1 facts 7
+9 PATH steps 713 index 1 facts 7
+9 PATH steps 723 index 1 facts 7
+9 PATH steps 733 index 1 facts 7
+10 PATH steps 743 index 1 facts 7
+10 PATH steps 753 index 1 facts 7
+10 PATH steps 763 index 1 facts 7
+10 PATH steps 773 index 1 facts 7
+10 PATH steps 783 index 1 facts 7
+10 PATH steps 793 index 1 facts 7
+10 PATH steps 803 index 1 facts 7
+10 PATH steps 813 index 1 facts 7
+10 PATH steps 823 index 1 facts 7
+10 PATH steps 833 index 1 facts 7
+10 PATH steps 843 index 1 facts 7
+10 PATH steps 853 index 1 facts 7
+10 PATH steps 863 index 1 facts 7
+10 PATH steps 873 index 1 facts 7
+10 PATH steps 883 index 1 facts 7
+10 PATH steps 893 index 1 facts 7
+10 PATH steps 903 index 1 facts 7
+10 plan L4 567 ms: plan short true small false
+10 START L4
+11 plan L1 27 ms: several stores
+12 plan L2 1371 ms: plan short true small false
+12 START L2
+13 PATH steps 1004 index 3 facts 7
+13 plan L2 16 ms: nothing
+13 PATH steps 1170 index 0 facts 4
+13 plan L2 15 ms: nothing
+13 PATH steps 1259 index 0 facts 4
+13 plan L3 437 ms: plan short true small false
+13 START L3
+14 plan L2 364 ms: a read at an unknown place
+23 PATH steps 1742 index 1 facts 7
+23 PATH steps 1752 index 1 facts 7
+23 PATH steps 1762 index 1 facts 7
+23 PATH steps 1772 index 1 facts 7
+23 PATH steps 1782 index 1 facts 7
+23 PATH steps 1792 index 1 facts 7
+23 PATH steps 1802 index 1 facts 7
+23 PATH steps 1812 index 1 facts 7
+23 PATH steps 1822 index 1 facts 7
+24 PATH steps 1832 index 1 facts 7
+24 PATH steps 1842 index 1 facts 7
+24 PATH steps 1852 index 1 facts 7
+24 PATH steps 1862 index 1 facts 7
+24 PATH steps 1872 index 1 facts 7
+24 PATH steps 1882 index 1 facts 7
+24 PATH steps 1892 index 1 facts 7
+24 PATH steps 1902 index 1 facts 7
+24 PATH steps 1912 index 1 facts 7
+24 PATH steps 1922 index 1 facts 7
+24 PATH steps 1932 index 1 facts 7
+24 PATH steps 1942 index 1 facts 7
+24 PATH steps 1952 index 1 facts 7
+24 PATH steps 1962 index 1 facts 7
+24 PATH steps 1972 index 1 facts 7
+24 PATH steps 1982 index 1 facts 7
+24 PATH steps 1992 index 1 facts 7
+24 PATH steps 2002 index 1 facts 7
+24 PATH steps 2012 index 1 facts 7
+24 PATH steps 2022 index 1 facts 7
+24 PATH steps 2032 index 1 facts 7
+24 PATH steps 2042 index 1 facts 7
+24 PATH steps 2052 index 1 facts 7
+24 PATH steps 2062 index 1 facts 7
+25 plan L4 486 ms: plan short true small false
+25 START L4
+26 plan L2 1391 ms: plan short true small false
+26 START L2
+27 PATH steps 2165 index 3 facts 7
+28 plan L2 331 ms: a read at an unknown place
+35 PATH steps 2443 index 1 facts 8
+35 PATH steps 2453 index 1 facts 8
+35 PATH steps 2463 index 1 facts 8
+35 PATH steps 2473 index 1 facts 8
+35 PATH steps 2483 index 1 facts 8
+35 PATH steps 2493 index 1 facts 8
+35 PATH steps 2503 index 1 facts 8
+35 PATH steps 2513 index 1 facts 8
+35 PATH steps 2523 index 1 facts 8
+35 PATH steps 2533 index 1 facts 8
+35 PATH steps 2543 index 1 facts 8
+35 PATH steps 2553 index 1 facts 8
+35 PATH steps 2563 index 1 facts 8
+35 PATH steps 2573 index 1 facts 8
+35 PATH steps 2583 index 1 facts 8
+35 PATH steps 2593 index 1 facts 8
+35 PATH steps 2603 index 1 facts 8
+35 PATH steps 2613 index 1 facts 8
+35 PATH steps 2623 index 1 facts 8
+35 PATH steps 2633 index 1 facts 8
+35 PATH steps 2643 index 1 facts 8
+35 PATH steps 2653 index 1 facts 8
+35 PATH steps 2663 index 1 facts 8
+35 PATH steps 2673 index 1 facts 8
+35 PATH steps 2683 index 1 facts 8
+35 PATH steps 2693 index 1 facts 8
+35 PATH steps 2703 index 1 facts 8
+35 PATH steps 2713 index 1 facts 8
+35 PATH steps 2723 index 1 facts 8
+35 PATH steps 2733 index 1 facts 8
+35 PATH steps 2743 index 1 facts 8
+36 plan L4 453 ms: plan short true small false
+36 START L4
+37 plan L2 1081 ms: plan short true small false
+37 START L2
+38 PATH steps 2844 index 3 facts 8
+38 plan L3 460 ms: plan short true small false
+38 START L3
+39 plan L2 383 ms: a read at an unknown place
+49 PATH steps 3345 index 1 facts 7
+49 PATH steps 3355 index 1 facts 7
+49 PATH steps 3365 index 1 facts 7
+49 PATH steps 3375 index 1 facts 7
+49 PATH steps 3385 index 1 facts 7
+49 PATH steps 3395 index 1 facts 7
+49 PATH steps 3405 index 1 facts 7
+49 PATH steps 3415 index 1 facts 7
+49 PATH steps 3425 index 1 facts 7
+49 PATH steps 3435 index 1 facts 7
+49 PATH steps 3445 index 1 facts 7
+49 PATH steps 3455 index 1 facts 7
+49 PATH steps 3465 index 1 facts 7
+49 PATH steps 3475 index 1 facts 7
+49 PATH steps 3485 index 1 facts 7
+49 PATH steps 3495 index 1 facts 7
+49 PATH steps 3505 index 1 facts 7
+49 PATH steps 3515 index 1 facts 7
+49 PATH steps 3525 index 1 facts 7
+49 PATH steps 3535 index 1 facts 7
+49 PATH steps 3545 index 1 facts 7
+49 PATH steps 3555 index 1 facts 7
+49 PATH steps 3565 index 1 facts 7
+49 PATH steps 3575 index 1 facts 7
+49 PATH steps 3585 index 1 facts 7
+49 PATH steps 3595 index 1 facts 7
+49 PATH steps 3605 index 1 facts 7
+49 PATH steps 3615 index 1 facts 7
+49 PATH steps 3625 index 1 facts 7
+49 PATH steps 3635 index 1 facts 7
+49 PATH steps 3645 index 1 facts 7
+49 PATH steps 3655 index 1 facts 7
+49 PATH steps 3665 index 1 facts 7
+50 plan L4 488 ms: plan short true small false
+50 START L4
+64 PATH steps 4088 index 2 facts 8
+64 PATH steps 4098 index 2 facts 8
+...
+151 PATH steps 9535 index 1 facts 7
+151 PATH steps 9545 index 1 facts 7
+151 PATH steps 9555 index 1 facts 7
+151 PATH steps 9565 index 1 facts 7
+151 PATH steps 9575 index 1 facts 7
+152 plan L4 538 ms: plan short true small false
+152 START L4
+167 PATH steps 9998 index 2 facts 8
+167 PATH steps 10008 index 2 facts 8
+167 PATH steps 10018 index 2 facts 8
+167 PATH steps 10028 index 2 facts 8
+167 PATH steps 10038 index 2 facts 8
+167 PATH steps 10048 index 2 facts 8
+167 PATH steps 10058 index 2 facts 8
+167 PATH steps 10068 index 2 facts 8
+167 PATH steps 10078 index 2 facts 8
+167 PATH steps 10088 index 2 facts 8
+168 PATH steps 10098 index 2 facts 8
+168 PATH steps 10108 index 2 facts 8
+168 PATH steps 10118 index 2 facts 8
+168 PATH steps 10128 index 2 facts 8
+168 PATH steps 10138 index 2 facts 8
+168 PATH steps 10148 index 2 facts 8
+168 PATH steps 10158 index 2 facts 8
+168 PATH steps 10168 index 2 facts 8
+168 PATH steps 10178 index 2 facts 8
+168 PATH steps 10188 index 2 facts 8
+168 PATH steps 10198 index 2 facts 8
+168 PATH steps 10208 index 2 facts 8
+168 PATH steps 10218 index 2 facts 8
+168 PATH steps 10228 index 2 facts 8
+168 PATH steps 10238 index 2 facts 8
+168 PATH steps 10248 index 2 facts 8
+168 PATH steps 10258 index 2 facts 8
+168 PATH steps 10268 index 2 facts 8
+168 PATH steps 10278 index 2 facts 8
+168 PATH steps 10288 index 2 facts 8
+168 PATH steps 10298 index 2 facts 8
+168 PATH steps 10308 index 2 facts 8
+168 PATH steps 10318 index 2 facts 8
+slow questions 0 ms

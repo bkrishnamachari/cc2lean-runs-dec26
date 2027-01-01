@@ -1,0 +1,35 @@
+{
+ "name": "rvd34-any1",
+ "tool": "rv2lean",
+ "tool_commit": "09ce861f4e4e80fc52676ebde123109f3d9eeebc",
+ "script": "scratch/rv-d34/diag.sh",
+ "stage": "script",
+ "args": [
+  "D34",
+  "600",
+  "RVSUMM=1"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 174.1,
+ "lines_total": 1,
+ "output_bytes_total": 5,
+ "memory_limit_mb": 6144,
+ "peak_mb": 4635,
+ "cgroup_peak_mb": 4781,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 1,
+ "files": [
+  "D34.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53062718725,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53062718725",
+ "runner_result": "success"
+}
