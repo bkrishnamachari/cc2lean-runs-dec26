@@ -1,0 +1,279 @@
+1069108 pc 134217728 steps 0
+1069146 pc 134217730 steps 1
+1069150 pc 134217732 steps 2
+1069152 pc 134217734 steps 3
+1069154 pc 134217736 steps 4
+1069156 pc 134217738 steps 5
+1069159 pc 134217740 steps 6
+1069161 pc 134217758 steps 7
+1069179 pc 134217760 steps 8
+1069182 pc 134217762 steps 9
+1069187 pc 134217768 steps 10
+1069207 pc 134217770 steps 11
+1069211 pc 134217772 steps 12
+1069214 pc 134217774 steps 13
+1069216 pc 134217776 steps 14
+1069219 pc 134217778 steps 15
+1069247 pc 134217780 steps 16
+1069248 pc 134217788 steps 16
+1069250 pc 134217782 steps 17
+1069252 pc 134217784 steps 18
+1069253 pc 134217790 steps 17
+1069255 pc 134217786 steps 19
+1069255 pc 134217792 steps 18
+1069258 pc 134217794 steps 19
+1069261 pc 134217796 steps 20
+1069263 pc 134217798 steps 21
+1069276 pc 134217766 steps 20
+1069295 pc 134217744 steps 21
+1069297 pc 134217898 steps 22
+1069298 pc 134217746 steps 22
+1069299 pc 134217900 steps 23
+1069301 pc 134217748 steps 23
+1069303 pc 134217750 steps 24
+1069319 pc 134217902 steps 24
+1069322 pc 134217904 steps 25
+1069328 pc 134217754 steps 25
+1069331 pc 134217756 steps 26
+1069334 pc 134217906 steps 26
+1069337 pc 134217908 steps 27
+1069341 pc 134217910 steps 28
+1069344 pc 134217912 steps 29
+1069346 pc 134217914 steps 30
+1069349 pc 0 steps 27
+1069381 pc 134217814 steps 31
+1069384 pc 134217816 steps 32
+1069387 pc 134217820 steps 33
+1069395 value 0 0 = x0.toNat / x1.toNat + if x2.toNat < x0.toNat % x1.toNat then 1 else 0
+1069406 pc 134217822 steps 34
+1069410 pc 134217824 steps 35
+1069413 pc 134217826 steps 36
+1069416 pc 134217828 steps 37
+tt: div x0.toNat / x1.toNat
+open: case refine_3
+b : Word
+E : CortexM.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 8 = 0
+x0 x1 x2 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+hbd : BitVec.toNat b + 8192 < 2 ^ 32
+halign :
+  ∀ (k : Nat),
+    (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧
+      (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧
+        (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3#32 = 0#32) ∧ b + BitVec.ofNat 32 k &&& 7#32 = BitVec.ofNat 32 (k % 8)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 : Word
+right✝² : x2.toNat < 4294967296
+right✝¹ : x1.toNat < 4294967296
+left✝ : 0 < x1.toNat
+right✝ : x0.toNat < 4294967296
+h✝ : ¬x1 ≤ x0
+h : x0 ≤ x2
+⊢ 0 = x0.toNat / x1.toNat + if x2.toNat < x0.toNat % x1.toNat then 1 else 0
+1069453 value 1 False
+1069456 pc 134217924 steps 38
+tt: too many input bits: x2.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x1.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x1.toNat
+1069462 pc 134217926 steps 39
+tt: too many input bits: x1.toNat
+1069465 pc 134217928 steps 40
+1069481 pc 134217930 steps 41
+open: case refine_3.isTrue
+b : Word
+E : CortexM.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 8 = 0
+x0 x1 x2 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+hbd : BitVec.toNat b + 8192 < 2 ^ 32
+halign :
+  ∀ (k : Nat),
+    (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧
+      (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧
+        (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3#32 = 0#32) ∧ b + BitVec.ofNat 32 k &&& 7#32 = BitVec.ofNat 32 (k % 8)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 : Word
+right✝² : x2.toNat < 4294967296
+right✝¹ : x1.toNat < 4294967296
+left✝ : 0 < x1.toNat
+right✝ : x0.toNat < 4294967296
+h✝¹ : ¬x1 ≤ x0
+h✝ : x0 ≤ x2
+h : x2.toNat < x0.toNat % x1.toNat
+⊢ False
+1069484 pc 134217932 steps 42
+tt: too many input bits: x2.toNat
+tt: too many input bits: x0.toNat
+1069488 pc 134217934 steps 43
+tt: too many input bits: x1.toNat
+tt: too many input bits: x0.toNat
+1069490 pc 134217936 steps 44
+1069493 pc 134217938 steps 45
+tt: too many input bits: x2.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x1.toNat
+tt: too many input bits: x0.toNat
+path end, table route false: not solved: case refine_3.isTrue b : Word E : CortexM.Prove.Env r : Reg → Word f : Flags fS : Nat → Byte hb : (BitVec.toNat b + 8192) % 8 = 0 x0 x1 x2 : BitVec 32 hE : E.Ok image [(b, 8192)] hbd : BitVec.toNat b + 8192 < 2 ^ 32 halign :   ∀ (k : Nat),     (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧       (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b +
+1069535 pc 134217842 steps 46
+1069538 pc 134217844 steps 47
+1069541 pc 134217848 steps 48
+path end, table route true: no goal about a long table
+with loop summaries, since: not solved: case refine_3.isTrue
+b : Word
+E : CortexM.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 8 = 0
+x0 x1 x2 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+hbd : BitVec.toNat b + 8192 < 2 ^ 32
+halign :
+  ∀ (k : Nat),
+    (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧
+      (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧
+        (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3#32 = 0#32) ∧ b + BitVec.ofNat 32 k &&& 7#32 = BitVec.ofNat 32 (k % 8)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 : Word
+right✝² : x2.toNat < 4294967296
+right✝¹ : x1.toNat < 4294967296
+left✝ : 0 < x1.toNat
+right✝ : x0.toNat < 4294967296
+h✝¹ : ¬x1 ≤ x0
+h✝ : x0 ≤ x2
+h : x2.toNat < x0.toNat % x1.toNat
+⊢ False
+1069568 pc 134217728 steps 0
+1069593 pc 134217730 steps 1
+1069597 pc 134217732 steps 2
+1069599 pc 134217734 steps 3
+1069602 pc 134217736 steps 4
+1069604 pc 134217738 steps 5
+1069606 pc 134217740 steps 6
+1069608 pc 134217758 steps 7
+1069629 pc 134217760 steps 8
+1069632 pc 134217762 steps 9
+1069634 pc 134217768 steps 10
+1069655 pc 134217770 steps 11
+1069658 pc 134217772 steps 12
+1069662 pc 134217774 steps 13
+1069664 pc 134217776 steps 14
+1069667 pc 134217778 steps 15
+1069694 pc 134217780 steps 16
+1069695 pc 134217788 steps 16
+1069697 pc 134217782 steps 17
+1069700 pc 134217790 steps 17
+1069700 pc 134217784 steps 18
+1069702 pc 134217792 steps 18
+1069703 pc 134217786 steps 19
+1069705 pc 134217794 steps 19
+1069707 pc 134217796 steps 20
+1069710 pc 134217798 steps 21
+1069725 pc 134217766 steps 20
+1069742 pc 134217898 steps 22
+1069745 pc 134217900 steps 23
+1069746 pc 134217744 steps 21
+1069749 pc 134217746 steps 22
+1069752 pc 134217748 steps 23
+1069755 pc 134217750 steps 24
+1069764 pc 134217902 steps 24
+1069766 pc 134217904 steps 25
+1069779 pc 134217906 steps 26
+1069782 pc 134217908 steps 27
+1069782 pc 134217754 steps 25
+1069785 pc 134217756 steps 26
+1069786 pc 134217910 steps 28
+1069788 pc 134217912 steps 29
+1069791 pc 134217914 steps 30
+1069806 pc 0 steps 27
+1069824 pc 134217814 steps 31
+1069827 pc 134217816 steps 32
+1069830 pc 134217820 steps 33
+1069847 value 0 0 = x0.toNat / x1.toNat + if x2.toNat < x0.toNat % x1.toNat then 1 else 0
+1069849 pc 134217822 steps 34
+1069854 pc 134217824 steps 35
+1069856 pc 134217826 steps 36
+1069859 pc 134217828 steps 37
+tt: div x0.toNat / x1.toNat
+1069899 pc 134217924 steps 38
+open: case refine_3
+b : Word
+E : CortexM.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 8 = 0
+x0 x1 x2 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+hbd : BitVec.toNat b + 8192 < 2 ^ 32
+halign :
+  ∀ (k : Nat),
+    (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧
+      (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧
+        (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3#32 = 0#32) ∧ b + BitVec.ofNat 32 k &&& 7#32 = BitVec.ofNat 32 (k % 8)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 : Word
+right✝² : x2.toNat < 4294967296
+right✝¹ : x1.toNat < 4294967296
+left✝ : 0 < x1.toNat
+right✝ : x0.toNat < 4294967296
+h✝ : ¬x1 ≤ x0
+h : x0 ≤ x2
+⊢ 0 = x0.toNat / x1.toNat + if x2.toNat < x0.toNat % x1.toNat then 1 else 0
+1069902 pc 134217926 steps 39
+1069901 value 1 False
+tt: too many input bits: x2.toNat
+1069904 pc 134217928 steps 40
+tt: too many input bits: x0.toNat
+tt: too many input bits: x1.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x1.toNat
+tt: too many input bits: x1.toNat
+1069921 pc 134217930 steps 41
+1069923 pc 134217932 steps 42
+1069927 pc 134217934 steps 43
+open: case refine_3.isTrue
+b : Word
+E : CortexM.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 8 = 0
+x0 x1 x2 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+hbd : BitVec.toNat b + 8192 < 2 ^ 32
+halign :
+  ∀ (k : Nat),
+    (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧
+      (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧
+        (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3#32 = 0#32) ∧ b + BitVec.ofNat 32 k &&& 7#32 = BitVec.ofNat 32 (k % 8)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 : Word
+right✝² : x2.toNat < 4294967296
+right✝¹ : x1.toNat < 4294967296
+left✝ : 0 < x1.toNat
+right✝ : x0.toNat < 4294967296
+h✝¹ : ¬x1 ≤ x0
+h✝ : x0 ≤ x2
+h : x2.toNat < x0.toNat % x1.toNat
+⊢ False
+1069930 pc 134217936 steps 44
+tt: too many input bits: x2.toNat
+1069932 pc 134217938 steps 45
+tt: too many input bits: x0.toNat
+tt: too many input bits: x1.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x2.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x1.toNat
+tt: too many input bits: x0.toNat
+path end, table route false: not solved: case refine_3.isTrue b : Word E : CortexM.Prove.Env r : Reg → Word f : Flags fS : Nat → Byte hb : (BitVec.toNat b + 8192) % 8 = 0 x0 x1 x2 : BitVec 32 hE : E.Ok image [(b, 8192)] hbd : BitVec.toNat b + 8192 < 2 ^ 32 halign :   ∀ (k : Nat),     (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧       (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b +
+1069975 pc 134217842 steps 46
+1069978 pc 134217844 steps 47
+1069981 pc 134217848 steps 48
+1070001 pc 134217850 steps 49
+path end, table route true: no goal about a long table
