@@ -1,0 +1,19 @@
+/tmp/tmpfyqx11wr/out/Proof.lean:144:0: error: no proof by rounds
+steps [(hyps, (2, 48))]
+note time hyps 42 ms
+note round 0
+note round 1
+note round 2
+note round 3
+note the precondition ends the loop
+note a return
+note regions done
+note a return
+note regions done
+note a return
+note regions done
+note no proof by rounds: postcondition: (x✝ ==
+    (if halves.ends (halves.go x0.toNat) = true then (halves.go x0.toNat, 0)
+      else halves.atEnd 1 (halves.go (halves.go x0.toNat)) (0 + 1)).fst) =
+  true
+/tmp/tmpfyqx11wr/out/Proof.lean:146:0: error: P_halves is not proved

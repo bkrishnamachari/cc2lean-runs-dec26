@@ -1,0 +1,14 @@
+/tmp/tmp_yqdi7_s/out/Proof.lean:144:0: error: no proof by rounds
+steps [(hyps, (2, 47))]
+note time hyps 42 ms
+note a return
+note regions done
+note round 0
+note round 1
+note round 2
+note round 3
+note the precondition ends the loop
+note a return
+note regions done
+note no proof by rounds: postcondition: False
+/tmp/tmp_yqdi7_s/out/Proof.lean:146:0: error: P_quarter is not proved

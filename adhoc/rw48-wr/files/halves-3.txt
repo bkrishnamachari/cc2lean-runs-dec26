@@ -1,0 +1,34 @@
+proved P_halves: 0 cases, 516 ms before the kernel is done
+assumes the start values of globals [], data segments: false
+proved by rounds
+steps [(hyps, (2, 52)), (rounds, (1, 163))]
+note time hyps 44 ms
+note round 0
+note round 1
+note round 2
+note round 3
+note round 4
+note the precondition ends the loop
+note a return
+note regions done
+note a return
+note regions done
+note a return
+note regions done
+note a return
+note regions done
+note clock [(omega all, (8, 1329)),
+ (precondition, (5, 30698)),
+ (frame, (4, 135)),
+ (tac, (1, 3246)),
+ (postcondition, (4, 63018)),
+ (omega near, (9, 1806)),
+ (alone, (8, 0)),
+ (rule, (94, 8482)),
+ (omega no, (8, 0)),
+ (close, (8, 2339))]
+note loops: 0 summaries, 0 trial runs, 5 rounds unrolled, 54 steps
+note run done
+note proof of 19146 terms
+note ranges put in
+note time rounds 163 ms
