@@ -1,0 +1,16 @@
+{
+ "tool": "cortexm2lean",
+ "commit": "c0b203c9a311cba237af147c96da63249483e9ba",
+ "script": "scratch/own.sh",
+ "args": [
+  "armv6m",
+  "-",
+  "sweets_ok",
+  "bucket_ok",
+  "usage_ok",
+  "sweets_zero",
+  "sweets_bad"
+ ],
+ "build": true,
+ "minutes": 25
+}
