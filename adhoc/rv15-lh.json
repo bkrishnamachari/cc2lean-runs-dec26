@@ -1,0 +1,16 @@
+{
+ "tool": "arm2lean",
+ "commit": "f60a4d66ee832c3d573a116826a19a8f300c7a20",
+ "script": "scratch/r/run.sh",
+ "args": [
+  "rec_spread_bytes",
+  "rec_tier_small",
+  "rec_tier_staged",
+  "rec_layer_weight",
+  "rec_note_bytes",
+  "rec_wipe_front",
+  "rec_relay_bytes"
+ ],
+ "build": true,
+ "minutes": 45
+}
