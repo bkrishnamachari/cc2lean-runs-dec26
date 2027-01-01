@@ -1,0 +1,39 @@
+{
+ "name": "rv15-p2",
+ "tool": "arm2lean",
+ "tool_commit": "067776c9c2a6482441b27e74d0f21dd256bf5218",
+ "script": "scratch/r/pair.sh",
+ "stage": "script",
+ "args": [
+  "5e35ea032c16f4347b0b97ca2ebe7627101f7cbe",
+  "9391d84197afa988f9357b1d9c1e09d0ad0a07b2",
+  "D22",
+  "D01",
+  "D19",
+  "D25",
+  "D31"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 2509.3,
+ "lines_total": 23,
+ "output_bytes_total": 1150,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2559,
+ "cgroup_peak_mb": 4519,
+ "oom_kills": 0,
+ "lines_left_out": 1,
+ "lines_published": 23,
+ "files": [
+  "pair.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53076400857,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53076400857",
+ "runner_result": "success"
+}
