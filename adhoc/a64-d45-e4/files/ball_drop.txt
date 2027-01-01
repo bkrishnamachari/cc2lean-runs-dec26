@@ -1,0 +1,5 @@
+
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/ball_drop/Proof/Image_fails.lean:10:73: error: no counterexample at the edges of the types
+'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+{"seconds": 285.5, "peak_mb": 1589, "label": "inconclusive", "cause": "time limit", "elf_sha256": "f9d412a88b8ab6ee00afa5151eddc62b07dff12437605fbdad3c93a8df6bbda6", "bytes_checked": 28, "prover_sha256": "37fe5760e0d72056a205be4c25a0f48f8475f292610ad2b515f5dcb14bbd4de6", "prover_commit": "d7c1a5e2701871bd1bae724cfd29a9c14dbe45a0", "runner_sha256": "a9fb11cdda9737b4c50251e6ae6a65795b507e0211c3b9ba87f902459ea31f28", "runner_commit": "b0bf45b351253aa762dbd73ca88d99527292d737", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/ball_drop/Proof/Image_meets.lean

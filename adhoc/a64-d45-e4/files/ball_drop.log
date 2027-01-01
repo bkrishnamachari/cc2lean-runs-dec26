@@ -1,0 +1,1832 @@
+427603 pc 268435456 steps 0
+427612 pc 268435460 steps 1
+427615 pc 268435464 steps 2
+427687 pc 268435468 steps 3
+427688 pc 268435480 steps 3
+427690 pc 0 steps 4
+427692 pc 268435472 steps 4
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b
+427699 pc 268435476 steps 5
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+x0 x1 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 u1 : BitVec 32
+hbd : BitVec.toNat b + 8192 < 2 ^ 64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+hpre :
+  2147483648 ≤ x0.toNat ∨
+    2147483648 ≤ (x0.toNat + x1.toNat + 4294967286) % 4294967296 ∨
+      2147483648 ≤
+          ((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 + 4294967286) %
+            4294967296 ∨
+        2147483648 ≤
+            (((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 + 4294967286) %
+                    4294967296 +
+                  (x1.toNat + 4294967286 + 4294967286) % 4294967296 +
+                4294967286) %
+              4294967296 ∨
+          2147483648 ≤
+              ((((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 + 4294967286) %
+                            4294967296 +
+                          (x1.toNat + 4294967286 + 4294967286) % 4294967296 +
+                        4294967286) %
+                      4294967296 +
+                    (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                  4294967286) %
+                4294967296 ∨
+            2147483648 ≤
+                (((((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 +
+                                      4294967286) %
+                                    4294967296 +
+                                  (x1.toNat + 4294967286 + 4294967286) % 4294967296 +
+                                4294967286) %
+                              4294967296 +
+                            (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                          4294967286) %
+                        4294967296 +
+                      (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                    4294967286) %
+                  4294967296 ∨
+              2147483648 ≤
+                  ((((((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 +
+                                              4294967286) %
+                                            4294967296 +
+                                          (x1.toNat + 4294967286 + 4294967286) % 4294967296 +
+                                        4294967286) %
+                                      4294967296 +
+                                    (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                                  4294967286) %
+                                4294967296 +
+                              (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                            4294967286) %
+                          4294967296 +
+                        (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                      4294967286) %
+                    4294967296 ∨
+                2147483648 ≤
+                  (((((((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 +
+                                                    4294967286) %
+                                                  4294967296 +
+                                                (x1.toNat + 4294967286 + 4294967286) % 4294967296 +
+                                              4294967286) %
+                                            4294967296 +
+                                          (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                                        4294967286) %
+                                      4294967296 +
+                                    (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                                  4294967286) %
+                                4294967296 +
+                              (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                            4294967286) %
+                          4294967296 +
+                        (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286 + 4294967286 + 4294967286) %
+                          4294967296 +
+                      4294967286) %
+                    4294967296
+h : x0.toNat / 2147483648 % 2 = 1
+⊢ ball_drop.contract.post { scalars := [BitVec.setWidth 64 x0, BitVec.setWidth 64 x1], regions := [] }
+      { ret := BitVec.setWidth 64 x1, regions := [] } =
+    true
+427800 pc 268435480 steps 6
+427801 pc 0 steps 7
+427783 value 0 x1.toNat =   (if 2147483648 ≤ x0.toNat then (x0.toNat, x1.toNat)     else       if 2147483648 ≤ (x0.toNat + x1.toNat + 4294967286) % 4294967296 then         ((x
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+427842 value 0 x1.toNat = x1.toNat
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+x0 x1 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 u1 : BitVec 32
+hbd : BitVec.toNat b + 8192 < 2 ^ 64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+hpre :
+  2147483648 ≤ x0.toNat ∨
+    2147483648 ≤ (x0.toNat + x1.toNat + 4294967286) % 4294967296 ∨
+      2147483648 ≤
+          ((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 + 4294967286) %
+            4294967296 ∨
+        2147483648 ≤
+            (((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 + 4294967286) %
+                    4294967296 +
+                  (x1.toNat + 4294967286 + 4294967286) % 4294967296 +
+                4294967286) %
+              4294967296 ∨
+          2147483648 ≤
+              ((((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 + 4294967286) %
+                            4294967296 +
+                          (x1.toNat + 4294967286 + 4294967286) % 4294967296 +
+                        4294967286) %
+                      4294967296 +
+                    (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                  4294967286) %
+                4294967296 ∨
+            2147483648 ≤
+                (((((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 +
+                                      4294967286) %
+                                    4294967296 +
+                                  (x1.toNat + 4294967286 + 4294967286) % 4294967296 +
+                                4294967286) %
+                              4294967296 +
+                            (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                          4294967286) %
+                        4294967296 +
+                      (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                    4294967286) %
+                  4294967296 ∨
+              2147483648 ≤
+                  ((((((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 +
+                                              4294967286) %
+                                            4294967296 +
+                                          (x1.toNat + 4294967286 + 4294967286) % 4294967296 +
+                                        4294967286) %
+                                      4294967296 +
+                                    (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                                  4294967286) %
+                                4294967296 +
+                              (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                            4294967286) %
+                          4294967296 +
+                        (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                      4294967286) %
+                    4294967296 ∨
+                2147483648 ≤
+                  (((((((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 +
+                                                    4294967286) %
+                                                  4294967296 +
+                                                (x1.toNat + 4294967286 + 4294967286) % 4294967296 +
+                                              4294967286) %
+                                            4294967296 +
+                                          (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                                        4294967286) %
+                                      4294967296 +
+                                    (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                                  4294967286) %
+                                4294967296 +
+                              (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                            4294967286) %
+                          4294967296 +
+                        (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286 + 4294967286 + 4294967286) %
+                          4294967296 +
+                      4294967286) %
+                    4294967296
+h✝ : ¬x0.toNat / 2147483648 % 2 = 1
+h : ¬(x0 + x1 + 4294967286#32).msb = false
+⊢ ball_drop.contract.post { scalars := [BitVec.setWidth 64 x0, BitVec.setWidth 64 x1], regions := [] }
+      { ret := BitVec.setWidth 64 (x1 + 4294967286#32), regions := [] } =
+    true
+427895 value 0 (x1 + 4294967286#32).toNat =   (if 2147483648 ≤ x0.toNat then (x0.toNat, x1.toNat)     else       if 2147483648 ≤ (x0.toNat + x1.toNat + 4294967286) % 429496729
+427949 value 0 (x1 + 4294967286#32).toNat =   (if 2147483648 ≤ (x0.toNat + x1.toNat + 4294967286) % 4294967296 then       ((x0.toNat + x1.toNat + 4294967286) % 4294967296, (x1
+428006 value 0 (x1 + 4294967286#32).toNat = (x1.toNat + 4294967286) % 4294967296
+tt: too many input bits: x1.toNat
+tt: too many input bits: x1.toNat
+omega 5276 ms ¬(x1 + BitVec.setWidth 32 t8 - 10#32 * BitVec.setWidth 32 i + 4294967276#32).msb = false
+omega 29666 ms (x1 + BitVec.setWidth 32 t8 - 10#32 * BitVec.setWidth 32 i + 4294967276#32).msb = false
+loop 268435468: no summary: a condition that gives no bound: (x1 + BitVec.setWidth 32 t8 - 10#32 * BitVec.setWidth 32 i + 4294967276#32).msb = false
+463124 pc 268435468 steps 6
+463128 pc 268435472 steps 7
+463134 pc 268435476 steps 8
+463398 pc 268435480 steps 9
+463400 pc 0 steps 10
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+x0 x1 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 u1 : BitVec 32
+hbd : BitVec.toNat b + 8192 < 2 ^ 64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+hpre :
+  2147483648 ≤ x0.toNat ∨
+    2147483648 ≤ (x0.toNat + x1.toNat + 4294967286) % 4294967296 ∨
+      2147483648 ≤
+          ((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 + 4294967286) %
+            4294967296 ∨
+        2147483648 ≤
+            (((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 + 4294967286) %
+                    4294967296 +
+                  (x1.toNat + 4294967286 + 4294967286) % 4294967296 +
+                4294967286) %
+              4294967296 ∨
+          2147483648 ≤
+              ((((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 + 4294967286) %
+                            4294967296 +
+                          (x1.toNat + 4294967286 + 4294967286) % 4294967296 +
+                        4294967286) %
+                      4294967296 +
+                    (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                  4294967286) %
+                4294967296 ∨
+            2147483648 ≤
+                (((((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 +
+                                      4294967286) %
+                                    4294967296 +
+                                  (x1.toNat + 4294967286 + 4294967286) % 4294967296 +
+                                4294967286) %
+                              4294967296 +
+                            (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                          4294967286) %
+                        4294967296 +
+                      (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                    4294967286) %
+                  4294967296 ∨
+              2147483648 ≤
+                  ((((((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 +
+                                              4294967286) %
+                                            4294967296 +
+                                          (x1.toNat + 4294967286 + 4294967286) % 4294967296 +
+                                        4294967286) %
+                                      4294967296 +
+                                    (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                                  4294967286) %
+                                4294967296 +
+                              (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                            4294967286) %
+                          4294967296 +
+                        (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                      4294967286) %
+                    4294967296 ∨
+                2147483648 ≤
+                  (((((((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 +
+                                                    4294967286) %
+                                                  4294967296 +
+                                                (x1.toNat + 4294967286 + 4294967286) % 4294967296 +
+                                              4294967286) %
+                                            4294967296 +
+                                          (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                                        4294967286) %
+                                      4294967296 +
+                                    (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                                  4294967286) %
+                                4294967296 +
+                              (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                            4294967286) %
+                          4294967296 +
+                        (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286 + 4294967286 + 4294967286) %
+                          4294967296 +
+                      4294967286) %
+                    4294967296
+h✝¹ : ¬x0.toNat / 2147483648 % 2 = 1
+h✝ : (x0 + x1 + 4294967286#32).msb = false
+h : ¬(x0 + 2#32 * x1 + 4294967266#32).msb = false
+⊢ ball_drop.contract.post { scalars := [BitVec.setWidth 64 x0, BitVec.setWidth 64 x1], regions := [] }
+      { ret := BitVec.setWidth 64 (x1 + 4294967276#32), regions := [] } =
+    true
+463586 value 0 (x1 + 4294967276#32).toNat =   (if 2147483648 ≤ x0.toNat then (x0.toNat, x1.toNat)     else       if 2147483648 ≤ (x0.toNat + x1.toNat + 4294967286) % 429496729
+463647 value 0 (x1 + 4294967276#32).toNat =   (if 2147483648 ≤ (x0.toNat + x1.toNat + 4294967286) % 4294967296 then       ((x0.toNat + x1.toNat + 4294967286) % 4294967296, (x1
+463684 value 0 (x1 + 4294967276#32).toNat =   (if         2147483648 ≤           ((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 + 4294
+omega 1929 ms ¬2147483648 ≤
+    ((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296
+465658 value 0 (x1 + 4294967276#32).toNat = (x1.toNat + 4294967286 + 4294967286) % 4294967296
+tt: too many input bits: x1.toNat
+tt: too many input bits: x1.toNat
+693006 rounds: the way without them ended: time
+693047 pc 268435456 steps 0
+693050 pc 268435460 steps 1
+693053 pc 268435464 steps 2
+693091 rounds: arrival 0, 0 names
+693094 pc 268435480 steps 3
+693096 pc 0 steps 4
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b
+693112 rounds: 38 inputs, 43 words, 40 values
+693127 rounds: condition 2147483648 ≤ x0.toNat: (some false)
+693129 rounds: number x0.toNat + x1.toNat: (some false)
+693130 rounds: number x0.toNat + x1.toNat: (some false)
+693131 rounds: 38 inputs, 40 words, 38 values
+693131 rounds: number x0.toNat + x1.toNat + 4294967296: (some false)
+693132 rounds: number x0.toNat + x1.toNat + 4294967296: (some false)
+693133 rounds: number x0.toNat + x1.toNat + 4294967296 - 10: (some false)
+693135 rounds: number x0.toNat + x1.toNat + 4294967286: (some false)
+693136 rounds: number (x0.toNat + x1.toNat + 4294967286) % 4294967296: (some false)
+693137 rounds: number (x0.toNat + x1.toNat + 4294967286) % 4294967296: (some false)
+693139 rounds: number x1.toNat + 4294967296: (some false)
+693139 rounds: number x1.toNat + 4294967296: (some false)
+693140 rounds: number x1.toNat + 4294967296 - 10: (some false)
+693141 rounds: number x1.toNat + 4294967286: (some false)
+693142 rounds: number (x1.toNat + 4294967286) % 4294967296: (some false)
+693143 rounds: number (x1.toNat + 4294967286) % 4294967296: (some false)
+693155 rounds: condition 2147483648 ≤ x0.toNat: (some true)
+693157 rounds: conclusion of size 149 now 1, 0 words
+693175 rounds: condition 2147483648 ≤ (x0.toNat + x1.toNat + 4294967286) % 4294967296: none
+693176 rounds: premise of size 107 now 181
+693177 pc 268435468 steps 3
+693180 pc 268435472 steps 4
+693190 pc 268435476 steps 5
+693261 pc 268435480 steps 6
+693260 rounds: arrival 1, 3 names
+693262 pc 0 steps 7
+tt: too many input bits: n✝¹.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b
+693281 rounds: 41 inputs, 56 words, 43 values
+693284 rounds: number x0.toNat + x1.toNat: (some false)
+693284 rounds: number x0.toNat + x1.toNat: (some false)
+693285 rounds: number x0.toNat + x1.toNat + 4294967296: (some false)
+693286 rounds: number x0.toNat + x1.toNat + 4294967296: (some false)
+693287 rounds: number x0.toNat + x1.toNat + 4294967296 - 10: (some false)
+693289 rounds: number x0.toNat + x1.toNat + 4294967286: (some false)
+693290 rounds: number (x0.toNat + x1.toNat + 4294967286) % 4294967296: (some true)
+693306 rounds: 41 inputs, 54 words, 41 values
+693321 rounds: proved: ∀ (x0 x1 n : BitVec 32),   Arm64.Prove.Held (n = x0 + x1 + 4294967286#32) → (x0.toNat + x1.toNat + 4294967286) % 4294967296 = n.toNat
+693324 rounds: number x1.toNat + 4294967296: (some false)
+693325 rounds: number x1.toNat + 4294967296: (some false)
+693326 rounds: condition 2147483648 ≤ x0.toNat: (some false)
+693326 rounds: number x1.toNat + 4294967296 - 10: (some false)
+693328 rounds: number x1.toNat + 4294967286: (some false)
+693328 rounds: number x0.toNat + x1.toNat: (some false)
+693328 rounds: number (x1.toNat + 4294967286) % 4294967296: (some true)
+693329 rounds: number x0.toNat + x1.toNat: (some false)
+693329 rounds: number x0.toNat + x1.toNat + 4294967296: (some false)
+693330 rounds: number x0.toNat + x1.toNat + 4294967296: (some false)
+693331 rounds: number x0.toNat + x1.toNat + 4294967296 - 10: (some false)
+693333 rounds: number x0.toNat + x1.toNat + 4294967286: (some false)
+693334 rounds: number (x0.toNat + x1.toNat + 4294967286) % 4294967296: (some true)
+693348 rounds: proved: ∀ (x1 : BitVec 32) (n : BitVec 64),   Arm64.Prove.Held (n = BitVec.setWidth 64 (x1 + 4294967286#32)) → (x1.toNat + 4294967286) % 4294967296 = n.toNat
+693364 rounds: proved: ∀ (x0 x1 n : BitVec 32),   Arm64.Prove.Held (n = x0 + x1 + 4294967286#32) → (x0.toNat + x1.toNat + 4294967286) % 4294967296 = n.toNat
+693367 rounds: number x1.toNat + 4294967296: (some false)
+693367 rounds: number x1.toNat + 4294967296: (some false)
+693368 rounds: number x1.toNat + 4294967296 - 10: (some false)
+693370 rounds: number x1.toNat + 4294967286: (some false)
+693370 rounds: number (x1.toNat + 4294967286) % 4294967296: (some true)
+693381 rounds: condition 2147483648 ≤ n.toNat: none
+693381 rounds: premise of size 181 now 181
+693381 pc 268435468 steps 6
+693384 pc 268435472 steps 7
+693389 rounds: proved: ∀ (x1 : BitVec 32) (n : BitVec 64),   Arm64.Prove.Held (n = BitVec.setWidth 64 (x1 + 4294967286#32)) → (x1.toNat + 4294967286) % 4294967296 = n.toNat
+693395 pc 268435476 steps 8
+693421 rounds: condition 2147483648 ≤ n.toNat: none
+693422 rounds: conclusion of size 171 now 389, 2 words
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+x0 x1 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 u1 : BitVec 32
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+h✝ : ¬x0.toNat / 2147483648 % 2 = 1
+n✝¹ n✝ : BitVec 64
+n : BitVec 32
+h : ¬(BitVec.setWidth 32 n✝¹ + BitVec.setWidth 32 n✝).msb = false
+⊢ (BitVec.setWidth 32 n✝¹).toNat =
+    (if ball_drop.done (ball_drop.step ((BitVec.setWidth 64 x0).toNat, (BitVec.setWidth 64 x1).toNat)) = true then
+        ball_drop.step ((BitVec.setWidth 64 x0).toNat, (BitVec.setWidth 64 x1).toNat)
+      else
+        ball_drop.final 5
+          (ball_drop.step (ball_drop.step ((BitVec.setWidth 64 x0).toNat, (BitVec.setWidth 64 x1).toNat)))).snd
+693427 value 0 (BitVec.setWidth 32 n✝¹).toNat =   (if ball_drop.done (ball_drop.step ((BitVec.setWidth 64 x0).toNat, (BitVec.setWidth 64 x1).toNat)) = true then       ball_dro
+tt: too many input bits: n✝¹.toNat
+tt: too many input bits: n✝¹.toNat
+693472 pc 268435480 steps 9
+693473 pc 0 steps 10
+tt: too many input bits: n✝¹.toNat
+tt: too many input bits: n✝⁴.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+open: case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+x0 x1 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 u1 : BitVec 32
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+h✝ : ¬x0.toNat / 2147483648 % 2 = 1
+n✝¹ n✝ : BitVec 64
+n : BitVec 32
+h : ¬(BitVec.setWidth 32 n✝¹ + BitVec.setWidth 32 n✝).msb = false
+⊢ (BitVec.setWidth 32 n✝¹).toNat =
+    (if ball_drop.done (ball_drop.step ((BitVec.setWidth 64 x0).toNat, (BitVec.setWidth 64 x1).toNat)) = true then
+        ball_drop.step ((BitVec.setWidth 64 x0).toNat, (BitVec.setWidth 64 x1).toNat)
+      else
+        ball_drop.final 5
+          (ball_drop.step (ball_drop.step ((BitVec.setWidth 64 x0).toNat, (BitVec.setWidth 64 x1).toNat)))).snd
+693498 value 1 (BitVec.setWidth 32 n✝¹).toNat =   (if ball_drop.done (ball_drop.step (x0.toNat, x1.toNat)) = true then ball_drop.step (x0.toNat, x1.toNat)     else ball_drop.f
+tt: too many input bits: n✝¹.toNat
+tt: too many input bits: n✝¹.toNat
+693534 rounds: 44 inputs, 68 words, 44 values
+open: case refine_2.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+x0 x1 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 u1 : BitVec 32
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+h✝¹ : ¬x0.toNat / 2147483648 % 2 = 1
+n✝¹ n✝ : BitVec 64
+n : BitVec 32
+h✝ : ¬(BitVec.setWidth 32 n✝¹ + BitVec.setWidth 32 n✝).msb = false
+h : ball_drop.done (ball_drop.step ((BitVec.setWidth 64 x0).toNat, (BitVec.setWidth 64 x1).toNat)) = true
+⊢ (BitVec.setWidth 32 n✝¹).toNat =
+    (if ball_drop.done (ball_drop.step (x0.toNat, x1.toNat)) = true then ball_drop.step (x0.toNat, x1.toNat)
+      else ball_drop.final 5 (ball_drop.step (ball_drop.step (x0.toNat, x1.toNat)))).snd
+tt: too many input bits: x0.toNat
+tt: too many input bits: n✝¹.toNat
+tt: too many input bits: x0.toNat
+693557 rounds: condition 2147483648 ≤ x0.toNat: (some false)
+693559 rounds: number x0.toNat + x1.toNat: (some false)
+693560 rounds: number x0.toNat + x1.toNat: (some false)
+693560 rounds: number x0.toNat + x1.toNat + 4294967296: (some false)
+693561 value 2 (BitVec.setWidth 32 n✝¹).toNat = (ball_drop.step (x0.toNat, x1.toNat)).snd
+693561 rounds: number x0.toNat + x1.toNat + 4294967296: (some false)
+tt: too many input bits: n✝¹.toNat
+tt: too many input bits: n✝¹.toNat
+693562 rounds: number x0.toNat + x1.toNat + 4294967296 - 10: (some false)
+693564 rounds: number x0.toNat + x1.toNat + 4294967286: (some false)
+693565 rounds: number (x0.toNat + x1.toNat + 4294967286) % 4294967296: (some true)
+open: case refine_2.isTrue.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+x0 x1 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 u1 : BitVec 32
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+h✝² : ¬x0.toNat / 2147483648 % 2 = 1
+n✝¹ n✝ : BitVec 64
+n : BitVec 32
+h✝¹ : ¬(BitVec.setWidth 32 n✝¹ + BitVec.setWidth 32 n✝).msb = false
+h✝ : ball_drop.done (ball_drop.step ((BitVec.setWidth 64 x0).toNat, (BitVec.setWidth 64 x1).toNat)) = true
+h : ball_drop.done (ball_drop.step (x0.toNat, x1.toNat)) = true
+⊢ (BitVec.setWidth 32 n✝¹).toNat = (ball_drop.step (x0.toNat, x1.toNat)).snd
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: n✝¹.toNat
+tt: too many input bits: x0.toNat
+693591 rounds: proved: ∀ (x0 x1 n : BitVec 32),   Arm64.Prove.Held (n = x0 + x1 + 4294967286#32) → (x0.toNat + x1.toNat + 4294967286) % 4294967296 = n.toNat
+693593 rounds: number x1.toNat + 4294967296: (some false)
+693594 rounds: number x1.toNat + 4294967296: (some false)
+693594 rounds: number x1.toNat + 4294967296 - 10: (some false)
+693596 rounds: number x1.toNat + 4294967286: (some false)
+693597 rounds: number (x1.toNat + 4294967286) % 4294967296: (some true)
+split on #[n✝¹, x0, x1]: case refine_2.isTrue.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+x0 x1 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 u1 : BitVec 32
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+h✝² : ¬x0.toNat / 2147483648 % 2 = 1
+n✝¹ n✝ : BitVec 64
+n : BitVec 32
+h✝¹ : ¬(BitVec.setWidth 32 n✝¹ + BitVec.setWidth 32 n✝).msb = false
+h✝ : ball_drop.done (ball_drop.step ((BitVec.setWidth 64 x0).toNat, (BitVec.setWidth 64 x1).toNat)) = true
+h : ball_drop.done (ball_drop.step (x0.toNat, x1.toNat)) = true
+⊢ (BitVec.setWidth 32 n✝¹).toNat = (ball_drop.step (x0.toNat, x1.toNat)).snd
+693615 rounds: proved: ∀ (x1 : BitVec 32) (n : BitVec 64),   Arm64.Prove.Held (n = BitVec.setWidth 64 (x1 + 4294967286#32)) → (x1.toNat + 4294967286) % 4294967296 = n.toNat
+693650 rounds: condition 2147483648 ≤ n✝².toNat: none
+693651 rounds: conclusion of size 171 now 389, 2 words
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+x0 x1 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 u1 : BitVec 32
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+h✝ : ¬x0.toNat / 2147483648 % 2 = 1
+n✝⁴ n✝³ : BitVec 64
+n✝² : BitVec 32
+n✝¹ n✝ : BitVec 64
+n : BitVec 32
+h : ¬(BitVec.setWidth 32 n✝¹ + BitVec.setWidth 32 n✝).msb = false
+⊢ (BitVec.setWidth 32 n✝¹).toNat =
+    (if ball_drop.done (ball_drop.step ((BitVec.setWidth 64 x0).toNat, (BitVec.setWidth 64 x1).toNat)) = true then
+        ball_drop.step ((BitVec.setWidth 64 x0).toNat, (BitVec.setWidth 64 x1).toNat)
+      else
+        ball_drop.final 5
+          (ball_drop.step (ball_drop.step ((BitVec.setWidth 64 x0).toNat, (BitVec.setWidth 64 x1).toNat)))).snd
+693656 value 0 (BitVec.setWidth 32 n✝¹).toNat =   (if ball_drop.done (ball_drop.step ((BitVec.setWidth 64 x0).toNat, (BitVec.setWidth 64 x1).toNat)) = true then       ball_dro
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: n✝¹.toNat
+tt: too many input bits: x0.toNat
+693689 rounds: failed: not solved: case refine_2.isTrue.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+x0 x1 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 u1 : BitVec 32
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+h✝² : ¬x0.toNat / 2147483648 % 2 = 1
+n✝¹ n✝ : BitVec 64
+n : BitVec 32
+h✝¹ : ¬(BitVec.setWidth 32 n✝¹ + BitVec.setWidth 32 n✝).msb = false
+h✝ : ball_drop.done (ball_drop.step ((BitVec.setWidth 64 x0).toNat, (BitVec.setWidth 64 x1).toNat)) = true
+h : ball_drop.done (ball_drop.step (x0.toNat, x1.toNat)) = true
+⊢ (BitVec.setWidth 32 n✝¹).toNat = (ball_drop.step (x0.toNat, x1.toNat)).snd
+tt: too many input bits: n✝¹.toNat
+tt: too many input bits: n✝¹.toNat
+open: case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+x0 x1 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 u1 : BitVec 32
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+h✝ : ¬x0.toNat / 2147483648 % 2 = 1
+n✝⁴ n✝³ : BitVec 64
+n✝² : BitVec 32
+n✝¹ n✝ : BitVec 64
+n : BitVec 32
+h : ¬(BitVec.setWidth 32 n✝¹ + BitVec.setWidth 32 n✝).msb = false
+⊢ (BitVec.setWidth 32 n✝¹).toNat =
+    (if ball_drop.done (ball_drop.step ((BitVec.setWidth 64 x0).toNat, (BitVec.setWidth 64 x1).toNat)) = true then
+        ball_drop.step ((BitVec.setWidth 64 x0).toNat, (BitVec.setWidth 64 x1).toNat)
+      else
+        ball_drop.final 5
+          (ball_drop.step (ball_drop.step ((BitVec.setWidth 64 x0).toNat, (BitVec.setWidth 64 x1).toNat)))).snd
+693727 pc 268435456 steps 0
+693726 value 1 (BitVec.setWidth 32 n✝¹).toNat =   (if ball_drop.done (ball_drop.step (x0.toNat, x1.toNat)) = true then ball_drop.step (x0.toNat, x1.toNat)     else ball_drop.f
+693731 pc 268435460 steps 1
+693734 pc 268435464 steps 2
+tt: too many input bits: n✝¹.toNat
+tt: too many input bits: n✝¹.toNat
+open: case refine_2.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+x0 x1 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 u1 : BitVec 32
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+h✝¹ : ¬x0.toNat / 2147483648 % 2 = 1
+n✝⁴ n✝³ : BitVec 64
+n✝² : BitVec 32
+n✝¹ n✝ : BitVec 64
+n : BitVec 32
+h✝ : ¬(BitVec.setWidth 32 n✝¹ + BitVec.setWidth 32 n✝).msb = false
+h : ball_drop.done (ball_drop.step ((BitVec.setWidth 64 x0).toNat, (BitVec.setWidth 64 x1).toNat)) = true
+⊢ (BitVec.setWidth 32 n✝¹).toNat =
+    (if ball_drop.done (ball_drop.step (x0.toNat, x1.toNat)) = true then ball_drop.step (x0.toNat, x1.toNat)
+      else ball_drop.final 5 (ball_drop.step (ball_drop.step (x0.toNat, x1.toNat)))).snd
+tt: too many input bits: x0.toNat
+tt: too many input bits: n✝¹.toNat
+tt: too many input bits: x0.toNat
+693789 value 2 (BitVec.setWidth 32 n✝¹).toNat = (ball_drop.step (x0.toNat, x1.toNat)).snd
+tt: too many input bits: n✝¹.toNat
+tt: too many input bits: n✝¹.toNat
+693803 pc 268435468 steps 3
+693806 pc 268435472 steps 4
+693812 pc 268435476 steps 5
+open: case refine_2.isTrue.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+x0 x1 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 u1 : BitVec 32
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+h✝² : ¬x0.toNat / 2147483648 % 2 = 1
+n✝⁴ n✝³ : BitVec 64
+n✝² : BitVec 32
+n✝¹ n✝ : BitVec 64
+n : BitVec 32
+h✝¹ : ¬(BitVec.setWidth 32 n✝¹ + BitVec.setWidth 32 n✝).msb = false
+h✝ : ball_drop.done (ball_drop.step ((BitVec.setWidth 64 x0).toNat, (BitVec.setWidth 64 x1).toNat)) = true
+h : ball_drop.done (ball_drop.step (x0.toNat, x1.toNat)) = true
+⊢ (BitVec.setWidth 32 n✝¹).toNat = (ball_drop.step (x0.toNat, x1.toNat)).snd
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: n✝¹.toNat
+tt: too many input bits: x0.toNat
+split on #[n✝¹, x0, x1]: case refine_2.isTrue.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+x0 x1 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 u1 : BitVec 32
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+h✝² : ¬x0.toNat / 2147483648 % 2 = 1
+n✝⁴ n✝³ : BitVec 64
+n✝² : BitVec 32
+n✝¹ n✝ : BitVec 64
+n : BitVec 32
+h✝¹ : ¬(BitVec.setWidth 32 n✝¹ + BitVec.setWidth 32 n✝).msb = false
+h✝ : ball_drop.done (ball_drop.step ((BitVec.setWidth 64 x0).toNat, (BitVec.setWidth 64 x1).toNat)) = true
+h : ball_drop.done (ball_drop.step (x0.toNat, x1.toNat)) = true
+⊢ (BitVec.setWidth 32 n✝¹).toNat = (ball_drop.step (x0.toNat, x1.toNat)).snd
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: n✝¹.toNat
+tt: too many input bits: x0.toNat
+693912 pc 268435480 steps 6
+693913 pc 0 steps 7
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+693917 pc 268435480 steps 3
+693919 pc 0 steps 4
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+x0 x1 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 u1 : BitVec 32
+hbd : BitVec.toNat b + 8192 < 2 ^ 64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+hpre :
+  2147483648 ≤ x0.toNat ∨
+    2147483648 ≤ (x0.toNat + x1.toNat + 4294967286) % 4294967296 ∨
+      2147483648 ≤
+          ((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 + 4294967286) %
+            4294967296 ∨
+        2147483648 ≤
+            (((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 + 4294967286) %
+                    4294967296 +
+                  (x1.toNat + 4294967286 + 4294967286) % 4294967296 +
+                4294967286) %
+              4294967296 ∨
+          2147483648 ≤
+              ((((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 + 4294967286) %
+                            4294967296 +
+                          (x1.toNat + 4294967286 + 4294967286) % 4294967296 +
+                        4294967286) %
+                      4294967296 +
+                    (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                  4294967286) %
+                4294967296 ∨
+            2147483648 ≤
+                (((((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 +
+                                      4294967286) %
+                                    4294967296 +
+                                  (x1.toNat + 4294967286 + 4294967286) % 4294967296 +
+                                4294967286) %
+                              4294967296 +
+                            (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                          4294967286) %
+                        4294967296 +
+                      (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                    4294967286) %
+                  4294967296 ∨
+              2147483648 ≤
+                  ((((((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 +
+                                              4294967286) %
+                                            4294967296 +
+                                          (x1.toNat + 4294967286 + 4294967286) % 4294967296 +
+                                        4294967286) %
+                                      4294967296 +
+                                    (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                                  4294967286) %
+                                4294967296 +
+                              (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                            4294967286) %
+                          4294967296 +
+                        (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                      4294967286) %
+                    4294967296 ∨
+                2147483648 ≤
+                  (((((((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 +
+                                                    4294967286) %
+                                                  4294967296 +
+                                                (x1.toNat + 4294967286 + 4294967286) % 4294967296 +
+                                              4294967286) %
+                                            4294967296 +
+                                          (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                                        4294967286) %
+                                      4294967296 +
+                                    (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                                  4294967286) %
+                                4294967296 +
+                              (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                            4294967286) %
+                          4294967296 +
+                        (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286 + 4294967286 + 4294967286) %
+                          4294967296 +
+                      4294967286) %
+                    4294967296
+h : x0.toNat / 2147483648 % 2 = 1
+⊢ ball_drop.contract.post { scalars := [BitVec.setWidth 64 x0, BitVec.setWidth 64 x1], regions := [] }
+      { ret := BitVec.setWidth 64 x1, regions := [] } =
+    true
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+x0 x1 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 u1 : BitVec 32
+hbd : BitVec.toNat b + 8192 < 2 ^ 64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+hpre :
+  2147483648 ≤ x0.toNat ∨
+    2147483648 ≤ (x0.toNat + x1.toNat + 4294967286) % 4294967296 ∨
+      2147483648 ≤
+          ((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 + 4294967286) %
+            4294967296 ∨
+        2147483648 ≤
+            (((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 + 4294967286) %
+                    4294967296 +
+                  (x1.toNat + 4294967286 + 4294967286) % 4294967296 +
+                4294967286) %
+              4294967296 ∨
+          2147483648 ≤
+              ((((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 + 4294967286) %
+                            4294967296 +
+                          (x1.toNat + 4294967286 + 4294967286) % 4294967296 +
+                        4294967286) %
+                      4294967296 +
+                    (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                  4294967286) %
+                4294967296 ∨
+            2147483648 ≤
+                (((((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 +
+                                      4294967286) %
+                                    4294967296 +
+                                  (x1.toNat + 4294967286 + 4294967286) % 4294967296 +
+                                4294967286) %
+                              4294967296 +
+                            (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                          4294967286) %
+                        4294967296 +
+                      (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                    4294967286) %
+                  4294967296 ∨
+              2147483648 ≤
+                  ((((((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 +
+                                              4294967286) %
+                                            4294967296 +
+                                          (x1.toNat + 4294967286 + 4294967286) % 4294967296 +
+                                        4294967286) %
+                                      4294967296 +
+                                    (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                                  4294967286) %
+                                4294967296 +
+                              (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                            4294967286) %
+                          4294967296 +
+                        (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                      4294967286) %
+                    4294967296 ∨
+                2147483648 ≤
+                  (((((((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 +
+                                                    4294967286) %
+                                                  4294967296 +
+                                                (x1.toNat + 4294967286 + 4294967286) % 4294967296 +
+                                              4294967286) %
+                                            4294967296 +
+                                          (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                                        4294967286) %
+                                      4294967296 +
+                                    (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                                  4294967286) %
+                                4294967296 +
+                              (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                            4294967286) %
+                          4294967296 +
+                        (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286 + 4294967286 + 4294967286) %
+                          4294967296 +
+                      4294967286) %
+                    4294967296
+h✝ : ¬x0.toNat / 2147483648 % 2 = 1
+h : ¬(x0 + x1 + 4294967286#32).msb = false
+⊢ ball_drop.contract.post { scalars := [BitVec.setWidth 64 x0, BitVec.setWidth 64 x1], regions := [] }
+      { ret := BitVec.setWidth 64 (x1 + 4294967286#32), regions := [] } =
+    true
+693997 value 0 x1.toNat =   (if 2147483648 ≤ x0.toNat then (x0.toNat, x1.toNat)     else       if 2147483648 ≤ (x0.toNat + x1.toNat + 4294967286) % 4294967296 then         ((x
+694007 value 0 (x1 + 4294967286#32).toNat =   (if 2147483648 ≤ x0.toNat then (x0.toNat, x1.toNat)     else       if 2147483648 ≤ (x0.toNat + x1.toNat + 4294967286) % 429496729
+694057 value 0 x1.toNat = x1.toNat
+694063 value 0 (x1 + 4294967286#32).toNat =   (if 2147483648 ≤ (x0.toNat + x1.toNat + 4294967286) % 4294967296 then       ((x0.toNat + x1.toNat + 4294967286) % 4294967296, (x1
+694120 value 0 (x1 + 4294967286#32).toNat = (x1.toNat + 4294967286) % 4294967296
+tt: too many input bits: x1.toNat
+tt: too many input bits: x1.toNat
+omega 5354 ms ¬(x1 + BitVec.setWidth 32 t8 - 10#32 * BitVec.setWidth 32 i + 4294967276#32).msb = false
+
+======
+427603 pc 268435456 steps 0
+427612 pc 268435460 steps 1
+427615 pc 268435464 steps 2
+427687 pc 268435468 steps 3
+427688 pc 268435480 steps 3
+427690 pc 0 steps 4
+427692 pc 268435472 steps 4
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b
+427699 pc 268435476 steps 5
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+x0 x1 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 u1 : BitVec 32
+hbd : BitVec.toNat b + 8192 < 2 ^ 64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+hpre :
+  2147483648 ≤ x0.toNat ∨
+    2147483648 ≤ (x0.toNat + x1.toNat + 4294967286) % 4294967296 ∨
+      2147483648 ≤
+          ((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 + 4294967286) %
+            4294967296 ∨
+        2147483648 ≤
+            (((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 + 4294967286) %
+                    4294967296 +
+                  (x1.toNat + 4294967286 + 4294967286) % 4294967296 +
+                4294967286) %
+              4294967296 ∨
+          2147483648 ≤
+              ((((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 + 4294967286) %
+                            4294967296 +
+                          (x1.toNat + 4294967286 + 4294967286) % 4294967296 +
+                        4294967286) %
+                      4294967296 +
+                    (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                  4294967286) %
+                4294967296 ∨
+            2147483648 ≤
+                (((((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 +
+                                      4294967286) %
+                                    4294967296 +
+                                  (x1.toNat + 4294967286 + 4294967286) % 4294967296 +
+                                4294967286) %
+                              4294967296 +
+                            (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                          4294967286) %
+                        4294967296 +
+                      (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                    4294967286) %
+                  4294967296 ∨
+              2147483648 ≤
+                  ((((((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 +
+                                              4294967286) %
+                                            4294967296 +
+                                          (x1.toNat + 4294967286 + 4294967286) % 4294967296 +
+                                        4294967286) %
+                                      4294967296 +
+                                    (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                                  4294967286) %
+                                4294967296 +
+                              (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                            4294967286) %
+                          4294967296 +
+                        (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                      4294967286) %
+                    4294967296 ∨
+                2147483648 ≤
+                  (((((((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 +
+                                                    4294967286) %
+                                                  4294967296 +
+                                                (x1.toNat + 4294967286 + 4294967286) % 4294967296 +
+                                              4294967286) %
+                                            4294967296 +
+                                          (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                                        4294967286) %
+                                      4294967296 +
+                                    (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                                  4294967286) %
+                                4294967296 +
+                              (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                            4294967286) %
+                          4294967296 +
+                        (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286 + 4294967286 + 4294967286) %
+                          4294967296 +
+                      4294967286) %
+                    4294967296
+h : x0.toNat / 2147483648 % 2 = 1
+⊢ ball_drop.contract.post { scalars := [BitVec.setWidth 64 x0, BitVec.setWidth 64 x1], regions := [] }
+      { ret := BitVec.setWidth 64 x1, regions := [] } =
+    true
+427800 pc 268435480 steps 6
+427801 pc 0 steps 7
+427783 value 0 x1.toNat =   (if 2147483648 ≤ x0.toNat then (x0.toNat, x1.toNat)     else       if 2147483648 ≤ (x0.toNat + x1.toNat + 4294967286) % 4294967296 then         ((x
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+427842 value 0 x1.toNat = x1.toNat
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+x0 x1 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 u1 : BitVec 32
+hbd : BitVec.toNat b + 8192 < 2 ^ 64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+hpre :
+  2147483648 ≤ x0.toNat ∨
+    2147483648 ≤ (x0.toNat + x1.toNat + 4294967286) % 4294967296 ∨
+      2147483648 ≤
+          ((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 + 4294967286) %
+            4294967296 ∨
+        2147483648 ≤
+            (((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 + 4294967286) %
+                    4294967296 +
+                  (x1.toNat + 4294967286 + 4294967286) % 4294967296 +
+                4294967286) %
+              4294967296 ∨
+          2147483648 ≤
+              ((((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 + 4294967286) %
+                            4294967296 +
+                          (x1.toNat + 4294967286 + 4294967286) % 4294967296 +
+                        4294967286) %
+                      4294967296 +
+                    (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                  4294967286) %
+                4294967296 ∨
+            2147483648 ≤
+                (((((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 +
+                                      4294967286) %
+                                    4294967296 +
+                                  (x1.toNat + 4294967286 + 4294967286) % 4294967296 +
+                                4294967286) %
+                              4294967296 +
+                            (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                          4294967286) %
+                        4294967296 +
+                      (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                    4294967286) %
+                  4294967296 ∨
+              2147483648 ≤
+                  ((((((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 +
+                                              4294967286) %
+                                            4294967296 +
+                                          (x1.toNat + 4294967286 + 4294967286) % 4294967296 +
+                                        4294967286) %
+                                      4294967296 +
+                                    (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                                  4294967286) %
+                                4294967296 +
+                              (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                            4294967286) %
+                          4294967296 +
+                        (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                      4294967286) %
+                    4294967296 ∨
+                2147483648 ≤
+                  (((((((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 +
+                                                    4294967286) %
+                                                  4294967296 +
+                                                (x1.toNat + 4294967286 + 4294967286) % 4294967296 +
+                                              4294967286) %
+                                            4294967296 +
+                                          (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                                        4294967286) %
+                                      4294967296 +
+                                    (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                                  4294967286) %
+                                4294967296 +
+                              (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                            4294967286) %
+                          4294967296 +
+                        (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286 + 4294967286 + 4294967286) %
+                          4294967296 +
+                      4294967286) %
+                    4294967296
+h✝ : ¬x0.toNat / 2147483648 % 2 = 1
+h : ¬(x0 + x1 + 4294967286#32).msb = false
+⊢ ball_drop.contract.post { scalars := [BitVec.setWidth 64 x0, BitVec.setWidth 64 x1], regions := [] }
+      { ret := BitVec.setWidth 64 (x1 + 4294967286#32), regions := [] } =
+    true
+427895 value 0 (x1 + 4294967286#32).toNat =   (if 2147483648 ≤ x0.toNat then (x0.toNat, x1.toNat)     else       if 2147483648 ≤ (x0.toNat + x1.toNat + 4294967286) % 429496729
+427949 value 0 (x1 + 4294967286#32).toNat =   (if 2147483648 ≤ (x0.toNat + x1.toNat + 4294967286) % 4294967296 then       ((x0.toNat + x1.toNat + 4294967286) % 4294967296, (x1
+428006 value 0 (x1 + 4294967286#32).toNat = (x1.toNat + 4294967286) % 4294967296
+tt: too many input bits: x1.toNat
+tt: too many input bits: x1.toNat
+omega 5276 ms ¬(x1 + BitVec.setWidth 32 t8 - 10#32 * BitVec.setWidth 32 i + 4294967276#32).msb = false
+omega 29666 ms (x1 + BitVec.setWidth 32 t8 - 10#32 * BitVec.setWidth 32 i + 4294967276#32).msb = false
+loop 268435468: no summary: a condition that gives no bound: (x1 + BitVec.setWidth 32 t8 - 10#32 * BitVec.setWidth 32 i + 4294967276#32).msb = false
+463124 pc 268435468 steps 6
+463128 pc 268435472 steps 7
+463134 pc 268435476 steps 8
+463398 pc 268435480 steps 9
+463400 pc 0 steps 10
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+x0 x1 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 u1 : BitVec 32
+hbd : BitVec.toNat b + 8192 < 2 ^ 64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+hpre :
+  2147483648 ≤ x0.toNat ∨
+    2147483648 ≤ (x0.toNat + x1.toNat + 4294967286) % 4294967296 ∨
+      2147483648 ≤
+          ((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 + 4294967286) %
+            4294967296 ∨
+        2147483648 ≤
+            (((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 + 4294967286) %
+                    4294967296 +
+                  (x1.toNat + 4294967286 + 4294967286) % 4294967296 +
+                4294967286) %
+              4294967296 ∨
+          2147483648 ≤
+              ((((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 + 4294967286) %
+                            4294967296 +
+                          (x1.toNat + 4294967286 + 4294967286) % 4294967296 +
+                        4294967286) %
+                      4294967296 +
+                    (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                  4294967286) %
+                4294967296 ∨
+            2147483648 ≤
+                (((((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 +
+                                      4294967286) %
+                                    4294967296 +
+                                  (x1.toNat + 4294967286 + 4294967286) % 4294967296 +
+                                4294967286) %
+                              4294967296 +
+                            (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                          4294967286) %
+                        4294967296 +
+                      (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                    4294967286) %
+                  4294967296 ∨
+              2147483648 ≤
+                  ((((((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 +
+                                              4294967286) %
+                                            4294967296 +
+                                          (x1.toNat + 4294967286 + 4294967286) % 4294967296 +
+                                        4294967286) %
+                                      4294967296 +
+                                    (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                                  4294967286) %
+                                4294967296 +
+                              (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                            4294967286) %
+                          4294967296 +
+                        (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                      4294967286) %
+                    4294967296 ∨
+                2147483648 ≤
+                  (((((((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 +
+                                                    4294967286) %
+                                                  4294967296 +
+                                                (x1.toNat + 4294967286 + 4294967286) % 4294967296 +
+                                              4294967286) %
+                                            4294967296 +
+                                          (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                                        4294967286) %
+                                      4294967296 +
+                                    (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                                  4294967286) %
+                                4294967296 +
+                              (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                            4294967286) %
+                          4294967296 +
+                        (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286 + 4294967286 + 4294967286) %
+                          4294967296 +
+                      4294967286) %
+                    4294967296
+h✝¹ : ¬x0.toNat / 2147483648 % 2 = 1
+h✝ : (x0 + x1 + 4294967286#32).msb = false
+h : ¬(x0 + 2#32 * x1 + 4294967266#32).msb = false
+⊢ ball_drop.contract.post { scalars := [BitVec.setWidth 64 x0, BitVec.setWidth 64 x1], regions := [] }
+      { ret := BitVec.setWidth 64 (x1 + 4294967276#32), regions := [] } =
+    true
+463586 value 0 (x1 + 4294967276#32).toNat =   (if 2147483648 ≤ x0.toNat then (x0.toNat, x1.toNat)     else       if 2147483648 ≤ (x0.toNat + x1.toNat + 4294967286) % 429496729
+463647 value 0 (x1 + 4294967276#32).toNat =   (if 2147483648 ≤ (x0.toNat + x1.toNat + 4294967286) % 4294967296 then       ((x0.toNat + x1.toNat + 4294967286) % 4294967296, (x1
+463684 value 0 (x1 + 4294967276#32).toNat =   (if         2147483648 ≤           ((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 + 4294
+omega 1929 ms ¬2147483648 ≤
+    ((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296
+465658 value 0 (x1 + 4294967276#32).toNat = (x1.toNat + 4294967286 + 4294967286) % 4294967296
+tt: too many input bits: x1.toNat
+tt: too many input bits: x1.toNat
+693006 rounds: the way without them ended: time
+693047 pc 268435456 steps 0
+693050 pc 268435460 steps 1
+693053 pc 268435464 steps 2
+693091 rounds: arrival 0, 0 names
+693094 pc 268435480 steps 3
+693096 pc 0 steps 4
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b
+693112 rounds: 38 inputs, 43 words, 40 values
+693127 rounds: condition 2147483648 ≤ x0.toNat: (some false)
+693129 rounds: number x0.toNat + x1.toNat: (some false)
+693130 rounds: number x0.toNat + x1.toNat: (some false)
+693131 rounds: 38 inputs, 40 words, 38 values
+693131 rounds: number x0.toNat + x1.toNat + 4294967296: (some false)
+693132 rounds: number x0.toNat + x1.toNat + 4294967296: (some false)
+693133 rounds: number x0.toNat + x1.toNat + 4294967296 - 10: (some false)
+693135 rounds: number x0.toNat + x1.toNat + 4294967286: (some false)
+693136 rounds: number (x0.toNat + x1.toNat + 4294967286) % 4294967296: (some false)
+693137 rounds: number (x0.toNat + x1.toNat + 4294967286) % 4294967296: (some false)
+693139 rounds: number x1.toNat + 4294967296: (some false)
+693139 rounds: number x1.toNat + 4294967296: (some false)
+693140 rounds: number x1.toNat + 4294967296 - 10: (some false)
+693141 rounds: number x1.toNat + 4294967286: (some false)
+693142 rounds: number (x1.toNat + 4294967286) % 4294967296: (some false)
+693143 rounds: number (x1.toNat + 4294967286) % 4294967296: (some false)
+693155 rounds: condition 2147483648 ≤ x0.toNat: (some true)
+693157 rounds: conclusion of size 149 now 1, 0 words
+693175 rounds: condition 2147483648 ≤ (x0.toNat + x1.toNat + 4294967286) % 4294967296: none
+693176 rounds: premise of size 107 now 181
+693177 pc 268435468 steps 3
+693180 pc 268435472 steps 4
+693190 pc 268435476 steps 5
+693261 pc 268435480 steps 6
+693260 rounds: arrival 1, 3 names
+693262 pc 0 steps 7
+tt: too many input bits: n✝¹.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b
+693281 rounds: 41 inputs, 56 words, 43 values
+693284 rounds: number x0.toNat + x1.toNat: (some false)
+693284 rounds: number x0.toNat + x1.toNat: (some false)
+693285 rounds: number x0.toNat + x1.toNat + 4294967296: (some false)
+693286 rounds: number x0.toNat + x1.toNat + 4294967296: (some false)
+693287 rounds: number x0.toNat + x1.toNat + 4294967296 - 10: (some false)
+693289 rounds: number x0.toNat + x1.toNat + 4294967286: (some false)
+693290 rounds: number (x0.toNat + x1.toNat + 4294967286) % 4294967296: (some true)
+693306 rounds: 41 inputs, 54 words, 41 values
+693321 rounds: proved: ∀ (x0 x1 n : BitVec 32),   Arm64.Prove.Held (n = x0 + x1 + 4294967286#32) → (x0.toNat + x1.toNat + 4294967286) % 4294967296 = n.toNat
+693324 rounds: number x1.toNat + 4294967296: (some false)
+693325 rounds: number x1.toNat + 4294967296: (some false)
+693326 rounds: condition 2147483648 ≤ x0.toNat: (some false)
+693326 rounds: number x1.toNat + 4294967296 - 10: (some false)
+693328 rounds: number x1.toNat + 4294967286: (some false)
+693328 rounds: number x0.toNat + x1.toNat: (some false)
+693328 rounds: number (x1.toNat + 4294967286) % 4294967296: (some true)
+693329 rounds: number x0.toNat + x1.toNat: (some false)
+693329 rounds: number x0.toNat + x1.toNat + 4294967296: (some false)
+693330 rounds: number x0.toNat + x1.toNat + 4294967296: (some false)
+693331 rounds: number x0.toNat + x1.toNat + 4294967296 - 10: (some false)
+693333 rounds: number x0.toNat + x1.toNat + 4294967286: (some false)
+693334 rounds: number (x0.toNat + x1.toNat + 4294967286) % 4294967296: (some true)
+693348 rounds: proved: ∀ (x1 : BitVec 32) (n : BitVec 64),   Arm64.Prove.Held (n = BitVec.setWidth 64 (x1 + 4294967286#32)) → (x1.toNat + 4294967286) % 4294967296 = n.toNat
+693364 rounds: proved: ∀ (x0 x1 n : BitVec 32),   Arm64.Prove.Held (n = x0 + x1 + 4294967286#32) → (x0.toNat + x1.toNat + 4294967286) % 4294967296 = n.toNat
+693367 rounds: number x1.toNat + 4294967296: (some false)
+693367 rounds: number x1.toNat + 4294967296: (some false)
+693368 rounds: number x1.toNat + 4294967296 - 10: (some false)
+693370 rounds: number x1.toNat + 4294967286: (some false)
+693370 rounds: number (x1.toNat + 4294967286) % 4294967296: (some true)
+693381 rounds: condition 2147483648 ≤ n.toNat: none
+693381 rounds: premise of size 181 now 181
+693381 pc 268435468 steps 6
+693384 pc 268435472 steps 7
+693389 rounds: proved: ∀ (x1 : BitVec 32) (n : BitVec 64),   Arm64.Prove.Held (n = BitVec.setWidth 64 (x1 + 4294967286#32)) → (x1.toNat + 4294967286) % 4294967296 = n.toNat
+693395 pc 268435476 steps 8
+693421 rounds: condition 2147483648 ≤ n.toNat: none
+693422 rounds: conclusion of size 171 now 389, 2 words
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+x0 x1 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 u1 : BitVec 32
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+h✝ : ¬x0.toNat / 2147483648 % 2 = 1
+n✝¹ n✝ : BitVec 64
+n : BitVec 32
+h : ¬(BitVec.setWidth 32 n✝¹ + BitVec.setWidth 32 n✝).msb = false
+⊢ (BitVec.setWidth 32 n✝¹).toNat =
+    (if ball_drop.done (ball_drop.step ((BitVec.setWidth 64 x0).toNat, (BitVec.setWidth 64 x1).toNat)) = true then
+        ball_drop.step ((BitVec.setWidth 64 x0).toNat, (BitVec.setWidth 64 x1).toNat)
+      else
+        ball_drop.final 5
+          (ball_drop.step (ball_drop.step ((BitVec.setWidth 64 x0).toNat, (BitVec.setWidth 64 x1).toNat)))).snd
+693427 value 0 (BitVec.setWidth 32 n✝¹).toNat =   (if ball_drop.done (ball_drop.step ((BitVec.setWidth 64 x0).toNat, (BitVec.setWidth 64 x1).toNat)) = true then       ball_dro
+tt: too many input bits: n✝¹.toNat
+tt: too many input bits: n✝¹.toNat
+693472 pc 268435480 steps 9
+693473 pc 0 steps 10
+tt: too many input bits: n✝¹.toNat
+tt: too many input bits: n✝⁴.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+open: case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+x0 x1 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 u1 : BitVec 32
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+h✝ : ¬x0.toNat / 2147483648 % 2 = 1
+n✝¹ n✝ : BitVec 64
+n : BitVec 32
+h : ¬(BitVec.setWidth 32 n✝¹ + BitVec.setWidth 32 n✝).msb = false
+⊢ (BitVec.setWidth 32 n✝¹).toNat =
+    (if ball_drop.done (ball_drop.step ((BitVec.setWidth 64 x0).toNat, (BitVec.setWidth 64 x1).toNat)) = true then
+        ball_drop.step ((BitVec.setWidth 64 x0).toNat, (BitVec.setWidth 64 x1).toNat)
+      else
+        ball_drop.final 5
+          (ball_drop.step (ball_drop.step ((BitVec.setWidth 64 x0).toNat, (BitVec.setWidth 64 x1).toNat)))).snd
+693498 value 1 (BitVec.setWidth 32 n✝¹).toNat =   (if ball_drop.done (ball_drop.step (x0.toNat, x1.toNat)) = true then ball_drop.step (x0.toNat, x1.toNat)     else ball_drop.f
+tt: too many input bits: n✝¹.toNat
+tt: too many input bits: n✝¹.toNat
+693534 rounds: 44 inputs, 68 words, 44 values
+open: case refine_2.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+x0 x1 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 u1 : BitVec 32
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+h✝¹ : ¬x0.toNat / 2147483648 % 2 = 1
+n✝¹ n✝ : BitVec 64
+n : BitVec 32
+h✝ : ¬(BitVec.setWidth 32 n✝¹ + BitVec.setWidth 32 n✝).msb = false
+h : ball_drop.done (ball_drop.step ((BitVec.setWidth 64 x0).toNat, (BitVec.setWidth 64 x1).toNat)) = true
+⊢ (BitVec.setWidth 32 n✝¹).toNat =
+    (if ball_drop.done (ball_drop.step (x0.toNat, x1.toNat)) = true then ball_drop.step (x0.toNat, x1.toNat)
+      else ball_drop.final 5 (ball_drop.step (ball_drop.step (x0.toNat, x1.toNat)))).snd
+tt: too many input bits: x0.toNat
+tt: too many input bits: n✝¹.toNat
+tt: too many input bits: x0.toNat
+693557 rounds: condition 2147483648 ≤ x0.toNat: (some false)
+693559 rounds: number x0.toNat + x1.toNat: (some false)
+693560 rounds: number x0.toNat + x1.toNat: (some false)
+693560 rounds: number x0.toNat + x1.toNat + 4294967296: (some false)
+693561 value 2 (BitVec.setWidth 32 n✝¹).toNat = (ball_drop.step (x0.toNat, x1.toNat)).snd
+693561 rounds: number x0.toNat + x1.toNat + 4294967296: (some false)
+tt: too many input bits: n✝¹.toNat
+tt: too many input bits: n✝¹.toNat
+693562 rounds: number x0.toNat + x1.toNat + 4294967296 - 10: (some false)
+693564 rounds: number x0.toNat + x1.toNat + 4294967286: (some false)
+693565 rounds: number (x0.toNat + x1.toNat + 4294967286) % 4294967296: (some true)
+open: case refine_2.isTrue.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+x0 x1 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 u1 : BitVec 32
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+h✝² : ¬x0.toNat / 2147483648 % 2 = 1
+n✝¹ n✝ : BitVec 64
+n : BitVec 32
+h✝¹ : ¬(BitVec.setWidth 32 n✝¹ + BitVec.setWidth 32 n✝).msb = false
+h✝ : ball_drop.done (ball_drop.step ((BitVec.setWidth 64 x0).toNat, (BitVec.setWidth 64 x1).toNat)) = true
+h : ball_drop.done (ball_drop.step (x0.toNat, x1.toNat)) = true
+⊢ (BitVec.setWidth 32 n✝¹).toNat = (ball_drop.step (x0.toNat, x1.toNat)).snd
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: n✝¹.toNat
+tt: too many input bits: x0.toNat
+693591 rounds: proved: ∀ (x0 x1 n : BitVec 32),   Arm64.Prove.Held (n = x0 + x1 + 4294967286#32) → (x0.toNat + x1.toNat + 4294967286) % 4294967296 = n.toNat
+693593 rounds: number x1.toNat + 4294967296: (some false)
+693594 rounds: number x1.toNat + 4294967296: (some false)
+693594 rounds: number x1.toNat + 4294967296 - 10: (some false)
+693596 rounds: number x1.toNat + 4294967286: (some false)
+693597 rounds: number (x1.toNat + 4294967286) % 4294967296: (some true)
+split on #[n✝¹, x0, x1]: case refine_2.isTrue.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+x0 x1 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 u1 : BitVec 32
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+h✝² : ¬x0.toNat / 2147483648 % 2 = 1
+n✝¹ n✝ : BitVec 64
+n : BitVec 32
+h✝¹ : ¬(BitVec.setWidth 32 n✝¹ + BitVec.setWidth 32 n✝).msb = false
+h✝ : ball_drop.done (ball_drop.step ((BitVec.setWidth 64 x0).toNat, (BitVec.setWidth 64 x1).toNat)) = true
+h : ball_drop.done (ball_drop.step (x0.toNat, x1.toNat)) = true
+⊢ (BitVec.setWidth 32 n✝¹).toNat = (ball_drop.step (x0.toNat, x1.toNat)).snd
+693615 rounds: proved: ∀ (x1 : BitVec 32) (n : BitVec 64),   Arm64.Prove.Held (n = BitVec.setWidth 64 (x1 + 4294967286#32)) → (x1.toNat + 4294967286) % 4294967296 = n.toNat
+693650 rounds: condition 2147483648 ≤ n✝².toNat: none
+693651 rounds: conclusion of size 171 now 389, 2 words
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+x0 x1 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 u1 : BitVec 32
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+h✝ : ¬x0.toNat / 2147483648 % 2 = 1
+n✝⁴ n✝³ : BitVec 64
+n✝² : BitVec 32
+n✝¹ n✝ : BitVec 64
+n : BitVec 32
+h : ¬(BitVec.setWidth 32 n✝¹ + BitVec.setWidth 32 n✝).msb = false
+⊢ (BitVec.setWidth 32 n✝¹).toNat =
+    (if ball_drop.done (ball_drop.step ((BitVec.setWidth 64 x0).toNat, (BitVec.setWidth 64 x1).toNat)) = true then
+        ball_drop.step ((BitVec.setWidth 64 x0).toNat, (BitVec.setWidth 64 x1).toNat)
+      else
+        ball_drop.final 5
+          (ball_drop.step (ball_drop.step ((BitVec.setWidth 64 x0).toNat, (BitVec.setWidth 64 x1).toNat)))).snd
+693656 value 0 (BitVec.setWidth 32 n✝¹).toNat =   (if ball_drop.done (ball_drop.step ((BitVec.setWidth 64 x0).toNat, (BitVec.setWidth 64 x1).toNat)) = true then       ball_dro
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: n✝¹.toNat
+tt: too many input bits: x0.toNat
+693689 rounds: failed: not solved: case refine_2.isTrue.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+x0 x1 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 u1 : BitVec 32
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+h✝² : ¬x0.toNat / 2147483648 % 2 = 1
+n✝¹ n✝ : BitVec 64
+n : BitVec 32
+h✝¹ : ¬(BitVec.setWidth 32 n✝¹ + BitVec.setWidth 32 n✝).msb = false
+h✝ : ball_drop.done (ball_drop.step ((BitVec.setWidth 64 x0).toNat, (BitVec.setWidth 64 x1).toNat)) = true
+h : ball_drop.done (ball_drop.step (x0.toNat, x1.toNat)) = true
+⊢ (BitVec.setWidth 32 n✝¹).toNat = (ball_drop.step (x0.toNat, x1.toNat)).snd
+tt: too many input bits: n✝¹.toNat
+tt: too many input bits: n✝¹.toNat
+open: case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+x0 x1 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 u1 : BitVec 32
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+h✝ : ¬x0.toNat / 2147483648 % 2 = 1
+n✝⁴ n✝³ : BitVec 64
+n✝² : BitVec 32
+n✝¹ n✝ : BitVec 64
+n : BitVec 32
+h : ¬(BitVec.setWidth 32 n✝¹ + BitVec.setWidth 32 n✝).msb = false
+⊢ (BitVec.setWidth 32 n✝¹).toNat =
+    (if ball_drop.done (ball_drop.step ((BitVec.setWidth 64 x0).toNat, (BitVec.setWidth 64 x1).toNat)) = true then
+        ball_drop.step ((BitVec.setWidth 64 x0).toNat, (BitVec.setWidth 64 x1).toNat)
+      else
+        ball_drop.final 5
+          (ball_drop.step (ball_drop.step ((BitVec.setWidth 64 x0).toNat, (BitVec.setWidth 64 x1).toNat)))).snd
+693727 pc 268435456 steps 0
+693726 value 1 (BitVec.setWidth 32 n✝¹).toNat =   (if ball_drop.done (ball_drop.step (x0.toNat, x1.toNat)) = true then ball_drop.step (x0.toNat, x1.toNat)     else ball_drop.f
+693731 pc 268435460 steps 1
+693734 pc 268435464 steps 2
+tt: too many input bits: n✝¹.toNat
+tt: too many input bits: n✝¹.toNat
+open: case refine_2.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+x0 x1 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 u1 : BitVec 32
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+h✝¹ : ¬x0.toNat / 2147483648 % 2 = 1
+n✝⁴ n✝³ : BitVec 64
+n✝² : BitVec 32
+n✝¹ n✝ : BitVec 64
+n : BitVec 32
+h✝ : ¬(BitVec.setWidth 32 n✝¹ + BitVec.setWidth 32 n✝).msb = false
+h : ball_drop.done (ball_drop.step ((BitVec.setWidth 64 x0).toNat, (BitVec.setWidth 64 x1).toNat)) = true
+⊢ (BitVec.setWidth 32 n✝¹).toNat =
+    (if ball_drop.done (ball_drop.step (x0.toNat, x1.toNat)) = true then ball_drop.step (x0.toNat, x1.toNat)
+      else ball_drop.final 5 (ball_drop.step (ball_drop.step (x0.toNat, x1.toNat)))).snd
+tt: too many input bits: x0.toNat
+tt: too many input bits: n✝¹.toNat
+tt: too many input bits: x0.toNat
+693789 value 2 (BitVec.setWidth 32 n✝¹).toNat = (ball_drop.step (x0.toNat, x1.toNat)).snd
+tt: too many input bits: n✝¹.toNat
+tt: too many input bits: n✝¹.toNat
+693803 pc 268435468 steps 3
+693806 pc 268435472 steps 4
+693812 pc 268435476 steps 5
+open: case refine_2.isTrue.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+x0 x1 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 u1 : BitVec 32
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+h✝² : ¬x0.toNat / 2147483648 % 2 = 1
+n✝⁴ n✝³ : BitVec 64
+n✝² : BitVec 32
+n✝¹ n✝ : BitVec 64
+n : BitVec 32
+h✝¹ : ¬(BitVec.setWidth 32 n✝¹ + BitVec.setWidth 32 n✝).msb = false
+h✝ : ball_drop.done (ball_drop.step ((BitVec.setWidth 64 x0).toNat, (BitVec.setWidth 64 x1).toNat)) = true
+h : ball_drop.done (ball_drop.step (x0.toNat, x1.toNat)) = true
+⊢ (BitVec.setWidth 32 n✝¹).toNat = (ball_drop.step (x0.toNat, x1.toNat)).snd
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: n✝¹.toNat
+tt: too many input bits: x0.toNat
+split on #[n✝¹, x0, x1]: case refine_2.isTrue.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+x0 x1 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 u1 : BitVec 32
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+h✝² : ¬x0.toNat / 2147483648 % 2 = 1
+n✝⁴ n✝³ : BitVec 64
+n✝² : BitVec 32
+n✝¹ n✝ : BitVec 64
+n : BitVec 32
+h✝¹ : ¬(BitVec.setWidth 32 n✝¹ + BitVec.setWidth 32 n✝).msb = false
+h✝ : ball_drop.done (ball_drop.step ((BitVec.setWidth 64 x0).toNat, (BitVec.setWidth 64 x1).toNat)) = true
+h : ball_drop.done (ball_drop.step (x0.toNat, x1.toNat)) = true
+⊢ (BitVec.setWidth 32 n✝¹).toNat = (ball_drop.step (x0.toNat, x1.toNat)).snd
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: n✝¹.toNat
+tt: too many input bits: x0.toNat
+693912 pc 268435480 steps 6
+693913 pc 0 steps 7
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+693917 pc 268435480 steps 3
+693919 pc 0 steps 4
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+x0 x1 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 u1 : BitVec 32
+hbd : BitVec.toNat b + 8192 < 2 ^ 64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+hpre :
+  2147483648 ≤ x0.toNat ∨
+    2147483648 ≤ (x0.toNat + x1.toNat + 4294967286) % 4294967296 ∨
+      2147483648 ≤
+          ((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 + 4294967286) %
+            4294967296 ∨
+        2147483648 ≤
+            (((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 + 4294967286) %
+                    4294967296 +
+                  (x1.toNat + 4294967286 + 4294967286) % 4294967296 +
+                4294967286) %
+              4294967296 ∨
+          2147483648 ≤
+              ((((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 + 4294967286) %
+                            4294967296 +
+                          (x1.toNat + 4294967286 + 4294967286) % 4294967296 +
+                        4294967286) %
+                      4294967296 +
+                    (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                  4294967286) %
+                4294967296 ∨
+            2147483648 ≤
+                (((((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 +
+                                      4294967286) %
+                                    4294967296 +
+                                  (x1.toNat + 4294967286 + 4294967286) % 4294967296 +
+                                4294967286) %
+                              4294967296 +
+                            (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                          4294967286) %
+                        4294967296 +
+                      (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                    4294967286) %
+                  4294967296 ∨
+              2147483648 ≤
+                  ((((((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 +
+                                              4294967286) %
+                                            4294967296 +
+                                          (x1.toNat + 4294967286 + 4294967286) % 4294967296 +
+                                        4294967286) %
+                                      4294967296 +
+                                    (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                                  4294967286) %
+                                4294967296 +
+                              (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                            4294967286) %
+                          4294967296 +
+                        (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                      4294967286) %
+                    4294967296 ∨
+                2147483648 ≤
+                  (((((((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 +
+                                                    4294967286) %
+                                                  4294967296 +
+                                                (x1.toNat + 4294967286 + 4294967286) % 4294967296 +
+                                              4294967286) %
+                                            4294967296 +
+                                          (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                                        4294967286) %
+                                      4294967296 +
+                                    (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                                  4294967286) %
+                                4294967296 +
+                              (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                            4294967286) %
+                          4294967296 +
+                        (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286 + 4294967286 + 4294967286) %
+                          4294967296 +
+                      4294967286) %
+                    4294967296
+h : x0.toNat / 2147483648 % 2 = 1
+⊢ ball_drop.contract.post { scalars := [BitVec.setWidth 64 x0, BitVec.setWidth 64 x1], regions := [] }
+      { ret := BitVec.setWidth 64 x1, regions := [] } =
+    true
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+x0 x1 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 u1 : BitVec 32
+hbd : BitVec.toNat b + 8192 < 2 ^ 64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+hpre :
+  2147483648 ≤ x0.toNat ∨
+    2147483648 ≤ (x0.toNat + x1.toNat + 4294967286) % 4294967296 ∨
+      2147483648 ≤
+          ((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 + 4294967286) %
+            4294967296 ∨
+        2147483648 ≤
+            (((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 + 4294967286) %
+                    4294967296 +
+                  (x1.toNat + 4294967286 + 4294967286) % 4294967296 +
+                4294967286) %
+              4294967296 ∨
+          2147483648 ≤
+              ((((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 + 4294967286) %
+                            4294967296 +
+                          (x1.toNat + 4294967286 + 4294967286) % 4294967296 +
+                        4294967286) %
+                      4294967296 +
+                    (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                  4294967286) %
+                4294967296 ∨
+            2147483648 ≤
+                (((((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 +
+                                      4294967286) %
+                                    4294967296 +
+                                  (x1.toNat + 4294967286 + 4294967286) % 4294967296 +
+                                4294967286) %
+                              4294967296 +
+                            (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                          4294967286) %
+                        4294967296 +
+                      (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                    4294967286) %
+                  4294967296 ∨
+              2147483648 ≤
+                  ((((((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 +
+                                              4294967286) %
+                                            4294967296 +
+                                          (x1.toNat + 4294967286 + 4294967286) % 4294967296 +
+                                        4294967286) %
+                                      4294967296 +
+                                    (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                                  4294967286) %
+                                4294967296 +
+                              (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                            4294967286) %
+                          4294967296 +
+                        (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                      4294967286) %
+                    4294967296 ∨
+                2147483648 ≤
+                  (((((((x0.toNat + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 +
+                                                    4294967286) %
+                                                  4294967296 +
+                                                (x1.toNat + 4294967286 + 4294967286) % 4294967296 +
+                                              4294967286) %
+                                            4294967296 +
+                                          (x1.toNat + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                                        4294967286) %
+                                      4294967296 +
+                                    (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                                  4294967286) %
+                                4294967296 +
+                              (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286 + 4294967286) % 4294967296 +
+                            4294967286) %
+                          4294967296 +
+                        (x1.toNat + 4294967286 + 4294967286 + 4294967286 + 4294967286 + 4294967286 + 4294967286) %
+                          4294967296 +
+                      4294967286) %
+                    4294967296
+h✝ : ¬x0.toNat / 2147483648 % 2 = 1
+h : ¬(x0 + x1 + 4294967286#32).msb = false
+⊢ ball_drop.contract.post { scalars := [BitVec.setWidth 64 x0, BitVec.setWidth 64 x1], regions := [] }
+      { ret := BitVec.setWidth 64 (x1 + 4294967286#32), regions := [] } =
+    true
+693997 value 0 x1.toNat =   (if 2147483648 ≤ x0.toNat then (x0.toNat, x1.toNat)     else       if 2147483648 ≤ (x0.toNat + x1.toNat + 4294967286) % 4294967296 then         ((x
+694007 value 0 (x1 + 4294967286#32).toNat =   (if 2147483648 ≤ x0.toNat then (x0.toNat, x1.toNat)     else       if 2147483648 ≤ (x0.toNat + x1.toNat + 4294967286) % 429496729
+694057 value 0 x1.toNat = x1.toNat
+694063 value 0 (x1 + 4294967286#32).toNat =   (if 2147483648 ≤ (x0.toNat + x1.toNat + 4294967286) % 4294967296 then       ((x0.toNat + x1.toNat + 4294967286) % 4294967296, (x1
+694120 value 0 (x1 + 4294967286#32).toNat = (x1.toNat + 4294967286) % 4294967296
+tt: too many input bits: x1.toNat
+tt: too many input bits: x1.toNat
+omega 5354 ms ¬(x1 + BitVec.setWidth 32 t8 - 10#32 * BitVec.setWidth 32 i + 4294967276#32).msb = false
