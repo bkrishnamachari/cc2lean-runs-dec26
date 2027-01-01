@@ -1,0 +1,77 @@
+== base round 1 relay_bytes
+with loop summaries, since: a loop with a summary, after one that was unrolled
+/tmp/tmp.4qiPdteasu/o/Proof/Image_meets.lean:10:73: error: (kernel) declaration type mismatch, 'Proof.Image.meets._proof_1_106' has type
+/tmp/tmp.4qiPdteasu/o/Proof/Image_meets.lean:10:73: error: (kernel) declaration type mismatch, 'Proof.Image.meets._proof_1_93_4' has type
+/tmp/tmp.4qiPdteasu/o/Proof/Image_meets.lean:10:73: error: (kernel) declaration type mismatch, 'Proof.Image.meets._proof_1_108' has type
+/tmp/tmp.4qiPdteasu/o/Proof/Image_meets.lean:10:73: error: (kernel) declaration type mismatch, 'Proof.Image.meets._proof_1_66_4' has type
+/tmp/tmp.4qiPdteasu/o/Proof/Image_meets.lean:10:73: error: (kernel) declaration type mismatch, 'Proof.Image.meets._proof_1_110' has type
+/tmp/tmp.4qiPdteasu/o/Proof/Image_meets.lean:10:73: error: (kernel) declaration type mismatch, 'Proof.Image.meets._proof_1_42_6' has type
+/tmp/tmp.4qiPdteasu/o/Proof/Image_fails.lean:10:75: error: no counterexample at the edges of the types
+== head round 1 relay_bytes
+with loop summaries, since: a loop with a summary, after one that was unrolled
+without loop summaries and without the rule for later loops, since: (kernel) declaration type mismatch, 'Proof.Image.meets._proof_1_42_6' has type
+== base round 1 wipe_front
+with loop summaries, since: a loop with a summary
+/tmp/tmp.G8fKdOs9aH/o/Proof/Image_meets.lean:10:72: error: (kernel) declaration type mismatch, 'Proof.Image.meets._proof_1_73' has type
+/tmp/tmp.G8fKdOs9aH/o/Proof/Image_meets.lean:10:72: error: (kernel) declaration type mismatch, 'Proof.Image.meets._proof_1_60_4' has type
+/tmp/tmp.G8fKdOs9aH/o/Proof/Image_meets.lean:10:72: error: (kernel) declaration type mismatch, 'Proof.Image.meets._proof_1_75' has type
+/tmp/tmp.G8fKdOs9aH/o/Proof/Image_meets.lean:10:72: error: (kernel) declaration type mismatch, 'Proof.Image.meets._proof_1_42_28' has type
+/tmp/tmp.G8fKdOs9aH/o/Proof/Image_meets.lean:10:72: error: (kernel) declaration type mismatch, 'Proof.Image.meets._proof_1_43_28' has type
+/tmp/tmp.G8fKdOs9aH/o/Proof/Image_meets.lean:10:72: error: (kernel) declaration type mismatch, 'Proof.Image.meets._proof_1_44_28' has type
+/tmp/tmp.G8fKdOs9aH/o/Proof/Image_meets.lean:10:72: error: (kernel) declaration type mismatch, 'Proof.Image.meets._proof_1_45_28' has type
+/tmp/tmp.G8fKdOs9aH/o/Proof/Image_meets.lean:10:72: error: (kernel) declaration type mismatch, 'Proof.Image.meets._proof_1_46_28' has type
+/tmp/tmp.G8fKdOs9aH/o/Proof/Image_meets.lean:10:72: error: (kernel) declaration type mismatch, 'Proof.Image.meets._proof_1_81' has type
+/tmp/tmp.G8fKdOs9aH/o/Proof/Image_meets.lean:10:72: error: (kernel) declaration type mismatch, 'Proof.Image.meets._proof_1_36_12' has type
+/tmp/tmp.G8fKdOs9aH/o/Proof/Image_fails.lean:10:74: error: no counterexample at the edges of the types
+== head round 1 wipe_front
+with loop summaries, since: a loop with a summary
+/tmp/tmp.qGl4TFasgJ/o/Proof/Image_meets.lean:10:69: error: (kernel) declaration type mismatch, 'Proof.Image.meets._proof_1_36_12' has type
+/tmp/tmp.qGl4TFasgJ/o/Proof/Image_fails.lean:10:74: error: no counterexample at the edges of the types
+== base round 1 dim_lamp
+with loop summaries, since: a loop with a summary
+/tmp/tmp.5AcCRpcbUb/o/Proof/Image_meets.lean:10:70: error: (kernel) declaration type mismatch, 'Proof.Image.meets._proof_1_81' has type
+/tmp/tmp.5AcCRpcbUb/o/Proof/Image_meets.lean:10:70: error: (kernel) declaration type mismatch, 'Proof.Image.meets._proof_1_76_6' has type
+/tmp/tmp.5AcCRpcbUb/o/Proof/Image_fails.lean:10:72: error: no counterexample at the edges of the types
+== head round 1 dim_lamp
+with loop summaries, since: a loop with a summary
+without counters in memory, since: (kernel) declaration type mismatch, 'Proof.Image.meets._proof_1_81' has type
+/tmp/tmp.TtbHtyDnY2/o/Proof/Image_fails.lean:10:72: error: no counterexample at the edges of the types
+== base round 1 k_few
+with loop summaries, since: a loop with a summary
+/tmp/tmp.kmceFNfUZ9/o/Proof/Image_meets.lean:10:67: error: (kernel) declaration type mismatch, 'Proof.Image.meets._proof_1_104' has type
+/tmp/tmp.kmceFNfUZ9/o/Proof/Image_meets.lean:10:67: error: (kernel) declaration type mismatch, 'Proof.Image.meets._proof_1_91_4' has type
+/tmp/tmp.kmceFNfUZ9/o/Proof/Image_meets.lean:10:67: error: (kernel) declaration type mismatch, 'Proof.Image.meets._proof_1_106' has type
+/tmp/tmp.kmceFNfUZ9/o/Proof/Image_meets.lean:10:67: error: (kernel) declaration type mismatch, 'Proof.Image.meets._proof_1_75_8' has type
+/tmp/tmp.kmceFNfUZ9/o/Proof/Image_meets.lean:10:67: error: (kernel) declaration type mismatch, 'Proof.Image.meets._proof_1_108' has type
+/tmp/tmp.kmceFNfUZ9/o/Proof/Image_meets.lean:10:67: error: (kernel) declaration type mismatch, 'Proof.Image.meets._proof_1_72_36' has type
+/tmp/tmp.kmceFNfUZ9/o/Proof/Image_fails.lean:10:69: error: no counterexample at the edges of the types
+== head round 1 k_few
+with loop summaries, since: a loop with a summary
+/tmp/tmp.3fjyHVmFEe/o/Proof/Image_meets.lean:10:64: error: (kernel) declaration type mismatch, 'Proof.Image.meets._proof_1_104' has type
+/tmp/tmp.3fjyHVmFEe/o/Proof/Image_fails.lean:10:69: error: no counterexample at the edges of the types
+== base round 1 awning
+with loop summaries, since: a loop with a summary
+/tmp/tmp.kY9Jc9wd2J/o/Proof/Image_meets.lean:10:68: error: (kernel) declaration type mismatch, 'Proof.Image.meets._proof_1_31' has type
+/tmp/tmp.kY9Jc9wd2J/o/Proof/Image_meets.lean:10:68: error: (kernel) declaration type mismatch, 'Proof.Image.meets._proof_1_27_8' has type
+/tmp/tmp.kY9Jc9wd2J/o/Proof/Image_fails.lean:10:70: error: no counterexample at the edges of the types
+== head round 1 awning
+with loop summaries, since: a loop with a summary
+/tmp/tmp.TYYoWhT5Py/o/Proof/Image_meets.lean:10:65: error: (kernel) declaration type mismatch, 'Proof.Image.meets._proof_1_31' has type
+/tmp/tmp.TYYoWhT5Py/o/Proof/Image_fails.lean:10:70: error: no counterexample at the edges of the types
+== base round 1 quot_late
+with loop summaries, since: a loop with a summary
+without counters in memory, since: not solved: case refine_2.right
+/tmp/tmp.AO54IcYbwR/o/Proof/Image_meets.lean:10:71: error: (kernel) declaration type mismatch, 'Proof.Image.meets._proof_1_184' has type
+/tmp/tmp.AO54IcYbwR/o/Proof/Image_meets.lean:10:71: error: (kernel) declaration type mismatch, 'Proof.Image.meets._proof_1_171_15' has type
+/tmp/tmp.AO54IcYbwR/o/Proof/Image_meets.lean:10:71: error: (kernel) declaration type mismatch, 'Proof.Image.meets._proof_1_186' has type
+/tmp/tmp.AO54IcYbwR/o/Proof/Image_meets.lean:10:71: error: (kernel) declaration type mismatch, 'Proof.Image.meets._proof_1_151_4' has type
+/tmp/tmp.AO54IcYbwR/o/Proof/Image_meets.lean:10:71: error: (kernel) declaration type mismatch, 'Proof.Image.meets._proof_1_188' has type
+/tmp/tmp.AO54IcYbwR/o/Proof/Image_meets.lean:10:71: error: (kernel) declaration type mismatch, 'Proof.Image.meets._proof_1_135_29' has type
+/tmp/tmp.AO54IcYbwR/o/Proof/Image_fails.lean:10:73: error: no counterexample at the edges of the types
+== head round 1 quot_late
+with loop summaries, since: a loop with a summary
+without counters in memory, since: not solved: case refine_2.right
+/tmp/tmp.VXmY3I8NmP/o/Proof/Image_meets.lean:10:68: error: (kernel) declaration type mismatch, 'Proof.Image.meets._proof_1_135_28' has type
+/tmp/tmp.VXmY3I8NmP/o/Proof/Image_fails.lean:10:73: error: no counterexample at the edges of the types
+== base round 1 tier_of
+== head round 1 tier_of

@@ -1,0 +1,17 @@
+model name	: AMD EPYC 9V74 80-Core Processor
+base build exit 0 seconds 33
+head build exit 0 seconds 15
+round 1 base relay_bytes wanted proved label inconclusive claim None seconds 5.6 peak_mb 1623 cause a proof step failed loops [('2', '7')]
+round 1 head relay_bytes wanted proved label unconditional claim meets seconds 51.0 peak_mb 2527 cause  loops [('0', '8')]
+round 1 base wipe_front wanted proved label inconclusive claim None seconds 7.6 peak_mb 1681 cause a proof step failed loops [('6', '8')]
+round 1 head wipe_front wanted proved label inconclusive claim None seconds 7.1 peak_mb 1661 cause a proof step failed loops []
+round 1 base dim_lamp wanted proved label inconclusive claim None seconds 4.4 peak_mb 1593 cause a proof step failed loops [('1', '4')]
+round 1 head dim_lamp wanted proved label inconclusive claim None seconds 125.4 peak_mb 6148 cause memory limit loops []
+round 1 base k_few wanted proved label inconclusive claim None seconds 11.1 peak_mb 1758 cause a proof step failed loops [('12', '17')]
+round 1 head k_few wanted proved label inconclusive claim None seconds 10.7 peak_mb 1750 cause a proof step failed loops []
+round 1 base awning wanted proved label inconclusive claim None seconds 3.7 peak_mb 1590 cause a proof step failed loops [('1', '2')]
+round 1 head awning wanted proved label inconclusive claim None seconds 3.7 peak_mb 1581 cause a proof step failed loops []
+round 1 base quot_late wanted proved label inconclusive claim None seconds 58.8 peak_mb 3674 cause a proof step failed loops [('1', '13')]
+round 1 head quot_late wanted proved label inconclusive claim None seconds 58.7 peak_mb 3559 cause a proof step failed loops []
+round 1 base tier_of wanted proved label unconditional claim meets seconds 6.5 peak_mb 1619 cause  loops [('0', '0')]
+round 1 head tier_of wanted proved label unconditional claim meets seconds 6.7 peak_mb 1640 cause  loops [('0', '0')]
