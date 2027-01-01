@@ -1,0 +1,8 @@
+model name	: AMD EPYC 9V74 80-Core Processor
+rec_spread_bytes exit 0 {'label': 'unconditional', 'cause': None, 'claim': 'meets', 'seconds': 12.0, 'rounds_seconds': None, 'check_seconds': 3.7, 'peak_mb': 1750, 'callable': True} limited   
+rec_tier_small exit 0 {'label': 'unconditional', 'cause': None, 'claim': 'meets', 'seconds': 14.8, 'rounds_seconds': None, 'check_seconds': 9.9, 'peak_mb': 1666, 'callable': True} no limit   
+rec_tier_staged exit 0 {'label': 'unconditional', 'cause': None, 'claim': 'meets', 'seconds': 17.4, 'rounds_seconds': None, 'check_seconds': 12.2, 'peak_mb': 1754, 'callable': True} no limit   
+rec_layer_weight exit 0 {'label': 'unconditional', 'cause': None, 'claim': 'meets', 'seconds': 46.7, 'rounds_seconds': None, 'check_seconds': 28.5, 'peak_mb': 1892, 'callable': True} no limit   
+rec_note_bytes exit 0 {'label': 'unconditional', 'cause': None, 'claim': 'meets any data', 'seconds': 9.7, 'rounds_seconds': None, 'check_seconds': 3.8, 'peak_mb': 1749, 'callable': True} limited   
+rec_wipe_front exit 0 {'label': 'unconditional', 'cause': None, 'claim': 'meets', 'seconds': 7.9, 'rounds_seconds': None, 'check_seconds': 4.1, 'peak_mb': 1705, 'callable': True} limited   
+rec_relay_bytes exit 0 {'label': 'unconditional', 'cause': None, 'claim': 'meets', 'seconds': 5.6, 'rounds_seconds': None, 'check_seconds': 3.1, 'peak_mb': 1635, 'callable': True} limited   
