@@ -1,0 +1,18 @@
+scratch/t.lean:4:168: error: (kernel) declaration has free variables '_private.scratch.t.0._tmp✝', expression: 
+  _fvar.153
+scratch/t.lean:5:255: error: (kernel) declaration has free variables '_private.scratch.t.0._tmp✝', expression: 
+  _fvar.395
+scratch/t.lean:7:201: error: (kernel) declaration has free variables '_private.scratch.t.0._tmp✝', expression: 
+  _fvar.794
+scratch/t.lean:8:26: warning: Variable name `h1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+scratch/t.lean:9:3: warning: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
