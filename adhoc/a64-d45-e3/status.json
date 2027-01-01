@@ -1,0 +1,37 @@
+{
+ "name": "a64-d45-e3",
+ "tool": "arm2lean",
+ "tool_commit": "30af1f020db7c23f3fcf3ac1fd405c0f2c2eb090",
+ "script": "scratch/build.sh",
+ "stage": "script",
+ "args": [
+  "tile_square",
+  "scarf_rows",
+  "pond_days",
+  "ball_drop",
+  "echo_count"
+ ],
+ "build": false,
+ "minutes": 40,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V74 80-Core Processor",
+ "exit_code": 1,
+ "timed_out": false,
+ "seconds": 58.3,
+ "lines_total": 1,
+ "output_bytes_total": 8,
+ "memory_limit_mb": 6144,
+ "peak_mb": 512,
+ "cgroup_peak_mb": 1024,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 1,
+ "files": [
+  "build.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53058881542,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53058881542",
+ "runner_result": "success"
+}
