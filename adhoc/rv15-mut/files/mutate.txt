@@ -1,0 +1,9 @@
+test_rounds_alone: FAILED (failures=5)
+test_limit_before_rounds: FAILED (failures=1)
+test_rounds: OK
+tile_square NOT PROVED {'label': 'inconclusive', 'cause': 'time limit', 'seconds': 285.5, 'peak_mb': 1564}
+scarf_rows NOT PROVED {'label': 'inconclusive', 'cause': 'time limit', 'seconds': 285.5, 'peak_mb': 3286}
+pond_days NOT PROVED {'label': 'inconclusive', 'cause': 'contract goal not solved', 'seconds': 15.9, 'peak_mb': 1872}
+ball_drop NOT PROVED {'label': 'inconclusive', 'cause': 'time limit', 'seconds': 285.5, 'peak_mb': 1588}
+echo_count proved {'label': 'unconditional', 'claim': 'meets', 'axioms': ['Classical.choice', 'Quot.sound', 'propext'], 'callable': True, 'seconds': 144.5, 'peak_mb': 4022}
+1 of 5 proved
