@@ -1,0 +1,14 @@
+{
+ "tool": "arm2lean",
+ "commit": "b964fb1b22e028b7aefbe89ffa4f4910581e19af",
+ "script": "scratch/pair.sh",
+ "args": [
+  "own",
+  "1",
+  "300",
+  "awning_rare",
+  "turnstile_rare"
+ ],
+ "build": true,
+ "minutes": 40
+}
