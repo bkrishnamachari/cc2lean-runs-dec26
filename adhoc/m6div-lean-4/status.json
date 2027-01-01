@@ -1,0 +1,41 @@
+{
+ "name": "m6div-lean-4",
+ "tool": "cortexm2lean",
+ "tool_commit": "de40756575f03816caaccee2da824c755dc0c45f",
+ "script": "scratch/lean.sh",
+ "stage": "script",
+ "args": [
+  "SoftDivB",
+  "SoftDivC",
+  "SoftDivD"
+ ],
+ "build": false,
+ "minutes": 25,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V74 80-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 409.4,
+ "lines_total": 7,
+ "output_bytes_total": 177,
+ "memory_limit_mb": 6144,
+ "peak_mb": 282,
+ "cgroup_peak_mb": 489,
+ "oom_kills": 0,
+ "lines_left_out": 3,
+ "lines_published": 5,
+ "files": [
+  "Routine.txt",
+  "ShiftSub.txt",
+  "SoftDivA.txt",
+  "SoftDivB.txt",
+  "SoftDivC.txt",
+  "SoftDivD.txt",
+  "deps.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53058220569,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53058220569",
+ "runner_result": "success"
+}

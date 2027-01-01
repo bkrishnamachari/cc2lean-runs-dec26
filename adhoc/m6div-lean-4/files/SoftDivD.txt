@@ -1,0 +1,39 @@
+CortexM/Prove/SoftDivD.lean:93:4: error: Type mismatch
+  h ?m.1660 ?m.1661 ?m.1662 ?m.1663 ?m.1664 ?m.1665 ?m.1666 ?m.1667
+has type
+  ∃ n_1 r' f' m' C' x,
+    run E.cfg E.stop n_1
+          (St E.σ (regs (n / d) (n % d) ?m.1660 ?m.1661 a4 a5 a6 a7 a8 a9 a10 a11 a12 sp lr a15) ret ?m.1665 0
+            ?m.1666) =
+        Outcome.done (St (E.mon x).σ r' E.stop f' 0 m') ∧
+      Rep E G C' m' ∧ Q r' C'
+but is expected to have type
+  WP E G (regs (n / d) (n % d) s'.r2 s'.r3 a4 a5 a6 a7 a8 a9 a10 a11 a12 sp lr a15) ret s'.f 0
+    (C.set j
+      (s'.mem o
+        (Mm.wr (o + 28) Size.w lr
+          (Mm.wr (o + 24) Size.w a7
+            (Mm.wr (o + 20) Size.w a6 (Mm.wr (o + 16) Size.w a5 (Mm.wr (o + 12) Size.w a4 C[j])))))))
+    Q
+cumulative profiling times:
+	attribute application 0.0702ms
+	compilation (IR) 0.0501ms
+	compilation (LCNF base) 0.387ms
+	compilation (LCNF impure) 0.246ms
+	compilation (LCNF mono) 0.322ms
+	congr simp thm 12.2ms
+	elaboration 51.6ms
+	fix level params 0.243ms
+	import 634ms
+	initialization 53.6ms
+	instantiate metavars 7.51ms
+	interpretation 47ms
+	let-to-have transformation 0.0484ms
+	linting 19ms
+	parsing 18.2ms
+	process pre-definitions 27ms
+	share common exprs 10.3ms
+	simp 53.7ms
+	tactic execution 871ms
+	type checking 350ms
+	typeclass inference 169ms
