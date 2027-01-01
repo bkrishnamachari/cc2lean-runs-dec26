@@ -1,0 +1,109 @@
+=== widen48
+recursive precondition and a loop: this proof has a limit
+the run by rounds is next: this proof has reached its limit
+
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/widen48/Proof/Image_meets.lean:10:69: error: length case refine_2.left.hl
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+B0 : List Byte
+a0 : Word
+B1 : List Byte
+a1 : Word
+hE : E.Ok image [(b, 8192), (a0, B0.length), (a1, B1.length)]
+u2 : BitVec 32
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+hlast : (True ∧ B0.length = 0) ∧ B1.length = 0
+⊢ (List.flatMap (fun b => [~~~b, 0#8, 0#8, 0#8]) B1).length = B0.length
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+loops: 0 summaries, 8 trial runs, at most 47 open conditions at one branch of a path
+the run with loop summaries started after 2244 ms
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; unconditional; -; Classical.choice, Quot.sound, propext
+callable; no data; -; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 110.5, "peak_mb": 3016, "rounds_seconds": 1.2, "callable": true, "check_seconds": 22.2, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "aceeac7b3d676fac64e89729b26365fc4104ee20bfd94feedf235a8d00c887c1", "bytes_checked": 72, "prover_sha256": "9cc81a1d585d30ed42a1df14770aca7565440b436a15fad3c1d9804e54f05662", "prover_commit": "9391d84197afa988f9357b1d9c1e09d0ad0a07b2", "runner_sha256": "69806a8689e749a0090693cd57fc4ac08c57667136053e57d13c30958790ded6", "runner_commit": "19d1dda81d64996bd1a88ef2cf66719f430f10e0", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/widen48/Proof/Image_callable.lean
+=== widen64
+recursive precondition and a loop: this proof has a limit
+the run by rounds is next: this proof has reached its limit
+
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/widen64/Proof/Image_meets.lean:10:69: error: length case refine_2.left.hl
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+B0 : List Byte
+a0 : Word
+B1 : List Byte
+a1 : Word
+hE : E.Ok image [(b, 8192), (a0, B0.length), (a1, B1.length)]
+u2 : BitVec 32
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+hlast : (True ∧ B0.length = 4) ∧ B1.length = 1
+⊢ (List.flatMap (fun b => [~~~b, 0#8, 0#8, 0#8]) B1).length = B0.length
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+loops: 0 summaries, 8 trial runs, at most 63 open conditions at one branch of a path
+the run with loop summaries started after 2258 ms
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; unconditional; -; Classical.choice, Quot.sound, propext
+callable; no data; -; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 164.0, "peak_mb": 4339, "rounds_seconds": 1.3, "callable": true, "check_seconds": 40.5, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "918e1b68216eb3a7bfbe3d669eab6f60fb0983e3e283f607c8bfcafa2536457f", "bytes_checked": 72, "prover_sha256": "9cc81a1d585d30ed42a1df14770aca7565440b436a15fad3c1d9804e54f05662", "prover_commit": "9391d84197afa988f9357b1d9c1e09d0ad0a07b2", "runner_sha256": "69806a8689e749a0090693cd57fc4ac08c57667136053e57d13c30958790ded6", "runner_commit": "19d1dda81d64996bd1a88ef2cf66719f430f10e0", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/widen64/Proof/Image_callable.lean
+=== widen76
+ec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝² : ¬a0 = 0#64
+right✝³ : ¬a1 = 0#64
+left✝¹ : BitVec.toNat b + 8192 < 2 ^ 64
+left✝ : BitVec.toNat a0 + B0.length < 2 ^ 64
+right✝² : BitVec.toNat a1 + B1.length < 2 ^ 64
+fl✝ : Flags
+t11 : BitVec 64
+fl : Flags
+t10 : BitVec 64
+right✝¹ : B1.length = 1
+right✝ : B0.length = 4
+hj : 0 < B0.length
+⊢ Arm64.Prove.gen 4 (fun i => BitVec.setWidth 64 (~~~B1.getD i.toNat 0#8)) 0 = ~~~B1.getD 0 0#8
+recursive precondition and a loop: this proof has a limit
+the run by rounds is next: this proof has failed
+
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/widen76/Proof/Image_meets.lean:10:69: error: length case refine_2.left.hl
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+B0 : List Byte
+a0 : Word
+B1 : List Byte
+a1 : Word
+hE : E.Ok image [(b, 8192), (a0, B0.length), (a1, B1.length)]
+u2 : BitVec 32
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+hlast : (True ∧ B0.length = 0) ∧ B1.length = 0
+⊢ (List.flatMap (fun b => [~~~b, 0#8, 0#8, 0#8]) B1).length = B0.length
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/widen76/Proof/Image_fails.lean:10:71: error: no counterexample at the edges of the types
+'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+{"seconds": 11.1, "peak_mb": 1651, "rounds_seconds": 1.2, "label": "inconclusive", "cause": "contract goal not solved", "elf_sha256": "f68a93b470b58cb271251179b39877d7a296dc663309a6dadfd40e8a81f404a5", "bytes_checked": 72, "prover_sha256": "9cc81a1d585d30ed42a1df14770aca7565440b436a15fad3c1d9804e54f05662", "prover_commit": "9391d84197afa988f9357b1d9c1e09d0ad0a07b2", "runner_sha256": "69806a8689e749a0090693cd57fc4ac08c57667136053e57d13c30958790ded6", "runner_commit": "19d1dda81d64996bd1a88ef2cf66719f430f10e0", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/widen76/Proof/Image_meets.lean
