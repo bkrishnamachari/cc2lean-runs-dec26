@@ -1,0 +1,134 @@
+['armv7m D45 unconditional  9.5 s 1723 MB, check 4.3 s']
+steps 374 last step at 6.7 0x0
+visits of the most visited [('0x80000f0', 16), ('0x80000d0', 8), ('0x80000d2', 8)]
+slow steps (start s, pc, ms) []
+event 0.1 named 14
+event 0.2 round: proved in 21 ms 1
+event 0.3 round: proved in 35 ms 1
+event 0.3 round: proved in 1 ms 1
+event 0.3 round: proved in 24 ms 1
+event 0.3 round: proved in 105 ms 1
+event 0.3 round: proved in 10 ms 1
+event 0.3 condition: no in 1 ms 1
+event 0.3 round: proved in 33 ms 1
+event 0.3 round: proved in 1 ms 1
+event 0.3 round: proved in 100 ms 1
+event 0.3 round: proved in 107 ms 1
+event 0.3 round: proved in 10 ms 1
+event 0.3 condition: yes in 0 ms 1
+event 0.3 round: proved in 8 ms 1
+event 0.3 round: proved in 96 ms 1
+event 0.3 round: proved in 179 ms 1
+event 0.3 condition: open in 60 ms 1
+event 0.3 condition: open in 59 ms 1
+event 0.3 premise in 608 ms 1
+event 0.8 round: proved in 180 ms 1
+event 0.9 goal by rounds 1
+event 0.9 value 2
+event 0.9 named 4
+event 0.9 value 1
+event 0.9 named 3
+event 0.9 value 26
+event 1.3 named 1
+event 1.3 value 8
+event 1.3 round: proved in 14 ms 1
+event 1.3 value 4
+event 1.3 round: proved in 25 ms 1
+event 1.4 value 2
+event 1.3 round: proved in 1 ms 1
+event 1.4 value 7
+event 1.4 path 1
+event 1.3 round: proved in 99 ms 1
+event 1.3 round: proved in 9 ms 1
+event 1.3 condition: no in 0 ms 1
+event 1.3 round: proved in 86 ms 1
+event 1.3 round: proved in 156 ms 1
+event 1.3 round: proved in 26 ms 1
+event 1.3 round: proved in 10 ms 1
+event 1.3 condition: yes in 0 ms 1
+event 1.3 round: proved in 8 ms 1
+event 1.3 goal by rounds 1
+event 1.8 value 50
+event 2.4 path 1
+event 1.3 round: proved in 10 ms 1
+event 1.3 condition: no in 1 ms 1
+event 1.3 condition: open in 60 ms 1
+event 1.3 condition: open in 59 ms 1
+event 1.3 premise in 146 ms 1
+event 2.6 named 7
+event 2.7 condition: no in 1 ms 1
+event 2.7 condition: open in 70 ms 1
+event 2.7 condition: open in 67 ms 1
+event 2.7 premise in 158 ms 1
+event 2.9 named 8
+event 3.3 condition: no in 1 ms 2
+event 3.3 condition: yes in 0 ms 1
+event 3.3 named 1
+event 3.3 goal by rounds 1
+event 3.3 value 3
+event 3.3 condition: no in 1 ms 1
+event 3.4 value 1
+event 3.3 condition: no in 1 ms 1
+event 3.4 value 1
+event 3.3 condition: no in 1 ms 1
+event 3.3 condition: yes in 0 ms 1
+event 3.3 goal by rounds 1
+event 3.4 value 82
+event 3.9 path 1
+event 3.9 value 13
+event 4.0 path 1
+event 3.3 condition: no in 1 ms 1
+event 3.3 condition: open in 61 ms 1
+event 3.3 condition: open in 60 ms 1
+event 3.3 premise in 144 ms 1
+event 4.3 named 7
+event 4.3 condition: no in 1 ms 1
+event 4.4 condition: open in 63 ms 1
+event 4.4 condition: open in 67 ms 1
+event 4.4 premise in 156 ms 1
+event 4.6 named 8
+event 4.8 condition: no in 1 ms 1
+event 4.8 condition: no in 0 ms 1
+event 4.8 condition: no in 1 ms 2
+event 4.8 condition: yes in 0 ms 1
+event 4.8 goal by rounds 1
+event 4.9 value 4
+event 4.9 named 1
+event 5.0 value 5
+event 4.9 condition: no in 1 ms 5
+event 5.0 value 2
+event 4.9 condition: yes in 0 ms 1
+event 4.9 goal by rounds 1
+event 5.1 value 66
+event 5.5 path 1
+event 5.5 value 23
+event 5.7 path 1
+event 4.9 condition: no in 1 ms 1
+event 4.9 condition: open in 64 ms 1
+event 4.9 condition: open in 61 ms 1
+event 4.9 premise in 151 ms 1
+event 6.0 named 7
+event 6.0 condition: no in 1 ms 1
+event 6.0 condition: open in 63 ms 1
+event 6.2 condition: open in 65 ms 1
+event 6.2 premise in 154 ms 1
+event 6.3 named 8
+event 6.5 condition: no in 1 ms 1
+event 6.5 condition: no in 0 ms 1
+event 6.5 condition: no in 1 ms 4
+event 6.6 condition: yes in 0 ms 1
+event 6.7 goal by rounds 1
+event 6.7 named 1
+event 6.7 value 5
+event 6.7 condition: no in 1 ms 6
+event 6.8 value 2
+event 6.7 condition: no in 1 ms 1
+event 6.7 condition: yes in 0 ms 1
+event 6.7 goal by rounds 1
+event 6.8 value 78
+event 7.3 path 1
+event 7.3 value 15
+event 7.5 path 1
+event 6.7 condition: no in 1 ms 1
+event 6.7 condition: open in 64 ms 1
+event 6.7 premise in 90 ms, excludes another round 1
