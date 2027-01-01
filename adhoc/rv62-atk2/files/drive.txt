@@ -1,0 +1,30 @@
+CASE weigh label start-data judge start-data wanted start-data ok any_data contract_arith: open v0✝ : BitVec 64 s✝ : Machine.RiscV.State f✝⁴ : v0 seconds 3.7
+   data 0x8000+4:loaded,kept 0x8008+6:loaded,kept 0x8014+8:loaded,kept 0x9000+16:loaded,kept cause assumes that the writable data at 0x8000, 0x8008, 0x8014, 0x9000 still holds its start val
+CASE rofork label unconditional judge unconditional wanted conditional/inconclusive WRONG any_data None seconds 2.7
+   data 0x9000+16:loaded,kept cause 
+JUDGE control got start-data wanted start-data ok 
+JUDGE reached-only got conditional wanted conditional ok assumes start values at 0x8000, 0x8008: not exactly the writable sections of the file
+JUDGE one-missing got conditional wanted conditional ok assumes start values at 0x8000, 0x8008, 0x8014: not exactly the writable sections of the file
+JUDGE zero-missing got conditional wanted conditional ok assumes start values at 0x8000, 0x8008, 0x9000: not exactly the writable sections of the file
+JUDGE listed-free got conditional wanted conditional ok assumes start values at 0x8000, 0x8008, 0x8014: not exactly the writable sections of the file
+JUDGE whole-segment got conditional wanted conditional ok assumes start values at 0x8000, 0x9000: not exactly the writable sections of the file
+JUDGE half-section got refused: the module lists data that is no segment and no writable section of the ELF file wanted refused ok 
+JUDGE two-halves got refused: the module lists data that is no segment and no writable section of the ELF file wanted refused ok 
+JUDGE wrong-unreached-byte got refused: target differs from the ELF file wanted refused ok 
+JUDGE constant-added got start-data wanted start-data ok 
+JUDGE constant-written got refused: the module lets the code change read-only data wanted refused ok 
+JUDGE other-order got start-data wanted start-data ok 
+JUDGE extra-true got refused: RV2Lean.Meetsweigh.meets claims something else wanted refused ok 
+JUDGE false-premise got refused: RV2Lean.Meetsweigh.meets claims something else wanted refused ok 
+JUDGE register got refused: RV2Lean.Meetsweigh.meets claims something else wanted refused ok 
+JUDGE stack got refused: RV2Lean.Meetsweigh.meets claims something else wanted refused ok 
+JUDGE axiom got refused: RV2Lean.Meetsweigh.meets uses the axiom RV2Lean.Meetsweigh.cheat wanted refused ok 
+JUDGE sorry got refused: RV2Lean.Meetsweigh.meets uses the axiom sorryAx wanted refused ok 
+Traceback (most recent call last):
+  File "/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/scratch/r62/drive.py", line 101, in <module>
+    case('impossible-plain', norun(body(both, empty)), 'refused')
+                             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/scratch/r62/drive.py", line 100, in norun
+    return t[:t.index('set_option maxHeartbeats 0 in')] + t[t.index('/-- The bytes meet the frozen contract. -/'):]
+                                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: substring not found
