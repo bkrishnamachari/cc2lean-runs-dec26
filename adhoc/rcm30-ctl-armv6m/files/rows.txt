@@ -1,0 +1,29 @@
+model name	: INTEL(R) XEON(R) PLATINUM 8573C
+head armv6m k_shift unconditional seconds 10.4 peak 1722 cause None axioms Classical.choice,Quot.sound,propext
+base armv6m k_shift unconditional seconds 12.5 peak 1684 cause None axioms Classical.choice,Quot.sound,propext
+head armv6m k_back unconditional seconds 9.5 peak 1696 cause None axioms Classical.choice,Quot.sound,propext
+base armv6m k_back unconditional seconds 12.8 peak 1691 cause None axioms Classical.choice,Quot.sound,propext
+head armv6m k_past unconditional seconds 10.6 peak 1689 cause None axioms Classical.choice,Quot.sound,propext
+base armv6m k_past unconditional seconds 12.6 peak 1681 cause None axioms Classical.choice,Quot.sound,propext
+head armv6m k_mixed unconditional seconds 9.3 peak 1694 cause None axioms Classical.choice,Quot.sound,propext
+base armv6m k_mixed unconditional seconds 12.5 peak 1694 cause None axioms Classical.choice,Quot.sound,propext
+head armv6m k_255 unconditional seconds 8.4 peak 1672 cause None axioms Classical.choice,Quot.sound,propext
+base armv6m k_255 unconditional seconds 10.4 peak 1668 cause None axioms Classical.choice,Quot.sound,propext
+head armv6m k_256 unconditional seconds 6.4 peak 1612 cause None axioms Classical.choice,Quot.sound,propext
+base armv6m k_256 unconditional seconds 9.8 peak 1668 cause None axioms Classical.choice,Quot.sound,propext
+base armv6m k_parts255 unconditional seconds 9.3 peak 1664 cause None axioms Classical.choice,Quot.sound,propext
+head armv6m k_parts255 unconditional seconds 7.1 peak 1664 cause None axioms Classical.choice,Quot.sound,propext
+base armv6m k_parts256 unconditional seconds 10.2 peak 1666 cause None axioms Classical.choice,Quot.sound,propext
+head armv6m k_parts256 unconditional seconds 9.9 peak 1672 cause None axioms Classical.choice,Quot.sound,propext
+head armv6m k_700 unconditional seconds 18.9 peak 1848 cause None axioms Classical.choice,Quot.sound,propext
+base armv6m k_member unconditional seconds 6.1 peak 1629 cause None axioms Classical.choice,Quot.sound,propext
+base armv6m k_700 unconditional seconds 29.5 peak 1863 cause None axioms Classical.choice,Quot.sound,propext
+base armv6m k_plain inconclusive seconds 1.9 peak 1543 cause contract goal not solved axioms 
+head armv6m k_member unconditional seconds 5.2 peak 1635 cause None axioms Classical.choice,Quot.sound,propext
+head armv6m k_plain inconclusive seconds 1.7 peak 1555 cause contract goal not solved axioms 
+base armv6m k_paths unconditional seconds 38.9 peak 2370 cause None axioms Classical.choice,Quot.sound,propext
+head armv6m k_paths unconditional seconds 40.5 peak 2371 cause None axioms Classical.choice,Quot.sound,propext
+head armv6m g_twice unconditional seconds 7.1 peak 1611 cause None axioms Classical.choice,Quot.sound,propext
+base armv6m g_twice unconditional seconds 11.8 peak 1691 cause None axioms Classical.choice,Quot.sound,propext
+base armv6m g_stride inconclusive seconds 24.8 peak 1618 cause contract goal not solved axioms 
+head armv6m g_stride inconclusive seconds 22.9 peak 1660 cause contract goal not solved axioms 

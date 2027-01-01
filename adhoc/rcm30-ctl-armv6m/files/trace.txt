@@ -1,0 +1,159 @@
+head k_shift       1 tt: block rule used by [1818]
+head k_shift       1 tt: block rule used by [18]
+head k_shift       2 tt: block rule used by [8]
+head k_shift       1 tt: block rule, node 3: blocks of 2^8, 24 of them, 6144 entries, 3 planes
+head k_shift       2 tt: block rule, node 5: blocks of 2^8, 24 of them, 6144 entries, 3 planes
+head k_shift       1 tt: block rule, node 7: blocks of 2^8, 24 of them, 6144 entries, 3 planes
+head k_shift       1 tt: runs: the argument is not the input
+base k_shift       2 tt: block rule not used: block: the table is not inside one piece of the image
+base k_shift       1 tt: block rule, node 3: blocks of 2^4, 375 of them, 6000 entries, 3 planes
+base k_shift       1 tt: block rule, node 5: blocks of 2^4, 375 of them, 6000 entries, 3 planes
+base k_shift       1 tt: block rule, node 7: blocks of 2^4, 375 of them, 6000 entries, 3 planes
+head k_back       1 tt: block rule used by [1818]
+head k_back       1 tt: block rule used by [18]
+head k_back       2 tt: block rule used by [8]
+head k_back       1 tt: block rule, node 3: blocks of 2^8, 24 of them, 6144 entries, 3 planes
+head k_back       2 tt: block rule, node 5: blocks of 2^8, 24 of them, 6144 entries, 3 planes
+head k_back       1 tt: block rule, node 7: blocks of 2^8, 24 of them, 6144 entries, 3 planes
+head k_back       1 tt: runs: the argument is not the input
+base k_back       2 tt: block rule not used: block: the table is not inside one piece of the image
+base k_back       1 tt: block rule, node 3: blocks of 2^4, 375 of them, 6000 entries, 3 planes
+base k_back       1 tt: block rule, node 5: blocks of 2^4, 375 of them, 6000 entries, 3 planes
+base k_back       1 tt: block rule, node 7: blocks of 2^4, 375 of them, 6000 entries, 3 planes
+head k_past       1 346255 tt: runs: start, 3 stretches
+head k_past       1 tt: block rule used by [16]
+head k_past       1 tt: block rule used by [1816]
+head k_past       2 tt: block rule used by [8]
+head k_past       1 tt: block rule, node 3: blocks of 2^8, 24 of them, 6144 entries, 3 planes
+head k_past       2 tt: block rule, node 5: blocks of 2^8, 24 of them, 6144 entries, 3 planes
+head k_past       1 tt: block rule, node 7: blocks of 2^8, 24 of them, 6144 entries, 3 planes
+head k_past       1 tt: runs: a start beyond the inputs
+base k_past       2 tt: block rule not used: block: the table is not inside one piece of the image
+base k_past       1 tt: block rule, node 3: blocks of 2^4, 375 of them, 6000 entries, 3 planes
+base k_past       1 tt: block rule, node 5: blocks of 2^4, 375 of them, 6000 entries, 3 planes
+base k_past       1 tt: block rule, node 7: blocks of 2^4, 375 of them, 6000 entries, 3 planes
+head k_mixed       1 369388 tt: runs: start, 3 stretches
+head k_mixed       1 tt: block rule used by [16]
+head k_mixed       1 tt: block rule used by [1816]
+head k_mixed       2 tt: block rule used by [8]
+head k_mixed       1 tt: block rule, node 3: blocks of 2^8, 24 of them, 6144 entries, 3 planes
+head k_mixed       2 tt: block rule, node 5: blocks of 2^8, 24 of them, 6144 entries, 3 planes
+head k_mixed       1 tt: block rule, node 7: blocks of 2^8, 24 of them, 6144 entries, 3 planes
+head k_mixed       1 tt: runs: not in order
+base k_mixed       2 tt: block rule not used: block: the table is not inside one piece of the image
+base k_mixed       1 tt: block rule, node 3: blocks of 2^4, 375 of them, 6000 entries, 3 planes
+base k_mixed       1 tt: block rule, node 5: blocks of 2^4, 375 of them, 6000 entries, 3 planes
+base k_mixed       1 tt: block rule, node 7: blocks of 2^4, 375 of them, 6000 entries, 3 planes
+head k_255       1 tt: block rule used by [1546]
+head k_255       2 tt: block rule used by [8]
+head k_255       1 tt: block rule, node 3: blocks of 2^8, 24 of them, 6144 entries, 3 planes
+head k_255       1 tt: block rule, node 5: blocks of 2^8, 24 of them, 6144 entries, 3 planes
+head k_255       1 tt: block rule, node 7: blocks of 2^8, 24 of them, 6144 entries, 3 planes
+base k_255       2 tt: block rule not used: block: the table is not inside one piece of the image
+base k_255       1 tt: block rule, node 3: blocks of 2^4, 375 of them, 6000 entries, 3 planes
+base k_255       1 tt: block rule, node 5: blocks of 2^4, 375 of them, 6000 entries, 3 planes
+base k_255       1 tt: block rule, node 7: blocks of 2^4, 375 of them, 6000 entries, 3 planes
+head k_256       1 409465 tt: runs: start, 2 stretches
+head k_256       1 409493 tt: runs: checked
+head k_256       1 tt: block rule used by [16]
+head k_256       2 tt: block rule used by [8]
+head k_256       1 tt: block rule, node 3: blocks of 2^8, 24 of them, 6144 entries, 3 planes
+head k_256       1 tt: block rule, node 5: blocks of 2^8, 24 of them, 6144 entries, 3 planes
+head k_256       1 tt: block rule, node 7: blocks of 2^8, 24 of them, 6144 entries, 3 planes
+base k_256       2 tt: block rule not used: block: the table is not inside one piece of the image
+base k_256       1 tt: block rule, node 3: blocks of 2^4, 375 of them, 6000 entries, 3 planes
+base k_256       1 tt: block rule, node 5: blocks of 2^4, 375 of them, 6000 entries, 3 planes
+base k_256       1 tt: block rule, node 7: blocks of 2^4, 375 of them, 6000 entries, 3 planes
+base k_parts255       1 tt: block rule not used: block: the table is not inside one piece of the image
+base k_parts255       1 tt: block rule, node 3: blocks of 2^4, 375 of them, 6000 entries, 3 planes
+base k_parts255       1 tt: block rule, node 5: blocks of 2^1, 3000 of them, 6000 entries, 3 planes
+base k_parts255       1 tt: block rule, node 7: blocks of 2^4, 375 of them, 6000 entries, 3 planes
+head k_parts255       1 tt: block rule used by [1570]
+head k_parts255       2 tt: block rule used by [8]
+head k_parts255       1 tt: block rule, node 3: blocks of 2^8, 24 of them, 6144 entries, 3 planes
+head k_parts255       1 tt: block rule, node 5: blocks of 2^1, 3000 of them, 6000 entries, 3 planes
+head k_parts255       1 tt: block rule, node 7: blocks of 2^8, 24 of them, 6144 entries, 3 planes
+base k_parts256       1 tt: block rule not used: block: the table is not inside one piece of the image
+base k_parts256       1 tt: block rule, node 3: blocks of 2^4, 375 of them, 6000 entries, 3 planes
+base k_parts256       1 tt: block rule, node 5: blocks of 2^1, 3000 of them, 6000 entries, 3 planes
+base k_parts256       1 tt: block rule, node 7: blocks of 2^4, 375 of them, 6000 entries, 3 planes
+head k_parts256       1 tt: block rule used by [1576]
+head k_parts256       1 tt: block rule used by [16]
+head k_parts256       2 tt: block rule used by [8]
+head k_parts256       1 tt: block rule, node 3: blocks of 2^8, 24 of them, 6144 entries, 3 planes
+head k_parts256       2 tt: block rule, node 5: blocks of 2^1, 3000 of them, 6000 entries, 3 planes
+head k_parts256       1 tt: block rule, node 7: blocks of 2^8, 24 of them, 6144 entries, 3 planes
+head k_parts256       1 tt: runs: the argument is not the input
+head k_700       1 tt: block rule used by [18]
+head k_700       1 tt: block rule used by [4218]
+head k_700       2 tt: block rule used by [8]
+head k_700       1 tt: block rule, node 3: blocks of 2^8, 24 of them, 6144 entries, 3 planes
+head k_700       2 tt: block rule, node 5: blocks of 2^8, 24 of them, 6144 entries, 3 planes
+head k_700       1 tt: block rule, node 7: blocks of 2^8, 24 of them, 6144 entries, 3 planes
+head k_700       1 tt: runs: the argument is not the input
+base k_member       2 tt: block rule not used: block: the table is not inside one piece of the image
+base k_member       1 tt: block rule, node 3: blocks of 2^3, 625 of them, 5000 entries, 2 planes
+base k_member       1 tt: block rule, node 5: blocks of 2^3, 625 of them, 5000 entries, 2 planes
+base k_member       1 tt: block rule, node 7: blocks of 2^3, 625 of them, 5000 entries, 2 planes
+base k_700       2 tt: block rule not used: block: the table is not inside one piece of the image
+base k_700       1 tt: block rule, node 3: blocks of 2^4, 375 of them, 6000 entries, 3 planes
+base k_700       1 tt: block rule, node 5: blocks of 2^4, 375 of them, 6000 entries, 3 planes
+base k_700       1 tt: block rule, node 7: blocks of 2^4, 375 of them, 6000 entries, 3 planes
+base k_plain       2 path end, table route false: not solved: case refine_3 b : Word E : CortexM.Prove.Env r : Reg → Word f : Flags fS : Nat → Byte hb : (BitVec.toNat b + 8192) % 8 = 0 x0 : BitVec 32 hE : E.Ok image [(b, 8192)] hbd : Bit
+base k_plain       1 path end, table route true: no goal about a long table
+head k_member       1 tt: block rule used by [2120]
+head k_member       2 tt: block rule used by [8]
+head k_member       1 tt: block rule, node 3: blocks of 2^8, 20 of them, 5120 entries, 2 planes
+head k_member       1 tt: block rule, node 5: blocks of 2^8, 20 of them, 5120 entries, 2 planes
+head k_member       1 tt: block rule, node 7: blocks of 2^8, 20 of them, 5120 entries, 2 planes
+head k_plain       1 path end, table route false: not solved: case refine_3 b : Word E : CortexM.Prove.Env r : Reg → Word f : Flags fS : Nat → Byte hb : (BitVec.toNat b + 8192) % 8 = 0 x0 : BitVec 32 hE : E.Ok image [(b, 8192)] hbd : Bit
+head k_plain       2 path end, table route true: no goal about a long table
+base k_paths       9 tt: block rule not used: block: the table is not inside one piece of the image
+base k_paths       1 tt: block rule, node 11: blocks of 2^3, 375 of them, 3000 entries, 4 planes
+base k_paths       1 tt: block rule, node 11: blocks of 2^3, 375 of them, 3000 entries, 5 planes
+base k_paths       1 tt: block rule, node 11: blocks of 2^3, 375 of them, 3000 entries, 6 planes
+base k_paths       1 tt: block rule, node 13: blocks of 2^3, 375 of them, 3000 entries, 3 planes
+base k_paths       1 tt: block rule, node 3: blocks of 2^3, 375 of them, 3000 entries, 3 planes
+base k_paths       1 tt: block rule, node 6: blocks of 2^3, 375 of them, 3000 entries, 3 planes
+base k_paths       1 tt: block rule, node 7: blocks of 2^3, 375 of them, 3000 entries, 3 planes
+base k_paths       1 tt: block rule, node 7: blocks of 2^3, 375 of them, 3000 entries, 4 planes
+base k_paths       1 tt: block rule, node 7: blocks of 2^3, 375 of them, 3000 entries, 5 planes
+base k_paths       1 tt: block rule, node 7: blocks of 2^3, 375 of them, 3000 entries, 6 planes
+base k_paths       1 tt: block rule, node 8: blocks of 2^3, 375 of them, 3000 entries, 3 planes
+base k_paths       1 tt: block rule, node 9: blocks of 2^3, 375 of them, 3000 entries, 4 planes
+base k_paths       1 tt: block rule, node 9: blocks of 2^3, 375 of them, 3000 entries, 5 planes
+head k_paths       1 bounds: numbers of the contract [0]
+head k_paths       2 cut: no value of a table equals a number of the contract
+head k_paths       6 tt: block rule used by [12]
+head k_paths       2 tt: block rule used by [14]
+head k_paths       1 tt: block rule used by [1841]
+head k_paths       3 tt: block rule used by [1842]
+head k_paths       1 tt: block rule used by [42]
+head k_paths       3 tt: block rule used by [43]
+head k_paths       2 tt: block rule used by [8]
+head k_paths       1 tt: block rule, node 11: blocks of 2^8, 12 of them, 3072 entries, 4 planes
+head k_paths       1 tt: block rule, node 11: blocks of 2^8, 12 of them, 3072 entries, 5 planes
+head k_paths       1 tt: block rule, node 11: blocks of 2^8, 12 of them, 3072 entries, 6 planes
+head k_paths       1 tt: block rule, node 13: blocks of 2^8, 12 of them, 3072 entries, 3 planes
+head k_paths       1 tt: block rule, node 3: blocks of 2^8, 12 of them, 3072 entries, 3 planes
+head g_twice       1 594321 tt: runs: start, 3 stretches
+head g_twice       1 594339 tt: runs: checked
+head g_twice       1 tt: block rule used by [16]
+head g_twice       2 tt: block rule used by [8]
+head g_twice       1 tt: block rule, node 3: blocks of 2^8, 24 of them, 6144 entries, 3 planes
+head g_twice       1 tt: block rule, node 5: blocks of 2^8, 24 of them, 6144 entries, 3 planes
+head g_twice       1 tt: block rule, node 7: blocks of 2^8, 24 of them, 6144 entries, 3 planes
+base g_twice       2 tt: block rule not used: block: the table is not inside one piece of the image
+base g_twice       1 tt: block rule, node 3: blocks of 2^4, 375 of them, 6000 entries, 3 planes
+base g_twice       1 tt: block rule, node 5: blocks of 2^4, 375 of them, 6000 entries, 3 planes
+base g_twice       1 tt: block rule, node 7: blocks of 2^4, 375 of them, 6000 entries, 3 planes
+base g_stride       1 path end, table route false: not solved: case refine_3 b : Word E : CortexM.Prove.Env r : Reg → Word f : Flags fS : Nat → Byte hb : (BitVec.toNat b + 8192) % 8 = 0 x0 : BitVec 32 hE : E.Ok image [(b, 8192)] hbd : Bit
+base g_stride       1 path end, table route true: not solved: case refine_3 b : Word E : CortexM.Prove.Env r : Reg → Word f : Flags fS : Nat → Byte hb : (BitVec.toNat b + 8192) % 8 = 0 x0 : BitVec 32 hE : E.Ok image [(b, 8192)] hbd : BitV
+base g_stride       1 tt: block rule not used: block: the table is not inside one piece of the image
+base g_stride       1 tt: block rule, node 13: blocks of 2^3, 375 of them, 3000 entries, 4 planes
+base g_stride       1 tt: block rule, node 17: blocks of 2^3, 375 of them, 3000 entries, 4 planes
+head g_stride       1 path end, table route false: not solved: case refine_3 b : Word E : CortexM.Prove.Env r : Reg → Word f : Flags fS : Nat → Byte hb : (BitVec.toNat b + 8192) % 8 = 0 x0 : BitVec 32 hE : E.Ok image [(b, 8192)] hbd : Bit
+head g_stride       1 path end, table route true: not solved: case refine_3 b : Word E : CortexM.Prove.Env r : Reg → Word f : Flags fS : Nat → Byte hb : (BitVec.toNat b + 8192) % 8 = 0 x0 : BitVec 32 hE : E.Ok image [(b, 8192)] hbd : BitV
+head g_stride       2 tt: block rule used by [18]
+head g_stride       1 tt: block rule, node 13: blocks of 2^8, 12 of them, 3072 entries, 4 planes
+head g_stride       1 tt: block rule, node 17: blocks of 2^8, 12 of them, 3072 entries, 4 planes
