@@ -1,0 +1,43 @@
+{
+ "name": "m6div-o18",
+ "tool": "cortexm2lean",
+ "tool_commit": "cf6321dacc088bc3d5f5f5142de2362659c5450f",
+ "script": "scratch/own.sh",
+ "stage": "script",
+ "args": [
+  "armv6m",
+  "-",
+  "locker_ok",
+  "octets_ok",
+  "sweets_ok"
+ ],
+ "build": true,
+ "minutes": 25,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 30.5,
+ "lines_total": 4,
+ "output_bytes_total": 787,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2411,
+ "cgroup_peak_mb": 2486,
+ "oom_kills": 0,
+ "lines_left_out": 3,
+ "lines_published": 2,
+ "files": [
+  "head-locker_ok.log",
+  "head-locker_ok.txt",
+  "head-octets_ok.log",
+  "head-octets_ok.txt",
+  "head-sweets_ok.log",
+  "head-sweets_ok.txt",
+  "own.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53081416354,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53081416354",
+ "runner_result": "success"
+}
