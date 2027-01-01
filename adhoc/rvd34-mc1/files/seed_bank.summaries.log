@@ -1,0 +1,26 @@
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/build/l3/seed_bank/out/Meetsseed_bank.lean:28:45: error: contract_arith: open
+case left.isTrue
+v0✝ v1✝ : BitVec 64
+r0✝ r1✝ : List (BitVec 8)
+p0✝ p1✝ : Nat
+s✝ : Machine.RiscV.State
+--
+⊢ x0✝ = 1
+omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  0 ≤ f ≤ 268435455
+  1 ≤ e ≤ 4294967231
+--
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/build/l3/seed_bank/out/Meetsseed_bank.lean:28:45: error: contract_arith: open
+case left.isFalse
+v0✝ v1✝ : BitVec 64
+r0✝ r1✝ : List (BitVec 8)
+p0✝ p1✝ : Nat
+s✝ : Machine.RiscV.State
+--
+⊢ x0✝ = 0
+omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  0 ≤ f ≤ 268435455
+  1 ≤ e ≤ 4294967231
+contract-run {"frame":0,"leaf_ms":1264,"loaded":[],"loop_trials":9,"loops":1,"ms":4056,"omega":939,"omega_ms":2033,"paths":2,"spared":0,"steps":10816,"tables":0,"written":[]}
