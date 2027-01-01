@@ -1,0 +1,36 @@
+{
+ "name": "rcm30-wrap-armv6m",
+ "tool": "cortexm2lean",
+ "tool_commit": "395f3561cc6b9766454a76eed03ad6f1daf66aee",
+ "script": "scratch/rcm30/run.sh",
+ "stage": "script",
+ "args": [
+  "armv6m",
+  "base,head",
+  "g_wrap,w_wrap2,w_step"
+ ],
+ "build": true,
+ "minutes": 30,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 356.2,
+ "lines_total": 8,
+ "output_bytes_total": 680,
+ "memory_limit_mb": 6144,
+ "peak_mb": 3315,
+ "cgroup_peak_mb": 3986,
+ "oom_kills": 0,
+ "lines_left_out": 4,
+ "lines_published": 6,
+ "files": [
+  "rows.txt",
+  "trace.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53063788373,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53063788373",
+ "runner_result": "success"
+}

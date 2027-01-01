@@ -1,0 +1,7 @@
+model name	: AMD EPYC 7763 64-Core Processor
+head armv6m g_wrap unconditional seconds 8.0 peak 1648 cause None axioms Classical.choice,Quot.sound,propext
+base armv6m w_wrap2 inconclusive seconds 4.7 peak 1565 cause load from a table at an unknown index axioms 
+head armv6m w_wrap2 inconclusive seconds 3.6 peak 1565 cause load from a table at an unknown index axioms 
+base armv6m g_wrap unconditional seconds 12.8 peak 1701 cause None axioms Classical.choice,Quot.sound,propext
+base armv6m w_step inconclusive seconds 285.7 peak 1646 cause time limit axioms 
+head armv6m w_step inconclusive seconds 285.7 peak 1652 cause time limit axioms 

@@ -1,0 +1,30 @@
+head g_wrap       1 234522 tt: runs: start, 3 stretches
+head g_wrap       1 234555 tt: runs: checked
+head g_wrap       2 tt: block rule used by [18]
+head g_wrap       1 tt: block rule used by [26]
+head g_wrap       1 tt: block rule, node 13: blocks of 2^8, 12 of them, 3072 entries, 4 planes
+head g_wrap       1 tt: block rule, node 15: blocks of 2^8, 12 of them, 3072 entries, 4 planes
+head g_wrap       1 tt: block rule, node 17: blocks of 2^8, 12 of them, 3072 entries, 4 planes
+head w_wrap2       1 stride 4 from 0
+base g_wrap       2 tt: block rule not used: block: the table is not inside one piece of the image
+base g_wrap       1 tt: block rule, node 13: blocks of 2^3, 375 of them, 3000 entries, 4 planes
+base g_wrap       1 tt: block rule, node 15: blocks of 2^3, 375 of them, 3000 entries, 4 planes
+base g_wrap       1 tt: block rule, node 17: blocks of 2^3, 375 of them, 3000 entries, 4 planes
+base w_step       2 tt: block rule not used: block: the table is not inside one piece of the image
+base w_step       1 tt: block rule, node 13: blocks of 2^3, 375 of them, 3000 entries, 4 planes
+base w_step       1 tt: block rule, node 15: blocks of 2^3, 375 of them, 3000 entries, 4 planes
+base w_step       1 tt: block rule, node 17: blocks of 2^3, 375 of them, 3000 entries, 4 planes
+head w_step       1 262078 tt: runs: start, 3 stretches
+head w_step       1 262117 tt: runs: checked
+head w_step       1 262953 tt: runs: start, 3 stretches
+head w_step       1 262992 tt: runs: checked
+head w_step       1 263876 tt: runs: start, 3 stretches
+head w_step       1 263912 tt: runs: checked
+head w_step       2 cut: the values are not equal
+head w_step       2 tt: block rule used by [18]
+head w_step       1 tt: block rule used by [19, 21]
+head w_step       1 tt: block rule used by [23, 25]
+head w_step       1 tt: block rule used by [26]
+head w_step       2 tt: block rule, node 12: blocks of 2^8, 12 of them, 3072 entries, 4 planes
+head w_step       1 tt: block rule, node 13: blocks of 2^8, 12 of them, 3072 entries, 4 planes
+head w_step       1 tt: block rule, node 15: blocks of 2^8, 12 of them, 3072 entries, 4 planes
