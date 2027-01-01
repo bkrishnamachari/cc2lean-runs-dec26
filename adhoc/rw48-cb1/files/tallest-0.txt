@@ -1,0 +1,229 @@
+proved P_tallest: 2 cases, 2109 ms before the kernel is done
+assumes the start values of globals [], data segments: false
+steps [(bounds, (1, 0)), (kernel case, (1, 8)), (absurdQ, (1, 0)), (commit, (1, 7)), (splitGoal, (8, 1583)), (condNorm, (8, 10)), (allExcluded, (1, 0)), (facts, (2, 1)), (simpTarget, (8, 30)), (leaf, (8, 1760)), (hyps, (12, 104)), (exfalso, (8, 37)), (finish, (1, 1787)), (kernel run, (1, 0)), (normalize, (8, 31)), (simpHyps, (8, 62)), (lastAbsurd, (1, 8)), (search, (1, 1))]
+note enum: 4 bytes, [3, 2, 2, 3] parts, 4294967296 cases
+note no enum y✝².toNat < 100 →
+  y✝.toNat < 100 →
+    y.toNat < 100 →
+      y✝¹.toNat % 256 % 4294967296 < y✝².toNat % 256 % 4294967296 →
+        y✝.toNat % 256 % 4294967296 < y✝².toNat % 256 % 4294967296 →
+          y.toNat % 256 % 4294967296 < y✝².toNat % 256 % 4294967296 →
+            y✝².toNat % 256 % 4294967296 % 18446744073709551616 =
+              Nat.instMax.1 y✝².toNat (Nat.instMax.1 y✝¹.toNat (Nat.instMax.1 y✝.toNat (Nat.instMax.1 y.toNat 0)))
+note open:y✝² y✝¹ y✝ y : BitVec 8
+h✝¹ : y✝².toNat < 100
+h✝ : y✝.toNat < 100
+h : y.toNat < 100
+hpc✝¹ : y✝¹.toNat < y✝².toNat
+hpc✝ : y✝.toNat < y✝².toNat
+hpc : y.toNat < y✝².toNat
+⊢ y✝².toNat = Nat.instMax.1 y✝².toNat (Nat.instMax.1 y✝¹.toNat (Nat.instMax.1 y✝.toNat (Nat.instMax.1 y.toNat 0)))
+note general open: ∀ (y y_1 y_2 y_3 : BitVec 8),
+  y.toNat < 100 →
+    y_2.toNat < 100 →
+      y_3.toNat < 100 →
+        y_1.toNat % 256 % 4294967296 < y.toNat % 256 % 4294967296 →
+          y_2.toNat % 256 % 4294967296 < y.toNat % 256 % 4294967296 →
+            y_3.toNat % 256 % 4294967296 < y.toNat % 256 % 4294967296 →
+              y.toNat % 256 % 4294967296 % 18446744073709551616 =
+                Nat.instMax.1 y.toNat (Nat.instMax.1 y_1.toNat (Nat.instMax.1 y_2.toNat (Nat.instMax.1 y_3.toNat 0)))
+note slow 218 ms true: ⊢ (w✝ 0).toNat % 256 % 4294967296 % 18446744073709551616 = tallest.top (Wasm2Lean.Contract.ofF w✝ 4 0)
+note time splitGoal 219 ms
+note time leaf 245 ms
+note enum: 4 bytes, [4, 2, 2, 2] parts, 4294967296 cases
+note no enum y✝¹.toNat < 100 →
+  y.toNat < 100 →
+    y✝².toNat < 100 →
+      y✝.toNat % 256 % 4294967296 < y✝¹.toNat % 256 % 4294967296 →
+        y.toNat % 256 % 4294967296 < y✝¹.toNat % 256 % 4294967296 →
+          y✝¹.toNat % 256 % 4294967296 ≤ y✝².toNat % 256 % 4294967296 →
+            y✝².toNat % 256 % 4294967296 % 18446744073709551616 =
+              Nat.instMax.1 y✝¹.toNat (Nat.instMax.1 y✝.toNat (Nat.instMax.1 y.toNat (Nat.instMax.1 y✝².toNat 0)))
+note open:y✝² y✝¹ y✝ y : BitVec 8
+h✝¹ : y✝¹.toNat < 100
+h✝ : y.toNat < 100
+h : y✝².toNat < 100
+hpc✝¹ : y✝.toNat < y✝¹.toNat
+hpc✝ : y.toNat < y✝¹.toNat
+hpc : y✝¹.toNat ≤ y✝².toNat
+⊢ y✝².toNat = Nat.instMax.1 y✝¹.toNat (Nat.instMax.1 y✝.toNat (Nat.instMax.1 y.toNat (Nat.instMax.1 y✝².toNat 0)))
+note general open: ∀ (y y_1 y_2 y_3 : BitVec 8),
+  y_1.toNat < 100 →
+    y_3.toNat < 100 →
+      y.toNat < 100 →
+        y_2.toNat % 256 % 4294967296 < y_1.toNat % 256 % 4294967296 →
+          y_3.toNat % 256 % 4294967296 < y_1.toNat % 256 % 4294967296 →
+            y_1.toNat % 256 % 4294967296 ≤ y.toNat % 256 % 4294967296 →
+              y.toNat % 256 % 4294967296 % 18446744073709551616 =
+                Nat.instMax.1 y_1.toNat (Nat.instMax.1 y_2.toNat (Nat.instMax.1 y_3.toNat (Nat.instMax.1 y.toNat 0)))
+note time splitGoal 196 ms
+note time leaf 217 ms
+note enum: 4 bytes, [3, 2, 2, 3] parts, 4294967296 cases
+note no enum y✝¹.toNat < 100 →
+  y✝².toNat < 100 →
+    y.toNat < 100 →
+      y✝.toNat % 256 % 4294967296 < y✝¹.toNat % 256 % 4294967296 →
+        y✝¹.toNat % 256 % 4294967296 ≤ y✝².toNat % 256 % 4294967296 →
+          y.toNat % 256 % 4294967296 < y✝².toNat % 256 % 4294967296 →
+            y✝².toNat % 256 % 4294967296 % 18446744073709551616 =
+              Nat.instMax.1 y✝¹.toNat (Nat.instMax.1 y✝.toNat (Nat.instMax.1 y✝².toNat (Nat.instMax.1 y.toNat 0)))
+note open:y✝² y✝¹ y✝ y : BitVec 8
+h✝¹ : y✝¹.toNat < 100
+h✝ : y✝².toNat < 100
+h : y.toNat < 100
+hpc✝¹ : y✝.toNat < y✝¹.toNat
+hpc✝ : y✝¹.toNat ≤ y✝².toNat
+hpc : y.toNat < y✝².toNat
+⊢ y✝².toNat = Nat.instMax.1 y✝¹.toNat (Nat.instMax.1 y✝.toNat (Nat.instMax.1 y✝².toNat (Nat.instMax.1 y.toNat 0)))
+note general open: ∀ (y y_1 y_2 y_3 : BitVec 8),
+  y_1.toNat < 100 →
+    y.toNat < 100 →
+      y_3.toNat < 100 →
+        y_2.toNat % 256 % 4294967296 < y_1.toNat % 256 % 4294967296 →
+          y_1.toNat % 256 % 4294967296 ≤ y.toNat % 256 % 4294967296 →
+            y_3.toNat % 256 % 4294967296 < y.toNat % 256 % 4294967296 →
+              y.toNat % 256 % 4294967296 % 18446744073709551616 =
+                Nat.instMax.1 y_1.toNat (Nat.instMax.1 y_2.toNat (Nat.instMax.1 y.toNat (Nat.instMax.1 y_3.toNat 0)))
+note time splitGoal 196 ms
+note time leaf 217 ms
+note enum: 4 bytes, [4, 2, 2, 2] parts, 4294967296 cases
+note no enum y✝¹.toNat < 100 →
+  y.toNat < 100 →
+    y✝².toNat < 100 →
+      y✝.toNat % 256 % 4294967296 < y✝¹.toNat % 256 % 4294967296 →
+        y✝¹.toNat % 256 % 4294967296 ≤ y.toNat % 256 % 4294967296 →
+          y.toNat % 256 % 4294967296 ≤ y✝².toNat % 256 % 4294967296 →
+            y✝².toNat % 256 % 4294967296 % 18446744073709551616 =
+              Nat.instMax.1 y✝¹.toNat (Nat.instMax.1 y✝.toNat (Nat.instMax.1 y.toNat (Nat.instMax.1 y✝².toNat 0)))
+note open:y✝² y✝¹ y✝ y : BitVec 8
+h✝¹ : y✝¹.toNat < 100
+h✝ : y.toNat < 100
+h : y✝².toNat < 100
+hpc✝¹ : y✝.toNat < y✝¹.toNat
+hpc✝ : y✝¹.toNat ≤ y.toNat
+hpc : y.toNat ≤ y✝².toNat
+⊢ y✝².toNat = Nat.instMax.1 y✝¹.toNat (Nat.instMax.1 y✝.toNat (Nat.instMax.1 y.toNat (Nat.instMax.1 y✝².toNat 0)))
+note general open: ∀ (y y_1 y_2 y_3 : BitVec 8),
+  y_1.toNat < 100 →
+    y_3.toNat < 100 →
+      y.toNat < 100 →
+        y_2.toNat % 256 % 4294967296 < y_1.toNat % 256 % 4294967296 →
+          y_1.toNat % 256 % 4294967296 ≤ y_3.toNat % 256 % 4294967296 →
+            y_3.toNat % 256 % 4294967296 ≤ y.toNat % 256 % 4294967296 →
+              y.toNat % 256 % 4294967296 % 18446744073709551616 =
+                Nat.instMax.1 y_1.toNat (Nat.instMax.1 y_2.toNat (Nat.instMax.1 y_3.toNat (Nat.instMax.1 y.toNat 0)))
+note time splitGoal 196 ms
+note time leaf 217 ms
+note enum: 4 bytes, [3, 2, 2, 3] parts, 4294967296 cases
+note no enum y✝¹.toNat < 100 →
+  y✝.toNat < 100 →
+    y.toNat < 100 →
+      y✝¹.toNat % 256 % 4294967296 ≤ y✝².toNat % 256 % 4294967296 →
+        y✝.toNat % 256 % 4294967296 < y✝².toNat % 256 % 4294967296 →
+          y.toNat % 256 % 4294967296 < y✝².toNat % 256 % 4294967296 →
+            y✝².toNat % 256 % 4294967296 % 18446744073709551616 =
+              Nat.instMax.1 y✝¹.toNat (Nat.instMax.1 y✝².toNat (Nat.instMax.1 y✝.toNat (Nat.instMax.1 y.toNat 0)))
+note open:y✝² y✝¹ y✝ y : BitVec 8
+h✝¹ : y✝¹.toNat < 100
+h✝ : y✝.toNat < 100
+h : y.toNat < 100
+hpc✝¹ : y✝¹.toNat ≤ y✝².toNat
+hpc✝ : y✝.toNat < y✝².toNat
+hpc : y.toNat < y✝².toNat
+⊢ y✝².toNat = Nat.instMax.1 y✝¹.toNat (Nat.instMax.1 y✝².toNat (Nat.instMax.1 y✝.toNat (Nat.instMax.1 y.toNat 0)))
+note general open: ∀ (y y_1 y_2 y_3 : BitVec 8),
+  y_1.toNat < 100 →
+    y_2.toNat < 100 →
+      y_3.toNat < 100 →
+        y_1.toNat % 256 % 4294967296 ≤ y.toNat % 256 % 4294967296 →
+          y_2.toNat % 256 % 4294967296 < y.toNat % 256 % 4294967296 →
+            y_3.toNat % 256 % 4294967296 < y.toNat % 256 % 4294967296 →
+              y.toNat % 256 % 4294967296 % 18446744073709551616 =
+                Nat.instMax.1 y_1.toNat (Nat.instMax.1 y.toNat (Nat.instMax.1 y_2.toNat (Nat.instMax.1 y_3.toNat 0)))
+note time splitGoal 194 ms
+note time leaf 216 ms
+note enum: 4 bytes, [4, 2, 2, 2] parts, 4294967296 cases
+note no enum y✝¹.toNat < 100 →
+  y.toNat < 100 →
+    y✝².toNat < 100 →
+      y✝¹.toNat % 256 % 4294967296 ≤ y✝.toNat % 256 % 4294967296 →
+        y.toNat % 256 % 4294967296 < y✝.toNat % 256 % 4294967296 →
+          y✝.toNat % 256 % 4294967296 ≤ y✝².toNat % 256 % 4294967296 →
+            y✝².toNat % 256 % 4294967296 % 18446744073709551616 =
+              Nat.instMax.1 y✝¹.toNat (Nat.instMax.1 y✝.toNat (Nat.instMax.1 y.toNat (Nat.instMax.1 y✝².toNat 0)))
+note open:y✝² y✝¹ y✝ y : BitVec 8
+h✝¹ : y✝¹.toNat < 100
+h✝ : y.toNat < 100
+h : y✝².toNat < 100
+hpc✝¹ : y✝¹.toNat ≤ y✝.toNat
+hpc✝ : y.toNat < y✝.toNat
+hpc : y✝.toNat ≤ y✝².toNat
+⊢ y✝².toNat = Nat.instMax.1 y✝¹.toNat (Nat.instMax.1 y✝.toNat (Nat.instMax.1 y.toNat (Nat.instMax.1 y✝².toNat 0)))
+note general open: ∀ (y y_1 y_2 y_3 : BitVec 8),
+  y_1.toNat < 100 →
+    y_3.toNat < 100 →
+      y.toNat < 100 →
+        y_1.toNat % 256 % 4294967296 ≤ y_2.toNat % 256 % 4294967296 →
+          y_3.toNat % 256 % 4294967296 < y_2.toNat % 256 % 4294967296 →
+            y_2.toNat % 256 % 4294967296 ≤ y.toNat % 256 % 4294967296 →
+              y.toNat % 256 % 4294967296 % 18446744073709551616 =
+                Nat.instMax.1 y_1.toNat (Nat.instMax.1 y_2.toNat (Nat.instMax.1 y_3.toNat (Nat.instMax.1 y.toNat 0)))
+note time splitGoal 198 ms
+note time leaf 221 ms
+note enum: 4 bytes, [3, 2, 2, 3] parts, 4294967296 cases
+note no enum y✝¹.toNat < 100 →
+  y✝².toNat < 100 →
+    y.toNat < 100 →
+      y✝¹.toNat % 256 % 4294967296 ≤ y✝.toNat % 256 % 4294967296 →
+        y✝.toNat % 256 % 4294967296 ≤ y✝².toNat % 256 % 4294967296 →
+          y.toNat % 256 % 4294967296 < y✝².toNat % 256 % 4294967296 →
+            y✝².toNat % 256 % 4294967296 % 18446744073709551616 =
+              Nat.instMax.1 y✝¹.toNat (Nat.instMax.1 y✝.toNat (Nat.instMax.1 y✝².toNat (Nat.instMax.1 y.toNat 0)))
+note open:y✝² y✝¹ y✝ y : BitVec 8
+h✝¹ : y✝¹.toNat < 100
+h✝ : y✝².toNat < 100
+h : y.toNat < 100
+hpc✝¹ : y✝¹.toNat ≤ y✝.toNat
+hpc✝ : y✝.toNat ≤ y✝².toNat
+hpc : y.toNat < y✝².toNat
+⊢ y✝².toNat = Nat.instMax.1 y✝¹.toNat (Nat.instMax.1 y✝.toNat (Nat.instMax.1 y✝².toNat (Nat.instMax.1 y.toNat 0)))
+note general open: ∀ (y y_1 y_2 y_3 : BitVec 8),
+  y_1.toNat < 100 →
+    y.toNat < 100 →
+      y_3.toNat < 100 →
+        y_1.toNat % 256 % 4294967296 ≤ y_2.toNat % 256 % 4294967296 →
+          y_2.toNat % 256 % 4294967296 ≤ y.toNat % 256 % 4294967296 →
+            y_3.toNat % 256 % 4294967296 < y.toNat % 256 % 4294967296 →
+              y.toNat % 256 % 4294967296 % 18446744073709551616 =
+                Nat.instMax.1 y_1.toNat (Nat.instMax.1 y_2.toNat (Nat.instMax.1 y.toNat (Nat.instMax.1 y_3.toNat 0)))
+note time splitGoal 193 ms
+note time leaf 215 ms
+note enum: 4 bytes, [4, 2, 2, 2] parts, 4294967296 cases
+note no enum y✝¹.toNat < 100 →
+  y.toNat < 100 →
+    y✝².toNat < 100 →
+      y✝¹.toNat % 256 % 4294967296 ≤ y✝.toNat % 256 % 4294967296 →
+        y✝.toNat % 256 % 4294967296 ≤ y.toNat % 256 % 4294967296 →
+          y.toNat % 256 % 4294967296 ≤ y✝².toNat % 256 % 4294967296 →
+            y✝².toNat % 256 % 4294967296 % 18446744073709551616 =
+              Nat.instMax.1 y✝¹.toNat (Nat.instMax.1 y✝.toNat (Nat.instMax.1 y.toNat (Nat.instMax.1 y✝².toNat 0)))
+note open:y✝² y✝¹ y✝ y : BitVec 8
+h✝¹ : y✝¹.toNat < 100
+h✝ : y.toNat < 100
+h : y✝².toNat < 100
+hpc✝¹ : y✝¹.toNat ≤ y✝.toNat
+hpc✝ : y✝.toNat ≤ y.toNat
+hpc : y.toNat ≤ y✝².toNat
+⊢ y✝².toNat = Nat.instMax.1 y✝¹.toNat (Nat.instMax.1 y✝.toNat (Nat.instMax.1 y.toNat (Nat.instMax.1 y✝².toNat 0)))
+note general open: ∀ (y y_1 y_2 y_3 : BitVec 8),
+  y_1.toNat < 100 →
+    y_3.toNat < 100 →
+      y.toNat < 100 →
+        y_1.toNat % 256 % 4294967296 ≤ y_2.toNat % 256 % 4294967296 →
+          y_2.toNat % 256 % 4294967296 ≤ y_3.toNat % 256 % 4294967296 →
+            y_3.toNat % 256 % 4294967296 ≤ y.toNat % 256 % 4294967296 →
+              y.toNat % 256 % 4294967296 % 18446744073709551616 =
+                Nat.instMax.1 y_1.toNat (Nat.instMax.1 y_2.toNat (Nat.instMax.1 y_3.toNat (Nat.instMax.1 y.toNat 0)))
+note time splitGoal 191 ms
+note time leaf 212 ms
+note time finish 1787 ms
