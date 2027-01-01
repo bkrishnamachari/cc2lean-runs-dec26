@@ -1,0 +1,34 @@
+{
+ "name": "cmd34-all1-base",
+ "tool": "cortexm2lean",
+ "tool_commit": "cfa020041a12cfebe27c3a8cffcfe4923243190c",
+ "script": "scratch/all/run.sh",
+ "stage": "script",
+ "args": [
+  "lift_trip",
+  "ctl_chess"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,2",
+ "cpu": "Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 583.8,
+ "lines_total": 5,
+ "output_bytes_total": 335,
+ "memory_limit_mb": 6144,
+ "peak_mb": 443,
+ "cgroup_peak_mb": 621,
+ "oom_kills": 0,
+ "lines_left_out": 5,
+ "lines_published": 1,
+ "files": [
+  "all.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53083038272,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53083038272",
+ "runner_result": "success"
+}
