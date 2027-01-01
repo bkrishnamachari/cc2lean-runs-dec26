@@ -1,0 +1,83 @@
+=== rec_spread_bytes
+loops: 0 summaries, 9 trial runs, at most 11 open conditions at one branch of a path
+the run with loop summaries started after 4089 ms
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; unconditional; -; Classical.choice, Quot.sound, propext
+callable; no data; -; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 11.8, "peak_mb": 1740, "callable": true, "check_seconds": 3.7, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "084131db2998cb7ca06767560b856fbe5faa8c4ee28636dae43cf8e73f2971c2", "bytes_checked": 72, "prover_sha256": "3cdfa83983b2143f4a10976f2a84f8559d0b4072c44670d5e030bf503404aa7c", "prover_commit": "801d946eb401d3ebfcd58c6106afaa7a570436ff", "runner_sha256": "a9fb11cdda9737b4c50251e6ae6a65795b507e0211c3b9ba87f902459ea31f28", "runner_commit": "b0bf45b351253aa762dbd73ca88d99527292d737", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/rec_spread_bytes/Proof/Image_callable.lean
+=== rec_tier_small
+loops: 0 summaries, 0 trial runs, at most 1 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; unconditional; -; Classical.choice, Quot.sound, propext
+callable; no data; -; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 12.3, "peak_mb": 1649, "callable": true, "check_seconds": 9.6, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "06751c8dbc5d9302b6db0e0a93ff9f824de823b669ce12a6c5f30e220b31c52f", "bytes_checked": 82640, "prover_sha256": "3cdfa83983b2143f4a10976f2a84f8559d0b4072c44670d5e030bf503404aa7c", "prover_commit": "801d946eb401d3ebfcd58c6106afaa7a570436ff", "runner_sha256": "a9fb11cdda9737b4c50251e6ae6a65795b507e0211c3b9ba87f902459ea31f28", "runner_commit": "b0bf45b351253aa762dbd73ca88d99527292d737", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/rec_tier_small/Proof/Image_callable.lean
+=== rec_tier_staged
+loops: 0 summaries, 0 trial runs, at most 1 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; unconditional; -; Classical.choice, Quot.sound, propext
+callable; no data; -; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 15.5, "peak_mb": 1727, "callable": true, "check_seconds": 11.8, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "a64493738dba633611e6002b6f696327db8c35e9205124696f74e9bfade5f576", "bytes_checked": 55946, "prover_sha256": "3cdfa83983b2143f4a10976f2a84f8559d0b4072c44670d5e030bf503404aa7c", "prover_commit": "801d946eb401d3ebfcd58c6106afaa7a570436ff", "runner_sha256": "a9fb11cdda9737b4c50251e6ae6a65795b507e0211c3b9ba87f902459ea31f28", "runner_commit": "b0bf45b351253aa762dbd73ca88d99527292d737", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/rec_tier_staged/Proof/Image_callable.lean
+=== rec_layer_weight
+loops: 0 summaries, 0 trial runs, at most 1 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; unconditional; -; Classical.choice, Quot.sound, propext
+callable; no data; -; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 42.5, "peak_mb": 1930, "callable": true, "check_seconds": 28.3, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "853b84b9dcd0736d45e028c85d1cc996dd555daaeee5474a920e654549d77a6c", "bytes_checked": 100052, "prover_sha256": "3cdfa83983b2143f4a10976f2a84f8559d0b4072c44670d5e030bf503404aa7c", "prover_commit": "801d946eb401d3ebfcd58c6106afaa7a570436ff", "runner_sha256": "a9fb11cdda9737b4c50251e6ae6a65795b507e0211c3b9ba87f902459ea31f28", "runner_commit": "b0bf45b351253aa762dbd73ca88d99527292d737", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/rec_layer_weight/Proof/Image_callable.lean
+=== rec_note_bytes
+loops: 0 summaries, 7 trial runs, at most 10 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets any data; data; unconditional; -; Classical.choice, Quot.sound, propext
+callable; data; -; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 10.0, "peak_mb": 1741, "callable": true, "check_seconds": 3.8, "label": "unconditional", "claim": "meets any data", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "b953734355637bc744bdb7b9720595ccc3c51eb6fdd851470259bef9824c1705", "bytes_checked": 85, "prover_sha256": "3cdfa83983b2143f4a10976f2a84f8559d0b4072c44670d5e030bf503404aa7c", "prover_commit": "801d946eb401d3ebfcd58c6106afaa7a570436ff", "runner_sha256": "a9fb11cdda9737b4c50251e6ae6a65795b507e0211c3b9ba87f902459ea31f28", "runner_commit": "b0bf45b351253aa762dbd73ca88d99527292d737", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/rec_note_bytes/Proof/Image_callable.lean
+=== rec_wipe_front
+(<apply/5>+0xd3f) [0x7f48926172cf]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(Lean.Meta.withMVarContextImp [arity↓, private]+0x153) [0x7f488c624023]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(Lean.Meta.withMVarContextImp [boxed, arity↓, private]+0x19) [0x7f488c624109]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(_ZN4lean5curryEPvjPP11lean_object+0x1c9) [0x7f489260de49]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5ee22d) [0x7f48925ee22d]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5eceae) [0x7f48925eceae]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5ee3e5) [0x7f48925ee3e5]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5eceae) [0x7f48925eceae]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5ee3e5) [0x7f48925ee3e5]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5eceae) [0x7f48925eceae]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5ee3e5) [0x7f48925ee3e5]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5eceae) [0x7f48925eceae]
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; unconditional; -; Classical.choice, Quot.sound, propext
+callable; no data; -; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 8.2, "peak_mb": 1708, "callable": true, "check_seconds": 4.2, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "b4948bbb7b996d15b77296297b3c880cf8d62308f909f85616ee4af4454d9c44", "bytes_checked": 32, "prover_sha256": "3cdfa83983b2143f4a10976f2a84f8559d0b4072c44670d5e030bf503404aa7c", "prover_commit": "801d946eb401d3ebfcd58c6106afaa7a570436ff", "runner_sha256": "a9fb11cdda9737b4c50251e6ae6a65795b507e0211c3b9ba87f902459ea31f28", "runner_commit": "b0bf45b351253aa762dbd73ca88d99527292d737", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/rec_wipe_front/Proof/Image_callable.lean
+=== rec_relay_bytes
+loops: 2 summaries, 7 trial runs, at most 4 open conditions at one branch of a path
+the run with loop summaries started after 1770 ms
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; unconditional; -; Classical.choice, Quot.sound, propext
+callable; no data; -; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 5.9, "peak_mb": 1627, "callable": true, "check_seconds": 3.2, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "f26e6fd3e63e48c6a27af5bf3af6e8dd48082b278be3af20df83085be39fb97d", "bytes_checked": 76, "prover_sha256": "3cdfa83983b2143f4a10976f2a84f8559d0b4072c44670d5e030bf503404aa7c", "prover_commit": "801d946eb401d3ebfcd58c6106afaa7a570436ff", "runner_sha256": "a9fb11cdda9737b4c50251e6ae6a65795b507e0211c3b9ba87f902459ea31f28", "runner_commit": "b0bf45b351253aa762dbd73ca88d99527292d737", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/rec_relay_bytes/Proof/Image_callable.lean
