@@ -1,0 +1,27 @@
+{
+ "tool": "cortexm2lean",
+ "commit": "f874eecca36389005381476c048f13d52c4708b2",
+ "script": "scratch/who.sh",
+ "args": [
+  "armv7m",
+  "D01",
+  "D02",
+  "D04",
+  "D08",
+  "D10",
+  "D17",
+  "D19",
+  "D22",
+  "D23",
+  "D25",
+  "D26",
+  "D30",
+  "D31",
+  "D41",
+  "D42",
+  "D48",
+  "D49"
+ ],
+ "build": true,
+ "minutes": 45
+}
