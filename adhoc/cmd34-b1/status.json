@@ -1,0 +1,33 @@
+{
+ "name": "cmd34-b1",
+ "tool": "cortexm2lean",
+ "tool_commit": "07fca41bb8465bdd0f794dc49fbcaaaa09b1954b",
+ "script": "scratch/set5/run.sh",
+ "stage": "script",
+ "args": [
+  "none:ctl_mushroom,ctl_postbox"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 657.7,
+ "lines_total": 5,
+ "output_bytes_total": 415,
+ "memory_limit_mb": 6144,
+ "peak_mb": 396,
+ "cgroup_peak_mb": 559,
+ "oom_kills": 0,
+ "lines_left_out": 5,
+ "lines_published": 1,
+ "files": [
+  "late.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53080401534,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53080401534",
+ "runner_result": "success"
+}
