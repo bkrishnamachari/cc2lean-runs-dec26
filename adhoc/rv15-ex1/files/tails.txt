@@ -1,0 +1,149 @@
+=== tile_square
+recursive precondition and a loop: this proof has a limit
+the run by rounds is next: this proof has reached its limit
+
+loops: 0 summaries, 0 trial runs, at most 10 open conditions at one branch of a path
+proved by rounds
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; unconditional; -; Classical.choice, Quot.sound, propext
+callable; no data; -; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 52.7, "peak_mb": 1620, "rounds_seconds": 11.8, "callable": true, "check_seconds": 2.7, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "b9b214681781ee7ffa01c0dd814a57e48935a9fe4c2688dfe20a5895c7cea667", "bytes_checked": 36, "prover_sha256": "9cc81a1d585d30ed42a1df14770aca7565440b436a15fad3c1d9804e54f05662", "prover_commit": "9391d84197afa988f9357b1d9c1e09d0ad0a07b2", "runner_sha256": "69806a8689e749a0090693cd57fc4ac08c57667136053e57d13c30958790ded6", "runner_commit": "19d1dda81d64996bd1a88ef2cf66719f430f10e0", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/tile_square/Proof/Image_callable.lean
+=== scarf_rows
+recursive precondition and a loop: this proof has a limit
+the run by rounds is next: this proof has reached its limit
+
+loops: 0 summaries, 0 trial runs, at most 9 open conditions at one branch of a path
+proved by rounds
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; unconditional; -; Classical.choice, Quot.sound, propext
+callable; no data; -; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 48.5, "peak_mb": 1883, "rounds_seconds": 7.5, "callable": true, "check_seconds": 2.8, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "83ca02f9392fb61a01dec35030241b5f1dd3dd055612e178c562a52f8f20e0d5", "bytes_checked": 24, "prover_sha256": "9cc81a1d585d30ed42a1df14770aca7565440b436a15fad3c1d9804e54f05662", "prover_commit": "9391d84197afa988f9357b1d9c1e09d0ad0a07b2", "runner_sha256": "69806a8689e749a0090693cd57fc4ac08c57667136053e57d13c30958790ded6", "runner_commit": "19d1dda81d64996bd1a88ef2cf66719f430f10e0", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/scarf_rows/Proof/Image_callable.lean
+=== pond_days
+18446744073709551616 -
+                                                      (x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 / 8 +
+                                                    x1.toNat) %
+                                                  18446744073709551616 /
+                                                8 +
+                                            x1.toNat) %
+                                          18446744073709551616 /
+                                        8 +
+                                    x1.toNat) %
+                                  18446744073709551616 /
+                                8 +
+                            x1.toNat) %
+                          18446744073709551616 /
+                        8 +
+                    x1.toNat) %
+                  18446744073709551616 <
+                5000000000
+B0b0 B0b1 B0b2 B0b3 : Byte
+hE : E.Ok image [(b, 8192), (a0, 4)]
+right✝ : BitVec.toNat a0 + 4 < 2 ^ 64
+hbnd✝ : 5000000000 ≤ x0.toNat
+hbnd : (x0 + BitVec.setWidth 64 x1 - x0 >>> 3).toNat ≤ 4999999999
+h : (x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 < 5000000000
+⊢ (x0 + BitVec.setWidth 64 x1 - x0 >>> 3).toNat = (x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616
+recursive precondition and a loop: this proof has a limit
+the run by rounds is next: this proof has failed
+
+loops: 0 summaries, 0 trial runs, at most 5 open conditions at one branch of a path
+proved by rounds
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; unconditional; -; Classical.choice, Quot.sound, propext
+callable; no data; -; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 11.1, "peak_mb": 1932, "rounds_seconds": 3.9, "callable": true, "check_seconds": 2.7, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "00e695ebee17896ecce90960d2935b54604c6f3410ebf7a1abd643390ee41baf", "bytes_checked": 56, "prover_sha256": "9cc81a1d585d30ed42a1df14770aca7565440b436a15fad3c1d9804e54f05662", "prover_commit": "9391d84197afa988f9357b1d9c1e09d0ad0a07b2", "runner_sha256": "69806a8689e749a0090693cd57fc4ac08c57667136053e57d13c30958790ded6", "runner_commit": "19d1dda81d64996bd1a88ef2cf66719f430f10e0", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/pond_days/Proof/Image_callable.lean
+=== ball_drop
+recursive precondition and a loop: this proof has a limit
+the run by rounds is next: this proof has reached its limit
+
+loops: 0 summaries, 0 trial runs, at most 6 open conditions at one branch of a path
+proved by rounds
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; unconditional; -; Classical.choice, Quot.sound, propext
+callable; no data; -; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 44.1, "peak_mb": 1656, "rounds_seconds": 3.1, "callable": true, "check_seconds": 2.9, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "f9d412a88b8ab6ee00afa5151eddc62b07dff12437605fbdad3c93a8df6bbda6", "bytes_checked": 28, "prover_sha256": "9cc81a1d585d30ed42a1df14770aca7565440b436a15fad3c1d9804e54f05662", "prover_commit": "9391d84197afa988f9357b1d9c1e09d0ad0a07b2", "runner_sha256": "69806a8689e749a0090693cd57fc4ac08c57667136053e57d13c30958790ded6", "runner_commit": "19d1dda81d64996bd1a88ef2cf66719f430f10e0", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/ball_drop/Proof/Image_callable.lean
+=== echo_count
+recursive precondition and a loop: this proof has a limit
+the run by rounds is next: this proof has reached its limit
+
+loops: 0 summaries, 0 trial runs, at most 4 open conditions at one branch of a path
+proved by rounds
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; unconditional; -; Classical.choice, Quot.sound, propext
+callable; no data; -; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 28.8, "peak_mb": 3006, "rounds_seconds": 1.7, "callable": true, "check_seconds": 2.5, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "fdd35d8f1eb0c651797eb706510674f2cf3ed1aad01f3e648f73f3f480f7435e", "bytes_checked": 48, "prover_sha256": "9cc81a1d585d30ed42a1df14770aca7565440b436a15fad3c1d9804e54f05662", "prover_commit": "9391d84197afa988f9357b1d9c1e09d0ad0a07b2", "runner_sha256": "69806a8689e749a0090693cd57fc4ac08c57667136053e57d13c30958790ded6", "runner_commit": "19d1dda81d64996bd1a88ef2cf66719f430f10e0", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/echo_count/Proof/Image_callable.lean
+=== ctl_peel
+recursive precondition and a loop: this proof has a limit
+loops: 0 summaries, 2 trial runs, at most 2 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; unconditional; -; Classical.choice, Quot.sound, propext
+callable; no data; -; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 1.6, "peak_mb": 1589, "callable": true, "check_seconds": 2.5, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "83940c2c730e775818c1776225613c8a0ac50eb151c961d61c7f96ccad77ded6", "bytes_checked": 20, "prover_sha256": "9cc81a1d585d30ed42a1df14770aca7565440b436a15fad3c1d9804e54f05662", "prover_commit": "9391d84197afa988f9357b1d9c1e09d0ad0a07b2", "runner_sha256": "69806a8689e749a0090693cd57fc4ac08c57667136053e57d13c30958790ded6", "runner_commit": "19d1dda81d64996bd1a88ef2cf66719f430f10e0", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/ctl_peel/Proof/Image_callable.lean
+=== ctl_coins
+recursive precondition and a loop: this proof has a limit
+loops: 0 summaries, 3 trial runs, at most 3 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; unconditional; -; Classical.choice, Quot.sound, propext
+callable; no data; -; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 1.9, "peak_mb": 1598, "callable": true, "check_seconds": 2.5, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "ac586f1697d9175634f7af9cf526ca01d53078dc83a65bcacb70c60fc1cc1788", "bytes_checked": 20, "prover_sha256": "9cc81a1d585d30ed42a1df14770aca7565440b436a15fad3c1d9804e54f05662", "prover_commit": "9391d84197afa988f9357b1d9c1e09d0ad0a07b2", "runner_sha256": "69806a8689e749a0090693cd57fc4ac08c57667136053e57d13c30958790ded6", "runner_commit": "19d1dda81d64996bd1a88ef2cf66719f430f10e0", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/ctl_coins/Proof/Image_callable.lean
+=== low_ones
+recursive precondition and a loop: this proof has a limit
+loops: 0 summaries, 4 trial runs, at most 7 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; unconditional; -; Classical.choice, Quot.sound, propext
+callable; no data; -; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 2.6, "peak_mb": 1629, "callable": true, "check_seconds": 2.5, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "b9bdd62ba48248d85d3ed9abe9f4e9d2f2da7e8af86a9fab7d13b03e2fd5b870", "bytes_checked": 44, "prover_sha256": "9cc81a1d585d30ed42a1df14770aca7565440b436a15fad3c1d9804e54f05662", "prover_commit": "9391d84197afa988f9357b1d9c1e09d0ad0a07b2", "runner_sha256": "69806a8689e749a0090693cd57fc4ac08c57667136053e57d13c30958790ded6", "runner_commit": "19d1dda81d64996bd1a88ef2cf66719f430f10e0", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/low_ones/Proof/Image_callable.lean
+=== first_used
+recursive precondition and a loop: this proof has a limit
+loops: 0 summaries, 3 trial runs, at most 3 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; unconditional; -; Classical.choice, Quot.sound, propext
+callable; no data; -; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 1.8, "peak_mb": 1594, "callable": true, "check_seconds": 2.5, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "ecf653dbd8c06d9277ddc5411c090c950c511bb0d23f45ea9fe8ee57abc174f9", "bytes_checked": 24, "prover_sha256": "9cc81a1d585d30ed42a1df14770aca7565440b436a15fad3c1d9804e54f05662", "prover_commit": "9391d84197afa988f9357b1d9c1e09d0ad0a07b2", "runner_sha256": "69806a8689e749a0090693cd57fc4ac08c57667136053e57d13c30958790ded6", "runner_commit": "19d1dda81d64996bd1a88ef2cf66719f430f10e0", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/first_used/Proof/Image_callable.lean
+=== halvings
+recursive precondition and a loop: this proof has a limit
+loops: 0 summaries, 4 trial runs, at most 5 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; unconditional; -; Classical.choice, Quot.sound, propext
+callable; no data; -; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 2.9, "peak_mb": 1644, "callable": true, "check_seconds": 2.6, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "4549f47f661fd33cc11a1f0cacfead15e161fc6df29bf9d0e0f5623581fa198d", "bytes_checked": 48, "prover_sha256": "9cc81a1d585d30ed42a1df14770aca7565440b436a15fad3c1d9804e54f05662", "prover_commit": "9391d84197afa988f9357b1d9c1e09d0ad0a07b2", "runner_sha256": "69806a8689e749a0090693cd57fc4ac08c57667136053e57d13c30958790ded6", "runner_commit": "19d1dda81d64996bd1a88ef2cf66719f430f10e0", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/halvings/Proof/Image_callable.lean

@@ -1,0 +1,11 @@
+model name	: Intel(R) Xeon(R) 6973P-C
+tile_square exit 0 {'label': 'unconditional', 'cause': None, 'claim': 'meets', 'seconds': 52.7, 'rounds_seconds': 11.8, 'check_seconds': 2.7, 'peak_mb': 1620, 'callable': True} limited | reached  | BY ROUNDS
+scarf_rows exit 0 {'label': 'unconditional', 'cause': None, 'claim': 'meets', 'seconds': 48.5, 'rounds_seconds': 7.5, 'check_seconds': 2.8, 'peak_mb': 1883, 'callable': True} limited | reached  | BY ROUNDS
+pond_days exit 0 {'label': 'unconditional', 'cause': None, 'claim': 'meets', 'seconds': 11.1, 'rounds_seconds': 3.9, 'check_seconds': 2.7, 'peak_mb': 1932, 'callable': True} limited  | failed | BY ROUNDS
+ball_drop exit 0 {'label': 'unconditional', 'cause': None, 'claim': 'meets', 'seconds': 44.1, 'rounds_seconds': 3.1, 'check_seconds': 2.9, 'peak_mb': 1656, 'callable': True} limited | reached  | BY ROUNDS
+echo_count exit 0 {'label': 'unconditional', 'cause': None, 'claim': 'meets', 'seconds': 28.8, 'rounds_seconds': 1.7, 'check_seconds': 2.5, 'peak_mb': 3006, 'callable': True} limited | reached  | BY ROUNDS
+ctl_peel exit 0 {'label': 'unconditional', 'cause': None, 'claim': 'meets', 'seconds': 1.6, 'rounds_seconds': None, 'check_seconds': 2.5, 'peak_mb': 1589, 'callable': True} limited   
+ctl_coins exit 0 {'label': 'unconditional', 'cause': None, 'claim': 'meets', 'seconds': 1.9, 'rounds_seconds': None, 'check_seconds': 2.5, 'peak_mb': 1598, 'callable': True} limited   
+low_ones exit 0 {'label': 'unconditional', 'cause': None, 'claim': 'meets', 'seconds': 2.6, 'rounds_seconds': None, 'check_seconds': 2.5, 'peak_mb': 1629, 'callable': True} limited   
+first_used exit 0 {'label': 'unconditional', 'cause': None, 'claim': 'meets', 'seconds': 1.8, 'rounds_seconds': None, 'check_seconds': 2.5, 'peak_mb': 1594, 'callable': True} limited   
+halvings exit 0 {'label': 'unconditional', 'cause': None, 'claim': 'meets', 'seconds': 2.9, 'rounds_seconds': None, 'check_seconds': 2.6, 'peak_mb': 1644, 'callable': True} limited   
