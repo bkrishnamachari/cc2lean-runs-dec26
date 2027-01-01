@@ -1,0 +1,31 @@
+{
+ "name": "cm30m-one",
+ "tool": "cortexm2lean",
+ "tool_commit": "b9d29167fb005a9fef34c937dff0a46b23655507",
+ "script": "scratch/m30/one.sh",
+ "stage": "script",
+ "args": [],
+ "build": true,
+ "minutes": 15,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V74 80-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 10.5,
+ "lines_total": 1,
+ "output_bytes_total": 164,
+ "memory_limit_mb": 6144,
+ "peak_mb": 155,
+ "cgroup_peak_mb": 188,
+ "oom_kills": 0,
+ "lines_left_out": 1,
+ "lines_published": 1,
+ "files": [
+  "one.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53064327735,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53064327735",
+ "runner_result": "success"
+}
