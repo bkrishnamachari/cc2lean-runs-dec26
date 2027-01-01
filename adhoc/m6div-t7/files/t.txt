@@ -1,0 +1,358 @@
+scratch/t.lean:7:77: error: not solved: x0 x1 x2 q r : BitVec 32
+E : Env
+hE : E.Ok img []
+h1 : 0 < x1.toNat
+a1 : q.toNat = x0.toNat / x1.toNat
+a2 : r.toNat = x0.toNat % x1.toNat
+a3 : (q * x1).toNat = x0.toNat - r.toNat
+a4 : x0.toNat % x1.toNat < x1.toNat ∧ x0.toNat / x1.toNat ≤ x0.toNat
+h : x0 - q * x1 ≤ x2
+h' : x2.toNat < x0.toNat % x1.toNat
+⊢ False
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ f ≤ 4294967295
+      0 ≤ e ≤ 4294967295
+      18446744069414584320*d + e - f - 4294967296*g ≤ 0
+      0 ≤ 18446744069414584320*d + e - 4294967296*g ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - e ≥ 1
+      c - f ≥ 1
+      0 ≤ b ≤ 4294967295
+      b - e ≤ 0
+      1 ≤ a ≤ 4294967295
+      a - c ≥ 1
+    where
+     a := ↑x1.toNat
+     b := ↑x0.toNat / ↑x1.toNat
+     c := ↑x0.toNat % ↑x1.toNat
+     d := ↑x1.toNat * ↑q.toNat / 4294967296
+     e := ↑x0.toNat
+     f := ↑x2.toNat
+     g := (↑x0.toNat + 4294967295 * (↑x1.toNat * ↑q.toNat)) / 4294967296
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      0 ≤ f ≤ 4294967295
+      e ≥ 0
+      1 ≤ d ≤ 4294967295
+      d - f ≥ 1
+      0 ≤ b ≤ 4294967295
+      -4294967296 ≤ b - 4294967296*c ≤ -1
+      b - f ≤ -1
+      b - g ≥ 0
+      0 ≤ a ≤ 4294967295
+      a - b + 4294967296*c ≥ 4294967296
+      a - f ≤ -1
+    where
+     a := ↑x2.toNat
+     b := ↑x0.toNat
+     c := ↑(x0.toNat + (4294967296 - x1.toNat * q.toNat % 4294967296)) / 4294967296
+     d := ↑x1.toNat
+     e := ↑(x1.toNat * q.toNat) / 4294967296
+     f := ↑r.toNat
+     g := ↑q.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      0 ≤ f ≤ 4294967295
+      e ≥ 0
+      1 ≤ d ≤ 4294967295
+      d - f ≥ 1
+      0 ≤ b ≤ 4294967295
+      -4294967296 ≤ b - 4294967296*c ≤ -1
+      b - f ≤ -1
+      b - g ≥ 0
+      0 ≤ a ≤ 4294967295
+      a - b + 4294967296*c ≥ 4294967296
+      a - f ≤ -1
+    where
+     a := ↑x2.toNat
+     b := ↑x0.toNat
+     c := ↑(x0.toNat + (4294967296 - x1.toNat * q.toNat % 4294967296)) / 4294967296
+     d := ↑x1.toNat
+     e := ↑(x1.toNat * q.toNat) / 4294967296
+     f := ↑r.toNat
+     g := ↑q.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ f ≤ 4294967295
+      0 ≤ e ≤ 4294967295
+      18446744069414584320*d + e - f - 4294967296*g ≤ 0
+      0 ≤ 18446744069414584320*d + e - 4294967296*g ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      c - e ≥ 1
+      c - f ≥ 1
+      0 ≤ b ≤ 4294967295
+      b - e ≤ 0
+      1 ≤ a ≤ 4294967295
+      a - c ≥ 1
+    where
+     a := ↑x1.toNat
+     b := ↑x0.toNat / ↑x1.toNat
+     c := ↑x0.toNat % ↑x1.toNat
+     d := ↑x1.toNat * ↑q.toNat / 4294967296
+     e := ↑x0.toNat
+     f := ↑x2.toNat
+     g := (↑x0.toNat + 4294967295 * (↑x1.toNat * ↑q.toNat)) / 4294967296
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      0 ≤ f ≤ 4294967295
+      e ≥ 0
+      1 ≤ d ≤ 4294967295
+      d - f ≥ 1
+      0 ≤ b ≤ 4294967295
+      -4294967296 ≤ b - 4294967296*c ≤ -1
+      b - f ≤ -1
+      b - g ≥ 0
+      0 ≤ a ≤ 4294967295
+      a - b + 4294967296*c ≥ 4294967296
+      a - f ≤ -1
+    where
+     a := ↑x2.toNat
+     b := ↑x0.toNat
+     c := ↑(x0.toNat + (4294967296 - x1.toNat * q.toNat % 4294967296)) / 4294967296
+     d := ↑x1.toNat
+     e := ↑(x1.toNat * q.toNat) / 4294967296
+     f := ↑r.toNat
+     g := ↑q.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      0 ≤ f ≤ 4294967295
+      e ≥ 0
+      1 ≤ d ≤ 4294967295
+      d - f ≥ 1
+      0 ≤ b ≤ 4294967295
+      -4294967296 ≤ b - 4294967296*c ≤ -1
+      b - f ≤ -1
+      b - g ≥ 0
+      0 ≤ a ≤ 4294967295
+      a - b + 4294967296*c ≥ 4294967296
+      a - f ≤ -1
+    where
+     a := ↑x2.toNat
+     b := ↑x0.toNat
+     c := ↑(x0.toNat + (4294967296 - x1.toNat * q.toNat % 4294967296)) / 4294967296
+     d := ↑x1.toNat
+     e := ↑(x1.toNat * q.toNat) / 4294967296
+     f := ↑r.toNat
+     g := ↑q.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ c ≤ 4294967295
+      c - d ≥ 0
+      b ≥ 0
+      1 ≤ a ≤ 4294967295
+      a - b ≥ 1
+    where
+     a := ↑x1.toNat
+     b := ↑x0.toNat % ↑x1.toNat
+     c := ↑x0.toNat
+     d := ↑x0.toNat / ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      0 ≤ f ≤ 4294967295
+      0 ≤ c ≤ 4294967295
+      0 ≤ c - 4294967296*d + 18446744069414584320*e ≤ 4294967295
+      c - f ≤ -1
+      c - g ≥ 0
+      0 ≤ b ≤ 4294967295
+      b - c + 4294967296*d - 18446744069414584320*e ≥ 0
+      b - f ≤ -1
+      1 ≤ a ≤ 4294967295
+      a - f ≥ 1
+    where
+     a := ↑x1.toNat
+     b := ↑x2.toNat
+     c := ↑x0.toNat
+     d := (↑x0.toNat + 4294967295 * (↑x1.toNat * ↑q.toNat)) / 4294967296
+     e := ↑x1.toNat * ↑q.toNat / 4294967296
+     f := ↑r.toNat
+     g := ↑q.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ f ≤ 4294967295
+      0 ≤ e ≤ 4294967295
+      e - f - 4294967296*g ≤ -4294967296
+      -4294967296 ≤ e - 4294967296*g ≤ -1
+      d ≥ 0
+      0 ≤ c ≤ 4294967295
+      c - e ≥ 1
+      c - f ≥ 1
+      0 ≤ b ≤ 4294967295
+      b - e ≤ 0
+      1 ≤ a ≤ 4294967295
+      a - c ≥ 1
+    where
+     a := ↑x1.toNat
+     b := ↑x0.toNat / ↑x1.toNat
+     c := ↑r.toNat
+     d := ↑(x1.toNat * q.toNat) / 4294967296
+     e := ↑x0.toNat
+     f := ↑x2.toNat
+     g := ↑(x0.toNat + (4294967296 - x1.toNat * q.toNat % 4294967296)) / 4294967296
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ f ≤ 4294967295
+      0 ≤ e ≤ 4294967295
+      e - f - 4294967296*g ≤ -4294967296
+      -4294967296 ≤ e - 4294967296*g ≤ -1
+      d ≥ 0
+      0 ≤ c ≤ 4294967295
+      c - e ≥ 1
+      c - f ≥ 1
+      0 ≤ b ≤ 4294967295
+      b - e ≤ 0
+      1 ≤ a ≤ 4294967295
+      a - c ≥ 1
+    where
+     a := ↑x1.toNat
+     b := ↑x0.toNat / ↑x1.toNat
+     c := ↑r.toNat
+     d := ↑(x1.toNat * q.toNat) / 4294967296
+     e := ↑x0.toNat
+     f := ↑x2.toNat
+     g := ↑(x0.toNat + (4294967296 - x1.toNat * q.toNat % 4294967296)) / 4294967296
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      d ≥ 0
+      1 ≤ c ≤ 4294967295
+      c - d ≥ 1
+      0 ≤ a ≤ 4294967295
+      a - b ≥ 0
+    where
+     a := ↑x0.toNat
+     b := ↑x0.toNat / ↑x1.toNat
+     c := ↑x1.toNat
+     d := ↑x0.toNat % ↑x1.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ g ≤ 4294967295
+      0 ≤ f ≤ 4294967295
+      1 ≤ d ≤ 4294967295
+      d - f ≥ 1
+      0 ≤ b ≤ 4294967295
+      b - f ≤ -1
+      0 ≤ a ≤ 4294967295
+      a - b - 4294967296*c + 18446744069414584320*e ≤ 0
+      0 ≤ a - 4294967296*c + 18446744069414584320*e ≤ 4294967295
+      a - f ≤ -1
+      a - g ≥ 0
+    where
+     a := ↑x0.toNat
+     b := ↑x2.toNat
+     c := (↑x0.toNat + 4294967295 * (↑q.toNat * ↑x1.toNat)) / 4294967296
+     d := ↑x1.toNat
+     e := ↑q.toNat * ↑x1.toNat / 4294967296
+     f := ↑r.toNat
+     g := ↑q.toNat
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ f ≤ 4294967295
+      e ≥ 0
+      0 ≤ d ≤ 4294967295
+      d - f ≥ 1
+      0 ≤ c ≤ 4294967295
+      1 ≤ b ≤ 4294967295
+      b - d ≥ 1
+      0 ≤ a ≤ 4294967295
+      a - c ≥ 0
+      a - d ≤ -1
+      a - f - 4294967296*g ≤ -4294967296
+      -4294967296 ≤ a - 4294967296*g ≤ -1
+    where
+     a := ↑x0.toNat
+     b := ↑x1.toNat
+     c := ↑q.toNat
+     d := ↑x0.toNat % ↑x1.toNat
+     e := ↑(x1.toNat * q.toNat) / 4294967296
+     f := ↑x2.toNat
+     g := ↑(x0.toNat + (4294967296 - x1.toNat * q.toNat % 4294967296)) / 4294967296
+[cm.omega] omega could not prove the goal:
+    a possible counterexample may satisfy the constraints
+      0 ≤ f ≤ 4294967295
+      e ≥ 0
+      0 ≤ d ≤ 4294967295
+      d - f ≥ 1
+      0 ≤ c ≤ 4294967295
+      1 ≤ b ≤ 4294967295
+      b - d ≥ 1
+      0 ≤ a ≤ 4294967295
+      a - c ≥ 0
+      a - d ≤ -1
+      a - f - 4294967296*g ≤ -4294967296
+      -4294967296 ≤ a - 4294967296*g ≤ -1
+    where
+     a := ↑x0.toNat
+     b := ↑x1.toNat
+     c := ↑q.toNat
+     d := ↑x0.toNat % ↑x1.toNat
+     e := ↑(x1.toNat * q.toNat) / 4294967296
+     f := ↑x2.toNat
+     g := ↑(x0.toNat + (4294967296 - x1.toNat * q.toNat % 4294967296)) / 4294967296
+scratch/t.lean:8:49: warning: Variable name `hE` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hE
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+scratch/t.lean:8:68: warning: Variable name `h1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+scratch/t.lean:9:3: warning: Variable name `a1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+scratch/t.lean:9:114: warning: Variable name `a4` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a4
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+246428 value 0 False
+tt: too many input bits: x2.toNat
+tt: too many input bits: x0.toNat
+tt: mod x0.toNat % x1.toNat
+tt: too many input bits: q.toNat
+tt: too many input bits: r.toNat
+tt: too many input bits: q.toNat
+fnf of: False
+fnf goal: False
+open: x0 x1 x2 q r : BitVec 32
+E : Env
+hE : E.Ok img []
+h1 : 0 < x1.toNat
+a1 : q.toNat = x0.toNat / x1.toNat
+a2 : r.toNat = x0.toNat % x1.toNat
+a3 : (q * x1).toNat = x0.toNat - r.toNat
+a4 : x0.toNat % x1.toNat < x1.toNat ∧ x0.toNat / x1.toNat ≤ x0.toNat
+h : x0 - q * x1 ≤ x2
+h' : x2.toNat < x0.toNat % x1.toNat
+⊢ False
+tt: too many input bits: x2.toNat
+tt: too many input bits: x0.toNat
+tt: mod x0.toNat % x1.toNat
+tt: too many input bits: q.toNat
+fnf of: False
+fnf goal: False
+fnf of: ¬x0.toNat % x1.toNat < x1.toNat
+fnf goal: ¬↑(x0.toNat % x1.toNat) < ↑x1.toNat
+fnf of: ¬x0.toNat / x1.toNat ≤ x0.toNat
+fnf goal: ¬↑(x0.toNat / x1.toNat) ≤ ↑x0.toNat
+246863 value 0 False
+tt: too many input bits: x2.toNat
+tt: too many input bits: x0.toNat
+tt: mod x0.toNat % x1.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: r.toNat
+tt: too many input bits: q.toNat
+fnf of: False
+fnf goal: False
