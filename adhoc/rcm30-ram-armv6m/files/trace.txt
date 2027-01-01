@@ -1,0 +1,35 @@
+head r_true       1 path end, table route false: not solved: case refine_3.isFalse b : Word E : CortexM.Prove.Env r : Reg → Word f : Flags fS : Nat → Byte hb : (BitVec.toNat b + 8192) % 8 = 0 x0 : BitVec 32 hE : E.Ok image [(536870912#3
+head r_true       1 path end, table route false: not solved: case refine_3.isTrue.isTrue.isTrue.isTrue.isTrue.isTrue.isTrue.isTrue.isTrue fD : Nat → Nat → Byte b : Word E : CortexM.Prove.Env r : Reg → Word f : Flags fS : Nat → Byte 
+head r_true       2 path end, table route true: no goal about a long table
+head r_false       1 path end, table route false: not solved: case refine_3.isTrue.isTrue.isTrue.isTrue.isTrue.isTrue.isTrue.isTrue.isTrue b : Word E : CortexM.Prove.Env r : Reg → Word f : Flags fS : Nat → Byte hb : (BitVec.toNat b + 819
+head r_false       1 path end, table route false: not solved: case refine_3.isTrue.isTrue.isTrue.isTrue.isTrue.isTrue.isTrue.isTrue.isTrue fD : Nat → Nat → Byte b : Word E : CortexM.Prove.Env r : Reg → Word f : Flags fS : Nat → Byte 
+head r_false       2 path end, table route true: no goal about a long table
+head k_past       1 549749 tt: runs: start, 3 stretches
+head k_past       1 tt: block rule used by [16]
+head k_past       1 tt: block rule used by [1816]
+head k_past       2 tt: block rule used by [8]
+head k_past       1 tt: block rule, node 3: blocks of 2^8, 24 of them, 6144 entries, 3 planes
+head k_past       2 tt: block rule, node 5: blocks of 2^8, 24 of them, 6144 entries, 3 planes
+head k_past       1 tt: block rule, node 7: blocks of 2^8, 24 of them, 6144 entries, 3 planes
+head k_past       1 tt: runs: a start beyond the inputs
+head g_staged       1 563724 tt: runs: start, 4 stretches
+head g_staged       1 563741 tt: runs: checked
+head g_staged       2 tt: block rule used by [37]
+head g_staged       1 tt: block rule used by [49]
+head g_staged       1 tt: block rule, node 32: blocks of 2^5, 375 of them, 8384 entries, 10 planes
+head g_staged       1 tt: block rule, node 34: blocks of 2^5, 375 of them, 8384 entries, 10 planes
+head g_staged       1 tt: block rule, node 36: blocks of 2^5, 375 of them, 8384 entries, 10 planes
+head w_move       1 569509 tt: runs: start, 4 stretches
+head w_move       1 569541 tt: runs: checked
+head w_move       1 571094 tt: runs: start, 4 stretches
+head w_move       1 571128 tt: runs: checked
+head w_move       1 572803 tt: runs: start, 4 stretches
+head w_move       1 572832 tt: runs: checked
+head w_move       2 cut: the values are not equal
+head w_move       1 path end, table route false: not solved: case refine_3.isTrue.isTrue.isTrue.isTrue.isTrue.isTrue.isTrue.isTrue.isTrue b : Word E : CortexM.Prove.Env r : Reg → Word f : Flags fS : Nat → Byte hb : (BitVec.toNat b + 819
+head w_move       1 path end, table route true: not solved: case refine_3.isTrue.isTrue.isTrue.isTrue.isTrue.isTrue.isTrue.isTrue.isTrue b : Word E : CortexM.Prove.Env r : Reg → Word f : Flags fS : Nat → Byte hb : (BitVec.toNat b + 8192
+head w_move       2 tt: block rule used by [37]
+head w_move       1 tt: block rule used by [42, 44]
+head w_move       1 tt: block rule used by [46, 48]
+head w_move       1 tt: block rule used by [49]
+head w_move       2 tt: block rule, node 31: blocks of 2^5, 375 of them, 8384 entries, 10 planes

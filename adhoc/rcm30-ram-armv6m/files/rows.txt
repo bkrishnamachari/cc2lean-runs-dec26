@@ -1,0 +1,6 @@
+model name	: Intel(R) Xeon(R) 6975P-C
+head armv6m r_true inconclusive seconds 13.4 peak 1610 cause contract goal not solved axioms 
+head armv6m r_false inconclusive seconds 22.3 peak 1640 cause contract goal not solved axioms 
+head armv6m k_past unconditional seconds 6.4 peak 1688 cause None axioms Classical.choice,Quot.sound,propext
+head armv6m g_staged unconditional seconds 19.9 peak 1703 cause None axioms Classical.choice,Quot.sound,propext
+head armv6m w_move inconclusive seconds 97.4 peak 1703 cause contract goal not solved axioms 
