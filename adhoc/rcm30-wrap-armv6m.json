@@ -1,0 +1,12 @@
+{
+ "tool": "cortexm2lean",
+ "commit": "395f3561cc6b9766454a76eed03ad6f1daf66aee",
+ "script": "scratch/rcm30/run.sh",
+ "args": [
+  "armv6m",
+  "base,head",
+  "g_wrap,w_wrap2,w_step"
+ ],
+ "build": true,
+ "minutes": 30
+}
