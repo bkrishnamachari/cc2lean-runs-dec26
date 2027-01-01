@@ -1,0 +1,25 @@
+{
+ "tool": "arm2lean",
+ "commit": "067776c9c2a6482441b27e74d0f21dd256bf5218",
+ "script": "scratch/r/alone.sh",
+ "args": [
+  "wrong_tile_bound",
+  "wrong_pond_late",
+  "wrong_ball_rare",
+  "wrong_echo_wrap",
+  "wrong_pond_rain",
+  "wrong_scarf_test",
+  "empty_coins",
+  "savings",
+  "wrong_savings",
+  "seats",
+  "wrong_seats",
+  "candle60",
+  "candle66",
+  "candle80",
+  "wrong_candle66",
+  "wrong_candle80"
+ ],
+ "build": true,
+ "minutes": 45
+}
