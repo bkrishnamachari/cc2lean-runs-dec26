@@ -1,0 +1,11 @@
+{
+ "tool": "cortexm2lean",
+ "commit": "cfa020041a12cfebe27c3a8cffcfe4923243190c",
+ "script": "scratch/all/run.sh",
+ "args": [
+  "lift_trip",
+  "ctl_chess"
+ ],
+ "build": true,
+ "minutes": 45
+}
