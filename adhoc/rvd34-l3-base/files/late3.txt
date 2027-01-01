@@ -1,0 +1,8 @@
+lighthouse_sweep inconclusive proof: time limit 300.1 dry 2437 301 18251 spared None loops 1 route None
+loom_weave inconclusive symbolic run: memory limit of 6 GB 53.8 dry None None None spared None loops None route None
+ski_lift inconclusive proof: contract_arith: open case right.refine_1 v0✝ : BitVec 64 r0✝ r1✝ : List (BitVec 8) p0✝ p1✝ : Nat s✝ : Machine.RiscV.State i✝ : Nat b0✝ b1✝ : Bi 76.1 dry 109 8 24262 spared None loops 4 route None
+bell_tower inconclusive proof: contract_arith: open case right.refine_1 v0✝ v2✝ : BitVec 64 r0✝ r1✝ : List (BitVec 8) p0✝ p1✝ : Nat s✝ : Machine.RiscV.State i✝ : Nat b0✝ b1✝  119.8 dry 178 16 40141 spared None loops 8 route None
+bakery_oven inconclusive proof: memory limit of 6 GB 45.6 dry 169575 41 17085 spared None loops 0 route None
+seed_bank inconclusive proof: contract_arith: open case h_1.refine_1 v1✝ : BitVec 64 r0✝ r1✝ : List (BitVec 8) p0✝ p1✝ : Nat s✝ : Machine.RiscV.State b0✝ b1✝ b2✝ b3✝ b4✝ b5✝ 78.3 dry 178464 33 7954 spared None loops 0 route None
+tram_battery inconclusive proof: memory limit of 6 GB 41.4 dry 173965 41 14430 spared None loops 0 route None
+beehive_honey inconclusive symbolic run: time limit 300.1 dry None None None spared None loops None route None
