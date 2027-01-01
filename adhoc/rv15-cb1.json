@@ -1,0 +1,17 @@
+{
+ "tool": "arm2lean",
+ "commit": "dce1edfc0e7bfde56e818cc8a1fc83afe70d136e",
+ "script": "scratch/r/run.sh",
+ "args": [
+  "halv6",
+  "halv9",
+  "halv12",
+  "halv15",
+  "halv18",
+  "halv21",
+  "halv24",
+  "halv27"
+ ],
+ "build": true,
+ "minutes": 45
+}
