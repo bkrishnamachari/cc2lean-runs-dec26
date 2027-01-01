@@ -1,0 +1,137 @@
+proved P_gate: 2 cases, 6171 ms before the kernel is done
+assumes the start values of globals [], data segments: false
+steps [(bounds, (1, 0)), (kernel case, (1, 2)), (absurdQ, (1, 1)), (commit, (1, 1)), (splitGoal, (2, 220)), (condNorm, (2, 6)), (facts, (2, 0)), (simpTarget, (34, 311)), (leaf, (34, 5040)), (hyps, (37, 2971)), (exfalso, (34, 292)), (finish, (1, 5158)), (kernel run, (1, 1)), (normalize, (34, 1249)), (simpHyps, (34, 2923)), (search, (1, 36))]
+note time hyps 48 ms
+note time splitGoal 72 ms
+note time leaf 91 ms
+note time normalize 89 ms
+note time hyps 219 ms
+note time simpHyps 219 ms
+note time leaf 331 ms
+note time normalize 92 ms
+note time hyps 222 ms
+note time simpHyps 222 ms
+note time leaf 349 ms
+note time normalize 89 ms
+note time hyps 209 ms
+note time simpHyps 209 ms
+note time leaf 331 ms
+note time normalize 83 ms
+note time hyps 197 ms
+note time simpHyps 197 ms
+note time leaf 313 ms
+note time normalize 79 ms
+note time hyps 196 ms
+note time simpHyps 196 ms
+note time leaf 306 ms
+note time normalize 73 ms
+note time hyps 172 ms
+note time simpHyps 172 ms
+note time leaf 274 ms
+note time normalize 69 ms
+note time hyps 161 ms
+note time simpHyps 161 ms
+note time leaf 259 ms
+note time normalize 65 ms
+note time hyps 153 ms
+note time simpHyps 153 ms
+note time leaf 245 ms
+note time normalize 60 ms
+note time hyps 140 ms
+note time simpHyps 140 ms
+note time leaf 226 ms
+note time normalize 56 ms
+note time hyps 131 ms
+note time simpHyps 131 ms
+note time leaf 213 ms
+note time normalize 52 ms
+note time hyps 120 ms
+note time simpHyps 120 ms
+note time leaf 196 ms
+note time normalize 47 ms
+note time hyps 115 ms
+note time simpHyps 115 ms
+note time leaf 185 ms
+note time normalize 44 ms
+note time hyps 103 ms
+note time simpHyps 103 ms
+note time leaf 169 ms
+note time hyps 94 ms
+note time simpHyps 94 ms
+note time leaf 156 ms
+note time hyps 86 ms
+note time simpHyps 86 ms
+note time leaf 145 ms
+note time hyps 80 ms
+note time simpHyps 80 ms
+note time leaf 133 ms
+note time hyps 72 ms
+note time simpHyps 72 ms
+note time leaf 122 ms
+note time hyps 64 ms
+note time simpHyps 64 ms
+note time leaf 109 ms
+note time hyps 57 ms
+note time simpHyps 58 ms
+note time leaf 100 ms
+note time hyps 51 ms
+note time simpHyps 51 ms
+note time leaf 90 ms
+note time hyps 47 ms
+note time simpHyps 47 ms
+note time leaf 83 ms
+note time hyps 43 ms
+note time simpHyps 43 ms
+note time leaf 74 ms
+note time leaf 64 ms
+note time leaf 57 ms
+note time leaf 49 ms
+note time leaf 43 ms
+note branch: case isTrue
+x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+right✝ : x0.toNat % 2 = 0
+w✝ : Nat → BitVec 8
+left✝ : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [{ b := w✝, n := 1, rest := none }].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc✝ :
+  Wasm2Lean.Contract.sg32 0 ≤
+    Wasm2Lean.Contract.sg32 ((BitVec.signExtend 32 (BitVec.ofNat 8 ((w✝ 0).toNat % 256))).toNat % 4294967296)
+hpc : x0.toNat % 2 = 0
+h✝ : CC2Lean.le (Wasm2Lean.Contract.ofF w✝ 1 0) < 128
+⊢ x0.toNat % 4294967296 % 18446744073709551616 = x0.toNat
+note branch: case isFalse
+x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+right✝ : x0.toNat % 2 = 0
+w✝ : Nat → BitVec 8
+left✝ : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [{ b := w✝, n := 1, rest := none }].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc✝ :
+  Wasm2Lean.Contract.sg32 0 ≤
+    Wasm2Lean.Contract.sg32 ((BitVec.signExtend 32 (BitVec.ofNat 8 ((w✝ 0).toNat % 256))).toNat % 4294967296)
+hpc : x0.toNat % 2 = 0
+h✝ : ¬CC2Lean.le (Wasm2Lean.Contract.ofF w✝ 1 0) < 128
+⊢ x0.toNat % 4294967296 % 18446744073709551616 = 0
+note open:y : BitVec 64
+h✝ : y.toNat < 4294967296
+h hpc : y.toNat % 2 = 0
+⊢ y.toNat = 0
+note general open: ∀ (y : BitVec 64),
+  y.toNat < 4294967296 → y.toNat % 2 = 0 → y.toNat % 2 = 0 → y.toNat % 4294967296 % 18446744073709551616 = 0
+note open:case isFalse
+x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+right✝ : x0.toNat % 2 = 0
+w✝ : Nat → BitVec 8
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hpc : x0.toNat % 2 = 0
+⊢ x0.toNat = 0
+note time splitGoal 148 ms
+note time leaf 172 ms
+note time finish 5158 ms
