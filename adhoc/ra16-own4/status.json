@@ -1,0 +1,40 @@
+{
+ "name": "ra16-own4",
+ "tool": "arm2lean",
+ "tool_commit": "bfe781d56c5af6991351bd1d031982b5004dce14",
+ "script": "scratch/pair.sh",
+ "stage": "script",
+ "args": [
+  "own",
+  "1",
+  "200",
+  "awning_rare",
+  "turnstile_rare"
+ ],
+ "build": true,
+ "minutes": 30,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 258.4,
+ "lines_total": 7,
+ "output_bytes_total": 628,
+ "memory_limit_mb": 6144,
+ "peak_mb": 4664,
+ "cgroup_peak_mb": 5632,
+ "oom_kills": 0,
+ "lines_left_out": 5,
+ "lines_published": 4,
+ "files": [
+  "build-base.txt",
+  "build-head.txt",
+  "summary.txt",
+  "trace.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53070876090,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53070876090",
+ "runner_result": "success"
+}
