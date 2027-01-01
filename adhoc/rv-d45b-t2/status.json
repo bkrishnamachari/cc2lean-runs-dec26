@@ -1,0 +1,33 @@
+{
+ "name": "rv-d45b-t2",
+ "tool": "rv2lean",
+ "tool_commit": "313dfe82108c2e48215e02bc2b016f4f47a7ed9b",
+ "script": "scratch/lean.sh",
+ "stage": "script",
+ "args": [
+  "T"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V74 80-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 1.3,
+ "lines_total": 2,
+ "output_bytes_total": 26,
+ "memory_limit_mb": 6144,
+ "peak_mb": 139,
+ "cgroup_peak_mb": 207,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 2,
+ "files": [
+  "T.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53071230012,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53071230012",
+ "runner_result": "success"
+}
