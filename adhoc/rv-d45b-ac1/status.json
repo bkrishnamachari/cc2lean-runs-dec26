@@ -1,0 +1,33 @@
+{
+ "name": "rv-d45b-ac1",
+ "tool": "rv2lean",
+ "tool_commit": "abe8ea599c1d4a7324c1a1965a031eee0d5f07a8",
+ "script": "scratch/rounds.sh",
+ "stage": "script",
+ "args": [
+  "scarf_rows"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 131.7,
+ "lines_total": 1,
+ "output_bytes_total": 110,
+ "memory_limit_mb": 6144,
+ "peak_mb": 880,
+ "cgroup_peak_mb": 1057,
+ "oom_kills": 0,
+ "lines_left_out": 1,
+ "lines_published": 1,
+ "files": [
+  "scarf_rows.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53070606027,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53070606027",
+ "runner_result": "success"
+}
