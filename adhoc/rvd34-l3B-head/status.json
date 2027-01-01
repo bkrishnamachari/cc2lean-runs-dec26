@@ -1,0 +1,36 @@
+{
+ "name": "rvd34-l3B-head",
+ "tool": "rv2lean",
+ "tool_commit": "218a781d54f4e38d7146ef1a67519cd3aa5d6ff6",
+ "script": "scratch/late3.sh",
+ "stage": "script",
+ "args": [
+  "-",
+  "ski_lift",
+  "bell_tower",
+  "ski_lift_wrong"
+ ],
+ "build": true,
+ "minutes": 30,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 292.2,
+ "lines_total": 0,
+ "output_bytes_total": 0,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2539,
+ "cgroup_peak_mb": 2958,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 0,
+ "files": [
+  "late3.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53072468176,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53072468176",
+ "runner_result": "success"
+}
