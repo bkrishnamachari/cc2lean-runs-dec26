@@ -1,0 +1,9 @@
+model name	: INTEL(R) XEON(R) PLATINUM 8573C
+halv6 exit 0 {'label': 'unconditional', 'cause': None, 'claim': 'meets', 'seconds': 3.9, 'rounds_seconds': None, 'check_seconds': 3.0, 'peak_mb': 1640, 'callable': True} limited   
+halv9 exit 0 {'label': 'unconditional', 'cause': None, 'claim': 'meets', 'seconds': 8.3, 'rounds_seconds': None, 'check_seconds': 3.3, 'peak_mb': 1732, 'callable': True} limited   
+halv12 exit 0 {'label': 'unconditional', 'cause': None, 'claim': 'meets', 'seconds': 17.8, 'rounds_seconds': None, 'check_seconds': 3.8, 'peak_mb': 1932, 'callable': True} limited   
+halv15 exit 1 {'label': 'inconclusive', 'cause': 'contract goal not solved', 'claim': None, 'seconds': 143.8, 'rounds_seconds': 1.1, 'check_seconds': None, 'peak_mb': 2677, 'callable': None} limited | reached  
+halv18 exit 1 {'label': 'inconclusive', 'cause': 'contract goal not solved', 'claim': None, 'seconds': 153.5, 'rounds_seconds': 1.1, 'check_seconds': None, 'peak_mb': 2736, 'callable': None} limited | reached  
+halv21 exit 1 {'label': 'inconclusive', 'cause': 'contract goal not solved', 'claim': None, 'seconds': 190.4, 'rounds_seconds': 1.1, 'check_seconds': None, 'peak_mb': 2804, 'callable': None} limited | reached  
+halv24 exit 1 {'label': 'inconclusive', 'cause': 'contract goal not solved', 'claim': None, 'seconds': 230.2, 'rounds_seconds': 1.1, 'check_seconds': None, 'peak_mb': 3138, 'callable': None} limited | reached  
+halv27 exit 1 {'label': 'inconclusive', 'cause': 'time limit', 'claim': None, 'seconds': 285.6, 'rounds_seconds': 1.1, 'check_seconds': None, 'peak_mb': 3368, 'callable': None} limited | reached  

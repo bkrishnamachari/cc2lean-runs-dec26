@@ -1,0 +1,214 @@
+=== halv6
+recursive precondition and a loop: this proof has a limit
+loops: 0 summaries, 4 trial runs, at most 5 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; unconditional; -; Classical.choice, Quot.sound, propext
+callable; no data; -; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 3.9, "peak_mb": 1640, "callable": true, "check_seconds": 3.0, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "4549f47f661fd33cc11a1f0cacfead15e161fc6df29bf9d0e0f5623581fa198d", "bytes_checked": 48, "prover_sha256": "9cc81a1d585d30ed42a1df14770aca7565440b436a15fad3c1d9804e54f05662", "prover_commit": "9391d84197afa988f9357b1d9c1e09d0ad0a07b2", "runner_sha256": "69806a8689e749a0090693cd57fc4ac08c57667136053e57d13c30958790ded6", "runner_commit": "19d1dda81d64996bd1a88ef2cf66719f430f10e0", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/halv6/Proof/Image_callable.lean
+=== halv9
+recursive precondition and a loop: this proof has a limit
+loops: 0 summaries, 4 trial runs, at most 8 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; unconditional; -; Classical.choice, Quot.sound, propext
+callable; no data; -; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 8.3, "peak_mb": 1732, "callable": true, "check_seconds": 3.3, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "4549f47f661fd33cc11a1f0cacfead15e161fc6df29bf9d0e0f5623581fa198d", "bytes_checked": 48, "prover_sha256": "9cc81a1d585d30ed42a1df14770aca7565440b436a15fad3c1d9804e54f05662", "prover_commit": "9391d84197afa988f9357b1d9c1e09d0ad0a07b2", "runner_sha256": "69806a8689e749a0090693cd57fc4ac08c57667136053e57d13c30958790ded6", "runner_commit": "19d1dda81d64996bd1a88ef2cf66719f430f10e0", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/halv9/Proof/Image_callable.lean
+=== halv12
+recursive precondition and a loop: this proof has a limit
+loops: 0 summaries, 4 trial runs, at most 11 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; unconditional; -; Classical.choice, Quot.sound, propext
+callable; no data; -; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 17.8, "peak_mb": 1932, "callable": true, "check_seconds": 3.8, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "4549f47f661fd33cc11a1f0cacfead15e161fc6df29bf9d0e0f5623581fa198d", "bytes_checked": 48, "prover_sha256": "9cc81a1d585d30ed42a1df14770aca7565440b436a15fad3c1d9804e54f05662", "prover_commit": "9391d84197afa988f9357b1d9c1e09d0ad0a07b2", "runner_sha256": "69806a8689e749a0090693cd57fc4ac08c57667136053e57d13c30958790ded6", "runner_commit": "19d1dda81d64996bd1a88ef2cf66719f430f10e0", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/halv12/Proof/Image_callable.lean
+=== halv15
+              x0.toNat / 2 / 2 / 2 / 2 / 2 / 2 ≤ 5 ∨
+                x0.toNat / 2 / 2 / 2 / 2 / 2 / 2 / 2 ≤ 5 ∨
+                  x0.toNat / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 ≤ 5 ∨
+                    x0.toNat / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 ≤ 5 ∨
+                      x0.toNat / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 ≤ 5 ∨
+                        x0.toNat / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 ≤ 5 ∨
+                          x0.toNat / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 ≤ 5 ∨
+                            x0.toNat / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 ≤ 5 ∨
+                              x0.toNat / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 ≤ 5 ∨
+                                x0.toNat / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 ≤ 5
+hbnd✝¹⁶ : 12 ≤ x0.toNat
+hbnd✝¹⁵ : 12 ≤ (x0 >>> 1).toNat
+hbnd✝¹⁴ : 12 ≤ (x0 >>> 2).toNat
+hbnd✝¹³ : 12 ≤ (x0 >>> 3).toNat
+hbnd✝¹² : 12 ≤ (x0 >>> 4).toNat
+hbnd✝¹¹ : 12 ≤ (x0 >>> 5).toNat
+hbnd✝¹⁰ : 12 ≤ (x0 >>> 6).toNat
+hbnd✝⁹ : 12 ≤ (x0 >>> 7).toNat
+hbnd✝⁸ : 12 ≤ (x0 >>> 8).toNat
+hbnd✝⁷ : 12 ≤ (x0 >>> 9).toNat
+hbnd✝⁶ : 12 ≤ (x0 >>> 10).toNat
+hbnd✝⁵ : 12 ≤ (x0 >>> 11).toNat
+hbnd✝⁴ : 12 ≤ (x0 >>> 12).toNat
+hbnd✝³ : 12 ≤ (x0 >>> 13).toNat
+hbnd✝² : 12 ≤ (x0 >>> 14).toNat
+hbnd✝¹ : 12 ≤ (x0 >>> 15).toNat
+hbnd✝ : 12 ≤ (x0 >>> 16).toNat
+hbnd : (x0 >>> 17).toNat ≤ 11
+⊢ False
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/halv15/Proof/Image_fails.lean:10:70: error: no counterexample at the edges of the types
+'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+{"seconds": 143.8, "peak_mb": 2677, "rounds_seconds": 1.1, "label": "inconclusive", "cause": "contract goal not solved", "elf_sha256": "4549f47f661fd33cc11a1f0cacfead15e161fc6df29bf9d0e0f5623581fa198d", "bytes_checked": 48, "prover_sha256": "9cc81a1d585d30ed42a1df14770aca7565440b436a15fad3c1d9804e54f05662", "prover_commit": "9391d84197afa988f9357b1d9c1e09d0ad0a07b2", "runner_sha256": "69806a8689e749a0090693cd57fc4ac08c57667136053e57d13c30958790ded6", "runner_commit": "19d1dda81d64996bd1a88ef2cf66719f430f10e0", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/halv15/Proof/Image_meets.lean
+=== halv18
+         x0.toNat / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 ≤ 5 ∨
+                            x0.toNat / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 ≤ 5 ∨
+                              x0.toNat / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 ≤ 5 ∨
+                                x0.toNat / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 ≤ 5 ∨
+                                  x0.toNat / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 ≤ 5 ∨
+                                    x0.toNat / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 ≤ 5 ∨
+                                      x0.toNat / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 ≤
+                                        5
+hbnd✝¹⁷ : 12 ≤ x0.toNat
+hbnd✝¹⁶ : 12 ≤ (x0 >>> 1).toNat
+hbnd✝¹⁵ : 12 ≤ (x0 >>> 2).toNat
+hbnd✝¹⁴ : 12 ≤ (x0 >>> 3).toNat
+hbnd✝¹³ : 12 ≤ (x0 >>> 4).toNat
+hbnd✝¹² : 12 ≤ (x0 >>> 5).toNat
+hbnd✝¹¹ : 12 ≤ (x0 >>> 6).toNat
+hbnd✝¹⁰ : 12 ≤ (x0 >>> 7).toNat
+hbnd✝⁹ : 12 ≤ (x0 >>> 8).toNat
+hbnd✝⁸ : 12 ≤ (x0 >>> 9).toNat
+hbnd✝⁷ : 12 ≤ (x0 >>> 10).toNat
+hbnd✝⁶ : 12 ≤ (x0 >>> 11).toNat
+hbnd✝⁵ : 12 ≤ (x0 >>> 12).toNat
+hbnd✝⁴ : 12 ≤ (x0 >>> 13).toNat
+hbnd✝³ : 12 ≤ (x0 >>> 14).toNat
+hbnd✝² : 12 ≤ (x0 >>> 15).toNat
+hbnd✝¹ : 12 ≤ (x0 >>> 16).toNat
+hbnd✝ : 12 ≤ (x0 >>> 17).toNat
+hbnd : (x0 >>> 18).toNat ≤ 11
+⊢ False
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/halv18/Proof/Image_fails.lean:10:70: error: no counterexample at the edges of the types
+'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+{"seconds": 153.5, "peak_mb": 2736, "rounds_seconds": 1.1, "label": "inconclusive", "cause": "contract goal not solved", "elf_sha256": "4549f47f661fd33cc11a1f0cacfead15e161fc6df29bf9d0e0f5623581fa198d", "bytes_checked": 48, "prover_sha256": "9cc81a1d585d30ed42a1df14770aca7565440b436a15fad3c1d9804e54f05662", "prover_commit": "9391d84197afa988f9357b1d9c1e09d0ad0a07b2", "runner_sha256": "69806a8689e749a0090693cd57fc4ac08c57667136053e57d13c30958790ded6", "runner_commit": "19d1dda81d64996bd1a88ef2cf66719f430f10e0", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/halv18/Proof/Image_meets.lean
+=== halv21
+ / 2 / 2 /
+                                                    2 /
+                                                  2 /
+                                                2 ≤
+                                              5 ∨
+                                            x0.toNat / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 / 2 /
+                                                        2 /
+                                                      2 /
+                                                    2 /
+                                                  2 /
+                                                2 ≤
+                                              5
+hbnd✝²⁰ : 12 ≤ x0.toNat
+hbnd✝¹⁹ : 12 ≤ (x0 >>> 1).toNat
+hbnd✝¹⁸ : 12 ≤ (x0 >>> 2).toNat
+hbnd✝¹⁷ : 12 ≤ (x0 >>> 3).toNat
+hbnd✝¹⁶ : 12 ≤ (x0 >>> 4).toNat
+hbnd✝¹⁵ : 12 ≤ (x0 >>> 5).toNat
+hbnd✝¹⁴ : 12 ≤ (x0 >>> 6).toNat
+hbnd✝¹³ : 12 ≤ (x0 >>> 7).toNat
+hbnd✝¹² : 12 ≤ (x0 >>> 8).toNat
+hbnd✝¹¹ : 12 ≤ (x0 >>> 9).toNat
+hbnd✝¹⁰ : 12 ≤ (x0 >>> 10).toNat
+hbnd✝⁹ : 12 ≤ (x0 >>> 11).toNat
+hbnd✝⁸ : 12 ≤ (x0 >>> 12).toNat
+hbnd✝⁷ : 12 ≤ (x0 >>> 13).toNat
+hbnd✝⁶ : 12 ≤ (x0 >>> 14).toNat
+hbnd✝⁵ : 12 ≤ (x0 >>> 15).toNat
+hbnd✝⁴ : 12 ≤ (x0 >>> 16).toNat
+hbnd✝³ : 12 ≤ (x0 >>> 17).toNat
+hbnd✝² : 12 ≤ (x0 >>> 18).toNat
+hbnd✝¹ : 12 ≤ (x0 >>> 19).toNat
+hbnd✝ : 12 ≤ (x0 >>> 20).toNat
+hbnd : (x0 >>> 21).toNat ≤ 11
+⊢ False
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/halv21/Proof/Image_fails.lean:10:70: error: no counterexample at the edges of the types
+'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+{"seconds": 190.4, "peak_mb": 2804, "rounds_seconds": 1.1, "label": "inconclusive", "cause": "contract goal not solved", "elf_sha256": "4549f47f661fd33cc11a1f0cacfead15e161fc6df29bf9d0e0f5623581fa198d", "bytes_checked": 48, "prover_sha256": "9cc81a1d585d30ed42a1df14770aca7565440b436a15fad3c1d9804e54f05662", "prover_commit": "9391d84197afa988f9357b1d9c1e09d0ad0a07b2", "runner_sha256": "69806a8689e749a0090693cd57fc4ac08c57667136053e57d13c30958790ded6", "runner_commit": "19d1dda81d64996bd1a88ef2cf66719f430f10e0", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/halv21/Proof/Image_meets.lean
+=== halv24
+                                                   2 /
+                                                                  2 /
+                                                                2 /
+                                                              2 /
+                                                            2 /
+                                                          2 /
+                                                        2 /
+                                                      2 ≤
+                                                    5
+hbnd✝²³ : 12 ≤ x0.toNat
+hbnd✝²² : 12 ≤ (x0 >>> 1).toNat
+hbnd✝²¹ : 12 ≤ (x0 >>> 2).toNat
+hbnd✝²⁰ : 12 ≤ (x0 >>> 3).toNat
+hbnd✝¹⁹ : 12 ≤ (x0 >>> 4).toNat
+hbnd✝¹⁸ : 12 ≤ (x0 >>> 5).toNat
+hbnd✝¹⁷ : 12 ≤ (x0 >>> 6).toNat
+hbnd✝¹⁶ : 12 ≤ (x0 >>> 7).toNat
+hbnd✝¹⁵ : 12 ≤ (x0 >>> 8).toNat
+hbnd✝¹⁴ : 12 ≤ (x0 >>> 9).toNat
+hbnd✝¹³ : 12 ≤ (x0 >>> 10).toNat
+hbnd✝¹² : 12 ≤ (x0 >>> 11).toNat
+hbnd✝¹¹ : 12 ≤ (x0 >>> 12).toNat
+hbnd✝¹⁰ : 12 ≤ (x0 >>> 13).toNat
+hbnd✝⁹ : 12 ≤ (x0 >>> 14).toNat
+hbnd✝⁸ : 12 ≤ (x0 >>> 15).toNat
+hbnd✝⁷ : 12 ≤ (x0 >>> 16).toNat
+hbnd✝⁶ : 12 ≤ (x0 >>> 17).toNat
+hbnd✝⁵ : 12 ≤ (x0 >>> 18).toNat
+hbnd✝⁴ : 12 ≤ (x0 >>> 19).toNat
+hbnd✝³ : 12 ≤ (x0 >>> 20).toNat
+hbnd✝² : 12 ≤ (x0 >>> 21).toNat
+hbnd✝¹ : 12 ≤ (x0 >>> 22).toNat
+hbnd✝ : 12 ≤ (x0 >>> 23).toNat
+hbnd : (x0 >>> 24).toNat ≤ 11
+⊢ False
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/halv24/Proof/Image_fails.lean:10:70: error: no counterexample at the edges of the types
+'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+{"seconds": 230.2, "peak_mb": 3138, "rounds_seconds": 1.1, "label": "inconclusive", "cause": "contract goal not solved", "elf_sha256": "4549f47f661fd33cc11a1f0cacfead15e161fc6df29bf9d0e0f5623581fa198d", "bytes_checked": 48, "prover_sha256": "9cc81a1d585d30ed42a1df14770aca7565440b436a15fad3c1d9804e54f05662", "prover_commit": "9391d84197afa988f9357b1d9c1e09d0ad0a07b2", "runner_sha256": "69806a8689e749a0090693cd57fc4ac08c57667136053e57d13c30958790ded6", "runner_commit": "19d1dda81d64996bd1a88ef2cf66719f430f10e0", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/halv24/Proof/Image_meets.lean
+=== halv27
+recursive precondition and a loop: this proof has a limit
+the run by rounds is next: this proof has reached its limit
+
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/halv27/Proof/Image_meets.lean:10:68: error: not solved: case refine_2.left
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+x0 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 : BitVec 32
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+hbnd✝ : 6 ≤ x0.toNat
+n : BitVec 32
+hbnd : x0.toNat ≤ 11
+⊢ n.toNat ≤ 5
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/halv27/Proof/Image_fails.lean:10:70: error: no counterexample at the edges of the types
+'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+{"seconds": 285.6, "peak_mb": 3368, "rounds_seconds": 1.1, "label": "inconclusive", "cause": "time limit", "elf_sha256": "4549f47f661fd33cc11a1f0cacfead15e161fc6df29bf9d0e0f5623581fa198d", "bytes_checked": 48, "prover_sha256": "9cc81a1d585d30ed42a1df14770aca7565440b436a15fad3c1d9804e54f05662", "prover_commit": "9391d84197afa988f9357b1d9c1e09d0ad0a07b2", "runner_sha256": "69806a8689e749a0090693cd57fc4ac08c57667136053e57d13c30958790ded6", "runner_commit": "19d1dda81d64996bd1a88ef2cf66719f430f10e0", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/halv27/Proof/Image_meets.lean
