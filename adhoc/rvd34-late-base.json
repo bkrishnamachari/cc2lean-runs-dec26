@@ -1,0 +1,19 @@
+{
+ "tool": "rv2lean",
+ "commit": "61dc6438c9d076d66802cce96f61689054509b53",
+ "script": "scratch/late.sh",
+ "args": [
+  "eaa34d09b45478e991cd8523c413b6f01914b816",
+  "ctl_parcel",
+  "ctl_chess",
+  "ctl_bus",
+  "lift_trip",
+  "water_plan",
+  "knit_row",
+  "hive_round",
+  "hive_round_wrong",
+  "water_plan_wrong"
+ ],
+ "build": true,
+ "minutes": 45
+}
