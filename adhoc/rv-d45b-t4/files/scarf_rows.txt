@@ -1,0 +1,115 @@
+⚠ [20/30] Replayed RV2Lean.RoundMatch
+warning: RV2Lean/RoundMatch.lean:56:58: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [21/30] Replayed RV2Lean.ContractRounds
+warning: RV2Lean/ContractRounds.lean:31:21: This simp argument is unused:
+  Nat.testBit_two_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [c, hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Build completed successfully (30 jobs).
+{
+ "id": "scarf_rows",
+ "elf_sha256": "0a04b0fa3761016fea4a0ebfba3408bd50db895bd787359dd98e840948412c7d",
+ "label": "inconclusive",
+ "cause": "proof by rounds: time limit",
+ "probe": {
+  "cut": 0,
+  "frame": 0,
+  "joined": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 4,
+  "loops": 0,
+  "ms": 2528,
+  "named": 67,
+  "omega": 50,
+  "omega_ms": 2435,
+  "paths": 17,
+  "steps": 247,
+  "tables": 0,
+  "written": []
+ },
+ "run": null,
+ "rounds": "time limit",
+ "seconds": 131.2
+}
+== build/rounds/scarf_rows/out/scarf_rows.probe.log
+note 358831 steps 5 paths 0 omega 2: open branch at 131124, time 1, facts 0
+note 358831 steps 6 paths 0 omega 2: end of a path at 131168, facts 1, names 0
+== build/rounds/scarf_rows/out/scarf_rows.rounds.log
+note 249475 steps 5 paths 0 omega 2: open branch at 131124, time 1, facts 0
+note 249476 steps 6 paths 0 omega 2: end of a path at 131168, facts 1, names 0
+note 249479 leaf: start, 1 goals
+note 249530 leaf: unfolded once, 1 goals
+note 249622 leaf: unfolded, 1 goals
+note 249623 rounds: 0 names, 1 inputs
+note 249628 rounds: 2 words with values
+note 249629 rounds: a match, depth 5
+note 249636 rounds: proved and replaced
+note 249642 rounds: 1 replaced, 0 words named
+note 249642 leaf: rounds done, 1 goals
+note 249646 tests: look s✝ 2 % 16 = 0 ;; look s✝ 2 ≤ s✝.memory.length ;; s✝.memory.length ≤ 4294967296 ;; ByRounds ;; True ;; ¬V.add (V.shl (V.shr (v0✝.toNat / 4294967296) 31) 31)       ((v0✝.toNat % 4294967296 + 4294967296 * (v0✝.toNat / 4294967296)) % 2) =     0
+note 249662 rounds: 0 names, 1 inputs
+note 249667 rounds: 2 words with values
+note 249669 rounds: a match, depth 5
+note 249670 rounds: proved and replaced
+note 249672 rounds: a match, depth 9
+note 249674 rounds: proved and replaced
+note 249680 rounds: 2 replaced, 0 words named
+note 250884 leaf: conditionals asked, 1 goals
+note 251179 leaf: the rules, 1 goals
+note 251231 shared: 0 goals left
+note 251239 steps 7 paths 1 omega 2: head of a loop at 131128: names for 3 registers
+note 251360 steps 21 paths 1 omega 4: open branch at 131166, time 1, facts 1
+note 251360 steps 21 paths 1 omega 4: plan for the loop at 131128, asked at 131166
+note 251465 steps 35 paths 1 omega 6: open branch at 131166, time 1, facts 1, trial
+note 251572 steps 49 paths 1 omega 8: open branch at 131166, time 1, facts 1, trial
+note 251573 steps 21 paths 1 omega 8: plan none
+note 251574 steps 21 paths 1 omega 8: head of a loop at 131128: names for 4 registers
+note 251680 steps 35 paths 1 omega 10: open branch at 131166, time 2, facts 2
+note 251681 steps 35 paths 1 omega 10: plan for the loop at 131128, asked at 131166
+note 251798 steps 49 paths 1 omega 12: open branch at 131166, time 1, facts 1, trial
+note 251912 steps 63 paths 1 omega 14: open branch at 131166, time 1, facts 1, trial
+note 251913 steps 35 paths 1 omega 14: plan none
+note 251913 steps 35 paths 1 omega 14: head of a loop at 131128: names for 4 registers
+note 251914 steps 35 paths 1 omega 14: ask the premises at the head 131128
+note 251916 leaf: start, 1 goals
+note 251914 steps 35 paths 1 omega 14: end of a path at 131128, facts 3, names 11, for a contradiction
+note 251927 leaf: unfolded once, 1 goals
+note 251981 leaf: unfolded, 1 goals
+note 251981 rounds: 11 names, 1 inputs
+note 251996 rounds: 18 words with values
+note 251997 rounds: a match, depth 5
+note 252005 rounds: proved and replaced
+note 252007 rounds: a match, depth 9
+note 252028 rounds: proved and replaced
+note 252029 rounds: a match, depth 10
+note 252064 rounds: proved and replaced
+note 252065 rounds: a match, depth 10
+note 252072 rounds: proved and replaced
+note 252074 rounds: a match, depth 9
+note 252095 rounds: proved and replaced
+note 252096 rounds: a match, depth 10
+note 252119 rounds: proved and replaced
+note 252120 rounds: a match, depth 10
+note 252127 rounds: proved and replaced
+note 252133 rounds: named V.shr n5✝ 1
+note 252133 rounds: named V.shr n2✝ 1
+note 252134 rounds: named V.add (V.shl n5✝ 1) (V.shr n6✝ 31)
+note 252135 rounds: named V.add (V.shl n2✝ 1) (V.shr n1✝ 31)
+note 252137 rounds: named V.add (V.shl n5✝ 31) (V.shr n6✝ 1)
+note 252138 rounds: named V.add (V.shl n2✝ 31) (V.shr n1✝ 1)
+note 252138 rounds: 7 replaced, 6 words named
+note 252138 leaf: rounds done, 1 goals
+note 252147 tests: n1✝ < 4294967296 ;; n2✝ < 4294967296 ;; n3✝ < 4294967296 ;; n4✝ < 4294967296 ;; n5✝ < 4294967296 ;; n6✝ < 4294967296 ;; n7✝ < 4294967296 ;; n8✝ < 4294967296 ;; n9✝ < 4294967296 ;; n10✝ < 4294967296 ;; n11✝ < 4294967296 ;; w✝⁴ < 4294967296 ;; w✝³ < 4294967296 ;; w✝² < 4294967296 ;; w✝¹ < 4294967296 ;; w✝ < 4294967296 ;; w < 4294967296 ;; look s✝ 2 % 16 = 0 ;; look s✝ 2 ≤ s✝.memory.length ;; s✝.memory.length ≤ 4294967296 ;; V.add (V.shl (V.shr n5✝ 31) 31) (V.xor (w % 2) (n4✝ % 2)) = 0 ;; V.add (V.shl (V.shr n9✝ 31) 31) (V.xor (w✝ % 2) (n8✝ % 2)) = 0 ;; ByRounds ;; True ;; V.add (V.shl (V.shr n2✝ 31) 31) ((n1✝ + 4294967296 * n2✝) % 2) = 0 ;; V.xor (w % 2) (n4✝ % 2) = (w % 2 + n4✝ % 2) % 2 ;; V.xor (w✝ % 2) (n8✝ % 2) = (w✝ % 2 + n8✝ % 2) % 2
+note 252753 case 1: true true terms 3 (n1✝ + 4294967296 * n2✝) % 2 = 1
+note 252789 case 1: true true terms 3 (n1✝ + 4294967296 * n2✝) / 9223372036854775808 = 1
+note 253374 case 2: false false terms 3 (n6✝ + 4294967296 * n5✝) % 2 = 1
+note 253979 case 2: true false terms 3 (n6✝ + 4294967296 * n5✝) / 9223372036854775808 = 1
