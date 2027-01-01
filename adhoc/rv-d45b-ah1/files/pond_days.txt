@@ -1,0 +1,34 @@
+⚠ [20/30] Replayed RV2Lean.RoundMatch
+warning: RV2Lean/RoundMatch.lean:56:58: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [21/30] Replayed RV2Lean.ContractRounds
+warning: RV2Lean/ContractRounds.lean:31:21: This simp argument is unused:
+  Nat.testBit_two_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [c, hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Build completed successfully (30 jobs).
+{
+ "id": "pond_days",
+ "elf_sha256": "9ea43e7f0c7ae7cb1ea77c0f41f36c076aa3253eeb4e51289733b84b6d03129e",
+ "label": "inconclusive",
+ "cause": "symbolic run: time limit",
+ "rounds": "time limit",
+ "seconds": 131.4
+}
+== build/rounds/pond_days/out/pond_days.probe.log
+note 280663 steps 2 paths 0 omega 2: open branch at 131172, time 1, facts 0
+note 280669 steps 6 paths 0 omega 4: open branch at 131196, time 1, facts 1
+note 280670 steps 7 paths 0 omega 4: end of a path at 131182, facts 2, names 0
+note 280711 steps 23 paths 1 omega 8: open branch at 131252, time 1, facts 2
+note 280711 steps 23 paths 1 omega 8: plan for the loop at 131210, asked at 131252
+note 280741 steps 35 paths 1 omega 10: open branch at 131252, time 1, facts 2, trial
+note 280797 steps 38 paths 1 omega 12: open branch at 131272, time 1, facts 3, trial
+note 280864 steps 55 paths 1 omega 15: open branch at 131252, time 1, facts 2, trial
+== build/rounds/pond_days/out/*.rounds.log

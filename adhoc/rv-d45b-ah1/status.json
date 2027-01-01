@@ -1,0 +1,35 @@
+{
+ "name": "rv-d45b-ah1",
+ "tool": "rv2lean",
+ "tool_commit": "43630d31774213263b2918389ec053fd7a1d1d37",
+ "script": "scratch/rounds.sh",
+ "stage": "script",
+ "args": [
+  "pond_days",
+  "tile_square"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V74 80-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 262.2,
+ "lines_total": 3,
+ "output_bytes_total": 316,
+ "memory_limit_mb": 6144,
+ "peak_mb": 876,
+ "cgroup_peak_mb": 1035,
+ "oom_kills": 0,
+ "lines_left_out": 3,
+ "lines_published": 1,
+ "files": [
+  "pond_days.txt",
+  "tile_square.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53075467888,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53075467888",
+ "runner_result": "success"
+}
