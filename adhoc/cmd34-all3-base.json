@@ -1,0 +1,14 @@
+{
+ "tool": "cortexm2lean",
+ "commit": "cfa020041a12cfebe27c3a8cffcfe4923243190c",
+ "script": "scratch/all/run.sh",
+ "args": [
+  "knit_row",
+  "jam_shelf",
+  "tram_bell",
+  "soup_pot",
+  "sled_run"
+ ],
+ "build": true,
+ "minutes": 45
+}
