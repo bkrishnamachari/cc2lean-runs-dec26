@@ -1,0 +1,41 @@
+test_goals_that_only_known_counts_settle (tests.test_prove.Prove.test_goals_that_only_known_counts_settle)
+The loop has a summary with its counter in memory, but the goal after it needs the count as a number. All that the prover did before there ... ok
+test_kernel_beside_the_search (tests.test_prove.Prove.test_kernel_beside_the_search)
+In a run with loop summaries the paths are proved without the kernel, and `withChain` has it check them in another environment. It takes a ... FAIL
+test_loops_in_a_row (tests.test_prove.Prove.test_loops_in_a_row)
+`relay_bytes` copies up to 48 bytes into a buffer and from there to its result. Unrolled, each length is a path with a second loop of ... ok
+test_loops_in_a_row_after_start_data (tests.test_prove.Prove.test_loops_in_a_row_after_start_data)
+`note_bytes` is of the kind of `spread_bytes` and reads a start byte first that it does not use. The rule for later loops stops the first ... ok
+test_order_of_the_attempts (tests.test_prove.Prove.test_order_of_the_attempts)
+Three functions with a writable global and a loop over a buffer of any length (tests/fixtures/order). `veil` reads the global, so its ... ok
+test_summaries_that_do_not_wait (tests.test_prove.Prove.test_summaries_that_do_not_wait)
+A claim for any start data that needs loop summaries because a loop is too long to unroll, not because unrolling has failed: the summaries ... ok
+
+======================================================================
+FAIL: test_kernel_beside_the_search (tests.test_prove.Prove.test_kernel_beside_the_search)
+In a run with loop summaries the paths are proved without the kernel, and `withChain` has it check them in another environment. It takes a
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/tests/test_prove.py", line 516, in test_kernel_beside_the_search
+    self.assertEqual((out.strip().split('\n'), why), (['checked true'] + 3 * ['refused, next true, left false'], None))
+AssertionError: Tuples differ: (['ch[42 chars]se', "/tmp/tmpk4tfyqpg/c.lean:25:0: error: (ke[147 chars]ror') != (['ch[42 chars]se', 'refused, next true, left false', 'refuse[28 chars]None)
+
+First differing element 0:
+['che[41 chars]se', "/tmp/tmpk4tfyqpg/c.lean:25:0: error: (ke[137 chars]er'"]
+['che[41 chars]se', 'refused, next true, left false', 'refuse[21 chars]lse']
+
+  (['checked true',
+    'refused, next true, left false',
++   'refused, next true, left false',
++   'refused, next true, left false'],
++  None)
+-   '/tmp/tmpk4tfyqpg/c.lean:25:0: error: (kernel) constant has already been '
+-   "declared 'later'",
+-   '/tmp/tmpk4tfyqpg/c.lean:26:0: error: (kernel) constant has already been '
+-   "declared 'later'"],
+-  'error')
+
+----------------------------------------------------------------------
+Ran 6 tests in 366.130s
+
+FAILED (failures=1)

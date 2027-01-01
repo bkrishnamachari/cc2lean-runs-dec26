@@ -1,0 +1,29 @@
+abs_diff proved {'label': 'unconditional', 'claim': 'meets', 'axioms': ['Classical.choice', 'Quot.sound', 'propext'], 'callable': True, 'seconds': 1.5, 'peak_mb': 1575}
+bit_length proved {'label': 'unconditional', 'claim': 'meets', 'axioms': ['Classical.choice', 'Quot.sound', 'propext'], 'callable': True, 'seconds': 1.7, 'peak_mb': 1607}
+clamp_u32 proved {'label': 'unconditional', 'claim': 'meets', 'axioms': ['Classical.choice', 'Quot.sound', 'propext'], 'callable': True, 'seconds': 1.5, 'peak_mb': 1562}
+clear16 proved {'label': 'unconditional', 'claim': 'meets', 'axioms': ['Classical.choice', 'Quot.sound', 'propext'], 'callable': True, 'seconds': 1.4, 'peak_mb': 1570}
+count_byte proved {'label': 'unconditional', 'claim': 'meets', 'axioms': ['Classical.choice', 'Quot.sound', 'propext'], 'callable': True, 'seconds': 6.2, 'peak_mb': 1654}
+dim_lamp proved {'label': 'unconditional', 'claim': 'meets', 'axioms': ['Classical.choice', 'Quot.sound', 'propext'], 'callable': True, 'seconds': 5.1, 'peak_mb': 1597}
+find_first proved {'label': 'unconditional', 'claim': 'meets', 'axioms': ['Classical.choice', 'Quot.sound', 'propext'], 'callable': True, 'seconds': 2.1, 'peak_mb': 1568}
+grade_of proved {'label': 'unconditional', 'claim': 'meets', 'axioms': ['Classical.choice', 'Quot.sound', 'propext'], 'callable': True, 'seconds': 7.2, 'peak_mb': 2253}
+hex_value proved {'label': 'unconditional', 'claim': 'meets', 'axioms': ['Classical.choice', 'Quot.sound', 'propext'], 'callable': True, 'seconds': 2.7, 'peak_mb': 1650}
+keep_bits proved {'label': 'unconditional', 'claim': 'meets', 'axioms': ['Classical.choice', 'Quot.sound', 'propext'], 'callable': True, 'seconds': 3.4, 'peak_mb': 1585}
+load_be32 proved {'label': 'unconditional', 'claim': 'meets', 'axioms': ['Classical.choice', 'Quot.sound', 'propext'], 'callable': True, 'seconds': 1.3, 'peak_mb': 1559}
+max4 proved {'label': 'unconditional', 'claim': 'meets', 'axioms': ['Classical.choice', 'Quot.sound', 'propext'], 'callable': True, 'seconds': 1.9, 'peak_mb': 1599}
+mul_add proved {'label': 'unconditional', 'claim': 'meets', 'axioms': ['Classical.choice', 'Quot.sound', 'propext'], 'callable': True, 'seconds': 1.4, 'peak_mb': 1565}
+note_bytes proved {'label': 'unconditional', 'claim': 'meets any data', 'axioms': ['Classical.choice', 'Quot.sound', 'propext'], 'callable': True, 'seconds': 15.1, 'peak_mb': 1735}
+number_bytes proved {'label': 'unconditional', 'claim': 'meets', 'axioms': ['Classical.choice', 'Quot.sound', 'propext'], 'callable': True, 'seconds': 3.0, 'peak_mb': 1572}
+relay_bytes proved {'label': 'unconditional', 'claim': 'meets', 'axioms': ['Classical.choice', 'Quot.sound', 'propext'], 'callable': True, 'seconds': 7.8, 'peak_mb': 1624}
+reverse4 proved {'label': 'unconditional', 'claim': 'meets', 'axioms': ['Classical.choice', 'Quot.sound', 'propext'], 'callable': True, 'seconds': 1.4, 'peak_mb': 1581}
+round_up8 proved {'label': 'unconditional', 'claim': 'meets', 'axioms': ['Classical.choice', 'Quot.sound', 'propext'], 'callable': True, 'seconds': 1.5, 'peak_mb': 1581}
+saturating_sub proved {'label': 'unconditional', 'claim': 'meets', 'axioms': ['Classical.choice', 'Quot.sound', 'propext'], 'callable': True, 'seconds': 1.3, 'peak_mb': 1555}
+shade_of proved {'label': 'unconditional', 'claim': 'meets', 'axioms': ['Classical.choice', 'Quot.sound', 'propext'], 'callable': True, 'seconds': 8.1, 'peak_mb': 1625}
+spread_bytes proved {'label': 'unconditional', 'claim': 'meets', 'axioms': ['Classical.choice', 'Quot.sound', 'propext'], 'callable': True, 'seconds': 16.0, 'peak_mb': 1729}
+store_le32 proved {'label': 'unconditional', 'claim': 'meets', 'axioms': ['Classical.choice', 'Quot.sound', 'propext'], 'callable': True, 'seconds': 1.4, 'peak_mb': 1564}
+sum8 proved {'label': 'unconditional', 'claim': 'meets', 'axioms': ['Classical.choice', 'Quot.sound', 'propext'], 'callable': True, 'seconds': 1.5, 'peak_mb': 1562}
+swap_ends proved {'label': 'unconditional', 'claim': 'meets', 'axioms': ['Classical.choice', 'Quot.sound', 'propext'], 'callable': True, 'seconds': 1.3, 'peak_mb': 1549}
+take_inverted proved {'label': 'unconditional', 'claim': 'meets', 'axioms': ['Classical.choice', 'Quot.sound', 'propext'], 'callable': True, 'seconds': 3.9, 'peak_mb': 1593}
+tier_of proved {'label': 'unconditional', 'claim': 'meets', 'axioms': ['Classical.choice', 'Quot.sound', 'propext'], 'callable': True, 'seconds': 6.6, 'peak_mb': 1629}
+try_lock proved {'label': 'unconditional', 'claim': 'meets', 'axioms': ['Classical.choice', 'Quot.sound', 'propext'], 'callable': True, 'seconds': 1.4, 'peak_mb': 1565}
+wipe_front proved {'label': 'unconditional', 'claim': 'meets', 'axioms': ['Classical.choice', 'Quot.sound', 'propext'], 'callable': True, 'seconds': 7.7, 'peak_mb': 1688}
+28 of 28 proved
