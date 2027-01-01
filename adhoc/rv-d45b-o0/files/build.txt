@@ -1,0 +1,35 @@
+✔ [2/30] Built CC2Lean (401ms)
+✔ [4/30] Built Logic.Model (762ms)
+✔ [5/30] Built Judge (805ms)
+✔ [6/30] Built Judge:c.o (896ms)
+✔ [7/30] Built Machine.RiscV.Model.Specification (2.2s)
+✔ [8/30] Built «contract-judge»:exe (1.7s)
+✔ [9/30] Built Machine.RiscV.Decode.Decode (1.2s)
+✔ [10/30] Built RV2Lean.Core (501ms)
+⚠ [11/30] Built RV2Lean.RoundMatch (4.7s)
+warning: RV2Lean/RoundMatch.lean:56:58: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [12/30] Built RV2Lean.Ops (363ms)
+✔ [13/30] Built RV2Lean.Compressed (421ms)
+✔ [14/30] Built RV2Lean.ContractRun (4.6s)
+✔ [15/30] Built RV2Lean.ContractMeets (1.3s)
+✔ [16/30] Built RV2Lean.ContractWitness (2.1s)
+✔ [17/30] Built RV2Lean.ContractNorm (6.9s)
+✔ [18/30] Built RV2Lean.ContractLoop (2.5s)
+✔ [19/30] Built RV2Lean.ContractFold (406ms)
+✔ [20/30] Built RV2Lean.ContractTruth (3.4s)
+✔ [21/30] Built RV2Lean.ContractRuns (884ms)
+✔ [22/30] Built RV2Lean.ContractTable (1.2s)
+✔ [23/30] Built RV2Lean.ContractTactic (13s)
+✔ [24/30] Built RV2Lean.ContractFacts (1.7s)
+✔ [25/30] Built RV2Lean.ContractClass (4.8s)
+✔ [26/30] Built RV2Lean.ContractRounds (3.5s)
+✔ [27/30] Built RV2Lean.ContractFloor (5.0s)
+✔ [28/30] Built RV2Lean.ContractTruthTac (9.5s)
+✔ [29/30] Built RV2Lean.ContractLeaf (6.9s)
+✔ [30/30] Built RV2Lean.ContractRefute (644ms)
+Build completed successfully (30 jobs).
