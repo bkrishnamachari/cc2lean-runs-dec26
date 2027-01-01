@@ -1,0 +1,39 @@
+{
+ "name": "cmd34-drop-armv6m",
+ "tool": "cortexm2lean",
+ "tool_commit": "c7a6ebf8f9578e54907ced07c205244e3bed5b1d",
+ "script": "scratch/cm-d34/diag.sh",
+ "stage": "script",
+ "args": [
+  "armv6m",
+  "D34",
+  "400",
+  "CMSUMM=1",
+  "CMADMIT=1",
+  "CMWIRE=1",
+  "MeetsContract"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 99.5,
+ "lines_total": 22,
+ "output_bytes_total": 1417,
+ "memory_limit_mb": 6144,
+ "peak_mb": 553,
+ "cgroup_peak_mb": 719,
+ "oom_kills": 0,
+ "lines_left_out": 21,
+ "lines_published": 3,
+ "files": [
+  "diag.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53059220705,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53059220705",
+ "runner_result": "success"
+}
