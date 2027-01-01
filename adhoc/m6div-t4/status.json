@@ -1,0 +1,31 @@
+{
+ "name": "m6div-t4",
+ "tool": "cortexm2lean",
+ "tool_commit": "ddf8fa9f8b1db0de44a00576ef76342f28a438d0",
+ "script": "scratch/t.sh",
+ "stage": "script",
+ "args": [],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 0.5,
+ "lines_total": 1,
+ "output_bytes_total": 40,
+ "memory_limit_mb": 6144,
+ "peak_mb": 23,
+ "cgroup_peak_mb": 122,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 1,
+ "files": [
+  "t.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53073522422,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53073522422",
+ "runner_result": "success"
+}
