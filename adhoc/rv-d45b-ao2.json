@@ -1,0 +1,16 @@
+{
+ "tool": "rv2lean",
+ "commit": "945c99eb5b860808d5256c256aeef66171784b29",
+ "script": "scratch/rounds.sh",
+ "args": [
+  "wrong_ball_bound",
+  "wrong_echo",
+  "tile_square",
+  "pond_days",
+  "ctl_coins",
+  "wrong_tile_bound",
+  "wrong_pond_late"
+ ],
+ "build": true,
+ "minutes": 40
+}
