@@ -1,0 +1,6 @@
+model name	: AMD EPYC 9V74 80-Core Processor
+head sweets_ok exit 1 "seconds": 2.3 "peak_mb": 1657 "label": "inconclusive" "cause": "contract goal not solved" "seconds": 300  paths 0 second run 2 proof 0       1 division at 134217768: signs none       1 division at 134217768: unsigned       1 division at 134217768: x0 by x1 
+head bucket_ok exit 1 "seconds": 2.4 "peak_mb": 1655 "label": "inconclusive" "cause": "contract goal not solved" "seconds": 300  paths 0 second run 2 proof 0       1 division at 134217740: signs none       1 division at 134217740: unsigned       1 division at 134217740: x0 by x1 
+head usage_ok exit 1 "seconds": 2.1 "peak_mb": 1566 "label": "inconclusive" "cause": "contract goal not solved" "seconds": 300  paths 2 second run 2 proof 0 
+head sweets_zero exit 1 "seconds": 2.5 "peak_mb": 1654 "label": "contradicted" "seconds": 300  paths 0 second run 2 proof 0       1 division at 134217768: signs none       1 division at 134217768: x0 by x1 
+head sweets_bad exit 1 "seconds": 2.1 "peak_mb": 1659 "label": "contradicted" "seconds": 300  paths 0 second run 2 proof 0       1 division at 134217768: signs none       1 division at 134217768: x0 by x1 
