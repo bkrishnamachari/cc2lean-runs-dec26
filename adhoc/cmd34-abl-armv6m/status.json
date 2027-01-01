@@ -1,0 +1,38 @@
+{
+ "name": "cmd34-abl-armv6m",
+ "tool": "cortexm2lean",
+ "tool_commit": "f75f6c7685268f29c655eb90d6bc18c8e22d64b6",
+ "script": "scratch/late/ablate.sh",
+ "stage": "script",
+ "args": [
+  "armv6m",
+  "none",
+  "wire",
+  "near",
+  "len",
+  "drop"
+ ],
+ "build": true,
+ "minutes": 40,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V74 80-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 891.9,
+ "lines_total": 94,
+ "output_bytes_total": 5729,
+ "memory_limit_mb": 6144,
+ "peak_mb": 4642,
+ "cgroup_peak_mb": 5475,
+ "oom_kills": 0,
+ "lines_left_out": 89,
+ "lines_published": 11,
+ "files": [
+  "diag.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53064795610,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53064795610",
+ "runner_result": "success"
+}

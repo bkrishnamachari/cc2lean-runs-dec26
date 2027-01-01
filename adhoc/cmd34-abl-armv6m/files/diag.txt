@@ -1,0 +1,98 @@
+== off: none
+  memory of lean in MB every 10 s: 1788 1799 1796 1797 1808 1816 1821 1833 1841
+D34 MeetsContract: proved (not judged), 94.6 s, 2014 MB, loops message: 28 summaries, 66 trial runs, 1 open conditions
+  run tactic: steps 0, splits 0, omega calls 0, 78.3 s inside the run, 16.3 s outside
+  error lines 0, general cause of the first: none
+  last step logged at 74.4 s; kinds of records in the last 40: 29 N condition, 4 N value, 6 other, 1 N path
+  MeetsContract: steps logged 4355, path ends (contract goals) 0, splits logged 0
+  loop 1: a way through: 28 times
+  loop 1: no summary with a counter in memory: 14 times
+  loop 1: no summary: several stores to a segment: 14 times
+  loop 2: plan with 1 bounds: 10 times
+  loop 3: no summary with a counter in memory: 5 times
+  loop 3: plan with 1 bounds: 9 times
+  loop 4: plan with 1 bounds: 9 times
+  loop 1: 14 trial plans, 0.5 s together, longest 0.0 s
+  loop 2: 10 trial plans, 3.6 s together, longest 0.4 s
+  loop 3: 14 trial plans, 8.5 s together, longest 1.0 s
+  loop 4: 9 trial plans, 6.7 s together, longest 0.9 s
+  open goals logged: 0, kinds: 0
+== off: wire
+  memory of lean in MB every 10 s: 1676 1890 2106 2056 2047 2048 2052 2053 2054 2054 2055 2056 2057 2058 2063 2068 2064 2077 2088 2093 2087 2092 2097 2101 2106 2116 2128 2140 2146
+D34 MeetsContract: time limit / no output, 300.1 s, 2232 MB
+  error lines 0, general cause of the first: none
+  last step logged at 298.9 s; kinds of records in the last 40: 40 other
+  MeetsContract: steps logged 22313, path ends (contract goals) 0, splits logged 0
+  loop 1: a way through: 134 times
+  loop 1: no summary with a counter in memory: 67 times
+  loop 1: no summary: several stores to a segment: 67 times
+  loop 2: plan with 1 bounds: 8 times
+  loop 3: a way through: 122 times
+  loop 3: no summary with a counter in memory: 65 times
+  loop 3: plan with 1 bounds: 2 times
+  loop 4: a way through: 59 times
+  loop 4: no summary with a counter in memory: 31 times
+  loop 4: plan with 1 bounds: 4 times
+  loop 1: 67 trial plans, 2.0 s together, longest 0.0 s
+  loop 2: 8 trial plans, 3.0 s together, longest 0.4 s
+  loop 3: 67 trial plans, 35.9 s together, longest 1.4 s
+  loop 4: 35 trial plans, 18.6 s together, longest 1.4 s
+  slow linear arithmetic calls logged: 23, 9.8 s together, longest 0.7 s
+  open goals logged: 0, kinds: 0
+== off: near
+  memory of lean in MB every 10 s: 1789 1799 1789 1795 1807 1817 1825 1856 1832
+D34 MeetsContract: proved (not judged), 96.0 s, 2030 MB, loops message: 28 summaries, 66 trial runs, 1 open conditions
+  run tactic: steps 0, splits 0, omega calls 0, 79.4 s inside the run, 16.6 s outside
+  error lines 0, general cause of the first: none
+  last step logged at 75.5 s; kinds of records in the last 40: 29 N condition, 4 N value, 6 other, 1 N path
+  MeetsContract: steps logged 4355, path ends (contract goals) 0, splits logged 0
+  loop 1: a way through: 28 times
+  loop 1: no summary with a counter in memory: 14 times
+  loop 1: no summary: several stores to a segment: 14 times
+  loop 2: plan with 1 bounds: 10 times
+  loop 3: no summary with a counter in memory: 5 times
+  loop 3: plan with 1 bounds: 9 times
+  loop 4: plan with 1 bounds: 9 times
+  loop 1: 14 trial plans, 0.6 s together, longest 0.1 s
+  loop 2: 10 trial plans, 3.3 s together, longest 0.4 s
+  loop 3: 14 trial plans, 8.0 s together, longest 1.0 s
+  loop 4: 9 trial plans, 6.8 s together, longest 0.9 s
+  open goals logged: 0, kinds: 0
+== off: len
+  memory of lean in MB every 10 s: 1797 1814 1806 1802 1814 1822 1833 1841 1870
+D34 MeetsContract: proved (not judged), 97.7 s, 2039 MB, loops message: 28 summaries, 66 trial runs, 1 open conditions
+  run tactic: steps 0, splits 0, omega calls 0, 80.8 s inside the run, 16.9 s outside
+  error lines 0, general cause of the first: none
+  last step logged at 76.5 s; kinds of records in the last 40: 27 N condition, 8 other, 4 N value, 1 N path
+  MeetsContract: steps logged 4355, path ends (contract goals) 0, splits logged 0
+  loop 1: a way through: 28 times
+  loop 1: no summary with a counter in memory: 14 times
+  loop 1: no summary: several stores to a segment: 14 times
+  loop 2: plan with 1 bounds: 10 times
+  loop 3: no summary with a counter in memory: 5 times
+  loop 3: plan with 1 bounds: 9 times
+  loop 4: plan with 1 bounds: 9 times
+  loop 1: 14 trial plans, 0.5 s together, longest 0.0 s
+  loop 2: 10 trial plans, 3.6 s together, longest 0.4 s
+  loop 3: 14 trial plans, 8.5 s together, longest 1.0 s
+  loop 4: 9 trial plans, 6.6 s together, longest 0.9 s
+  open goals logged: 0, kinds: 0
+== off: drop
+  memory of lean in MB every 10 s: 1852 2239 2754 3176 3565 4981 4793 5475 6087 2444 2266 2573 3016 3062 2317 2658 2747 3051 3477 3873 4190 4534 2379 2406 2678 3138 3538 2417 2426 0
+D34 MeetsContract: time limit / no output, 300.2 s, 6122 MB
+  error lines 0, general cause of the first: none
+  last step logged at 284.1 s; kinds of records in the last 40: 19 N pc, 5 other, 1 plan N, 3 N value, 1 N filled, 9 N condition, 2 omega N
+  MeetsContract: steps logged 3008, path ends (contract goals) 0, splits logged 0
+  loop 1: a way through: 16 times
+  loop 1: no summary with a counter in memory: 8 times
+  loop 1: no summary: several stores to a segment: 8 times
+  loop 2: plan with 1 bounds: 8 times
+  loop 3: no summary with a counter in memory: 3 times
+  loop 3: plan with 1 bounds: 5 times
+  loop 4: plan with 1 bounds: 5 times
+  loop 1: 8 trial plans, 0.3 s together, longest 0.0 s
+  loop 2: 8 trial plans, 2.9 s together, longest 0.4 s
+  loop 3: 8 trial plans, 8.3 s together, longest 1.9 s
+  loop 4: 5 trial plans, 6.5 s together, longest 1.4 s
+  slow linear arithmetic calls logged: 32, 29.4 s together, longest 2.9 s
+  open goals logged: 0, kinds: 0
