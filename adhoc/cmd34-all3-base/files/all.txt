@@ -1,0 +1,11 @@
+model name	: AMD EPYC 9V45 96-Core Processor
+knit_row armv6m inconclusive None 76.6 1999 a proof step failed [] []
+knit_row armv7m inconclusive None 2.9 1597 a proof step failed [] []
+jam_shelf armv6m unconditional meets 20.7 1838  [] ['3']
+jam_shelf armv7m unconditional meets 7.5 1790  [] ['1']
+tram_bell armv6m unconditional meets 19.8 1767  [] ['4']
+tram_bell armv7m unconditional meets 22.4 1860  [] ['3']
+soup_pot armv6m unconditional meets 17.1 1849  [] ['4']
+soup_pot armv7m unconditional meets 9.0 1716  [] ['3']
+sled_run armv6m unconditional meets 21.7 1855  [] ['3']
+sled_run armv7m unconditional meets 7.9 1779  [] ['1']
