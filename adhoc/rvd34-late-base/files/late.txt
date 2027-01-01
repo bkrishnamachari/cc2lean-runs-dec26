@@ -1,0 +1,9 @@
+ctl_parcel inconclusive proof: contract_arith: open v0✝ v1✝ : BitVec 64 r0✝ : List (BitVec 8) p0✝ : Nat s✝ : Machine.RiscV.State b0✝ b 31.5 dry 3439 496 14983 spared None loops 0 route None
+ctl_chess unconditional  122.0 dry 2705 66 1836 spared None loops 0 route None
+ctl_bus unconditional  37.5 dry 1000 70 572 spared None loops 0 route None
+lift_trip inconclusive proof: memory limit of 6 GB 212.2 dry 1282 104 2568 spared None loops 0 route None
+water_plan inconclusive proof: memory limit of 6 GB 127.2 dry 14517 93 3182 spared None loops 0 route None
+knit_row inconclusive proof: contract_arith: open case right.refine_1 v1✝ v2✝ : BitVec 64 r0✝ : List (BitVec 8) p0✝ : Nat s✝ : Machi 10.3 dry 30506 123 2152 spared None loops 0 route None
+hive_round inconclusive proof: time limit 300.4 dry 1020 124 3487 spared None loops 0 route None
+hive_round_wrong inconclusive proof: time limit 300.3 dry 1020 124 3606 spared None loops 0 route None
+water_plan_wrong inconclusive proof: contract_arith: open case left.right.refine_1 v0✝ v1✝ : BitVec 64 r0✝ r1✝ : List (BitVec 8) p0✝ p1✝ : N 10.7 dry 14517 93 3135 spared None loops 0 route None
