@@ -1,0 +1,21 @@
+test_rounds_alone (tests.test_prove.Prove.test_rounds_alone)
+The independent examples, by rounds alone: a branch in the round that became `csel`, bit operations and a test by a mask, a counter in ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 31.233s
+
+OK
+test_limit_before_rounds (tests.test_prove.Prove.test_limit_before_rounds)
+The proof without rounds stops at its limit, also where it is deep in the unfolded contract of `tile_square` (ten rounds with two cases ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 32.022s
+
+OK
+test_rounds_refuse (tests.test_prove.Prove.test_rounds_refuse)
+Wrong contracts, by rounds alone (`prove_contract_rounds`). The first two were given with the examples, as contracts that no tool may prove. ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 23.201s
+
+OK

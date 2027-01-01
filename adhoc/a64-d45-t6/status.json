@@ -1,0 +1,36 @@
+{
+ "name": "a64-d45-t6",
+ "tool": "arm2lean",
+ "tool_commit": "75636cfa529ccc5082e71ab98283c09f0a1fb179",
+ "script": "scratch/tests.sh",
+ "stage": "script",
+ "args": [
+  "test_rounds_alone",
+  "test_limit_before_rounds",
+  "test_rounds_refuse"
+ ],
+ "build": false,
+ "minutes": 40,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 149.3,
+ "lines_total": 7,
+ "output_bytes_total": 83,
+ "memory_limit_mb": 6144,
+ "peak_mb": 522,
+ "cgroup_peak_mb": 1011,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 7,
+ "files": [
+  "e.txt",
+  "tests.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53064856745,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53064856745",
+ "runner_result": "success"
+}
