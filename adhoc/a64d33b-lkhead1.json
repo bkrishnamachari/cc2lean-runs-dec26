@@ -1,0 +1,19 @@
+{
+ "tool": "arm2lean",
+ "commit": "323e3fb663701f45673d9ffb817f11589a079b57",
+ "script": "scratch/links/run.sh",
+ "args": [
+  "200",
+  "garden_first_wide",
+  "pantry_has_low",
+  "choir_badge",
+  "relay_first_fast",
+  "shelf_find",
+  "treasure_dig",
+  "ferry_boat_at",
+  "bus_has_facility",
+  "recipe_minutes"
+ ],
+ "build": true,
+ "minutes": 35
+}
