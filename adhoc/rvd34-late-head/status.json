@@ -1,0 +1,42 @@
+{
+ "name": "rvd34-late-head",
+ "tool": "rv2lean",
+ "tool_commit": "61dc6438c9d076d66802cce96f61689054509b53",
+ "script": "scratch/late.sh",
+ "stage": "script",
+ "args": [
+  "-",
+  "ctl_parcel",
+  "ctl_chess",
+  "ctl_bus",
+  "lift_trip",
+  "water_plan",
+  "knit_row",
+  "hive_round",
+  "hive_round_wrong",
+  "water_plan_wrong"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 958.1,
+ "lines_total": 0,
+ "output_bytes_total": 0,
+ "memory_limit_mb": 6144,
+ "peak_mb": 4604,
+ "cgroup_peak_mb": 6144,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 0,
+ "files": [
+  "late.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53071282894,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53071282894",
+ "runner_result": "success"
+}
