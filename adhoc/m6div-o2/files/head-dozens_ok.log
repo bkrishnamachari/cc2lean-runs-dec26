@@ -1,0 +1,8 @@
+255747 pc 134217728 steps 0
+255759 pc 134217730 steps 1
+255763 pc 134217732 steps 2
+255767 pc 134217734 steps 3
+255771 pc 0 steps 4
+255813 value 0 (BitVec.setWidth 64 (171#32 * BitVec.setWidth 32 x0) >>> 11).toNat = x0.toNat / 12
+tt: div x0.toNat / 12
+255862 path 1 ends

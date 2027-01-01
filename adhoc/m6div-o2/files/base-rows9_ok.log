@@ -1,0 +1,45 @@
+375865 pc 134217728 steps 0
+375879 pc 134217730 steps 1
+375882 pc 134217732 steps 2
+375886 pc 134217734 steps 3
+375889 pc 134217736 steps 4
+375893 pc 134217738 steps 5
+375899 pc 134217740 steps 6
+375905 pc 134217742 steps 7
+375913 pc 134217744 steps 8
+375921 pc 134217746 steps 9
+375925 pc 134217748 steps 10
+375932 pc 134217750 steps 11
+375934 pc 0 steps 12
+375996 value 0 ((58255#32 * BitVec.setWidth 32 x0) >>> 19 <<< 1 -         BitVec.setWidth 32           (BitVec.ofBool             !decide                 (1#32 ≤              
+tt: mod x0.toNat % 9
+tt: mod x0.toNat % 9
+tt: div x0.toNat / 9
+open: case refine_3
+b : Word
+E : CortexM.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 8 = 0
+x0 : BitVec 16
+hE : E.Ok image [(b, 8192)]
+hbd : BitVec.toNat b + 8192 < 2 ^ 32
+halign :
+  ∀ (k : Nat),
+    (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧
+      (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧
+        (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3#32 = 0#32) ∧ b + BitVec.ofNat 32 k &&& 7#32 = BitVec.ofNat 32 (k % 8)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 : Word
+hpre : x0.toNat < 600
+⊢ ((58255#32 * BitVec.setWidth 32 x0) >>> 19 <<< 1 -
+          BitVec.setWidth 32
+            (BitVec.ofBool
+              !decide
+                  (1#32 ≤
+                    BitVec.setWidth 32
+                      (BitVec.setWidth 16
+                        (BitVec.setWidth 32 x0 - 9#32 * (58255#32 * BitVec.setWidth 32 x0) >>> 19)))) +
+        1#32).toNat =
+    2 * (x0.toNat / 9) + if x0.toNat % 9 = 0 then 0 else 1
+381464 path 1 ends
