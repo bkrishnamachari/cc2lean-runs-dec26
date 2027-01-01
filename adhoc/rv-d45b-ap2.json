@@ -1,0 +1,14 @@
+{
+ "tool": "rv2lean",
+ "commit": "322ce475cfaf7fe8284af48a3b200f4fd3721326",
+ "script": "scratch/rounds.sh",
+ "args": [
+  "wrong_ball_bound",
+  "ctl_peel",
+  "crest",
+  "ridge",
+  "back"
+ ],
+ "build": true,
+ "minutes": 30
+}
