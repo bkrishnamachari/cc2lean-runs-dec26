@@ -1,0 +1,8 @@
+model name	: AMD EPYC 7763 64-Core Processor
+savings exit 0 {'label': 'unconditional', 'cause': None, 'claim': 'meets', 'seconds': 143.8, 'rounds_seconds': 33.6, 'check_seconds': 13.0, 'peak_mb': 4582, 'callable': True} limited | reached  
+wrong_savings exit 1 {'label': 'contradicted', 'cause': None, 'claim': 'fails', 'seconds': 143.2, 'rounds_seconds': 1.8, 'check_seconds': 4.6, 'peak_mb': 6145, 'callable': None} limited | reached  
+seats exit 1 {'label': 'inconclusive', 'cause': 'contract goal not solved', 'claim': None, 'seconds': 102.8, 'rounds_seconds': 4.0, 'check_seconds': None, 'peak_mb': 2135, 'callable': None} limited | reached  
+wrong_seats exit 1 {'label': 'inconclusive', 'cause': 'contract goal not solved', 'claim': None, 'seconds': 164.4, 'rounds_seconds': 3.0, 'check_seconds': None, 'peak_mb': 1860, 'callable': None} limited | reached  
+candle60 exit 1 {'label': 'inconclusive', 'cause': 'contract goal not solved', 'claim': None, 'seconds': 233.0, 'rounds_seconds': 83.8, 'check_seconds': None, 'peak_mb': 6145, 'callable': None} limited | reached  
+candle66 exit 1 {'label': 'inconclusive', 'cause': 'contract goal not solved', 'claim': None, 'seconds': 219.1, 'rounds_seconds': 80.6, 'check_seconds': None, 'peak_mb': 2699, 'callable': None} limited | reached  
+wrong_candle66 exit 1 {'label': 'inconclusive', 'cause': 'contract goal not solved', 'claim': None, 'seconds': 216.4, 'rounds_seconds': 80.7, 'check_seconds': None, 'peak_mb': 2695, 'callable': None} limited | reached  

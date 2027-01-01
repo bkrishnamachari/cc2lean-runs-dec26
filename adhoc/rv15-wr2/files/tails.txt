@@ -1,0 +1,219 @@
+=== savings
+recursive precondition and a loop: this proof has a limit
+the run by rounds is next: this proof has reached its limit
+
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/savings/Proof/Image_meets.lean:10:69: error: not solved: case refine_2.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+x0 x1 x2 x3 : BitVec 64
+hE : E.Ok image [(b, 8192)]
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+h✝² : ¬x2 ≤ x1
+n✝⁴ n✝³ n✝² : BitVec 64
+h✝¹ : n✝² < x2
+n✝¹ n✝ n : BitVec 64
+h✝ : ¬n < x2
+h :
+  savings.done x2.toNat x3.toNat
+      (savings.step x2.toNat x3.toNat (savings.step x2.toNat x3.toNat (x0.toNat + 2 ^ 64 * x1.toNat))) =
+    true
+⊢ n✝¹.toNat =
+    savings.step x2.toNat x3.toNat (savings.step x2.toNat x3.toNat (x0.toNat + 18446744073709551616 * x1.toNat)) %
+      18446744073709551616
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+loops: 0 summaries, 2 trial runs, at most 2 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; unconditional; -; Classical.choice, Quot.sound, propext
+callable; no data; -; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 143.8, "peak_mb": 4582, "rounds_seconds": 33.6, "callable": true, "check_seconds": 13.0, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "89a4c2e9878b03ce98edf0941dc4f6a05236fe2aa0d97671c7f53d649b793027", "bytes_checked": 44, "prover_sha256": "9cc81a1d585d30ed42a1df14770aca7565440b436a15fad3c1d9804e54f05662", "prover_commit": "9391d84197afa988f9357b1d9c1e09d0ad0a07b2", "runner_sha256": "69806a8689e749a0090693cd57fc4ac08c57667136053e57d13c30958790ded6", "runner_commit": "19d1dda81d64996bd1a88ef2cf66719f430f10e0", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/savings/Proof/Image_callable.lean
+=== wrong_savings
+recursive precondition and a loop: this proof has a limit
+the run by rounds is next: this proof has reached its limit
+
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/wrong_savings/Proof/Image_meets.lean:10:75: error: not solved: case refine_2.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+x0 x1 x2 x3 : BitVec 64
+hE : E.Ok image [(b, 8192)]
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+h✝¹ : ¬x2 ≤ x1
+n✝¹ n✝ n : BitVec 64
+h✝ : ¬n < x2
+h : wrong_savings.done x2.toNat x3.toNat (wrong_savings.step x2.toNat x3.toNat (x0.toNat + 2 ^ 64 * x1.toNat)) = true
+⊢ n✝.toNat = wrong_savings.step x2.toNat x3.toNat (x0.toNat + 18446744073709551616 * x1.toNat) % 18446744073709551616
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+
+'Proof.Image.fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+fails; no data; contradicted; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 143.2, "peak_mb": 6145, "rounds_seconds": 1.8, "check_seconds": 4.6, "label": "contradicted", "claim": "fails", "axioms": ["Classical.choice", "Quot.sound", "propext"], "input": "found", "elf_sha256": "89a4c2e9878b03ce98edf0941dc4f6a05236fe2aa0d97671c7f53d649b793027", "bytes_checked": 44, "prover_sha256": "9cc81a1d585d30ed42a1df14770aca7565440b436a15fad3c1d9804e54f05662", "prover_commit": "9391d84197afa988f9357b1d9c1e09d0ad0a07b2", "runner_sha256": "69806a8689e749a0090693cd57fc4ac08c57667136053e57d13c30958790ded6", "runner_commit": "19d1dda81d64996bd1a88ef2cf66719f430f10e0", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/wrong_savings/Proof/Image_fails.lean
+=== seats
+.1/bin/../lib/lean/libleanshared.so(<apply/5>+0xd3f) [0x7fdf570172cf]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(Lean.Meta.withMVarContextImp [arity↓, private]+0x153) [0x7fdf51024023]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(Lean.Meta.withMVarContextImp [boxed, arity↓, private]+0x19) [0x7fdf51024109]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(_ZN4lean5curryEPvjPP11lean_object+0x1c9) [0x7fdf5700de49]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5ee22d) [0x7fdf56fee22d]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5eceae) [0x7fdf56feceae]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5ee3e5) [0x7fdf56fee3e5]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5eceae) [0x7fdf56feceae]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5ee3e5) [0x7fdf56fee3e5]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5eceae) [0x7fdf56feceae]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5ee3e5) [0x7fdf56fee3e5]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5eceae) [0x7fdf56feceae]
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/seats/Proof/Image_fails.lean:10:69: error: no counterexample at the edges of the types
+'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+{"seconds": 102.8, "peak_mb": 2135, "rounds_seconds": 4.0, "label": "inconclusive", "cause": "contract goal not solved", "elf_sha256": "4b9ef493c9e1ec84fd366401831b162ac9c2ffcc0c7b97ad5720b0c3479c4b70", "bytes_checked": 60, "prover_sha256": "9cc81a1d585d30ed42a1df14770aca7565440b436a15fad3c1d9804e54f05662", "prover_commit": "9391d84197afa988f9357b1d9c1e09d0ad0a07b2", "runner_sha256": "69806a8689e749a0090693cd57fc4ac08c57667136053e57d13c30958790ded6", "runner_commit": "19d1dda81d64996bd1a88ef2cf66719f430f10e0", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/seats/Proof/Image_meets.lean
+=== wrong_seats
+b/lean/libleanshared.so(<apply/5>+0xd3f) [0x7f1d254172cf]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(Lean.Meta.withMVarContextImp [arity↓, private]+0x153) [0x7f1d1f424023]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(Lean.Meta.withMVarContextImp [boxed, arity↓, private]+0x19) [0x7f1d1f424109]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(_ZN4lean5curryEPvjPP11lean_object+0x1c9) [0x7f1d2540de49]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5ee22d) [0x7f1d253ee22d]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5eceae) [0x7f1d253eceae]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5ee3e5) [0x7f1d253ee3e5]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5eceae) [0x7f1d253eceae]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5ee3e5) [0x7f1d253ee3e5]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5eceae) [0x7f1d253eceae]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5ee3e5) [0x7f1d253ee3e5]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5eceae) [0x7f1d253eceae]
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/wrong_seats/Proof/Image_fails.lean:10:75: error: no counterexample at the edges of the types
+'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+{"seconds": 164.4, "peak_mb": 1860, "rounds_seconds": 3.0, "label": "inconclusive", "cause": "contract goal not solved", "elf_sha256": "4b9ef493c9e1ec84fd366401831b162ac9c2ffcc0c7b97ad5720b0c3479c4b70", "bytes_checked": 60, "prover_sha256": "9cc81a1d585d30ed42a1df14770aca7565440b436a15fad3c1d9804e54f05662", "prover_commit": "9391d84197afa988f9357b1d9c1e09d0ad0a07b2", "runner_sha256": "69806a8689e749a0090693cd57fc4ac08c57667136053e57d13c30958790ded6", "runner_commit": "19d1dda81d64996bd1a88ef2cf66719f430f10e0", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/wrong_seats/Proof/Image_meets.lean
+=== candle60
+        ⋯ % 4294967296 < 40 ∨
+                                                                                                    ⋯ < 40 ∨ ⋯ ∨ ⋯
+hbnd✝¹⁷ : 40 ≤ x0.toNat
+hbnd✝¹⁶ : 40 ≤ (x0 + 4294967289#32).toNat
+hbnd✝¹⁵ : 40 ≤ (x0 + 4294967282#32).toNat
+hbnd✝¹⁴ : 40 ≤ (x0 + 4294967275#32).toNat
+hbnd✝¹³ : 40 ≤ (x0 + 4294967268#32).toNat
+hbnd✝¹² : 40 ≤ (x0 + 4294967261#32).toNat
+hbnd✝¹¹ : 40 ≤ (x0 + 4294967254#32).toNat
+hbnd✝¹⁰ : 40 ≤ (x0 + 4294967247#32).toNat
+hbnd✝⁹ : 40 ≤ (x0 + 4294967240#32).toNat
+hbnd✝⁸ : 40 ≤ (x0 + 4294967233#32).toNat
+hbnd✝⁷ : 40 ≤ (x0 + 4294967226#32).toNat
+hbnd✝⁶ : 40 ≤ (x0 + 4294967219#32).toNat
+hbnd✝⁵ : 40 ≤ (x0 + 4294967212#32).toNat
+hbnd✝⁴ : 40 ≤ (x0 + 4294967205#32).toNat
+hbnd✝³ : 40 ≤ (x0 + 4294967198#32).toNat
+hbnd✝² : 40 ≤ (x0 + 4294967191#32).toNat
+hbnd✝¹ : 40 ≤ (x0 + 4294967184#32).toNat
+hbnd✝ : 40 ≤ (x0 + 4294967177#32).toNat
+hbnd : (x0 + 4294967170#32).toNat ≤ 39
+⊢ (x0 + 4294967170#32).toNat =
+    (x0.toNat + 4294967289 + 4294967289 + 4294967289 + 4294967289 + 4294967289 + 4294967289 + 4294967289 + 4294967289 +
+                          4294967289 +
+                        4294967289 +
+                      4294967289 +
+                    4294967289 +
+                  4294967289 +
+                4294967289 +
+              4294967289 +
+            4294967289 +
+          4294967289 +
+        4294967289) %
+      4294967296
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/candle60/Proof/Image_fails.lean:10:72: error: no counterexample at the edges of the types
+'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+{"seconds": 233.0, "peak_mb": 6145, "rounds_seconds": 83.8, "label": "inconclusive", "cause": "contract goal not solved", "elf_sha256": "1191bb51d2e8b20c7b7dd85c07bbb8f3900305e55bc69730186acde1adbeb3ff", "bytes_checked": 24, "prover_sha256": "9cc81a1d585d30ed42a1df14770aca7565440b436a15fad3c1d9804e54f05662", "prover_commit": "9391d84197afa988f9357b1d9c1e09d0ad0a07b2", "runner_sha256": "69806a8689e749a0090693cd57fc4ac08c57667136053e57d13c30958790ded6", "runner_commit": "19d1dda81d64996bd1a88ef2cf66719f430f10e0", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/candle60/Proof/Image_meets.lean
+=== candle66
+                                                                             40 ∨
+                                                                                                  ⋯ % 4294967296 < 40 ∨
+                                                                                                    ⋯ < 40 ∨ ⋯ ∨ ⋯
+hbnd✝¹⁵ : 40 ≤ x0.toNat
+hbnd✝¹⁴ : 40 ≤ (x0 + 4294967289#32).toNat
+hbnd✝¹³ : 40 ≤ (x0 + 4294967282#32).toNat
+hbnd✝¹² : 40 ≤ (x0 + 4294967275#32).toNat
+hbnd✝¹¹ : 40 ≤ (x0 + 4294967268#32).toNat
+hbnd✝¹⁰ : 40 ≤ (x0 + 4294967261#32).toNat
+hbnd✝⁹ : 40 ≤ (x0 + 4294967254#32).toNat
+hbnd✝⁸ : 40 ≤ (x0 + 4294967247#32).toNat
+hbnd✝⁷ : 40 ≤ (x0 + 4294967240#32).toNat
+hbnd✝⁶ : 40 ≤ (x0 + 4294967233#32).toNat
+hbnd✝⁵ : 40 ≤ (x0 + 4294967226#32).toNat
+hbnd✝⁴ : 40 ≤ (x0 + 4294967219#32).toNat
+hbnd✝³ : 40 ≤ (x0 + 4294967212#32).toNat
+hbnd✝² : 40 ≤ (x0 + 4294967205#32).toNat
+hbnd✝¹ : 40 ≤ (x0 + 4294967198#32).toNat
+hbnd✝ : 40 ≤ (x0 + 4294967191#32).toNat
+hbnd : (x0 + 4294967184#32).toNat ≤ 39
+⊢ (x0 + 4294967184#32).toNat =
+    (x0.toNat + 4294967289 + 4294967289 + 4294967289 + 4294967289 + 4294967289 + 4294967289 + 4294967289 + 4294967289 +
+                      4294967289 +
+                    4294967289 +
+                  4294967289 +
+                4294967289 +
+              4294967289 +
+            4294967289 +
+          4294967289 +
+        4294967289) %
+      4294967296
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/candle66/Proof/Image_fails.lean:10:72: error: no counterexample at the edges of the types
+'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+{"seconds": 219.1, "peak_mb": 2699, "rounds_seconds": 80.6, "label": "inconclusive", "cause": "contract goal not solved", "elf_sha256": "1191bb51d2e8b20c7b7dd85c07bbb8f3900305e55bc69730186acde1adbeb3ff", "bytes_checked": 24, "prover_sha256": "9cc81a1d585d30ed42a1df14770aca7565440b436a15fad3c1d9804e54f05662", "prover_commit": "9391d84197afa988f9357b1d9c1e09d0ad0a07b2", "runner_sha256": "69806a8689e749a0090693cd57fc4ac08c57667136053e57d13c30958790ded6", "runner_commit": "19d1dda81d64996bd1a88ef2cf66719f430f10e0", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/candle66/Proof/Image_meets.lean
+=== wrong_candle66
+                                                                 40 ∨
+                                                                                                  ⋯ % 4294967296 < 40 ∨
+                                                                                                    ⋯ < 40 ∨ ⋯ ∨ ⋯
+hbnd✝¹⁵ : 40 ≤ x0.toNat
+hbnd✝¹⁴ : 40 ≤ (x0 + 4294967289#32).toNat
+hbnd✝¹³ : 40 ≤ (x0 + 4294967282#32).toNat
+hbnd✝¹² : 40 ≤ (x0 + 4294967275#32).toNat
+hbnd✝¹¹ : 40 ≤ (x0 + 4294967268#32).toNat
+hbnd✝¹⁰ : 40 ≤ (x0 + 4294967261#32).toNat
+hbnd✝⁹ : 40 ≤ (x0 + 4294967254#32).toNat
+hbnd✝⁸ : 40 ≤ (x0 + 4294967247#32).toNat
+hbnd✝⁷ : 40 ≤ (x0 + 4294967240#32).toNat
+hbnd✝⁶ : 40 ≤ (x0 + 4294967233#32).toNat
+hbnd✝⁵ : 40 ≤ (x0 + 4294967226#32).toNat
+hbnd✝⁴ : 40 ≤ (x0 + 4294967219#32).toNat
+hbnd✝³ : 40 ≤ (x0 + 4294967212#32).toNat
+hbnd✝² : 40 ≤ (x0 + 4294967205#32).toNat
+hbnd✝¹ : 40 ≤ (x0 + 4294967198#32).toNat
+hbnd✝ : 40 ≤ (x0 + 4294967191#32).toNat
+hbnd : (x0 + 4294967184#32).toNat ≤ 39
+⊢ (x0 + 4294967184#32).toNat =
+    (x0.toNat + 4294967289 + 4294967289 + 4294967289 + 4294967289 + 4294967289 + 4294967289 + 4294967289 + 4294967289 +
+                      4294967289 +
+                    4294967289 +
+                  4294967289 +
+                4294967289 +
+              4294967289 +
+            4294967289 +
+          4294967289 +
+        4294967289) %
+      4294967296
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/wrong_candle66/Proof/Image_fails.lean:10:78: error: no counterexample at the edges of the types
+'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+{"seconds": 216.4, "peak_mb": 2695, "rounds_seconds": 80.7, "label": "inconclusive", "cause": "contract goal not solved", "elf_sha256": "1191bb51d2e8b20c7b7dd85c07bbb8f3900305e55bc69730186acde1adbeb3ff", "bytes_checked": 24, "prover_sha256": "9cc81a1d585d30ed42a1df14770aca7565440b436a15fad3c1d9804e54f05662", "prover_commit": "9391d84197afa988f9357b1d9c1e09d0ad0a07b2", "runner_sha256": "69806a8689e749a0090693cd57fc4ac08c57667136053e57d13c30958790ded6", "runner_commit": "19d1dda81d64996bd1a88ef2cf66719f430f10e0", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/wrong_candle66/Proof/Image_meets.lean
