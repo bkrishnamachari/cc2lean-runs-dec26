@@ -1,0 +1,98 @@
+657859 pc 134217728 steps 0
+657908 pc 134217730 steps 1
+657912 pc 134217732 steps 2
+657915 pc 134217734 steps 3
+657917 pc 134217736 steps 4
+657919 pc 134217738 steps 5
+657922 pc 134217740 steps 6
+657924 pc 134218144 steps 7
+657946 pc 134218146 steps 8
+657949 pc 134218148 steps 9
+657951 pc 134218150 steps 10
+657953 pc 134218152 steps 11
+657957 pc 134218154 steps 12
+657959 pc 134218156 steps 13
+657963 pc 134218158 steps 14
+657967 pc 134218160 steps 15
+657970 pc 134218162 steps 16
+657973 pc 134218164 steps 17
+657976 pc 134218166 steps 18
+657981 pc 134218168 steps 19
+657986 pc 134217754 steps 20
+658011 pc 134217756 steps 21
+658016 pc 134217758 steps 22
+658020 pc 134217760 steps 23
+658023 pc 134217762 steps 24
+658027 pc 134217764 steps 25
+658252 pc 134217766 steps 26
+658255 pc 134217768 steps 27
+658255 pc 134217774 steps 26
+658258 pc 134217770 steps 28
+658261 pc 134217772 steps 29
+658262 pc 134217776 steps 27
+658266 pc 134217778 steps 28
+658269 pc 134217780 steps 29
+658275 pc 134217782 steps 30
+658280 pc 134217784 steps 31
+658287 pc 134218172 steps 30
+658291 pc 134218174 steps 31
+658828 pc 134217884 steps 32
+658832 pc 134217886 steps 33
+658860 pc 134217888 steps 34
+658865 pc 134217890 steps 35
+658895 pc 134217892 steps 36
+658900 pc 134217894 steps 37
+658906 pc 134217896 steps 38
+658910 pc 134217898 steps 39
+658915 pc 134217900 steps 40
+omega 442 ms ¬((x0 ^^^ x0.sshiftRight 31) - x0.sshiftRight 31) >>> 24 < (x1 ^^^ x1.sshiftRight 31) - x1.sshiftRight 31
+omega 428 ms ((x0 ^^^ x0.sshiftRight 31) - x0.sshiftRight 31) >>> 24 < (x1 ^^^ x1.sshiftRight 31) - x1.sshiftRight 31
+659811 pc 134217800 steps 41
+659815 pc 134217802 steps 42
+659820 pc 134217806 steps 43
+659848 pc 134217808 steps 44
+659853 pc 134217810 steps 45
+659856 pc 134217812 steps 46
+659860 pc 134217814 steps 47
+omega 847 ms ¬(x1 ^^^ x1.sshiftRight 31) - x1.sshiftRight 31 ≤ ((x0 ^^^ x0.sshiftRight 31) - x0.sshiftRight 31) >>> 20
+omega 885 ms (x1 ^^^ x1.sshiftRight 31) - x1.sshiftRight 31 ≤ ((x0 ^^^ x0.sshiftRight 31) - x0.sshiftRight 31) >>> 20
+661619 pc 134217910 steps 48
+661624 pc 134217912 steps 49
+661628 pc 134217914 steps 50
+661666 pc 134217916 steps 51
+661671 pc 134217918 steps 52
+661677 pc 134217920 steps 53
+661680 pc 134217922 steps 54
+661685 pc 134217924 steps 55
+omega 1547 ms ¬((x0 ^^^ x0.sshiftRight 31) - x0.sshiftRight 31) >>> 22 < (x1 ^^^ x1.sshiftRight 31) - x1.sshiftRight 31
+omega 1469 ms ((x0 ^^^ x0.sshiftRight 31) - x0.sshiftRight 31) >>> 22 < (x1 ^^^ x1.sshiftRight 31) - x1.sshiftRight 31
+664729 pc 134217828 steps 56
+664733 pc 134217830 steps 57
+664738 pc 134217834 steps 58
+664765 pc 134217836 steps 59
+664770 pc 134217838 steps 60
+664774 pc 134217840 steps 61
+664778 pc 134217842 steps 62
+664782 pc 134217844 steps 63
+omega 5980 ms ¬(x1 ^^^ x1.sshiftRight 31) - x1.sshiftRight 31 ≤ ((x0 ^^^ x0.sshiftRight 31) - x0.sshiftRight 31) >>> 21
+omega 6900 ms (x1 ^^^ x1.sshiftRight 31) - x1.sshiftRight 31 ≤ ((x0 ^^^ x0.sshiftRight 31) - x0.sshiftRight 31) >>> 21
+677691 pc 134217848 steps 64
+677719 pc 134217850 steps 65
+677743 pc 134217852 steps 66
+677748 pc 134217854 steps 67
+677769 pc 134217856 steps 68
+677773 pc 134217858 steps 69
+677777 pc 134217860 steps 70
+677781 pc 134217862 steps 71
+677785 pc 134217864 steps 72
+677788 pc 134217866 steps 73
+677794 pc 134217868 steps 74
+677800 pc 134217870 steps 75
+677804 pc 134217872 steps 76
+omega 16084 ms ¬(x1 ^^^ x1.sshiftRight 31) - x1.sshiftRight 31 ≤
+    (x0 ^^^ x0.sshiftRight 31) - x0.sshiftRight 31 - ((x1 ^^^ x1.sshiftRight 31) - x1.sshiftRight 31) <<< 21
+omega 16269 ms (x1 ^^^ x1.sshiftRight 31) - x1.sshiftRight 31 ≤
+  (x0 ^^^ x0.sshiftRight 31) - x0.sshiftRight 31 - ((x1 ^^^ x1.sshiftRight 31) - x1.sshiftRight 31) <<< 21
+710197 pc 134217934 steps 77
+710201 pc 134217936 steps 78
+omega 16320 ms ¬(((x1 ^^^ x1.sshiftRight 31) - x1.sshiftRight 31) <<< 21).msb = true
