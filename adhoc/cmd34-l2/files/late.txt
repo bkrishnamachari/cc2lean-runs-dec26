@@ -1,0 +1,8 @@
+off=wire lift_trip armv6m unconditional meets 141.5 2005  ['5 summaries, 5 trial'] ends 162 []
+off=wire lift_trip armv7m unconditional meets 110.5 1899  ['4 summaries, 4 trial'] ends 130 []
+off=drop lift_trip armv6m unconditional meets 135.1 2000  ['5 summaries, 5 trial'] ends 162 []
+off=drop lift_trip armv7m unconditional meets 112.4 1904  ['4 summaries, 4 trial'] ends 130 []
+off=none lift_trip_wrong armv6m inconclusive None 2.5 1569 contract goal not solved [] ends 0 []
+off=none lift_trip_wrong armv7m inconclusive None 2.6 1567 contract goal not solved [] ends 0 []
+off=none water_plan_wrong armv6m inconclusive None 5.7 1623 contract goal not solved [] ends 4 []
+off=none water_plan_wrong armv7m inconclusive None 5.2 1594 contract goal not solved [] ends 2 []
