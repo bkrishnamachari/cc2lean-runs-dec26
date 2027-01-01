@@ -1,0 +1,6 @@
+model name	: AMD EPYC 9V74 80-Core Processor
+head armv7m r_true inconclusive seconds 16.1 peak 1623 cause contract goal not solved axioms 
+head armv7m r_false inconclusive seconds 26.3 peak 1595 cause contract goal not solved axioms 
+head armv7m k_past unconditional seconds 25.6 peak 1705 cause None axioms Classical.choice,Quot.sound,propext
+head armv7m g_staged unconditional seconds 19.7 peak 1703 cause None axioms Classical.choice,Quot.sound,propext
+head armv7m w_move inconclusive seconds 97.1 peak 1713 cause contract goal not solved axioms 
