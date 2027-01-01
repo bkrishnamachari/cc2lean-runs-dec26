@@ -1,0 +1,40 @@
+{
+ "name": "rv15-wr1",
+ "tool": "arm2lean",
+ "tool_commit": "067776c9c2a6482441b27e74d0f21dd256bf5218",
+ "script": "scratch/r/run.sh",
+ "stage": "script",
+ "args": [
+  "wrong_tile_bound",
+  "wrong_pond_late",
+  "wrong_ball_rare",
+  "wrong_echo_wrap",
+  "wrong_pond_rain",
+  "wrong_scarf_test",
+  "empty_coins"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,2",
+ "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 1018.2,
+ "lines_total": 8,
+ "output_bytes_total": 1525,
+ "memory_limit_mb": 6144,
+ "peak_mb": 3695,
+ "cgroup_peak_mb": 4380,
+ "oom_kills": 0,
+ "lines_left_out": 8,
+ "lines_published": 1,
+ "files": [
+  "rows.txt",
+  "tails.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53076336024,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53076336024",
+ "runner_result": "success"
+}

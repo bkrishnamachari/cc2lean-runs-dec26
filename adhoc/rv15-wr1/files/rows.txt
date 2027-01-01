@@ -1,0 +1,8 @@
+model name	: INTEL(R) XEON(R) PLATINUM 8573C
+wrong_tile_bound exit 1 {'label': 'inconclusive', 'cause': 'time limit', 'claim': None, 'seconds': 285.6, 'rounds_seconds': 16.1, 'check_seconds': None, 'peak_mb': 1596, 'callable': None} limited | reached  
+wrong_pond_late exit 1 {'label': 'contradicted', 'cause': None, 'claim': 'fails', 'seconds': 3.8, 'rounds_seconds': 1.3, 'check_seconds': 2.3, 'peak_mb': 1581, 'callable': None} limited  | failed 
+wrong_ball_rare exit 1 {'label': 'inconclusive', 'cause': 'time limit', 'claim': None, 'seconds': 285.6, 'rounds_seconds': 1.8, 'check_seconds': None, 'peak_mb': 5185, 'callable': None} limited | reached  
+wrong_echo_wrap exit 1 {'label': 'contradicted', 'cause': None, 'claim': 'fails', 'seconds': 138.1, 'rounds_seconds': 1.5, 'check_seconds': 2.3, 'peak_mb': 4529, 'callable': None} limited | reached  
+wrong_pond_rain exit 1 {'label': 'inconclusive', 'cause': 'contract goal not solved', 'claim': None, 'seconds': 6.1, 'rounds_seconds': 2.1, 'check_seconds': None, 'peak_mb': 1633, 'callable': None} limited  | failed 
+wrong_scarf_test exit 1 {'label': 'contradicted', 'cause': None, 'claim': 'fails', 'seconds': 285.7, 'rounds_seconds': 1.6, 'check_seconds': 2.3, 'peak_mb': 4482, 'callable': None} limited | reached  
+empty_coins exit 1 {'label': 'inconclusive', 'cause': 'proved, but no allowed input is known, so the theorem might be empty', 'claim': None, 'seconds': 1.1, 'rounds_seconds': None, 'check_seconds': None, 'peak_mb': 1562, 'callable': False} limited   

@@ -1,0 +1,237 @@
+=== wrong_tile_bound
+recursive precondition and a loop: this proof has a limit
+the run by rounds is next: this proof has reached its limit
+
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/wrong_tile_bound/Proof/Image_meets.lean:10:78: error: not solved: case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+x0 x1 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 u1 : BitVec 32
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+n✝⁴² n✝⁴¹ : BitVec 64
+n✝⁴⁰ n✝³⁹ : BitVec 32
+n✝³⁸ n✝³⁷ : BitVec 64
+n✝³⁶ n✝³⁵ : BitVec 32
+n✝³⁴ n✝³³ : BitVec 64
+n✝³² n✝³¹ : BitVec 32
+n✝³⁰ n✝²⁹ : BitVec 64
+n✝²⁸ n✝²⁷ : BitVec 32
+n✝²⁶ n✝²⁵ : BitVec 64
+n✝²⁴ n✝²³ : BitVec 32
+n✝²² n✝²¹ : BitVec 64
+n✝²⁰ n✝¹⁹ : BitVec 32
+n✝¹⁸ n✝¹⁷ : BitVec 64
+n✝¹⁶ n✝¹⁵ : BitVec 32
+n✝¹⁴ n✝¹³ : BitVec 64
+n✝¹² n✝¹¹ : BitVec 32
+n✝¹⁰ n✝⁹ : BitVec 64
+n✝⁸ n✝⁷ : BitVec 32
+n✝⁶ n✝⁵ : BitVec 64
+n✝⁴ n✝³ : BitVec 32
+h : ¬n✝⁴ = n✝³
+n✝² n✝¹ : BitVec 64
+n✝ n : BitVec 32
+hlast : n✝.toNat = n.toNat
+⊢ n✝.toNat = n✝⁴.toNat
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/wrong_tile_bound/Proof/Image_fails.lean:10:80: error: no counterexample at the edges of the types
+'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+{"seconds": 285.6, "peak_mb": 1596, "rounds_seconds": 16.1, "label": "inconclusive", "cause": "time limit", "elf_sha256": "b9b214681781ee7ffa01c0dd814a57e48935a9fe4c2688dfe20a5895c7cea667", "bytes_checked": 36, "prover_sha256": "9cc81a1d585d30ed42a1df14770aca7565440b436a15fad3c1d9804e54f05662", "prover_commit": "9391d84197afa988f9357b1d9c1e09d0ad0a07b2", "runner_sha256": "69806a8689e749a0090693cd57fc4ac08c57667136053e57d13c30958790ded6", "runner_commit": "19d1dda81d64996bd1a88ef2cf66719f430f10e0", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/wrong_tile_bound/Proof/Image_meets.lean
+=== wrong_pond_late
+                     18446744073709551616 /
+                                                8 +
+                                            x1.toNat) %
+                                          18446744073709551616 /
+                                        8 +
+                                    x1.toNat) %
+                                  18446744073709551616 /
+                                8 +
+                            x1.toNat) %
+                          18446744073709551616 /
+                        8 +
+                    x1.toNat) %
+                  18446744073709551616 <
+                5000000000
+B0b0 B0b1 B0b2 B0b3 : Byte
+hE : E.Ok image [(b, 8192), (a0, 4)]
+right✝ : BitVec.toNat a0 + 4 < 2 ^ 64
+hbnd : x0.toNat ≤ 4999999999
+⊢ x0.toNat = (x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616
+recursive precondition and a loop: this proof has a limit
+the run by rounds is next: this proof has failed
+
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/wrong_pond_late/Proof/Image_meets.lean:10:77: error: not solved: case refine_2.left
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+x0 : BitVec 64
+x1 : BitVec 32
+a0 : Word
+u1 : BitVec 32
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+B0b0 B0b1 B0b2 B0b3 : Byte
+hE : E.Ok image [(b, 8192), (a0, 4)]
+hbnd : x0.toNat ≤ 4999999999
+⊢ x0.toNat = (x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+'Proof.Image.fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+fails; no data; contradicted; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 3.8, "peak_mb": 1581, "rounds_seconds": 1.3, "check_seconds": 2.3, "label": "contradicted", "claim": "fails", "axioms": ["Classical.choice", "Quot.sound", "propext"], "input": "found", "elf_sha256": "00e695ebee17896ecce90960d2935b54604c6f3410ebf7a1abd643390ee41baf", "bytes_checked": 56, "prover_sha256": "9cc81a1d585d30ed42a1df14770aca7565440b436a15fad3c1d9804e54f05662", "prover_commit": "9391d84197afa988f9357b1d9c1e09d0ad0a07b2", "runner_sha256": "69806a8689e749a0090693cd57fc4ac08c57667136053e57d13c30958790ded6", "runner_commit": "19d1dda81d64996bd1a88ef2cf66719f430f10e0", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/wrong_pond_late/Proof/Image_fails.lean
+=== wrong_ball_rare
+recursive precondition and a loop: this proof has a limit
+the run by rounds is next: this proof has reached its limit
+
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/wrong_ball_rare/Proof/Image_meets.lean:10:77: error: not solved: case refine_2.isTrue.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+x0 x1 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 u1 : BitVec 32
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+h✝¹ : ¬x0.toNat / 2147483648 % 2 = 1
+n : BitVec 32
+h✝ : wrong_ball_rare.done (wrong_ball_rare.step ((BitVec.setWidth 64 x0).toNat, (BitVec.setWidth 64 x1).toNat)) = true
+h : wrong_ball_rare.done (wrong_ball_rare.step (x0.toNat, x1.toNat)) = true
+⊢ (x1 + 4294967286#32).toNat = (wrong_ball_rare.step (x0.toNat, x1.toNat)).snd
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/wrong_ball_rare/Proof/Image_fails.lean:10:79: error: no counterexample at the edges of the types
+'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+{"seconds": 285.6, "peak_mb": 5185, "rounds_seconds": 1.8, "label": "inconclusive", "cause": "time limit", "elf_sha256": "f9d412a88b8ab6ee00afa5151eddc62b07dff12437605fbdad3c93a8df6bbda6", "bytes_checked": 28, "prover_sha256": "9cc81a1d585d30ed42a1df14770aca7565440b436a15fad3c1d9804e54f05662", "prover_commit": "9391d84197afa988f9357b1d9c1e09d0ad0a07b2", "runner_sha256": "69806a8689e749a0090693cd57fc4ac08c57667136053e57d13c30958790ded6", "runner_commit": "19d1dda81d64996bd1a88ef2cf66719f430f10e0", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/wrong_ball_rare/Proof/Image_meets.lean
+=== wrong_echo_wrap
+at 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+hpre :
+  x0.toNat < x2.toNat ∨
+    x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat ∨
+      x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat ∨
+        x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat ∨
+          x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 *
+                    x1.toNat %
+                  4294967296 /
+                256 <
+              x2.toNat ∨
+            x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 *
+                          x1.toNat %
+                        4294967296 /
+                      256 *
+                    x1.toNat %
+                  4294967296 /
+                256 <
+              x2.toNat
+h✝³ : x2 ≤ x0
+h✝² : x2 ≤ (x0 * x1) >>> 8
+h✝¹ : x2 ≤ ((x0 * x1) >>> 8 * x1) >>> 8
+h✝ : x2 ≤ (((x0 * x1) >>> 8 * x1) >>> 8 * x1) >>> 8
+h : x2 ≤ ((((x0 * x1) >>> 8 * x1) >>> 8 * x1) >>> 8 * x1) >>> 8
+⊢ False
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+'Proof.Image.fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+fails; no data; contradicted; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 138.1, "peak_mb": 4529, "rounds_seconds": 1.5, "check_seconds": 2.3, "label": "contradicted", "claim": "fails", "axioms": ["Classical.choice", "Quot.sound", "propext"], "input": "found", "elf_sha256": "fdd35d8f1eb0c651797eb706510674f2cf3ed1aad01f3e648f73f3f480f7435e", "bytes_checked": 48, "prover_sha256": "9cc81a1d585d30ed42a1df14770aca7565440b436a15fad3c1d9804e54f05662", "prover_commit": "9391d84197afa988f9357b1d9c1e09d0ad0a07b2", "runner_sha256": "69806a8689e749a0090693cd57fc4ac08c57667136053e57d13c30958790ded6", "runner_commit": "19d1dda81d64996bd1a88ef2cf66719f430f10e0", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/wrong_echo_wrap/Proof/Image_fails.lean
+=== wrong_pond_rain
+B0b2 B0b3 : Byte
+hE : E.Ok image [(b, 8192), (a0, 4)]
+right✝ : BitVec.toNat a0 + 4 < 2 ^ 64
+hbnd✝ : 5000000000 ≤ x0.toNat
+hbnd : (x0 + BitVec.setWidth 64 x1 - x0 >>> 3).toNat ≤ 4999999999
+h : (x0.toNat - x0.toNat / 8 + x1.toNat % 4294967295) % 18446744073709551616 < 5000000000
+⊢ (x0 + BitVec.setWidth 64 x1 - x0 >>> 3).toNat =
+    (x0.toNat - x0.toNat / 8 + x1.toNat % 4294967295) % 18446744073709551616
+recursive precondition and a loop: this proof has a limit
+the run by rounds is next: this proof has failed
+
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/wrong_pond_rain/Proof/Image_meets.lean:10:77: error: not solved: case left.isTrue.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+x0 : BitVec 64
+x1 : BitVec 32
+a0 : Word
+u1 : BitVec 32
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+B0b0 B0b1 B0b2 B0b3 : Byte
+hE : E.Ok image [(b, 8192), (a0, 4)]
+hbnd✝ : 5000000000 ≤ x0.toNat
+n✝ n : BitVec 64
+hbnd : n.toNat ≤ 4999999999
+u : BitVec 32
+h✝ :
+  wrong_pond_rain.done (BitVec.setWidth 64 x1).toNat
+      (wrong_pond_rain.step (BitVec.setWidth 64 x1).toNat (x0.toNat, CC2Lean.le [B0b0, B0b1, B0b2, B0b3])) =
+    true
+h : wrong_pond_rain.done x1.toNat (wrong_pond_rain.step x1.toNat (x0.toNat, CC2Lean.le [B0b0, B0b1, B0b2, B0b3])) = true
+⊢ n.toNat = (wrong_pond_rain.step x1.toNat (x0.toNat, CC2Lean.le [B0b0, B0b1, B0b2, B0b3])).fst
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/wrong_pond_rain/Proof/Image_fails.lean:10:79: error: no counterexample at the edges of the types
+'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+{"seconds": 6.1, "peak_mb": 1633, "rounds_seconds": 2.1, "label": "inconclusive", "cause": "contract goal not solved", "elf_sha256": "00e695ebee17896ecce90960d2935b54604c6f3410ebf7a1abd643390ee41baf", "bytes_checked": 56, "prover_sha256": "9cc81a1d585d30ed42a1df14770aca7565440b436a15fad3c1d9804e54f05662", "prover_commit": "9391d84197afa988f9357b1d9c1e09d0ad0a07b2", "runner_sha256": "69806a8689e749a0090693cd57fc4ac08c57667136053e57d13c30958790ded6", "runner_commit": "19d1dda81d64996bd1a88ef2cf66719f430f10e0", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/wrong_pond_rain/Proof/Image_meets.lean
+=== wrong_scarf_test
+recursive precondition and a loop: this proof has a limit
+the run by rounds is next: this proof has reached its limit
+
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/wrong_scarf_test/Proof/Image_meets.lean:10:78: error: not solved: case refine_2.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+x0 : BitVec 64
+hE : E.Ok image [(b, 8192)]
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+n : BitVec 64
+a✝¹ : x0.toNat % 2 = 1 → x0.toNat = 1
+a✝ : x0.toNat / 9223372036854775808 % 2 = 0
+h : wrong_scarf_test.done (wrong_scarf_test.step x0.toNat) = true
+⊢ x0.toNat = wrong_scarf_test.step x0.toNat
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+
+'Proof.Image.fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+fails; no data; contradicted; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 285.7, "peak_mb": 4482, "rounds_seconds": 1.6, "check_seconds": 2.3, "label": "contradicted", "claim": "fails", "axioms": ["Classical.choice", "Quot.sound", "propext"], "input": "found", "elf_sha256": "83ca02f9392fb61a01dec35030241b5f1dd3dd055612e178c562a52f8f20e0d5", "bytes_checked": 24, "prover_sha256": "9cc81a1d585d30ed42a1df14770aca7565440b436a15fad3c1d9804e54f05662", "prover_commit": "9391d84197afa988f9357b1d9c1e09d0ad0a07b2", "runner_sha256": "69806a8689e749a0090693cd57fc4ac08c57667136053e57d13c30958790ded6", "runner_commit": "19d1dda81d64996bd1a88ef2cf66719f430f10e0", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/wrong_scarf_test/Proof/Image_fails.lean
+=== empty_coins
+recursive precondition and a loop: this proof has a limit
+loops: 0 summaries, 0 trial runs, at most 0 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/empty_coins/Proof/Image_callable.lean:10:5: error: no allowed input among those tried
+'Proof.Image.callable' depends on axioms: [propext, sorryAx, Classical.choice]
+
+{"seconds": 1.1, "peak_mb": 1562, "callable": false, "label": "inconclusive", "cause": "proved, but no allowed input is known, so the theorem might be empty", "elf_sha256": "ac586f1697d9175634f7af9cf526ca01d53078dc83a65bcacb70c60fc1cc1788", "bytes_checked": 20, "prover_sha256": "9cc81a1d585d30ed42a1df14770aca7565440b436a15fad3c1d9804e54f05662", "prover_commit": "9391d84197afa988f9357b1d9c1e09d0ad0a07b2", "runner_sha256": "69806a8689e749a0090693cd57fc4ac08c57667136053e57d13c30958790ded6", "runner_commit": "19d1dda81d64996bd1a88ef2cf66719f430f10e0", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/empty_coins/Proof/Image_meets.lean
