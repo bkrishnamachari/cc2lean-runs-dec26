@@ -1,0 +1,37 @@
+{
+ "name": "cmd45-h1-swing-armv7m",
+ "tool": "cortexm2lean",
+ "tool_commit": "43d39c44406c995243482ca5ad6ccd928b9053a4",
+ "script": "scratch/many.sh",
+ "stage": "script",
+ "args": [
+  "60",
+  "swing:armv7m"
+ ],
+ "build": false,
+ "minutes": 20,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 52.5,
+ "lines_total": 3,
+ "output_bytes_total": 107,
+ "memory_limit_mb": 6144,
+ "peak_mb": 445,
+ "cgroup_peak_mb": 842,
+ "oom_kills": 0,
+ "lines_left_out": 1,
+ "lines_published": 2,
+ "files": [
+  "build.txt",
+  "swing-armv7m.dbg.txt",
+  "swing-armv7m.key.txt",
+  "swing-armv7m.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53058823739,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53058823739",
+ "runner_result": "success"
+}
