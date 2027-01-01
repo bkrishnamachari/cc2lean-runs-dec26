@@ -1,0 +1,21 @@
+  memory of lean in MB every 10 s: 1760 1740 1745 1753 1764 1764 1776 1797 1793
+D34 MeetsContract: proved (not judged), 93.3 s, 1948 MB, loops message: 28 summaries, 66 trial runs, 1 open conditions
+  run tactic: steps 951, splits 15, omega calls 241, 77.5 s inside the run, 15.8 s outside
+  error lines 0, general cause of the first: none
+  last step logged at 73.5 s; kinds of records in the last 40: 28 N condition, 4 N value, 6 other, 1 finish N, 1 N path
+  MeetsContract: steps logged 3005, path ends (contract goals) 28, splits logged 0
+  path ends at seconds: first 0.7, last 73.5; by 30 s: 20 5 3 0 0 0 0 0 0 0
+  loop 1: a way through: 28 times
+  loop 1: no summary with a counter in memory: 14 times
+  loop 1: no summary: several stores to a segment: 14 times
+  loop 2: no summary with a counter in memory: 5 times
+  loop 2: plan with 1 bounds: 9 times
+  loop 3: plan with 1 bounds: 10 times
+  loop 4: plan with 1 bounds: 9 times
+  loop 1: 14 trial plans, 0.3 s together, longest 0.0 s
+  loop 2: 14 trial plans, 8.5 s together, longest 1.0 s
+  loop 3: 10 trial plans, 3.7 s together, longest 0.4 s
+  loop 4: 9 trial plans, 9.4 s together, longest 1.2 s
+  restart at None s: with loop summaries, since: source message: experiment: summaries from the start
+  contract goals closed: 28, 28.5 s together, longest 3.1 s, median 0.3 s
+  open goals logged: 0, kinds: 0
