@@ -1,0 +1,40 @@
+CASE weigh label conditional judge conditional wanted conditional ok any_data None seconds 2.1
+   data 0x8000+28:loaded,kept cause assumes that the writable data at 0x8000 still holds its start value
+CASE fork label conditional judge conditional wanted conditional ok any_data None seconds 2.1
+   data 0x9000+16:loaded,kept cause assumes that the writable data at 0x9000 still holds its start value
+CASE corner label conditional judge conditional wanted conditional ok any_data None seconds 2.4
+   data 0x8000+28:loaded,kept cause assumes that the writable data at 0x8000 still holds its start value
+CASE same label conditional judge conditional wanted conditional ok any_data None seconds 2.4
+   data 0x8000+28:loaded,kept cause assumes that the writable data at 0x8000 still holds its start value
+CASE first label unconditional judge unconditional wanted unconditional ok any_data None seconds 2.4
+   data 0x8000+28:free,written cause 
+CASE pick label conditional judge conditional wanted conditional ok any_data None seconds 2.1
+   data 0x8000+28:loaded,kept cause assumes that the writable data at 0x8000 still holds its start value
+CASE zero label conditional judge conditional wanted conditional ok any_data None seconds 2.4
+   data 0x8000+28:loaded,kept cause assumes that the writable data at 0x8000 still holds its start value
+CASE sink label conditional judge conditional wanted conditional ok any_data None seconds 2.4
+   data 0x9000+16:loaded,kept cause assumes that the writable data at 0x9000 still holds its start value
+CASE late label conditional judge conditional wanted conditional ok any_data None seconds 2.1
+   data 0x8000+28:loaded,written cause assumes that the writable data at 0x8000 still holds its start value
+CASE fixed label unconditional judge unconditional wanted unconditional ok any_data None seconds 2.3
+   data 0xb000+16:loaded,kept cause 
+CASE gap label conditional judge conditional wanted conditional/inconclusive ok any_data None seconds 2.4
+   data 0x8000+28:loaded,kept cause assumes that the writable data at 0x8000 still holds its start value
+CASE wrongweigh label inconclusive judge - wanted inconclusive ok any_data None seconds 2.1
+   data 0x8000+28:loaded,kept cause proof: contract_arith: open v0✝ : BitVec 64 s✝ : Machine.RiscV.State f✝⁴ : v0✝.toNat < 256
+CASE wrongfork label inconclusive judge - wanted inconclusive ok any_data None seconds 2.4
+   data 0x9000+16:loaded,kept cause proof: contract_arith: open v0✝ : BitVec 64 s✝ : Machine.RiscV.State f✝⁴ : v0✝.toNat < 256
+CASE wrongsame label inconclusive judge - wanted inconclusive ok any_data None seconds 2.1
+   data 0x8000+28:loaded,kept cause proof: contract_arith: open v0✝ : BitVec 64 s✝ : Machine.RiscV.State f✝⁴ : v0✝.toNat < 256
+CASE nopre label inconclusive judge - wanted inconclusive ok any_data None seconds 2.4
+   data 0x8000+28:loaded,kept cause proof: Tactic `decide` proved that the proposition weigh.contract.pre { scalars := [16#64]
+CASE rofork label unconditional judge unconditional wanted conditional/inconclusive WRONG any_data None seconds 2.1
+   data 0x9000+16:loaded,kept cause 
+CASE roweigh label conditional judge conditional wanted conditional/inconclusive ok any_data None seconds 2.3
+   data 0x8000+28:loaded,kept cause assumes that the writable data at 0x8000 still holds its start value
+CASE rofixed label unconditional judge unconditional wanted unconditional ok any_data None seconds 2.1
+   data 0xb000+16:loaded,kept cause 
+CASE rwxfork label inconclusive judge - wanted conditional/inconclusive ok any_data None seconds 1.1
+   data  cause symbolic run: address 132104 is outside the file's data at pc 131100
+CASE rwxweigh label conditional judge conditional wanted conditional/inconclusive ok any_data None seconds 2.1
+   data 0x8000+28:loaded,kept cause assumes that the writable data at 0x8000 still holds its start value

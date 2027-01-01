@@ -1,0 +1,34 @@
+{
+ "name": "rv62-atk1-base",
+ "tool": "rv2lean",
+ "tool_commit": "35efdad17a78106eb7b887399c59a8b92d42eb1e",
+ "script": "scratch/r62/run.sh",
+ "stage": "script",
+ "args": [
+  "base"
+ ],
+ "build": true,
+ "minutes": 30,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V74 80-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 99.7,
+ "lines_total": 3,
+ "output_bytes_total": 18,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2136,
+ "cgroup_peak_mb": 2203,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 3,
+ "files": [
+  "build.txt",
+  "drive.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53070336330,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53070336330",
+ "runner_result": "success"
+}
