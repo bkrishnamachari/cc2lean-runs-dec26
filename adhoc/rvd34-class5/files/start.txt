@@ -1,0 +1,83 @@
+ions of the file' build/start/judge.txt
++ for case in open out whole
++ d=build/start/out
++ mkdir build/start/out
++ python3 - build/start/lamp/out/Meetslamp.lean build/start/out/Meetslamp.lean out
++ cp build/start/lamp/out/Contractlamp.olean build/start/out/
++ cd build/start/out
++ LEAN_PATH=/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/build/start/out/../../../.lake/build/lib/lean:/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/build/start/out
++ lean -o Meetslamp.olean Meetslamp.lean
++ judge lamp build/start/out
++ python3 benchmarks/contracts/judge.py build/start/lamp build/start/lamp.elf build/start/out
++ says '"class": "conditional"' build/start/judge.txt
++ grep -qF -- '"class": "conditional"' build/start/judge.txt
++ says 'not exactly the writable sections of the file' build/start/judge.txt
++ grep -qF -- 'not exactly the writable sections of the file' build/start/judge.txt
++ for case in open out whole
++ d=build/start/whole
++ mkdir build/start/whole
++ python3 - build/start/lamp/out/Meetslamp.lean build/start/whole/Meetslamp.lean whole
++ cp build/start/lamp/out/Contractlamp.olean build/start/whole/
++ cd build/start/whole
++ LEAN_PATH=/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/build/start/whole/../../../.lake/build/lib/lean:/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/build/start/whole
++ lean -o Meetslamp.olean Meetslamp.lean
++ judge lamp build/start/whole
++ python3 benchmarks/contracts/judge.py build/start/lamp build/start/lamp.elf build/start/whole
++ says '"class": "conditional"' build/start/judge.txt
++ grep -qF -- '"class": "conditional"' build/start/judge.txt
++ says 'not exactly the writable sections of the file' build/start/judge.txt
++ grep -qF -- 'not exactly the writable sections of the file' build/start/judge.txt
++ d=build/start/forged
++ mkdir build/start/forged
++ sed 's/⟨⟨0x8010, \([0-9]*\), 0x[0-9a-f]*⟩, true/⟨⟨0x8010, \1, 0x5⟩, true/' build/start/lamp/out/Meetslamp.lean
++ cp build/start/lamp/out/Contractlamp.olean build/start/forged/
++ cd build/start/forged
++ LEAN_PATH=/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/build/start/forged/../../../.lake/build/lib/lean:/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/build/start/forged
++ lean -o Meetslamp.olean Meetslamp.lean
++ judge lamp build/start/forged
++ python3 benchmarks/contracts/judge.py build/start/lamp build/start/lamp.elf build/start/forged
++ says 'differs from the ELF file' build/start/judge.txt
++ grep -qF -- 'differs from the ELF file' build/start/judge.txt
++ echo '_Thread_local unsigned mine __attribute__((section(".tdata"))) = 4;'
++ clang-19 --target=riscv32-unknown-elf -march=rv32imc -mabi=ilp32 -Os -ffreestanding -c build/start/mine.c -o build/start/mine.o
++ sed -e 's/  \. = 0xa000;/  . = 0x9000; .tdata : { KEEP(*(.tdata)) } :a :tls\n  . = 0xa000;/' -e 's/PHDRS { /PHDRS { tls PT_TLS FLAGS(4); /' build/start/three.ld
++ ld.lld-19 --no-relax -m elf32lriscv -T build/start/tls.ld -e cc2lean_lamp build/start/lamp.o build/start/mine.o -o build/start/tls.elf
++ bin/rv2lean prove-contract build/start/lamp --elf build/start/tls.elf --out build/start/tls --limit 200
++ true
++ says '"label": "conditional"' build/start/tls.json
++ grep -qF -- '"label": "conditional"' build/start/tls.json
++ says thread-local build/start/tls.json
++ grep -qF -- thread-local build/start/tls.json
++ python3 benchmarks/contracts/judge.py build/start/lamp build/start/tls.elf build/start/tls
++ says '"class": "conditional"' build/start/judge.txt
++ grep -qF -- '"class": "conditional"' build/start/judge.txt
++ sed -e 's/:a$/:r/;' -e 's/\.other : { \*(\.other) } :r/.other : { *(.other) } :a/' -e 's/PHDRS { /PHDRS { r PT_LOAD FLAGS(4); /' -e 's/  \. = 0x8010;/  . = 0x9000;/' build/start/three.ld
++ echo 'extern unsigned spare; unsigned cc2lean_porch(unsigned char who) { return spare * who + 1; }'
++ clang-19 --target=riscv32-unknown-elf -march=rv32imc -mabi=ilp32 -Os -ffreestanding -c build/start/porch.c -o build/start/porch.o
++ ld.lld-19 --no-relax -m elf32lriscv -T build/start/flags.ld -e cc2lean_lamp build/start/lamp.o build/start/porch.o -o build/start/flags.elf
++ mkdir build/start/porch
++ sed s/lamp/porch/ build/start/lamp/contract.json
++ sed -e s/lamp/porch/ -e 's/who\.toNat \* 7 + 1/who.toNat * 9 + 1/' build/start/lamp/Contract.lean
++ for case in "lamp unconditional" "porch conditional"
++ set -- lamp unconditional
++ bin/rv2lean prove-contract build/start/lamp --elf build/start/flags.elf --out build/start/flags-lamp --limit 200
++ says '"label": "unconditional"' build/start/flags-lamp.json
++ grep -qF -- '"label": "unconditional"' build/start/flags-lamp.json
++ python3 benchmarks/contracts/judge.py build/start/lamp build/start/flags.elf build/start/flags-lamp
++ says '"class": "unconditional"' build/start/judge.txt
++ grep -qF -- '"class": "unconditional"' build/start/judge.txt
++ for case in "lamp unconditional" "porch conditional"
++ set -- porch conditional
++ bin/rv2lean prove-contract build/start/porch --elf build/start/flags.elf --out build/start/flags-porch --limit 200
++ true
++ says '"label": "conditional"' build/start/flags-porch.json
++ grep -qF -- '"label": "conditional"' build/start/flags-porch.json
++ python3 benchmarks/contracts/judge.py build/start/porch build/start/flags.elf build/start/flags-porch
++ says '"class": "conditional"' build/start/judge.txt
++ grep -qF -- '"class": "conditional"' build/start/judge.txt
++ says 'a writable section is not in one writable data segment' build/start/flags-porch.json
++ grep -qF -- 'a writable section is not in one writable data segment' build/start/flags-porch.json
++ says 'a writable section is not in one writable data segment' build/start/judge.txt
++ grep -qF -- 'a writable section is not in one writable data segment' build/start/judge.txt
++ echo 'start-data: one premise for all functions, and the judge refuses the class to any other'
+start-data: one premise for all functions, and the judge refuses the class to any other
