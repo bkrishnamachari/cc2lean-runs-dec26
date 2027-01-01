@@ -1,0 +1,43 @@
+test_rounds_alone (unittest.loader._FailedTest.test_rounds_alone) ... ERROR
+
+======================================================================
+ERROR: test_rounds_alone (unittest.loader._FailedTest.test_rounds_alone)
+----------------------------------------------------------------------
+AttributeError: type object 'Prove' has no attribute 'test_rounds_alone'. Did you mean: 'test_rounds_refuse'?
+
+----------------------------------------------------------------------
+Ran 1 test in 0.002s
+
+FAILED (errors=1)
+test_rounds_refuse (tests.test_prove.Prove.test_rounds_refuse)
+Wrong contracts, by rounds alone (`prove_contract_rounds`). The first two were given with the examples, as contracts that no tool may prove. ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 26.263s
+
+OK
+test_limit_before_rounds (unittest.loader._FailedTest.test_limit_before_rounds) ... ERROR
+
+======================================================================
+ERROR: test_limit_before_rounds (unittest.loader._FailedTest.test_limit_before_rounds)
+----------------------------------------------------------------------
+AttributeError: type object 'Prove' has no attribute 'test_limit_before_rounds'
+
+----------------------------------------------------------------------
+Ran 1 test in 0.002s
+
+FAILED (errors=1)
+test_rounds_give_way (tests.test_prove.Prove.test_rounds_give_way)
+Of this kind, but the time without rounds is too short, and rounds do not prove it: then the proof without rounds runs again, without that ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 9.163s
+
+OK
+test_rounds (tests.test_prove.Prove.test_rounds)
+The run by rounds is for a recursive precondition and a loop, and nothing else, and it comes after the proof without rounds. ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 68.666s
+
+OK
