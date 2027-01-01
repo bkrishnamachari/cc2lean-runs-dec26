@@ -1,0 +1,931 @@
+s 25
+252106 pc 134217782 steps 27
+252107 pc 134217788 steps 26
+252109 pc 134217790 steps 27
+252113 pc 134217792 steps 28
+252117 pc 134217794 steps 29
+252131 pc 134218182 steps 28
+252134 pc 134218184 steps 29
+252559 pc 134217894 steps 30
+252562 pc 134217896 steps 31
+252587 pc 134217898 steps 32
+252591 pc 134217900 steps 33
+252620 pc 134217902 steps 34
+252624 pc 134217904 steps 35
+252629 pc 134217906 steps 36
+252631 pc 134217908 steps 37
+252635 pc 134217910 steps 38
+omega 321 ms ¬((x0 ^^^ x0.sshiftRight 31) - x0.sshiftRight 31) >>> 24 <
+    (BitVec.setWidth 32 x1 ^^^ (BitVec.setWidth 32 x1).sshiftRight 31) - (BitVec.setWidth 32 x1).sshiftRight 31
+omega 331 ms ((x0 ^^^ x0.sshiftRight 31) - x0.sshiftRight 31) >>> 24 <
+  (BitVec.setWidth 32 x1 ^^^ (BitVec.setWidth 32 x1).sshiftRight 31) - (BitVec.setWidth 32 x1).sshiftRight 31
+253313 pc 134217810 steps 39
+253317 pc 134217812 steps 40
+253322 pc 134217816 steps 41
+253344 pc 134217818 steps 42
+253349 pc 134217820 steps 43
+253351 pc 134217822 steps 44
+253355 pc 134217824 steps 45
+omega 545 ms ¬(BitVec.setWidth 32 x1 ^^^ (BitVec.setWidth 32 x1).sshiftRight 31) - (BitVec.setWidth 32 x1).sshiftRight 31 ≤
+    ((x0 ^^^ x0.sshiftRight 31) - x0.sshiftRight 31) >>> 20
+omega 552 ms (BitVec.setWidth 32 x1 ^^^ (BitVec.setWidth 32 x1).sshiftRight 31) - (BitVec.setWidth 32 x1).sshiftRight 31 ≤
+  ((x0 ^^^ x0.sshiftRight 31) - x0.sshiftRight 31) >>> 20
+254478 4 splits in the division routine
+254478 the other run starts
+254488 pc 134217728 steps 0
+254525 pc 134217730 steps 1
+254528 pc 134217732 steps 2
+254532 pc 134217734 steps 3
+254534 pc 134217736 steps 4
+254537 pc 134218154 steps 5
+254565 pc 134218156 steps 6
+254571 pc 134218158 steps 7
+254575 pc 134218160 steps 8
+254579 pc 134218162 steps 9
+254585 pc 134218164 steps 10
+254589 pc 134218166 steps 11
+254594 pc 134218168 steps 12
+254603 pc 134218170 steps 13
+254608 pc 134218172 steps 14
+254613 pc 134218174 steps 15
+254621 pc 134218176 steps 16
+254632 pc 134218178 steps 17
+division at 134217764: (x0 ^^^ x0.sshiftRight 31) - x0.sshiftRight 31 by (BitVec.setWidth 32 x1 ^^^ (BitVec.setWidth 32 x1).sshiftRight 31) - (BitVec.setWidth 32 x1).sshiftRight 31
+division at 134217764 not used: sign of an argument; of (x0 ^^^ x0.sshiftRight 31) - x0.sshiftRight 31 by (BitVec.setWidth 32 x1 ^^^ (BitVec.setWidth 32 x1).sshiftRight 31) - (BitVec.setWidth 32 x1).sshiftRight 31
+division at 134217764: (x0 ^^^ x0.sshiftRight 31) - x0.sshiftRight 31 by (BitVec.setWidth 32 x1 ^^^ (BitVec.setWidth 32 x1).sshiftRight 31) - (BitVec.setWidth 32 x1).sshiftRight 31
+tt: bits 8, nodes 16, facts 2
+254684 tt: nodes done
+division at 134217764: signs (some (true, false))
+tt: bits 8, nodes 11, facts 2
+254690 tt: nodes done
+division at 134217764: signed
+254710 pc 134218182 steps 18
+254713 pc 134218184 steps 19
+254880 pc 134218186 steps 20
+254890 pc 134218188 steps 21
+255309 pc 134217740 steps 22
+255313 pc 134217742 steps 23
+255317 pc 134217744 steps 24
+255322 pc 134217746 steps 25
+255328 pc 134217748 steps 26
+255330 pc 134217750 steps 27
+255338 pc 134217756 steps 28
+255340 pc 134217758 steps 29
+255347 pc 134217760 steps 30
+255358 pc 134217762 steps 31
+255735 pc 0 steps 32
+255806 value 0 (x0.sdiv (BitVec.setWidth 32 x1) -       (1#32 &&&         1#32 -           BitVec.setWidth 32             (BitVec.ofBool !decide (1#32 ≤ x0.sdiv (BitVec.setWid
+tt: equation (x0.sdiv (BitVec.setWidth 32 x1) -
+      (1#32 &&&
+        1#32 -
+          BitVec.setWidth 32
+            (BitVec.ofBool !decide (1#32 ≤ x0.sdiv (BitVec.setWidth 32 x1) * BitVec.setWidth 32 x1 - x0)))).toInt =
+  x0.toInt / ↑x1.toNat
+fnf of: (if
+      2 *
+          (((x0.sdiv (BitVec.setWidth 32 x1)).toNat +
+              (4294967296 -
+                (1 +
+                      (4294967296 -
+                        (BitVec.ofBool
+                            !decide
+                                (1 ≤
+                                  (x1.toNat * (x0.sdiv (BitVec.setWidth 32 x1)).toNat % 4294967296 +
+                                      (4294967296 - x0.toNat)) %
+                                    4294967296)).toNat)) %
+                    4294967296 %
+                  2)) %
+            4294967296) <
+        4294967296 then
+    ↑(((x0.sdiv (BitVec.setWidth 32 x1)).toNat +
+          (4294967296 -
+            (1 +
+                  (4294967296 -
+                    (BitVec.ofBool
+                        !decide
+                            (1 ≤
+                              (x1.toNat * (x0.sdiv (BitVec.setWidth 32 x1)).toNat % 4294967296 +
+                                  (4294967296 - x0.toNat)) %
+                                4294967296)).toNat)) %
+                4294967296 %
+              2)) %
+        4294967296)
+  else
+    ↑(((x0.sdiv (BitVec.setWidth 32 x1)).toNat +
+            (4294967296 -
+              (1 +
+                    (4294967296 -
+                      (BitVec.ofBool
+                          !decide
+                              (1 ≤
+                                (x1.toNat * (x0.sdiv (BitVec.setWidth 32 x1)).toNat % 4294967296 +
+                                    (4294967296 - x0.toNat)) %
+                                  4294967296)).toNat)) %
+                  4294967296 %
+                2)) %
+          4294967296) -
+      4294967296) =
+  (if 2 * x0.toNat < 4294967296 then ↑x0.toNat else ↑x0.toNat - 4294967296) / ↑x1.toNat
+fnf goal: (if
+      2 *
+          (((x0.sdiv (BitVec.setWidth 32 x1)).toNat +
+              (4294967296 -
+                (1 +
+                      (4294967296 -
+                        (BitVec.ofBool
+                            !decide
+                                (1 ≤
+                                  (x1.toNat * (x0.sdiv (BitVec.setWidth 32 x1)).toNat % 4294967296 +
+                                      (4294967296 - x0.toNat)) %
+                                    4294967296)).toNat)) %
+                    4294967296 %
+                  2)) %
+            4294967296) <
+        4294967296 then
+    ↑(((x0.sdiv (BitVec.setWidth 32 x1)).toNat +
+          (4294967296 -
+            (1 +
+                  (4294967296 -
+                    (BitVec.ofBool
+                        !decide
+                            (1 ≤
+                              (x1.toNat * (x0.sdiv (BitVec.setWidth 32 x1)).toNat % 4294967296 +
+                                  (4294967296 - x0.toNat)) %
+                                4294967296)).toNat)) %
+                4294967296 %
+              2)) %
+        4294967296)
+  else
+    ↑(((x0.sdiv (BitVec.setWidth 32 x1)).toNat +
+            (4294967296 -
+              (1 +
+                    (4294967296 -
+                      (BitVec.ofBool
+                          !decide
+                              (1 ≤
+                                (x1.toNat * (x0.sdiv (BitVec.setWidth 32 x1)).toNat % 4294967296 +
+                                    (4294967296 - x0.toNat)) %
+                                  4294967296)).toNat)) %
+                  4294967296 %
+                2)) %
+          4294967296) -
+      4294967296) =
+  (if 2 * x0.toNat < 4294967296 then ↑x0.toNat else ↑x0.toNat - 4294967296) / ↑x1.toNat
+256125 pc 134218188 steps 20
+omega 343 ms (x0.sdiv (BitVec.setWidth 32 x1) -
+      (1#32 &&&
+        1#32 -
+          BitVec.setWidth 32
+            (BitVec.ofBool !decide (1#32 ≤ x0.sdiv (BitVec.setWidth 32 x1) * BitVec.setWidth 32 x1 - x0)))).toInt =
+  x0.toInt / ↑x1.toNat
+open: case refine_3
+b : Word
+E : CortexM.Prove.Env
+r : Reg → Word
+f✝ : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 8 = 0
+x0 : BitVec 32
+x1 : BitVec 8
+hE : E.Ok image [(b, 8192)]
+hbd : BitVec.toNat b + 8192 < 2 ^ 32
+halign :
+  ∀ (k : Nat),
+    (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧
+      (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧
+        (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3#32 = 0#32) ∧ b + BitVec.ofNat 32 k &&& 7#32 = BitVec.ofNat 32 (k % 8)
+r0 r1 r2✝ r3✝ r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 : Word
+right✝¹ : x1.toNat < 256
+left✝ : x0.toNat < 4294967296
+right✝ : 0 < x1.toNat
+h✝ : x0.msb = true
+r2 r3 w0 w1 w2 : Word
+f : Flags
+h : ¬BitVec.msb (BitVec.setWidth 32 x1 ^^^ x0) = false
+⊢ (x0.sdiv (BitVec.setWidth 32 x1) -
+        (1#32 &&&
+          1#32 -
+            BitVec.setWidth 32
+              (BitVec.ofBool !decide (1#32 ≤ x0.sdiv (BitVec.setWidth 32 x1) * BitVec.setWidth 32 x1 - x0)))).toInt =
+    x0.toInt / ↑x1.toNat
+fnf of: ¬1 ≤ (x1.toNat * (x0.sdiv (BitVec.setWidth 32 x1)).toNat % 4294967296 + (4294967296 - x0.toNat)) % 4294967296
+fnf goal: ¬1 ≤
+    4294967295 * ↑x0.toNat +
+        -4294967296 * ((4294967295 * ↑x0.toNat + ↑x1.toNat * ↑(x0.sdiv (BitVec.setWidth 32 x1)).toNat) / 4294967296) +
+      ↑x1.toNat * ↑(x0.sdiv (BitVec.setWidth 32 x1)).toNat
+omega 310 ms ¬1#32 ≤ x0.sdiv (BitVec.setWidth 32 x1) * BitVec.setWidth 32 x1 - x0
+fnf of: 1 ≤ (x1.toNat * (x0.sdiv (BitVec.setWidth 32 x1)).toNat % 4294967296 + (4294967296 - x0.toNat)) % 4294967296
+fnf goal: 1 ≤
+  4294967295 * ↑x0.toNat +
+      -4294967296 * ((4294967295 * ↑x0.toNat + ↑x1.toNat * ↑(x0.sdiv (BitVec.setWidth 32 x1)).toNat) / 4294967296) +
+    ↑x1.toNat * ↑(x0.sdiv (BitVec.setWidth 32 x1)).toNat
+256630 pc 134217740 steps 21
+256634 pc 134217742 steps 22
+256639 pc 134217744 steps 23
+256644 pc 134217746 steps 24
+256650 pc 134217748 steps 25
+256653 pc 134217750 steps 26
+256658 pc 134217756 steps 27
+256660 pc 134217758 steps 28
+256667 pc 134217760 steps 29
+256674 pc 134217762 steps 30
+257224 pc 0 steps 31
+257376 value 0 (-x0.sdiv (BitVec.setWidth 32 x1) -       (1#32 &&&         1#32 -           BitVec.setWidth 32             (BitVec.ofBool !decide (1#32 ≤ -x0 - x0.sdiv (BitVec
+tt: equation (-x0.sdiv (BitVec.setWidth 32 x1) -
+      (1#32 &&&
+        1#32 -
+          BitVec.setWidth 32
+            (BitVec.ofBool !decide (1#32 ≤ -x0 - x0.sdiv (BitVec.setWidth 32 x1) * BitVec.setWidth 32 x1)))).toInt =
+  x0.toInt / ↑x1.toNat
+fnf of: (if
+      2 *
+          (((4294967296 - (x0.sdiv (BitVec.setWidth 32 x1)).toNat) % 4294967296 +
+              (4294967296 -
+                (1 +
+                      (4294967296 -
+                        (BitVec.ofBool
+                            !decide
+                                (1 ≤
+                                  ((4294967296 - x0.toNat) % 4294967296 +
+                                      (4294967296 - x1.toNat * (x0.sdiv (BitVec.setWidth 32 x1)).toNat % 4294967296)) %
+                                    4294967296)).toNat)) %
+                    4294967296 %
+                  2)) %
+            4294967296) <
+        4294967296 then
+    ↑(((4294967296 - (x0.sdiv (BitVec.setWidth 32 x1)).toNat) % 4294967296 +
+          (4294967296 -
+            (1 +
+                  (4294967296 -
+                    (BitVec.ofBool
+                        !decide
+                            (1 ≤
+                              ((4294967296 - x0.toNat) % 4294967296 +
+                                  (4294967296 - x1.toNat * (x0.sdiv (BitVec.setWidth 32 x1)).toNat % 4294967296)) %
+                                4294967296)).toNat)) %
+                4294967296 %
+              2)) %
+        4294967296)
+  else
+    ↑(((4294967296 - (x0.sdiv (BitVec.setWidth 32 x1)).toNat) % 4294967296 +
+            (4294967296 -
+              (1 +
+                    (4294967296 -
+                      (BitVec.ofBool
+                          !decide
+                              (1 ≤
+                                ((4294967296 - x0.toNat) % 4294967296 +
+                                    (4294967296 - x1.toNat * (x0.sdiv (BitVec.setWidth 32 x1)).toNat % 4294967296)) %
+                                  4294967296)).toNat)) %
+                  4294967296 %
+                2)) %
+          4294967296) -
+      4294967296) =
+  (if 2 * x0.toNat < 4294967296 then ↑x0.toNat else ↑x0.toNat - 4294967296) / ↑x1.toNat
+fnf goal: (if
+      2 *
+          (((4294967296 - (x0.sdiv (BitVec.setWidth 32 x1)).toNat) % 4294967296 +
+              (4294967296 -
+                (1 +
+                      (4294967296 -
+                        (BitVec.ofBool
+                            !decide
+                                (1 ≤
+                                  ((4294967296 - x0.toNat) % 4294967296 +
+                                      (4294967296 - x1.toNat * (x0.sdiv (BitVec.setWidth 32 x1)).toNat % 4294967296)) %
+                                    4294967296)).toNat)) %
+                    4294967296 %
+                  2)) %
+            4294967296) <
+        4294967296 then
+    ↑(((4294967296 - (x0.sdiv (BitVec.setWidth 32 x1)).toNat) % 4294967296 +
+          (4294967296 -
+            (1 +
+                  (4294967296 -
+                    (BitVec.ofBool
+                        !decide
+                            (1 ≤
+                              ((4294967296 - x0.toNat) % 4294967296 +
+                                  (4294967296 - x1.toNat * (x0.sdiv (BitVec.setWidth 32 x1)).toNat % 4294967296)) %
+                                4294967296)).toNat)) %
+                4294967296 %
+              2)) %
+        4294967296)
+  else
+    ↑(((4294967296 - (x0.sdiv (BitVec.setWidth 32 x1)).toNat) % 4294967296 +
+            (4294967296 -
+              (1 +
+                    (4294967296 -
+                      (BitVec.ofBool
+                          !decide
+                              (1 ≤
+                                ((4294967296 - x0.toNat) % 4294967296 +
+                                    (4294967296 - x1.toNat * (x0.sdiv (BitVec.setWidth 32 x1)).toNat % 4294967296)) %
+                                  4294967296)).toNat)) %
+                  4294967296 %
+                2)) %
+          4294967296) -
+      4294967296) =
+  (if 2 * x0.toNat < 4294967296 then ↑x0.toNat else ↑x0.toNat - 4294967296) / ↑x1.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: bits 8, nodes 6, facts 1
+257612 tt: nodes done
+tt: too many input bits: x0.toNat
+path end, table route false: not solved: case refine_3 b : Word E : CortexM.Prove.Env r : Reg → Word f✝ : Flags fS : Nat → Byte hb : (BitVec.toNat b + 8192) % 8 = 0 x0 : BitVec 32 x1 : BitVec 8 hE : E.Ok image [(b, 8192)] hbd : BitVec.toNat b + 8192 < 2 ^ 32 halign :   ∀ (k : Nat),     (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧       (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b
+path end, table route true: no goal about a long table
+omega 342 ms (-x0.sdiv (BitVec.setWidth 32 x1) -
+      (1#32 &&&
+        1#32 -
+          BitVec.setWidth 32
+            (BitVec.ofBool !decide (1#32 ≤ -x0 - x0.sdiv (BitVec.setWidth 32 x1) * BitVec.setWidth 32 x1)))).toInt =
+  x0.toInt / ↑x1.toNat
+open: case refine_3
+b : Word
+E : CortexM.Prove.Env
+r : Reg → Word
+f✝ : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 8 = 0
+x0 : BitVec 32
+x1 : BitVec 8
+hE : E.Ok image [(b, 8192)]
+hbd : BitVec.toNat b + 8192 < 2 ^ 32
+halign :
+  ∀ (k : Nat),
+    (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧
+      (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧
+        (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3#32 = 0#32) ∧ b + BitVec.ofNat 32 k &&& 7#32 = BitVec.ofNat 32 (k % 8)
+r0 r1 r2✝ r3✝ r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 : Word
+right✝¹ : x1.toNat < 256
+left✝ : x0.toNat < 4294967296
+right✝ : 0 < x1.toNat
+h✝ : x0.msb = true
+r2 r3 w0 w1 w2 : Word
+f : Flags
+h : BitVec.msb (BitVec.setWidth 32 x1 ^^^ x0) = false
+⊢ (-x0.sdiv (BitVec.setWidth 32 x1) -
+        (1#32 &&&
+          1#32 -
+            BitVec.setWidth 32
+              (BitVec.ofBool !decide (1#32 ≤ -x0 - x0.sdiv (BitVec.setWidth 32 x1) * BitVec.setWidth 32 x1)))).toInt =
+    x0.toInt / ↑x1.toNat
+fnf of: ¬1 ≤
+    ((4294967296 - x0.toNat) % 4294967296 +
+        (4294967296 - x1.toNat * (x0.sdiv (BitVec.setWidth 32 x1)).toNat % 4294967296)) %
+      4294967296
+fnf goal: ¬1 ≤
+    4294967295 * ↑x0.toNat +
+        -4294967296 *
+          ((4294967295 * ↑x0.toNat + 4294967295 * (↑x1.toNat * ↑(x0.sdiv (BitVec.setWidth 32 x1)).toNat)) /
+            4294967296) +
+      4294967295 * (↑x1.toNat * ↑(x0.sdiv (BitVec.setWidth 32 x1)).toNat)
+fnf of: 1 ≤
+  ((4294967296 - x0.toNat) % 4294967296 +
+      (4294967296 - x1.toNat * (x0.sdiv (BitVec.setWidth 32 x1)).toNat % 4294967296)) %
+    4294967296
+fnf goal: 1 ≤
+  4294967295 * ↑x0.toNat +
+      -4294967296 *
+        ((4294967295 * ↑x0.toNat + 4294967295 * (↑x1.toNat * ↑(x0.sdiv (BitVec.setWidth 32 x1)).toNat)) / 4294967296) +
+    4294967295 * (↑x1.toNat * ↑(x0.sdiv (BitVec.setWidth 32 x1)).toNat)
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: bits 8, nodes 6, facts 1
+258643 tt: nodes done
+tt: too many input bits: x0.toNat
+path end, table route false: not solved: case refine_3 b : Word E : CortexM.Prove.Env r : Reg → Word f✝ : Flags fS : Nat → Byte hb : (BitVec.toNat b + 8192) % 8 = 0 x0 : BitVec 32 x1 : BitVec 8 hE : E.Ok image [(b, 8192)] hbd : BitVec.toNat b + 8192 < 2 ^ 32 halign :   ∀ (k : Nat),     (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧       (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b
+with loop summaries, since: not solved: case refine_3
+b : Word
+E : CortexM.Prove.Env
+r : Reg → Word
+f✝ : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 8 = 0
+x0 : BitVec 32
+x1 : BitVec 8
+hE : E.Ok image [(b, 8192)]
+hbd : BitVec.toNat b + 8192 < 2 ^ 32
+halign :
+  ∀ (k : Nat),
+    (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧
+      (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧
+        (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3#32 = 0#32) ∧ b + BitVec.ofNat 32 k &&& 7#32 = BitVec.ofNat 32 (k % 8)
+r0 r1 r2✝ r3✝ r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 : Word
+right✝¹ : x1.toNat < 256
+left✝ : x0.toNat < 4294967296
+right✝ : 0 < x1.toNat
+h✝ : x0.msb = true
+r2 r3 w0 w1 w2 : Word
+f : Flags
+h : ¬BitVec.msb (BitVec.setWidth 32 x1 ^^^ x0) = false
+⊢ (x0.sdiv (BitVec.setWidth 32 x1) -
+        (1#32 &&&
+          1#32 -
+            BitVec.setWidth 32
+              (BitVec.ofBool !decide (1#32 ≤ x0.sdiv (BitVec.setWidth 32 x1) * BitVec.setWidth 32 x1 - x0)))).toInt =
+    x0.toInt / ↑x1.toNat
+258728 pc 134217728 steps 0
+258771 pc 134217730 steps 1
+258774 pc 134217732 steps 2
+258776 pc 134217734 steps 3
+258779 pc 134217736 steps 4
+258781 pc 134218154 steps 5
+258810 pc 134218156 steps 6
+258817 pc 134218158 steps 7
+258819 pc 134218160 steps 8
+258823 pc 134218162 steps 9
+258830 pc 134218164 steps 10
+258834 pc 134218166 steps 11
+258841 pc 134218168 steps 12
+258849 pc 134218170 steps 13
+258855 pc 134218172 steps 14
+258862 pc 134218174 steps 15
+258868 pc 134218176 steps 16
+258879 pc 134218178 steps 17
+division at 134217764: (x0 ^^^ x0.sshiftRight 31) - x0.sshiftRight 31 by (BitVec.setWidth 32 x1 ^^^ (BitVec.setWidth 32 x1).sshiftRight 31) - (BitVec.setWidth 32 x1).sshiftRight 31
+division at 134217764 not used: sign of an argument; of (x0 ^^^ x0.sshiftRight 31) - x0.sshiftRight 31 by (BitVec.setWidth 32 x1 ^^^ (BitVec.setWidth 32 x1).sshiftRight 31) - (BitVec.setWidth 32 x1).sshiftRight 31
+division at 134217764: (x0 ^^^ x0.sshiftRight 31) - x0.sshiftRight 31 by (BitVec.setWidth 32 x1 ^^^ (BitVec.setWidth 32 x1).sshiftRight 31) - (BitVec.setWidth 32 x1).sshiftRight 31
+tt: bits 8, nodes 16, facts 2
+258946 tt: nodes done
+division at 134217764: signs (some (true, false))
+tt: bits 8, nodes 11, facts 2
+258956 tt: nodes done
+division at 134217764: signed
+258999 pc 134218182 steps 18
+259006 pc 134218184 steps 19
+259225 pc 134218186 steps 20
+259235 pc 134218188 steps 21
+259683 pc 134217740 steps 22
+259686 pc 134217742 steps 23
+259691 pc 134217744 steps 24
+259696 pc 134217746 steps 25
+259715 pc 134217748 steps 26
+259720 pc 134217750 steps 27
+259728 pc 134217756 steps 28
+259733 pc 134217758 steps 29
+259745 pc 134217760 steps 30
+259763 pc 134217762 steps 31
+260064 pc 134218188 steps 20
+260259 pc 0 steps 32
+260389 value 0 (x0.sdiv (BitVec.setWidth 32 x1) -       (1#32 &&&         1#32 -           BitVec.setWidth 32             (BitVec.ofBool !decide (1#32 ≤ x0.sdiv (BitVec.setWid
+tt: equation (x0.sdiv (BitVec.setWidth 32 x1) -
+      (1#32 &&&
+        1#32 -
+          BitVec.setWidth 32
+            (BitVec.ofBool !decide (1#32 ≤ x0.sdiv (BitVec.setWidth 32 x1) * BitVec.setWidth 32 x1 - x0)))).toInt =
+  x0.toInt / ↑x1.toNat
+260435 pc 134217740 steps 21
+260444 pc 134217742 steps 22
+260453 pc 134217744 steps 23
+260459 pc 134217746 steps 24
+fnf of: (if
+      2 *
+          (((x0.sdiv (BitVec.setWidth 32 x1)).toNat +
+              (4294967296 -
+                (1 +
+                      (4294967296 -
+                        (BitVec.ofBool
+                            !decide
+                                (1 ≤
+                                  (x1.toNat * (x0.sdiv (BitVec.setWidth 32 x1)).toNat % 4294967296 +
+                                      (4294967296 - x0.toNat)) %
+                                    4294967296)).toNat)) %
+                    4294967296 %
+                  2)) %
+            4294967296) <
+        4294967296 then
+    ↑(((x0.sdiv (BitVec.setWidth 32 x1)).toNat +
+          (4294967296 -
+            (1 +
+                  (4294967296 -
+                    (BitVec.ofBool
+                        !decide
+                            (1 ≤
+                              (x1.toNat * (x0.sdiv (BitVec.setWidth 32 x1)).toNat % 4294967296 +
+                                  (4294967296 - x0.toNat)) %
+                                4294967296)).toNat)) %
+                4294967296 %
+              2)) %
+        4294967296)
+  else
+    ↑(((x0.sdiv (BitVec.setWidth 32 x1)).toNat +
+            (4294967296 -
+              (1 +
+                    (4294967296 -
+                      (BitVec.ofBool
+                          !decide
+                              (1 ≤
+                                (x1.toNat * (x0.sdiv (BitVec.setWidth 32 x1)).toNat % 4294967296 +
+                                    (4294967296 - x0.toNat)) %
+                                  4294967296)).toNat)) %
+                  4294967296 %
+                2)) %
+          4294967296) -
+      4294967296) =
+  (if 2 * x0.toNat < 4294967296 then ↑x0.toNat else ↑x0.toNat - 4294967296) / ↑x1.toNat
+fnf goal: (if
+      2 *
+          (((x0.sdiv (BitVec.setWidth 32 x1)).toNat +
+              (4294967296 -
+                (1 +
+                      (4294967296 -
+                        (BitVec.ofBool
+                            !decide
+                                (1 ≤
+                                  (x1.toNat * (x0.sdiv (BitVec.setWidth 32 x1)).toNat % 4294967296 +
+                                      (4294967296 - x0.toNat)) %
+                                    4294967296)).toNat)) %
+                    4294967296 %
+                  2)) %
+            4294967296) <
+        4294967296 then
+    ↑(((x0.sdiv (BitVec.setWidth 32 x1)).toNat +
+          (4294967296 -
+            (1 +
+                  (4294967296 -
+                    (BitVec.ofBool
+                        !decide
+                            (1 ≤
+                              (x1.toNat * (x0.sdiv (BitVec.setWidth 32 x1)).toNat % 4294967296 +
+                                  (4294967296 - x0.toNat)) %
+                                4294967296)).toNat)) %
+                4294967296 %
+              2)) %
+        4294967296)
+  else
+    ↑(((x0.sdiv (BitVec.setWidth 32 x1)).toNat +
+            (4294967296 -
+              (1 +
+                    (4294967296 -
+                      (BitVec.ofBool
+                          !decide
+                              (1 ≤
+                                (x1.toNat * (x0.sdiv (BitVec.setWidth 32 x1)).toNat % 4294967296 +
+                                    (4294967296 - x0.toNat)) %
+                                  4294967296)).toNat)) %
+                  4294967296 %
+                2)) %
+          4294967296) -
+      4294967296) =
+  (if 2 * x0.toNat < 4294967296 then ↑x0.toNat else ↑x0.toNat - 4294967296) / ↑x1.toNat
+260473 pc 134217748 steps 25
+260478 pc 134217750 steps 26
+260488 pc 134217756 steps 27
+260494 pc 134217758 steps 28
+260508 pc 134217760 steps 29
+260523 pc 134217762 steps 30
+open: case refine_3
+b : Word
+E : CortexM.Prove.Env
+r : Reg → Word
+f✝ : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 8 = 0
+x0 : BitVec 32
+x1 : BitVec 8
+hE : E.Ok image [(b, 8192)]
+hbd : BitVec.toNat b + 8192 < 2 ^ 32
+halign :
+  ∀ (k : Nat),
+    (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧
+      (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧
+        (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3#32 = 0#32) ∧ b + BitVec.ofNat 32 k &&& 7#32 = BitVec.ofNat 32 (k % 8)
+r0 r1 r2✝ r3✝ r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 : Word
+right✝¹ : x1.toNat < 256
+left✝ : x0.toNat < 4294967296
+right✝ : 0 < x1.toNat
+h✝ : x0.msb = true
+r2 r3 w0 w1 w2 : Word
+f : Flags
+h : ¬BitVec.msb (BitVec.setWidth 32 x1 ^^^ x0) = false
+⊢ (x0.sdiv (BitVec.setWidth 32 x1) -
+        (1#32 &&&
+          1#32 -
+            BitVec.setWidth 32
+              (BitVec.ofBool !decide (1#32 ≤ x0.sdiv (BitVec.setWidth 32 x1) * BitVec.setWidth 32 x1 - x0)))).toInt =
+    x0.toInt / ↑x1.toNat
+fnf of: ¬1 ≤ (x1.toNat * (x0.sdiv (BitVec.setWidth 32 x1)).toNat % 4294967296 + (4294967296 - x0.toNat)) % 4294967296
+fnf goal: ¬1 ≤
+    4294967295 * ↑x0.toNat +
+        -4294967296 * ((4294967295 * ↑x0.toNat + ↑x1.toNat * ↑(x0.sdiv (BitVec.setWidth 32 x1)).toNat) / 4294967296) +
+      ↑x1.toNat * ↑(x0.sdiv (BitVec.setWidth 32 x1)).toNat
+fnf of: 1 ≤ (x1.toNat * (x0.sdiv (BitVec.setWidth 32 x1)).toNat % 4294967296 + (4294967296 - x0.toNat)) % 4294967296
+fnf goal: 1 ≤
+  4294967295 * ↑x0.toNat +
+      -4294967296 * ((4294967295 * ↑x0.toNat + ↑x1.toNat * ↑(x0.sdiv (BitVec.setWidth 32 x1)).toNat) / 4294967296) +
+    ↑x1.toNat * ↑(x0.sdiv (BitVec.setWidth 32 x1)).toNat
+260985 pc 0 steps 31
+261072 value 0 (-x0.sdiv (BitVec.setWidth 32 x1) -       (1#32 &&&         1#32 -           BitVec.setWidth 32             (BitVec.ofBool !decide (1#32 ≤ -x0 - x0.sdiv (BitVec
+tt: equation (-x0.sdiv (BitVec.setWidth 32 x1) -
+      (1#32 &&&
+        1#32 -
+          BitVec.setWidth 32
+            (BitVec.ofBool !decide (1#32 ≤ -x0 - x0.sdiv (BitVec.setWidth 32 x1) * BitVec.setWidth 32 x1)))).toInt =
+  x0.toInt / ↑x1.toNat
+fnf of: (if
+      2 *
+          (((4294967296 - (x0.sdiv (BitVec.setWidth 32 x1)).toNat) % 4294967296 +
+              (4294967296 -
+                (1 +
+                      (4294967296 -
+                        (BitVec.ofBool
+                            !decide
+                                (1 ≤
+                                  ((4294967296 - x0.toNat) % 4294967296 +
+                                      (4294967296 - x1.toNat * (x0.sdiv (BitVec.setWidth 32 x1)).toNat % 4294967296)) %
+                                    4294967296)).toNat)) %
+                    4294967296 %
+                  2)) %
+            4294967296) <
+        4294967296 then
+    ↑(((4294967296 - (x0.sdiv (BitVec.setWidth 32 x1)).toNat) % 4294967296 +
+          (4294967296 -
+            (1 +
+                  (4294967296 -
+                    (BitVec.ofBool
+                        !decide
+                            (1 ≤
+                              ((4294967296 - x0.toNat) % 4294967296 +
+                                  (4294967296 - x1.toNat * (x0.sdiv (BitVec.setWidth 32 x1)).toNat % 4294967296)) %
+                                4294967296)).toNat)) %
+                4294967296 %
+              2)) %
+        4294967296)
+  else
+    ↑(((4294967296 - (x0.sdiv (BitVec.setWidth 32 x1)).toNat) % 4294967296 +
+            (4294967296 -
+              (1 +
+                    (4294967296 -
+                      (BitVec.ofBool
+                          !decide
+                              (1 ≤
+                                ((4294967296 - x0.toNat) % 4294967296 +
+                                    (4294967296 - x1.toNat * (x0.sdiv (BitVec.setWidth 32 x1)).toNat % 4294967296)) %
+                                  4294967296)).toNat)) %
+                  4294967296 %
+                2)) %
+          4294967296) -
+      4294967296) =
+  (if 2 * x0.toNat < 4294967296 then ↑x0.toNat else ↑x0.toNat - 4294967296) / ↑x1.toNat
+fnf goal: (if
+      2 *
+          (((4294967296 - (x0.sdiv (BitVec.setWidth 32 x1)).toNat) % 4294967296 +
+              (4294967296 -
+                (1 +
+                      (4294967296 -
+                        (BitVec.ofBool
+                            !decide
+                                (1 ≤
+                                  ((4294967296 - x0.toNat) % 4294967296 +
+                                      (4294967296 - x1.toNat * (x0.sdiv (BitVec.setWidth 32 x1)).toNat % 4294967296)) %
+                                    4294967296)).toNat)) %
+                    4294967296 %
+                  2)) %
+            4294967296) <
+        4294967296 then
+    ↑(((4294967296 - (x0.sdiv (BitVec.setWidth 32 x1)).toNat) % 4294967296 +
+          (4294967296 -
+            (1 +
+                  (4294967296 -
+                    (BitVec.ofBool
+                        !decide
+                            (1 ≤
+                              ((4294967296 - x0.toNat) % 4294967296 +
+                                  (4294967296 - x1.toNat * (x0.sdiv (BitVec.setWidth 32 x1)).toNat % 4294967296)) %
+                                4294967296)).toNat)) %
+                4294967296 %
+              2)) %
+        4294967296)
+  else
+    ↑(((4294967296 - (x0.sdiv (BitVec.setWidth 32 x1)).toNat) % 4294967296 +
+            (4294967296 -
+              (1 +
+                    (4294967296 -
+                      (BitVec.ofBool
+                          !decide
+                              (1 ≤
+                                ((4294967296 - x0.toNat) % 4294967296 +
+                                    (4294967296 - x1.toNat * (x0.sdiv (BitVec.setWidth 32 x1)).toNat % 4294967296)) %
+                                  4294967296)).toNat)) %
+                  4294967296 %
+                2)) %
+          4294967296) -
+      4294967296) =
+  (if 2 * x0.toNat < 4294967296 then ↑x0.toNat else ↑x0.toNat - 4294967296) / ↑x1.toNat
+omega 391 ms (-x0.sdiv (BitVec.setWidth 32 x1) -
+      (1#32 &&&
+        1#32 -
+          BitVec.setWidth 32
+            (BitVec.ofBool !decide (1#32 ≤ -x0 - x0.sdiv (BitVec.setWidth 32 x1) * BitVec.setWidth 32 x1)))).toInt =
+  x0.toInt / ↑x1.toNat
+open: case refine_3
+b : Word
+E : CortexM.Prove.Env
+r : Reg → Word
+f✝ : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 8 = 0
+x0 : BitVec 32
+x1 : BitVec 8
+hE : E.Ok image [(b, 8192)]
+hbd : BitVec.toNat b + 8192 < 2 ^ 32
+halign :
+  ∀ (k : Nat),
+    (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧
+      (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧
+        (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3#32 = 0#32) ∧ b + BitVec.ofNat 32 k &&& 7#32 = BitVec.ofNat 32 (k % 8)
+r0 r1 r2✝ r3✝ r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 : Word
+right✝¹ : x1.toNat < 256
+left✝ : x0.toNat < 4294967296
+right✝ : 0 < x1.toNat
+h✝ : x0.msb = true
+r2 r3 w0 w1 w2 : Word
+f : Flags
+h : BitVec.msb (BitVec.setWidth 32 x1 ^^^ x0) = false
+⊢ (-x0.sdiv (BitVec.setWidth 32 x1) -
+        (1#32 &&&
+          1#32 -
+            BitVec.setWidth 32
+              (BitVec.ofBool !decide (1#32 ≤ -x0 - x0.sdiv (BitVec.setWidth 32 x1) * BitVec.setWidth 32 x1)))).toInt =
+    x0.toInt / ↑x1.toNat
+fnf of: ¬1 ≤
+    ((4294967296 - x0.toNat) % 4294967296 +
+        (4294967296 - x1.toNat * (x0.sdiv (BitVec.setWidth 32 x1)).toNat % 4294967296)) %
+      4294967296
+fnf goal: ¬1 ≤
+    4294967295 * ↑x0.toNat +
+        -4294967296 *
+          ((4294967295 * ↑x0.toNat + 4294967295 * (↑x1.toNat * ↑(x0.sdiv (BitVec.setWidth 32 x1)).toNat)) /
+            4294967296) +
+      4294967295 * (↑x1.toNat * ↑(x0.sdiv (BitVec.setWidth 32 x1)).toNat)
+fnf of: 1 ≤
+  ((4294967296 - x0.toNat) % 4294967296 +
+      (4294967296 - x1.toNat * (x0.sdiv (BitVec.setWidth 32 x1)).toNat % 4294967296)) %
+    4294967296
+fnf goal: 1 ≤
+  4294967295 * ↑x0.toNat +
+      -4294967296 *
+        ((4294967295 * ↑x0.toNat + 4294967295 * (↑x1.toNat * ↑(x0.sdiv (BitVec.setWidth 32 x1)).toNat)) / 4294967296) +
+    4294967295 * (↑x1.toNat * ↑(x0.sdiv (BitVec.setWidth 32 x1)).toNat)
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: bits 8, nodes 6, facts 1
+262155 tt: nodes done
+tt: too many input bits: x0.toNat
+path end, table route false: not solved: case refine_3 b : Word E : CortexM.Prove.Env r : Reg → Word f✝ : Flags fS : Nat → Byte hb : (BitVec.toNat b + 8192) % 8 = 0 x0 : BitVec 32 x1 : BitVec 8 hE : E.Ok image [(b, 8192)] hbd : BitVec.toNat b + 8192 < 2 ^ 32 halign :   ∀ (k : Nat),     (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧       (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b
+path end, table route true: no goal about a long table
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: bits 8, nodes 6, facts 1
+262506 tt: nodes done
+tt: too many input bits: x0.toNat
+path end, table route false: not solved: case refine_3 b : Word E : CortexM.Prove.Env r : Reg → Word f✝ : Flags fS : Nat → Byte hb : (BitVec.toNat b + 8192) % 8 = 0 x0 : BitVec 32 x1 : BitVec 8 hE : E.Ok image [(b, 8192)] hbd : BitVec.toNat b + 8192 < 2 ^ 32 halign :   ∀ (k : Nat),     (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧       (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b
+262566 the other run fails: not solved: case refine_3
+b : Word
+E : CortexM.Prove.Env
+r : Reg → Word
+f✝ : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 8 = 0
+x0 : BitVec 32
+x1 : BitVec 8
+hE : E.Ok image [(b, 8192)]
+hbd : BitVec.toNat b + 8192 < 2 ^ 32
+halign :
+  ∀ (k : Nat),
+    (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧
+      (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧
+        (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3#32 = 0#32) ∧ b + BitVec.ofNat 32 k &&& 7#32 = BitVec.ofNat 32 (k % 8)
+r0 r1 r2✝ r3✝ r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 : Word
+right✝¹ : x1.toNat < 256
+left✝ : x0.toNat < 4294967296
+right✝ : 0 < x1.toNat
+h✝ : x0.msb = true
+r2 r3 w0 w1 w2 : Word
+f : Flags
+h : ¬BitVec.msb (BitVec.setWidth 32 x1 ^^^ x0) = false
+⊢ (x0.sdiv (BitVec.setWidth 32 x1) -
+        (1#32 &&&
+          1#32 -
+            BitVec.setWidth 32
+              (BitVec.ofBool !decide (1#32 ≤ x0.sdiv (BitVec.setWidth 32 x1) * BitVec.setWidth 32 x1 - x0)))).toInt =
+    x0.toInt / ↑x1.toNat
+262577 pc 134217920 steps 46
+262582 pc 134217922 steps 47
+262585 pc 134217924 steps 48
+262623 pc 134217926 steps 49
+262626 pc 134217928 steps 50
+262631 pc 134217930 steps 51
+262634 pc 134217932 steps 52
+262638 pc 134217934 steps 53
+omega 855 ms ¬((x0 ^^^ x0.sshiftRight 31) - x0.sshiftRight 31) >>> 22 <
+    (BitVec.setWidth 32 x1 ^^^ (BitVec.setWidth 32 x1).sshiftRight 31) - (BitVec.setWidth 32 x1).sshiftRight 31
+omega 822 ms ((x0 ^^^ x0.sshiftRight 31) - x0.sshiftRight 31) >>> 22 <
+  (BitVec.setWidth 32 x1 ^^^ (BitVec.setWidth 32 x1).sshiftRight 31) - (BitVec.setWidth 32 x1).sshiftRight 31
+264341 pc 134217838 steps 54
+264345 pc 134217840 steps 55
+264349 pc 134217844 steps 56
+264377 pc 134217846 steps 57
+264381 pc 134217848 steps 58
+264384 pc 134217850 steps 59
+264388 pc 134217852 steps 60
+264392 pc 134217854 steps 61
+omega 2481 ms ¬(BitVec.setWidth 32 x1 ^^^ (BitVec.setWidth 32 x1).sshiftRight 31) - (BitVec.setWidth 32 x1).sshiftRight 31 ≤
+    ((x0 ^^^ x0.sshiftRight 31) - x0.sshiftRight 31) >>> 21
+omega 3296 ms (BitVec.setWidth 32 x1 ^^^ (BitVec.setWidth 32 x1).sshiftRight 31) - (BitVec.setWidth 32 x1).sshiftRight 31 ≤
+  ((x0 ^^^ x0.sshiftRight 31) - x0.sshiftRight 31) >>> 21
+270196 pc 134217858 steps 62
+270222 pc 134217860 steps 63
+270242 pc 134217862 steps 64
+270246 pc 134217864 steps 65
+270263 pc 134217866 steps 66
+270267 pc 134217868 steps 67
+270270 pc 134217870 steps 68
+270273 pc 134217872 steps 69
+270277 pc 134217874 steps 70
+270280 pc 134217876 steps 71
+270285 pc 134217878 steps 72
+270290 pc 134217880 steps 73
+270294 pc 134217882 steps 74
+omega 6048 ms ¬(BitVec.setWidth 32 x1 ^^^ (BitVec.setWidth 32 x1).sshiftRight 31) - (BitVec.setWidth 32 x1).sshiftRight 31 ≤
+    (x0 ^^^ x0.sshiftRight 31) - x0.sshiftRight 31 -
+      ((BitVec.setWidth 32 x1 ^^^ (BitVec.setWidth 32 x1).sshiftRight 31) - (BitVec.setWidth 32 x1).sshiftRight 31) <<<
+        21
+omega 6230 ms (BitVec.setWidth 32 x1 ^^^ (BitVec.setWidth 32 x1).sshiftRight 31) - (BitVec.setWidth 32 x1).sshiftRight 31 ≤
+  (x0 ^^^ x0.sshiftRight 31) - x0.sshiftRight 31 -
+    ((BitVec.setWidth 32 x1 ^^^ (BitVec.setWidth 32 x1).sshiftRight 31) - (BitVec.setWidth 32 x1).sshiftRight 31) <<< 21
+282611 pc 134217944 steps 75
+282615 pc 134217946 steps 76
+tt: bits 8, nodes 37, facts 2
+282625 tt: nodes done
+282631 pc 134217948 steps 77
+282634 pc 134217950 steps 78
+282637 pc 134217952 steps 79
+282642 pc 134217954 steps 80
+282646 pc 134217998 steps 81
+282649 pc 134218000 steps 82
+282651 pc 134218002 steps 83
+282654 pc 134218004 steps 84
+282656 pc 134218006 steps 85
+282661 pc 134218008 steps 86
+282664 pc 134218010 steps 87
+282669 pc 134218012 steps 88
+282675 pc 134218014 steps 89
+282680 pc 134218016 steps 90
+omega 7753 ms ¬(((x0 ^^^ x0.sshiftRight 31) - x0.sshiftRight 31 -
+              ((BitVec.setWidth 32 x1 ^^^ (BitVec.setWidth 32 x1).sshiftRight 31) -
+                  (BitVec.setWidth 32 x1).sshiftRight 31) <<<
+                21) <<<
+            1 -
+          ((BitVec.setWidth 32 x1 ^^^ (BitVec.setWidth 32 x1).sshiftRight 31) -
+              (BitVec.setWidth 32 x1).sshiftRight 31) <<<
+            21 +
+        1#32).msb =
+    true
+omega 7780 ms (((x0 ^^^ x0.sshiftRight 31) - x0.sshiftRight 31 -
+            ((BitVec.setWidth 32 x1 ^^^ (BitVec.setWidth 32 x1).sshiftRight 31) -
+                (BitVec.setWidth 32 x1).sshiftRight 31) <<<
+              21) <<<
+          1 -
+        ((BitVec.setWidth 32 x1 ^^^ (BitVec.setWidth 32 x1).sshiftRight 31) -
+            (BitVec.setWidth 32 x1).sshiftRight 31) <<<
+          21 +
+      1#32).msb =
+  true
+298281 pc 134218020 steps 91
+298283 pc 134218022 steps 92
+298286 pc 134218024 steps 93
+298290 pc 134218026 steps 94
+298292 pc 134218068 steps 95
+298295 pc 134218070 steps 96
+298297 pc 134218090 steps 97
+298300 pc 134218092 steps 98
+298305 pc 134218094 steps 99
+298308 pc 134218100 steps 100
+298314 pc 134218102 steps 101
+298319 pc 134218104 steps 102
+omega 11199 ms ¬(((x0 ^^^ x0.sshiftRight 31) - x0.sshiftRight 31 -
+              ((BitVec.setWidth 32 x1 ^^^ (BitVec.setWidth 32 x1).sshiftRight 31) -
+                  (BitVec.setWidth 32 x1).sshiftRight 31) <<<
+                21) <<<
+            2 -
+          ((BitVec.setWidth 32 x1 ^^^ (BitVec.setWidth 32 x1).sshiftRight 31) -
+              (BitVec.setWidth 32 x1).sshiftRight 31) <<<
+            21 +
+        1#32).msb =
+    false
+omega 11437 ms (((x0 ^^^ x0.sshiftRight 31) - x0.sshiftRight 31 -
+            ((BitVec.setWidth 32 x1 ^^^ (BitVec.setWidth 32 x1).sshiftRight 31) -
+                (BitVec.setWidth 32 x1).sshiftRight 31) <<<
+              21) <<<
+          2 -
+        ((BitVec.setWidth 32 x1 ^^^ (BitVec.setWidth 32 x1).sshiftRight 31) -
+            (BitVec.setWidth 32 x1).sshiftRight 31) <<<
+          21 +
+      1#32).msb =
+  false
+321027 pc 134218126 steps 103
+321032 pc 134218128 steps 104
+321038 pc 134218130 steps 105
+321043 pc 134218132 steps 106

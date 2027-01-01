@@ -1,0 +1,266 @@
+168894 pc 134217728 steps 0
+168930 pc 134217730 steps 1
+168933 pc 134217732 steps 2
+168936 pc 134218128 steps 3
+168952 pc 134218130 steps 4
+168955 pc 134218132 steps 5
+168957 pc 134218134 steps 6
+168959 pc 134218136 steps 7
+168961 pc 134218138 steps 8
+168963 pc 134218140 steps 9
+168967 pc 134218142 steps 10
+168970 pc 134218144 steps 11
+168973 pc 134218146 steps 12
+168975 pc 134218148 steps 13
+168979 pc 134218150 steps 14
+168982 pc 134218152 steps 15
+168987 pc 134217738 steps 16
+169005 pc 134217740 steps 17
+169008 pc 134217742 steps 18
+169011 pc 134217744 steps 19
+169014 pc 134217746 steps 20
+169018 pc 134217748 steps 21
+169204 pc 134217750 steps 22
+169205 pc 134217758 steps 22
+169206 pc 134217752 steps 23
+169209 pc 134217754 steps 24
+169210 pc 134217760 steps 23
+169212 pc 134217756 steps 25
+169213 pc 134217762 steps 24
+169215 pc 134217764 steps 25
+169219 pc 134217766 steps 26
+169223 pc 134217768 steps 27
+169236 pc 134218156 steps 26
+169239 pc 134218158 steps 27
+169685 pc 134217868 steps 28
+169690 pc 134217870 steps 29
+169713 pc 134217872 steps 30
+169717 pc 134217874 steps 31
+169741 pc 134217876 steps 32
+169745 pc 134217878 steps 33
+169750 pc 134217880 steps 34
+169753 pc 134217882 steps 35
+169756 pc 134217884 steps 36
+omega 369 ms ¬((x0 ^^^ x0.sshiftRight 31) - x0.sshiftRight 31) >>> 24 < (x1 ^^^ x1.sshiftRight 31) - x1.sshiftRight 31
+omega 371 ms ((x0 ^^^ x0.sshiftRight 31) - x0.sshiftRight 31) >>> 24 < (x1 ^^^ x1.sshiftRight 31) - x1.sshiftRight 31
+170517 pc 134217784 steps 37
+170521 pc 134217786 steps 38
+170526 pc 134217790 steps 39
+170548 pc 134217792 steps 40
+170553 pc 134217794 steps 41
+170556 pc 134217796 steps 42
+170559 pc 134217798 steps 43
+omega 745 ms ¬(x1 ^^^ x1.sshiftRight 31) - x1.sshiftRight 31 ≤ ((x0 ^^^ x0.sshiftRight 31) - x0.sshiftRight 31) >>> 20
+omega 760 ms (x1 ^^^ x1.sshiftRight 31) - x1.sshiftRight 31 ≤ ((x0 ^^^ x0.sshiftRight 31) - x0.sshiftRight 31) >>> 20
+172086 4 splits in the division routine
+172086 the other run starts
+172095 pc 134217728 steps 0
+172140 pc 134217730 steps 1
+172145 pc 134217732 steps 2
+172148 pc 134218128 steps 3
+172175 pc 134218130 steps 4
+172179 pc 134218132 steps 5
+172187 pc 134218134 steps 6
+172190 pc 134218136 steps 7
+172196 pc 134218138 steps 8
+172200 pc 134218140 steps 9
+172209 pc 134218142 steps 10
+172214 pc 134218144 steps 11
+172219 pc 134218146 steps 12
+172221 pc 134218148 steps 13
+172231 pc 134218150 steps 14
+172236 pc 134218152 steps 15
+division at 134217738: (x0 ^^^ x0.sshiftRight 31) - x0.sshiftRight 31 by (x1 ^^^ x1.sshiftRight 31) - x1.sshiftRight 31
+division at 134217738 not used: sign of an argument; of (x0 ^^^ x0.sshiftRight 31) - x0.sshiftRight 31 by (x1 ^^^ x1.sshiftRight 31) - x1.sshiftRight 31
+division at 134217738: (x0 ^^^ x0.sshiftRight 31) - x0.sshiftRight 31 by (x1 ^^^ x1.sshiftRight 31) - x1.sshiftRight 31
+division at 134217738: signs (some (true, false))
+division at 134217738: signed
+172335 pc 134218156 steps 16
+172342 pc 134218158 steps 17
+172500 pc 134218160 steps 18
+172509 pc 134218162 steps 19
+172933 pc 134217736 steps 20
+173165 pc 0 steps 21
+173274 value 0 (x0.sdiv x1).toInt = x0.toInt.tdiv x1.toInt
+tt: equation (x0.sdiv x1).toInt = x0.toInt.tdiv x1.toInt
+open: case refine_3
+b : Word
+E : CortexM.Prove.Env
+r : Reg → Word
+f✝ : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 8 = 0
+x0 x1 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+hbd : BitVec.toNat b + 8192 < 2 ^ 32
+halign :
+  ∀ (k : Nat),
+    (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧
+      (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧
+        (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3#32 = 0#32) ∧ b + BitVec.ofNat 32 k &&& 7#32 = BitVec.ofNat 32 (k % 8)
+r0 r1 r2✝ r3✝ r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 : Word
+right✝¹ : 0 < x1.toInt
+left✝ : x0.toNat < 4294967296
+right✝ : x1.toNat < 4294967296
+h✝ : x0.msb = true
+r2 r3 w0 w1 w2 : Word
+f : Flags
+h : ¬BitVec.msb (x1 ^^^ x0) = false
+⊢ (x0.sdiv x1).toInt = x0.toInt.tdiv x1.toInt
+173824 pc 134218162 steps 18
+tt: too many input bits: x1.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x1.toNat
+tt: too many input bits: x0.toNat
+path end, table route false: not solved: case refine_3 b : Word E : CortexM.Prove.Env r : Reg → Word f✝ : Flags fS : Nat → Byte hb : (BitVec.toNat b + 8192) % 8 = 0 x0 x1 : BitVec 32 hE : E.Ok image [(b, 8192)] hbd : BitVec.toNat b + 8192 < 2 ^ 32 halign :   ∀ (k : Nat),     (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧       (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.o
+174383 pc 134217736 steps 19
+path end, table route true: no goal about a long table
+with loop summaries, since: not solved: case refine_3
+b : Word
+E : CortexM.Prove.Env
+r : Reg → Word
+f✝ : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 8 = 0
+x0 x1 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+hbd : BitVec.toNat b + 8192 < 2 ^ 32
+halign :
+  ∀ (k : Nat),
+    (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧
+      (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧
+        (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3#32 = 0#32) ∧ b + BitVec.ofNat 32 k &&& 7#32 = BitVec.ofNat 32 (k % 8)
+r0 r1 r2✝ r3✝ r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 : Word
+right✝¹ : 0 < x1.toInt
+left✝ : x0.toNat < 4294967296
+right✝ : x1.toNat < 4294967296
+h✝ : x0.msb = true
+r2 r3 w0 w1 w2 : Word
+f : Flags
+h : ¬BitVec.msb (x1 ^^^ x0) = false
+⊢ (x0.sdiv x1).toInt = x0.toInt.tdiv x1.toInt
+174612 pc 134217728 steps 0
+174662 pc 134217730 steps 1
+174671 pc 134217732 steps 2
+174674 pc 134218128 steps 3
+174699 pc 134218130 steps 4
+174703 pc 134218132 steps 5
+174708 pc 134218134 steps 6
+174712 pc 134218136 steps 7
+174719 pc 134218138 steps 8
+174721 pc 134218140 steps 9
+174729 pc 134218142 steps 10
+174735 pc 134218144 steps 11
+174743 pc 134218146 steps 12
+174747 pc 134218148 steps 13
+174753 pc 134218150 steps 14
+174761 pc 134218152 steps 15
+division at 134217738: (x0 ^^^ x0.sshiftRight 31) - x0.sshiftRight 31 by (x1 ^^^ x1.sshiftRight 31) - x1.sshiftRight 31
+division at 134217738 not used: sign of an argument; of (x0 ^^^ x0.sshiftRight 31) - x0.sshiftRight 31 by (x1 ^^^ x1.sshiftRight 31) - x1.sshiftRight 31
+division at 134217738: (x0 ^^^ x0.sshiftRight 31) - x0.sshiftRight 31 by (x1 ^^^ x1.sshiftRight 31) - x1.sshiftRight 31
+division at 134217738: signs (some (true, false))
+division at 134217738: signed
+174833 pc 134218156 steps 16
+174836 pc 134218158 steps 17
+174976 pc 134218160 steps 18
+174982 pc 134218162 steps 19
+175459 pc 134217736 steps 20
+175633 pc 0 steps 21
+175684 value 0 (x0.sdiv x1).toInt = x0.toInt.tdiv x1.toInt
+tt: equation (x0.sdiv x1).toInt = x0.toInt.tdiv x1.toInt
+open: case refine_3
+b : Word
+E : CortexM.Prove.Env
+r : Reg → Word
+f✝ : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 8 = 0
+x0 x1 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+hbd : BitVec.toNat b + 8192 < 2 ^ 32
+halign :
+  ∀ (k : Nat),
+    (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧
+      (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧
+        (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3#32 = 0#32) ∧ b + BitVec.ofNat 32 k &&& 7#32 = BitVec.ofNat 32 (k % 8)
+r0 r1 r2✝ r3✝ r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 : Word
+right✝¹ : 0 < x1.toInt
+left✝ : x0.toNat < 4294967296
+right✝ : x1.toNat < 4294967296
+h✝ : x0.msb = true
+r2 r3 w0 w1 w2 : Word
+f : Flags
+h : ¬BitVec.msb (x1 ^^^ x0) = false
+⊢ (x0.sdiv x1).toInt = x0.toInt.tdiv x1.toInt
+176146 pc 134218162 steps 18
+176566 pc 134217736 steps 19
+tt: too many input bits: x1.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x1.toNat
+tt: too many input bits: x0.toNat
+path end, table route false: not solved: case refine_3 b : Word E : CortexM.Prove.Env r : Reg → Word f✝ : Flags fS : Nat → Byte hb : (BitVec.toNat b + 8192) % 8 = 0 x0 x1 : BitVec 32 hE : E.Ok image [(b, 8192)] hbd : BitVec.toNat b + 8192 < 2 ^ 32 halign :   ∀ (k : Nat),     (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧       (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.o
+path end, table route true: no goal about a long table
+176814 the other run fails: not solved: case refine_3
+b : Word
+E : CortexM.Prove.Env
+r : Reg → Word
+f✝ : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 8 = 0
+x0 x1 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+hbd : BitVec.toNat b + 8192 < 2 ^ 32
+halign :
+  ∀ (k : Nat),
+    (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧
+      (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧
+        (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3#32 = 0#32) ∧ b + BitVec.ofNat 32 k &&& 7#32 = BitVec.ofNat 32 (k % 8)
+r0 r1 r2✝ r3✝ r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 : Word
+right✝¹ : 0 < x1.toInt
+left✝ : x0.toNat < 4294967296
+right✝ : x1.toNat < 4294967296
+h✝ : x0.msb = true
+r2 r3 w0 w1 w2 : Word
+f : Flags
+h : ¬BitVec.msb (x1 ^^^ x0) = false
+⊢ (x0.sdiv x1).toInt = x0.toInt.tdiv x1.toInt
+176828 pc 134217894 steps 44
+176833 pc 134217896 steps 45
+176838 pc 134217898 steps 46
+176868 pc 134217900 steps 47
+176871 pc 134217902 steps 48
+176876 pc 134217904 steps 49
+176879 pc 134217906 steps 50
+176882 pc 134217908 steps 51
+omega 1387 ms ¬((x0 ^^^ x0.sshiftRight 31) - x0.sshiftRight 31) >>> 22 < (x1 ^^^ x1.sshiftRight 31) - x1.sshiftRight 31
+omega 1311 ms ((x0 ^^^ x0.sshiftRight 31) - x0.sshiftRight 31) >>> 22 < (x1 ^^^ x1.sshiftRight 31) - x1.sshiftRight 31
+179602 pc 134217812 steps 52
+179605 pc 134217814 steps 53
+179610 pc 134217818 steps 54
+179633 pc 134217820 steps 55
+179638 pc 134217822 steps 56
+179641 pc 134217824 steps 57
+179644 pc 134217826 steps 58
+179648 pc 134217828 steps 59
+omega 5606 ms ¬(x1 ^^^ x1.sshiftRight 31) - x1.sshiftRight 31 ≤ ((x0 ^^^ x0.sshiftRight 31) - x0.sshiftRight 31) >>> 21
+omega 6521 ms (x1 ^^^ x1.sshiftRight 31) - x1.sshiftRight 31 ≤ ((x0 ^^^ x0.sshiftRight 31) - x0.sshiftRight 31) >>> 21
+191800 pc 134217832 steps 60
+191824 pc 134217834 steps 61
+191844 pc 134217836 steps 62
+191847 pc 134217838 steps 63
+191865 pc 134217840 steps 64
+191869 pc 134217842 steps 65
+191872 pc 134217844 steps 66
+191875 pc 134217846 steps 67
+191879 pc 134217848 steps 68
+191882 pc 134217850 steps 69
+191886 pc 134217852 steps 70
+191892 pc 134217854 steps 71
+191896 pc 134217856 steps 72
+omega 15244 ms ¬(x1 ^^^ x1.sshiftRight 31) - x1.sshiftRight 31 ≤
+    (x0 ^^^ x0.sshiftRight 31) - x0.sshiftRight 31 - ((x1 ^^^ x1.sshiftRight 31) - x1.sshiftRight 31) <<< 21
+omega 15496 ms (x1 ^^^ x1.sshiftRight 31) - x1.sshiftRight 31 ≤
+  (x0 ^^^ x0.sshiftRight 31) - x0.sshiftRight 31 - ((x1 ^^^ x1.sshiftRight 31) - x1.sshiftRight 31) <<< 21
+222666 pc 134217918 steps 73
+222669 pc 134217920 steps 74
+omega 15085 ms ¬(((x1 ^^^ x1.sshiftRight 31) - x1.sshiftRight 31) <<< 21).msb = true
