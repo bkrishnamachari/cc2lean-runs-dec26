@@ -1,0 +1,48 @@
+{
+ "name": "a64-d45-e5",
+ "tool": "arm2lean",
+ "tool_commit": "06828709d500fad8028549067648437d9c2fea89",
+ "script": "scratch/build.sh",
+ "stage": "script",
+ "args": [
+  "tile_square",
+  "scarf_rows",
+  "pond_days",
+  "ball_drop",
+  "echo_count"
+ ],
+ "build": false,
+ "minutes": 40,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 708.0,
+ "lines_total": 1,
+ "output_bytes_total": 8,
+ "memory_limit_mb": 6144,
+ "peak_mb": 4646,
+ "cgroup_peak_mb": 5130,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 1,
+ "files": [
+  "ball_drop.log",
+  "ball_drop.txt",
+  "build.txt",
+  "echo_count.log",
+  "echo_count.txt",
+  "pond_days.log",
+  "pond_days.txt",
+  "scarf_rows.log",
+  "scarf_rows.txt",
+  "tile_square.txt"
+ ],
+ "files_skipped": [
+  "'tile_square.log': more than 1000000 bytes together"
+ ],
+ "run_id": 53064332800,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53064332800",
+ "runner_result": "success"
+}

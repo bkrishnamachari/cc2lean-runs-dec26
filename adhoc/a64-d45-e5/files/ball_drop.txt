@@ -1,0 +1,16 @@
+the run by rounds had a limit
+loops: 0 summaries, 0 trial runs, at most 6 open conditions at one branch of a path
+recursive precondition and a loop: the proof without rounds had a limit and was cut off
+proved by rounds
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; unconditional; -; Classical.choice, Quot.sound, propext
+callable; no data; -; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 267.7, "peak_mb": 1651, "callable": true, "check_seconds": 2.6, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "f9d412a88b8ab6ee00afa5151eddc62b07dff12437605fbdad3c93a8df6bbda6", "bytes_checked": 28, "prover_sha256": "fc5949469383aaee37e7b3589c42952e559edc6cb0d7b3f20fb023b6eb02a4f2", "prover_commit": "214c7760c1e284c285b2248013d40b27d18abc4d", "runner_sha256": "a9fb11cdda9737b4c50251e6ae6a65795b507e0211c3b9ba87f902459ea31f28", "runner_commit": "b0bf45b351253aa762dbd73ca88d99527292d737", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/ball_drop/Proof/Image_callable.lean
+the run by rounds had a limit
+loops: 0 summaries, 0 trial runs, at most 6 open conditions at one branch of a path
+recursive precondition and a loop: the proof without rounds had a limit and was cut off
+proved by rounds
