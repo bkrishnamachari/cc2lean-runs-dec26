@@ -1,0 +1,7 @@
+scratch/t.lean:3:19: error: Fields missing: `sha256`, `entry`
+
+Hint: Add missing fields:
+  ,̲ ̲s̲h̲a̲2̲5̲6̲ ̲:̲=̲ ̲_̲,̲ ̲e̲n̲t̲r̲y̲ ̲:̲=̲ ̲_̲
+scratch/t.lean:7:201: error: cannot evaluate code because 'img' uses 'sorry' and/or contains errors
+scratch/t.lean:10:60: error: cannot evaluate code because 'img' uses 'sorry' and/or contains errors
+scratch/t.lean:13:96: error: cannot evaluate code because 'img' uses 'sorry' and/or contains errors
