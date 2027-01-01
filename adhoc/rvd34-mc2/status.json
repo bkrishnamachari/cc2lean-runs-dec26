@@ -1,0 +1,35 @@
+{
+ "name": "rvd34-mc2",
+ "tool": "rv2lean",
+ "tool_commit": "fc50f080450db61c914dc45ac4c349dc983c16f4",
+ "script": "scratch/l3log.sh",
+ "stage": "script",
+ "args": [
+  "bakery_oven"
+ ],
+ "build": true,
+ "minutes": 30,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 76.0,
+ "lines_total": 0,
+ "output_bytes_total": 0,
+ "memory_limit_mb": 6144,
+ "peak_mb": 4502,
+ "cgroup_peak_mb": 4772,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 0,
+ "files": [
+  "bakery_oven.log",
+  "bakery_oven.summaries.log",
+  "late3.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53076309571,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53076309571",
+ "runner_result": "success"
+}
