@@ -1,0 +1,37 @@
+{
+ "name": "cmd34-all4-table",
+ "tool": "cortexm2lean",
+ "tool_commit": "9d137ed3141842b205c76bd14059b276a212f23a",
+ "script": "scratch/all/run.sh",
+ "stage": "script",
+ "args": [
+  "kite_tail",
+  "bead_cord",
+  "ctl_bus",
+  "ctl_mushroom",
+  "ctl_postbox"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 613.4,
+ "lines_total": 11,
+ "output_bytes_total": 795,
+ "memory_limit_mb": 6144,
+ "peak_mb": 577,
+ "cgroup_peak_mb": 850,
+ "oom_kills": 0,
+ "lines_left_out": 11,
+ "lines_published": 1,
+ "files": [
+  "all.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53083067317,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53083067317",
+ "runner_result": "success"
+}
