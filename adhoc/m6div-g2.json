@@ -1,0 +1,12 @@
+{
+ "tool": "cortexm2lean",
+ "commit": "f1f77a1de17af74b67f40ad94c53a021a820de8c",
+ "script": "scratch/diag.sh",
+ "args": [
+  "armv6m",
+  "D38",
+  "D36"
+ ],
+ "build": true,
+ "minutes": 20
+}
