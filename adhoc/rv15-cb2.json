@@ -1,0 +1,15 @@
+{
+ "tool": "arm2lean",
+ "commit": "dce1edfc0e7bfde56e818cc8a1fc83afe70d136e",
+ "script": "scratch/r/run.sh",
+ "args": [
+  "count8",
+  "count12",
+  "count16",
+  "count20",
+  "count24",
+  "count28"
+ ],
+ "build": true,
+ "minutes": 45
+}
