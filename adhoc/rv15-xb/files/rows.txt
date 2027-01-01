@@ -1,0 +1,4 @@
+model name	: Intel(R) Xeon(R) 6975P-C
+widen48 exit 0 {'label': 'unconditional', 'cause': None, 'claim': 'meets', 'seconds': 51.8, 'rounds_seconds': None, 'check_seconds': 18.1, 'peak_mb': 3078, 'callable': True} no limit   
+widen64 exit 0 {'label': 'unconditional', 'cause': None, 'claim': 'meets', 'seconds': 93.7, 'rounds_seconds': None, 'check_seconds': 33.5, 'peak_mb': 4358, 'callable': True} no limit   
+widen76 exit 1 {'label': 'inconclusive', 'cause': 'contract goal not solved', 'claim': None, 'seconds': 6.9, 'rounds_seconds': None, 'check_seconds': None, 'peak_mb': 1646, 'callable': None} no limit   
