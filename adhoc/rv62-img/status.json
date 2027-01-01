@@ -1,0 +1,31 @@
+{
+ "name": "rv62-img",
+ "tool": "rv2lean",
+ "tool_commit": "8aba21d45148c20e92b33097d8e0500426c3af91",
+ "script": "scratch/r62/images.sh",
+ "stage": "script",
+ "args": [],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V74 80-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 0.7,
+ "lines_total": 1,
+ "output_bytes_total": 9,
+ "memory_limit_mb": 6144,
+ "peak_mb": 24,
+ "cgroup_peak_mb": 29,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 1,
+ "files": [
+  "images.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53070450214,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53070450214",
+ "runner_result": "success"
+}
