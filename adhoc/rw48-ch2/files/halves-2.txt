@@ -1,0 +1,38 @@
+proved P_halves: 1 cases, 24507 ms before the kernel is done
+assumes the start values of globals [], data segments: false
+proved by rounds
+steps [(bounds, (1, 3)), (simpTarget, (1, 18)), (facts, (1, 0)), (exfalso, (1, 51)), (hyps, (3, 294)), (rounds, (1, 131)), (kernel run, (1, 0)), (simpHyps, (1, 245)), (normalize, (1, 96)), (condNorm, (1, 316)), (search, (1, 84))]
+note time hyps 42 ms
+note time search 84 ms
+note time normalize 96 ms
+note time hyps 245 ms
+note time simpHyps 245 ms
+note time exfalso 51 ms
+note time condNorm 316 ms
+note the cases have used their budget
+note round 0
+note round 1
+note round 2
+note round 3
+note the precondition ends the loop
+note a return
+note regions done
+note a return
+note regions done
+note a return
+note regions done
+note clock [(omega all, (6, 1060)),
+ (precondition, (4, 38611)),
+ (frame, (3, 130)),
+ (tac, (1, 3345)),
+ (postcondition, (3, 47634)),
+ (omega near, (7, 1763)),
+ (alone, (6, 0)),
+ (rule, (71, 6935)),
+ (omega no, (6, 0)),
+ (close, (6, 2068))]
+note loops: 0 summaries, 0 trial runs, 4 rounds unrolled, 41 steps
+note run done
+note proof of 13417 terms
+note ranges put in
+note time rounds 131 ms
