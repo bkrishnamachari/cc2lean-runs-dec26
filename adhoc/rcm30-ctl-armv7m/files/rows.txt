@@ -1,0 +1,29 @@
+model name	: AMD EPYC 9V45 96-Core Processor
+head armv7m k_shift unconditional seconds 10.3 peak 1683 cause None axioms Classical.choice,Quot.sound,propext
+base armv7m k_shift unconditional seconds 9.9 peak 1703 cause None axioms Classical.choice,Quot.sound,propext
+base armv7m k_back unconditional seconds 10.8 peak 1715 cause None axioms Classical.choice,Quot.sound,propext
+head armv7m k_back unconditional seconds 11.5 peak 1714 cause None axioms Classical.choice,Quot.sound,propext
+base armv7m k_past unconditional seconds 18.6 peak 1698 cause None axioms Classical.choice,Quot.sound,propext
+head armv7m k_past unconditional seconds 18.9 peak 1710 cause None axioms Classical.choice,Quot.sound,propext
+base armv7m k_mixed unconditional seconds 10.0 peak 1702 cause None axioms Classical.choice,Quot.sound,propext
+head armv7m k_mixed unconditional seconds 10.1 peak 1718 cause None axioms Classical.choice,Quot.sound,propext
+base armv7m k_255 unconditional seconds 9.0 peak 1679 cause None axioms Classical.choice,Quot.sound,propext
+head armv7m k_255 unconditional seconds 8.6 peak 1700 cause None axioms Classical.choice,Quot.sound,propext
+head armv7m k_256 unconditional seconds 6.3 peak 1614 cause None axioms Classical.choice,Quot.sound,propext
+base armv7m k_256 unconditional seconds 8.7 peak 1682 cause None axioms Classical.choice,Quot.sound,propext
+base armv7m k_parts255 unconditional seconds 7.9 peak 1684 cause None axioms Classical.choice,Quot.sound,propext
+head armv7m k_parts255 unconditional seconds 7.6 peak 1691 cause None axioms Classical.choice,Quot.sound,propext
+base armv7m k_parts256 unconditional seconds 7.3 peak 1695 cause None axioms Classical.choice,Quot.sound,propext
+head armv7m k_parts256 unconditional seconds 6.8 peak 1697 cause None axioms Classical.choice,Quot.sound,propext
+base armv7m k_700 unconditional seconds 27.1 peak 1889 cause None axioms Classical.choice,Quot.sound,propext
+head armv7m k_700 unconditional seconds 28.1 peak 1883 cause None axioms Classical.choice,Quot.sound,propext
+base armv7m k_member unconditional seconds 5.9 peak 1642 cause None axioms Classical.choice,Quot.sound,propext
+head armv7m k_member unconditional seconds 5.8 peak 1654 cause None axioms Classical.choice,Quot.sound,propext
+base armv7m k_plain inconclusive seconds 1.8 peak 1540 cause contract goal not solved axioms 
+head armv7m k_plain inconclusive seconds 1.9 peak 1548 cause contract goal not solved axioms 
+head armv7m k_paths unconditional seconds 29.6 peak 2367 cause None axioms Classical.choice,Quot.sound,propext
+base armv7m k_paths unconditional seconds 30.4 peak 2391 cause None axioms Classical.choice,Quot.sound,propext
+head armv7m g_twice unconditional seconds 9.9 peak 1624 cause None axioms Classical.choice,Quot.sound,propext
+base armv7m g_twice unconditional seconds 11.8 peak 1698 cause None axioms Classical.choice,Quot.sound,propext
+base armv7m g_stride inconclusive seconds 14.4 peak 1647 cause contract goal not solved axioms 
+head armv7m g_stride inconclusive seconds 13.1 peak 1660 cause contract goal not solved axioms 

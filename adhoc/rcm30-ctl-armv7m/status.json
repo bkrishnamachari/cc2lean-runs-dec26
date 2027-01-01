@@ -1,0 +1,36 @@
+{
+ "name": "rcm30-ctl-armv7m",
+ "tool": "cortexm2lean",
+ "tool_commit": "b060bfd2ce5929afebb426585f58c926bf40eff6",
+ "script": "scratch/rcm30/run.sh",
+ "stage": "script",
+ "args": [
+  "armv7m",
+  "base,head",
+  "k_shift,k_back,k_past,k_mixed,k_255,k_256,k_parts255,k_parts256,k_700,k_member,k_plain,k_paths,g_twice,g_stride"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 329.4,
+ "lines_total": 30,
+ "output_bytes_total": 3115,
+ "memory_limit_mb": 6144,
+ "peak_mb": 6030,
+ "cgroup_peak_mb": 6144,
+ "oom_kills": 0,
+ "lines_left_out": 26,
+ "lines_published": 6,
+ "files": [
+  "rows.txt",
+  "trace.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53061825655,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53061825655",
+ "runner_result": "success"
+}
