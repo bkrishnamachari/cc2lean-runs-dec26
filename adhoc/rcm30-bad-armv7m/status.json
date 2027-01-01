@@ -1,0 +1,36 @@
+{
+ "name": "rcm30-bad-armv7m",
+ "tool": "cortexm2lean",
+ "tool_commit": "b060bfd2ce5929afebb426585f58c926bf40eff6",
+ "script": "scratch/rcm30/run.sh",
+ "stage": "script",
+ "args": [
+  "armv7m",
+  "head",
+  "g_staged,g_twice,g_stride,w_entry2,w_entry1,w_beyond,w_record,w_pick,w_move,w_movelast,w_value,w_before,w_edge,w_outside,w_swapped,w_twice,w_wrap,w_stride,w_ram"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 581.8,
+ "lines_total": 20,
+ "output_bytes_total": 1947,
+ "memory_limit_mb": 6144,
+ "peak_mb": 4706,
+ "cgroup_peak_mb": 5015,
+ "oom_kills": 0,
+ "lines_left_out": 6,
+ "lines_published": 17,
+ "files": [
+  "rows.txt",
+  "trace.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53061833616,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53061833616",
+ "runner_result": "success"
+}

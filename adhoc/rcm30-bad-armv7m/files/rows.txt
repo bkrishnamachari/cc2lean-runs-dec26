@@ -1,0 +1,20 @@
+model name	: Intel(R) Xeon(R) 6975P-C
+head armv7m g_twice unconditional seconds 10.4 peak 1622 cause None axioms Classical.choice,Quot.sound,propext
+head armv7m g_staged unconditional seconds 18.0 peak 1703 cause None axioms Classical.choice,Quot.sound,propext
+head armv7m g_stride inconclusive seconds 18.3 peak 1662 cause contract goal not solved axioms 
+head armv7m w_entry2 inconclusive seconds 107.4 peak 1717 cause contract goal not solved axioms 
+head armv7m w_entry1 inconclusive seconds 101.8 peak 1707 cause contract goal not solved axioms 
+head armv7m w_beyond inconclusive seconds 2.6 peak 1560 cause load from a table at an unknown index axioms 
+head armv7m w_record inconclusive seconds 106.2 peak 1707 cause contract goal not solved axioms 
+head armv7m w_pick inconclusive seconds 108.3 peak 1703 cause contract goal not solved axioms 
+head armv7m w_move inconclusive seconds 107.9 peak 1723 cause contract goal not solved axioms 
+head armv7m w_movelast inconclusive seconds 108.4 peak 1720 cause contract goal not solved axioms 
+head armv7m w_value inconclusive seconds 107.5 peak 1703 cause contract goal not solved axioms 
+head armv7m w_edge inconclusive seconds 3.1 peak 1576 cause contract goal not solved axioms 
+head armv7m w_before contradicted seconds 109.3 peak 1716 cause None axioms Classical.choice,Quot.sound,propext
+head armv7m w_outside contradicted seconds 4.1 peak 1572 cause None axioms Classical.choice,Quot.sound,propext
+head armv7m w_twice inconclusive seconds 42.0 peak 1642 cause contract goal not solved axioms 
+head armv7m w_wrap inconclusive seconds 2.7 peak 1565 cause load from a table at an unknown index axioms 
+head armv7m w_stride contradicted seconds 1.5 peak 1546 cause None axioms Classical.choice,Quot.sound,propext
+head armv7m w_ram inconclusive seconds 35.5 peak 6145 cause memory limit axioms 
+head armv7m w_swapped inconclusive seconds 105.7 peak 1744 cause contract goal not solved axioms 
