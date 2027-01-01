@@ -1,0 +1,42 @@
+{
+ "name": "rw48-gb5",
+ "tool": "wasm2lean",
+ "tool_commit": "0d86ccdf4673583e1a2413c7121ccedd63c72d99",
+ "script": "scratch/rv.sh",
+ "stage": "script",
+ "args": [
+  "normal",
+  "capg:2",
+  "caph:2",
+  "capk:2",
+  "capd:2"
+ ],
+ "build": true,
+ "minutes": 30,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 505.8,
+ "lines_total": 4,
+ "output_bytes_total": 347,
+ "memory_limit_mb": 6144,
+ "peak_mb": 6081,
+ "cgroup_peak_mb": 6144,
+ "oom_kills": 1,
+ "lines_left_out": 4,
+ "lines_published": 1,
+ "files": [
+  "all.txt",
+  "capd-2.txt",
+  "capg-2.txt",
+  "caph-2.txt",
+  "capk-2.txt",
+  "rows.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53081306857,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53081306857",
+ "runner_result": "success"
+}
