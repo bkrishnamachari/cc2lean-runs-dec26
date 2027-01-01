@@ -1,0 +1,13 @@
+{
+ "tool": "cortexm2lean",
+ "commit": "13abc74888c2f33d1aec12a7c01c6962cb898af6",
+ "script": "scratch/own.sh",
+ "args": [
+  "armv6m",
+  "-",
+  "quota_ok",
+  "storey_ok"
+ ],
+ "build": true,
+ "minutes": 25
+}
