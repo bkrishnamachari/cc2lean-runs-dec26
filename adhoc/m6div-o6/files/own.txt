@@ -1,0 +1,8 @@
+model name	: AMD EPYC 7763 64-Core Processor
+head shelves_ok exit 0 "seconds": 57.2 "peak_mb": 4196 "label": "unconditional" "seconds": 300  paths 5 second run 1 proof 1       1 division at 134217748: BitVec.setWidth 32 x0 by BitVec.setWidth 32 x1       1 division at 134217748: signs none       1 division at 134217748: unsigned 
+head shelf7_ok exit 0 "seconds": 26.2 "peak_mb": 3269 "label": "unconditional" "seconds": 300  paths 7 second run 1 proof 1       1 division at 134217748: BitVec.setWidth 32 x0 by BitVec.setWidth 32 x1       1 division at 134217748: signs none       1 division at 134217748: unsigned 
+head rooms_ok exit 1 "seconds": 285.8 "peak_mb": 2477 "label": "inconclusive" "cause": "time limit" "seconds": 300  paths 17 second run 1 proof 0       1 division at 134217770: BitVec.setWidth 32 x0 by BitVec.setWidth 32 x2       1 division at 134217770: BitVec.setWidth 32 x1 by BitVec.setWidth 32 x2       2 division at 134217770: signs none       2 division at 134217770: unsigned 
+base build 0
+base shelves_ok exit 1 "seconds": 285.7 "peak_mb": 4162 "label": "inconclusive" "cause": "time limit" "seconds": 300  paths 16 second run 0 proof 0 
+base shelf7_ok exit 1 "seconds": 174.5 "peak_mb": 4248 "label": "inconclusive" "cause": "contract goal not solved" "seconds": 300  paths 26 second run 0 proof 0 
+base rooms_ok exit 1 "seconds": 285.7 "peak_mb": 3616 "label": "inconclusive" "cause": "time limit" "seconds": 300  paths 17 second run 0 proof 0 

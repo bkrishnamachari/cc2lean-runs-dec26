@@ -1,0 +1,963 @@
+s 47
+1290866 tt: nodes done
+tt: bits 6, nodes 190, facts 47
+1290874 tt: nodes done
+tt: bits 6, nodes 195, facts 48
+1291089 tt: nodes done
+tt: bits 6, nodes 194, facts 48
+1291098 tt: nodes done
+tt: bits 6, nodes 199, facts 49
+1291315 tt: nodes done
+tt: bits 6, nodes 198, facts 49
+1291323 tt: nodes done
+tt: bits 6, nodes 203, facts 50
+1291545 tt: nodes done
+tt: bits 6, nodes 202, facts 50
+1291554 tt: nodes done
+tt: bits 6, nodes 207, facts 51
+1291789 tt: nodes done
+tt: bits 6, nodes 206, facts 51
+1291798 tt: nodes done
+tt: bits 6, nodes 211, facts 52
+1292028 tt: nodes done
+tt: bits 6, nodes 210, facts 52
+1292037 tt: nodes done
+tt: bits 6, nodes 215, facts 53
+1292275 tt: nodes done
+tt: bits 6, nodes 214, facts 53
+1292285 tt: nodes done
+tt: bits 6, nodes 219, facts 54
+1292524 tt: nodes done
+tt: bits 6, nodes 218, facts 54
+1292534 tt: nodes done
+tt: bits 6, nodes 223, facts 55
+1292778 tt: nodes done
+tt: bits 6, nodes 222, facts 55
+1292787 tt: nodes done
+omega 357 ms ¬x0 = 54#8
+omega 2558 ms x0 = 54#8
+tt: bits 6, nodes 227, facts 56
+1295753 tt: nodes done
+tt: bits 6, nodes 226, facts 56
+1295763 tt: nodes done
+omega 371 ms ¬x0 = 55#8
+omega 2569 ms x0 = 55#8
+tt: bits 6, nodes 231, facts 57
+1298753 tt: nodes done
+tt: bits 6, nodes 230, facts 57
+1298763 tt: nodes done
+omega 374 ms ¬x0 = 56#8
+omega 2585 ms x0 = 56#8
+tt: bits 6, nodes 235, facts 58
+1301772 tt: nodes done
+tt: bits 6, nodes 234, facts 58
+1301782 tt: nodes done
+tt: bits 6, nodes 239, facts 59
+1301821 tt: nodes done
+tt: bits 6, nodes 238, facts 59
+1301831 tt: nodes done
+tt: bits 6, nodes 243, facts 60
+1301871 tt: nodes done
+tt: bits 6, nodes 242, facts 60
+1301881 tt: nodes done
+tt: bits 6, nodes 247, facts 61
+1301922 tt: nodes done
+tt: bits 6, nodes 246, facts 61
+1301932 tt: nodes done
+tt: bits 6, nodes 251, facts 62
+1301973 tt: nodes done
+tt: bits 6, nodes 250, facts 62
+1301983 tt: nodes done
+tt: bits 6, nodes 255, facts 63
+1302027 tt: nodes done
+tt: bits 6, nodes 254, facts 63
+1302038 tt: nodes done
+tt: bits 6, nodes 259, facts 64
+1302080 tt: nodes done
+tt: bits 6, nodes 258, facts 64
+1302093 tt: nodes done
+tt: bits 14, nodes 317, facts 70
+1302163 tt: nodes done
+1302180 value 1 ((4#32 ||| 3#32 &&& ((54#32 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 + 2#32) +       (4#32 |||         3#32 &&&           (BitV
+tt: div x1.toNat / 9
+omega 1150 ms ((4#32 ||| 3#32 &&& ((54#32 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 + 2#32) +
+      (4#32 |||
+        3#32 &&&
+          (BitVec.setWidth 32 x1 - BitVec.setWidth 32 x2 <<< 2) <<< 2 - BitVec.setWidth 32 x2 <<< 2 + 1#32)).toNat =
+  6 + x1.toNat / 9
+1303412 value 1 ((4#32 ||| 3#32 &&& ((55#32 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 + 2#32) +       (4#32 |||         3#32 &&&           (BitV
+tt: div x1.toNat / 9
+omega 1138 ms ((4#32 ||| 3#32 &&& ((55#32 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 + 2#32) +
+      (4#32 |||
+        3#32 &&&
+          (BitVec.setWidth 32 x1 - BitVec.setWidth 32 x2 <<< 2) <<< 2 - BitVec.setWidth 32 x2 <<< 2 + 1#32)).toNat =
+  6 + x1.toNat / 9
+1304629 value 1 ((4#32 ||| 3#32 &&& ((56#32 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 + 2#32) +       (4#32 |||         3#32 &&&           (BitV
+tt: div x1.toNat / 9
+omega 1111 ms ((4#32 ||| 3#32 &&& ((56#32 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 + 2#32) +
+      (4#32 |||
+        3#32 &&&
+          (BitVec.setWidth 32 x1 - BitVec.setWidth 32 x2 <<< 2) <<< 2 - BitVec.setWidth 32 x2 <<< 2 + 1#32)).toNat =
+  6 + x1.toNat / 9
+1305820 value 1 ((4#32 ||| 3#32 &&& ((57#32 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 + 2#32) +       (4#32 |||         3#32 &&&           (BitV
+tt: div x1.toNat / 9
+omega 1122 ms ((4#32 ||| 3#32 &&& ((57#32 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 + 2#32) +
+      (4#32 |||
+        3#32 &&&
+          (BitVec.setWidth 32 x1 - BitVec.setWidth 32 x2 <<< 2) <<< 2 - BitVec.setWidth 32 x2 <<< 2 + 1#32)).toNat =
+  6 + x1.toNat / 9
+1307021 value 1 ((4#32 ||| 3#32 &&& ((58#32 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 + 2#32) +       (4#32 |||         3#32 &&&           (BitV
+tt: div x1.toNat / 9
+omega 1131 ms ((4#32 ||| 3#32 &&& ((58#32 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 + 2#32) +
+      (4#32 |||
+        3#32 &&&
+          (BitVec.setWidth 32 x1 - BitVec.setWidth 32 x2 <<< 2) <<< 2 - BitVec.setWidth 32 x2 <<< 2 + 1#32)).toNat =
+  6 + x1.toNat / 9
+1308230 value 1 ((4#32 ||| 3#32 &&& ((59#32 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 + 2#32) +       (4#32 |||         3#32 &&&           (BitV
+tt: div x1.toNat / 9
+omega 1115 ms ((4#32 ||| 3#32 &&& ((59#32 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 + 2#32) +
+      (4#32 |||
+        3#32 &&&
+          (BitVec.setWidth 32 x1 - BitVec.setWidth 32 x2 <<< 2) <<< 2 - BitVec.setWidth 32 x2 <<< 2 + 1#32)).toNat =
+  6 + x1.toNat / 9
+1309423 value 1 ((4#32 ||| 3#32 &&& ((60#32 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 + 2#32) +       (4#32 |||         3#32 &&&           (BitV
+tt: div x1.toNat / 9
+omega 1127 ms ((4#32 ||| 3#32 &&& ((60#32 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 + 2#32) +
+      (4#32 |||
+        3#32 &&&
+          (BitVec.setWidth 32 x1 - BitVec.setWidth 32 x2 <<< 2) <<< 2 - BitVec.setWidth 32 x2 <<< 2 + 1#32)).toNat =
+  6 + x1.toNat / 9
+1310628 value 1 ((4#32 ||| 3#32 &&& ((61#32 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 + 2#32) +       (4#32 |||         3#32 &&&           (BitV
+tt: div x1.toNat / 9
+omega 1101 ms ((4#32 ||| 3#32 &&& ((61#32 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 + 2#32) +
+      (4#32 |||
+        3#32 &&&
+          (BitVec.setWidth 32 x1 - BitVec.setWidth 32 x2 <<< 2) <<< 2 - BitVec.setWidth 32 x2 <<< 2 + 1#32)).toNat =
+  6 + x1.toNat / 9
+1311807 value 1 ((4#32 ||| 3#32 &&& ((62#32 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 + 2#32) +       (4#32 |||         3#32 &&&           (BitV
+tt: div x1.toNat / 9
+omega 1111 ms ((4#32 ||| 3#32 &&& ((62#32 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 + 2#32) +
+      (4#32 |||
+        3#32 &&&
+          (BitVec.setWidth 32 x1 - BitVec.setWidth 32 x2 <<< 2) <<< 2 - BitVec.setWidth 32 x2 <<< 2 + 1#32)).toNat =
+  6 + x1.toNat / 9
+1312996 value 1 ((4#32 ||| 3#32 &&& ((63#32 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 + 2#32) +       (4#32 |||         3#32 &&&           (BitV
+tt: div x1.toNat / 9
+1313106 path 17 ends
+1317852 pc 134218024 steps 490
+1317857 pc 134218026 steps 491
+1317859 pc 134218028 steps 492
+1317861 pc 134218044 steps 493
+1317865 pc 134218046 steps 494
+1317870 pc 134218048 steps 495
+1317874 pc 134218050 steps 496
+tt: bits 14, nodes 61, facts 6
+1317889 tt: nodes done
+tt: bits 14, nodes 60, facts 6
+1317896 tt: nodes done
+1317903 pc 134218054 steps 497
+1317904 pc 134218056 steps 498
+1317906 pc 134218058 steps 499
+1317909 pc 134218060 steps 500
+1317911 pc 134218074 steps 501
+1317913 pc 134218076 steps 502
+1317915 pc 134218078 steps 503
+1317917 pc 134218080 steps 504
+1317921 pc 134218082 steps 505
+1317924 pc 134218084 steps 506
+1317929 pc 134218086 steps 507
+1317935 pc 134218088 steps 508
+1317941 pc 134218090 steps 509
+1317946 pc 134218092 steps 510
+1317950 pc 134218094 steps 511
+1318027 pc 134217768 steps 512
+1318050 pc 134217754 steps 513
+1318056 pc 134217756 steps 514
+1318058 pc 134217758 steps 515
+1318079 pc 0 steps 516
+1318264 value 0 ((4#32 |||         3#32 &&&           ((BitVec.setWidth 32 x0 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 + 2#32) +       (4#32 ||
+tt: div x0.toNat / 9
+tt: div (0#5 ++ y).toNat / 9
+omega 2765 ms ((4#32 |||
+        3#32 &&&
+          ((BitVec.setWidth 32 x0 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 + 2#32) +
+      (4#32 |||
+        3#32 &&&
+          ((BitVec.setWidth 32 x1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 +
+            2#32)).toNat =
+  x0.toNat / 9 + x1.toNat / 9
+open: case refine_3
+b : Word
+E : CortexM.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 8 = 0
+x0 x1 x2 : BitVec 8
+hE : E.Ok image [(b, 8192)]
+hbd : BitVec.toNat b + 8192 < 2 ^ 32
+halign :
+  ∀ (k : Nat),
+    (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧
+      (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧
+        (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3#32 = 0#32) ∧ b + BitVec.ofNat 32 k &&& 7#32 = BitVec.ofNat 32 (k % 8)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 : Word
+right✝¹ : x2.toNat = 9
+left✝ : x0.toNat < 64
+right✝ : x1.toNat < 64
+h✝⁸ : BitVec.setWidth 32 x2 ≤ BitVec.setWidth 32 x0
+h✝⁷ : BitVec.setWidth 32 x2 ≤ BitVec.setWidth 32 x0 >>> 2
+h✝⁶ : BitVec.setWidth 32 x2 ≤ BitVec.setWidth 32 x0 - BitVec.setWidth 32 x2 <<< 2
+h✝⁵ : ¬((BitVec.setWidth 32 x0 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2 + 1#32).msb = true
+h✝⁴ :
+  (((BitVec.setWidth 32 x0 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2 + 1#32) <<< 1 -
+          BitVec.setWidth 32 x2 <<< 2 +
+        1#32).msb =
+    true
+h✝³ : BitVec.setWidth 32 x2 ≤ BitVec.setWidth 32 x1
+h✝² : BitVec.setWidth 32 x2 ≤ BitVec.setWidth 32 x1 >>> 2
+h✝¹ : BitVec.setWidth 32 x2 ≤ BitVec.setWidth 32 x1 - BitVec.setWidth 32 x2 <<< 2
+h✝ : ¬((BitVec.setWidth 32 x1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2 + 1#32).msb = true
+h :
+  (((BitVec.setWidth 32 x1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2 + 1#32) <<< 1 -
+          BitVec.setWidth 32 x2 <<< 2 +
+        1#32).msb =
+    true
+⊢ ((4#32 |||
+          3#32 &&&
+            ((BitVec.setWidth 32 x0 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 + 2#32) +
+        (4#32 |||
+          3#32 &&&
+            ((BitVec.setWidth 32 x1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 +
+              2#32)).toNat =
+    x0.toNat / 9 + x1.toNat / 9
+tt: bits 6, nodes 7, facts 1
+1321200 tt: nodes done
+tt: bits 6, nodes 6, facts 1
+1321203 tt: nodes done
+tt: bits 6, nodes 11, facts 2
+1321227 tt: nodes done
+tt: bits 6, nodes 10, facts 2
+1321229 tt: nodes done
+tt: bits 6, nodes 15, facts 3
+1321254 tt: nodes done
+tt: bits 6, nodes 14, facts 3
+1321256 tt: nodes done
+tt: bits 6, nodes 19, facts 4
+1321281 tt: nodes done
+tt: bits 6, nodes 18, facts 4
+1321283 tt: nodes done
+tt: bits 6, nodes 23, facts 5
+1321308 tt: nodes done
+tt: bits 6, nodes 22, facts 5
+1321311 tt: nodes done
+tt: bits 6, nodes 27, facts 6
+1321336 tt: nodes done
+tt: bits 6, nodes 26, facts 6
+1321339 tt: nodes done
+tt: bits 6, nodes 31, facts 7
+1321364 tt: nodes done
+tt: bits 6, nodes 30, facts 7
+1321367 tt: nodes done
+tt: bits 6, nodes 35, facts 8
+1321393 tt: nodes done
+tt: bits 6, nodes 34, facts 8
+1321396 tt: nodes done
+tt: bits 6, nodes 39, facts 9
+1321423 tt: nodes done
+tt: bits 6, nodes 38, facts 9
+1321426 tt: nodes done
+tt: bits 6, nodes 43, facts 10
+1321453 tt: nodes done
+tt: bits 6, nodes 42, facts 10
+1321456 tt: nodes done
+tt: bits 6, nodes 47, facts 11
+1321485 tt: nodes done
+tt: bits 6, nodes 46, facts 11
+1321489 tt: nodes done
+tt: bits 6, nodes 51, facts 12
+1321518 tt: nodes done
+tt: bits 6, nodes 50, facts 12
+1321522 tt: nodes done
+tt: bits 6, nodes 55, facts 13
+1321550 tt: nodes done
+tt: bits 6, nodes 54, facts 13
+1321554 tt: nodes done
+tt: bits 6, nodes 59, facts 14
+1321583 tt: nodes done
+tt: bits 6, nodes 58, facts 14
+1321588 tt: nodes done
+tt: bits 6, nodes 63, facts 15
+1321617 tt: nodes done
+tt: bits 6, nodes 62, facts 15
+1321621 tt: nodes done
+tt: bits 6, nodes 67, facts 16
+1321650 tt: nodes done
+tt: bits 6, nodes 66, facts 16
+1321655 tt: nodes done
+tt: bits 6, nodes 71, facts 17
+1321685 tt: nodes done
+tt: bits 6, nodes 70, facts 17
+1321690 tt: nodes done
+tt: bits 6, nodes 75, facts 18
+1321719 tt: nodes done
+tt: bits 6, nodes 74, facts 18
+1321723 tt: nodes done
+tt: bits 6, nodes 79, facts 19
+1321753 tt: nodes done
+tt: bits 6, nodes 78, facts 19
+1321758 tt: nodes done
+tt: bits 6, nodes 83, facts 20
+1321787 tt: nodes done
+tt: bits 6, nodes 82, facts 20
+1321792 tt: nodes done
+tt: bits 6, nodes 87, facts 21
+1321822 tt: nodes done
+tt: bits 6, nodes 86, facts 21
+1321827 tt: nodes done
+tt: bits 6, nodes 91, facts 22
+1321857 tt: nodes done
+tt: bits 6, nodes 90, facts 22
+1321862 tt: nodes done
+tt: bits 6, nodes 95, facts 23
+1321892 tt: nodes done
+tt: bits 6, nodes 94, facts 23
+1321898 tt: nodes done
+tt: bits 6, nodes 99, facts 24
+1321928 tt: nodes done
+tt: bits 6, nodes 98, facts 24
+1321934 tt: nodes done
+tt: bits 6, nodes 103, facts 25
+1321964 tt: nodes done
+tt: bits 6, nodes 102, facts 25
+1321970 tt: nodes done
+tt: bits 6, nodes 107, facts 26
+1322001 tt: nodes done
+tt: bits 6, nodes 106, facts 26
+1322007 tt: nodes done
+tt: bits 6, nodes 111, facts 27
+1322038 tt: nodes done
+tt: bits 6, nodes 110, facts 27
+1322043 tt: nodes done
+tt: bits 6, nodes 115, facts 28
+1322075 tt: nodes done
+tt: bits 6, nodes 114, facts 28
+1322080 tt: nodes done
+tt: bits 6, nodes 119, facts 29
+1322113 tt: nodes done
+tt: bits 6, nodes 118, facts 29
+1322119 tt: nodes done
+tt: bits 6, nodes 123, facts 30
+1322151 tt: nodes done
+tt: bits 6, nodes 122, facts 30
+1322158 tt: nodes done
+tt: bits 6, nodes 127, facts 31
+1322189 tt: nodes done
+tt: bits 6, nodes 126, facts 31
+1322196 tt: nodes done
+tt: bits 6, nodes 131, facts 32
+1322228 tt: nodes done
+tt: bits 6, nodes 130, facts 32
+1322235 tt: nodes done
+tt: bits 6, nodes 135, facts 33
+1322267 tt: nodes done
+tt: bits 6, nodes 134, facts 33
+1322273 tt: nodes done
+tt: bits 6, nodes 139, facts 34
+1322306 tt: nodes done
+tt: bits 6, nodes 138, facts 34
+1322312 tt: nodes done
+tt: bits 6, nodes 143, facts 35
+1322345 tt: nodes done
+tt: bits 6, nodes 142, facts 35
+1322352 tt: nodes done
+tt: bits 6, nodes 147, facts 36
+1322384 tt: nodes done
+tt: bits 6, nodes 146, facts 36
+1322391 tt: nodes done
+tt: bits 6, nodes 151, facts 37
+1322424 tt: nodes done
+tt: bits 6, nodes 150, facts 37
+1322432 tt: nodes done
+tt: bits 6, nodes 155, facts 38
+1322630 tt: nodes done
+tt: bits 6, nodes 154, facts 38
+1322638 tt: nodes done
+tt: bits 6, nodes 159, facts 39
+1322840 tt: nodes done
+tt: bits 6, nodes 158, facts 39
+1322847 tt: nodes done
+tt: bits 6, nodes 163, facts 40
+1323055 tt: nodes done
+tt: bits 6, nodes 162, facts 40
+1323063 tt: nodes done
+tt: bits 6, nodes 167, facts 41
+1323275 tt: nodes done
+tt: bits 6, nodes 166, facts 41
+1323283 tt: nodes done
+tt: bits 6, nodes 171, facts 42
+1323498 tt: nodes done
+tt: bits 6, nodes 170, facts 42
+1323505 tt: nodes done
+tt: bits 6, nodes 175, facts 43
+1323725 tt: nodes done
+tt: bits 6, nodes 174, facts 43
+1323733 tt: nodes done
+tt: bits 6, nodes 179, facts 44
+1323959 tt: nodes done
+tt: bits 6, nodes 178, facts 44
+1323967 tt: nodes done
+tt: bits 6, nodes 183, facts 45
+1324202 tt: nodes done
+tt: bits 6, nodes 182, facts 45
+1324210 tt: nodes done
+tt: bits 6, nodes 187, facts 46
+1324447 tt: nodes done
+tt: bits 6, nodes 186, facts 46
+1324455 tt: nodes done
+tt: bits 6, nodes 191, facts 47
+1324697 tt: nodes done
+tt: bits 6, nodes 190, facts 47
+1324705 tt: nodes done
+tt: bits 6, nodes 195, facts 48
+1324951 tt: nodes done
+tt: bits 6, nodes 194, facts 48
+1324960 tt: nodes done
+tt: bits 6, nodes 199, facts 49
+1325211 tt: nodes done
+tt: bits 6, nodes 198, facts 49
+1325220 tt: nodes done
+tt: bits 6, nodes 203, facts 50
+1325477 tt: nodes done
+tt: bits 6, nodes 202, facts 50
+1325486 tt: nodes done
+tt: bits 6, nodes 207, facts 51
+1325750 tt: nodes done
+tt: bits 6, nodes 206, facts 51
+1325759 tt: nodes done
+tt: bits 6, nodes 211, facts 52
+1326033 tt: nodes done
+tt: bits 6, nodes 210, facts 52
+1326044 tt: nodes done
+tt: bits 6, nodes 215, facts 53
+1326318 tt: nodes done
+tt: bits 6, nodes 214, facts 53
+1326327 tt: nodes done
+tt: bits 6, nodes 219, facts 54
+1326606 tt: nodes done
+tt: bits 6, nodes 218, facts 54
+1326615 tt: nodes done
+tt: bits 6, nodes 223, facts 55
+1326901 tt: nodes done
+tt: bits 6, nodes 222, facts 55
+1326911 tt: nodes done
+omega 422 ms ¬x0 = 54#8
+omega 2708 ms x0 = 54#8
+tt: bits 6, nodes 227, facts 56
+1330090 tt: nodes done
+tt: bits 6, nodes 226, facts 56
+1330100 tt: nodes done
+omega 443 ms ¬x0 = 55#8
+omega 2797 ms x0 = 55#8
+tt: bits 6, nodes 231, facts 57
+1333392 tt: nodes done
+tt: bits 6, nodes 230, facts 57
+1333402 tt: nodes done
+omega 449 ms ¬x0 = 56#8
+omega 2760 ms x0 = 56#8
+tt: bits 6, nodes 235, facts 58
+1336661 tt: nodes done
+tt: bits 6, nodes 234, facts 58
+1336670 tt: nodes done
+tt: bits 6, nodes 239, facts 59
+1336709 tt: nodes done
+tt: bits 6, nodes 238, facts 59
+1336718 tt: nodes done
+tt: bits 6, nodes 243, facts 60
+1336758 tt: nodes done
+tt: bits 6, nodes 242, facts 60
+1336773 tt: nodes done
+tt: bits 6, nodes 247, facts 61
+1336815 tt: nodes done
+tt: bits 6, nodes 246, facts 61
+1336826 tt: nodes done
+tt: bits 6, nodes 251, facts 62
+1336867 tt: nodes done
+tt: bits 6, nodes 250, facts 62
+1336878 tt: nodes done
+tt: bits 6, nodes 255, facts 63
+1336920 tt: nodes done
+tt: bits 6, nodes 254, facts 63
+1336930 tt: nodes done
+tt: bits 6, nodes 259, facts 64
+1336972 tt: nodes done
+tt: bits 6, nodes 258, facts 64
+1336984 tt: nodes done
+tt: bits 14, nodes 317, facts 70
+1337058 tt: nodes done
+1337074 value 1 ((4#32 ||| 3#32 &&& ((54#32 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 + 2#32) +       (4#32 |||         3#32 &&&           ((Bit
+tt: div x1.toNat / 9
+omega 2795 ms ((4#32 ||| 3#32 &&& ((54#32 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 + 2#32) +
+      (4#32 |||
+        3#32 &&&
+          ((BitVec.setWidth 32 x1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 +
+            2#32)).toNat =
+  6 + x1.toNat / 9
+open: case refine_3.isTrue
+b : Word
+E : CortexM.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 8 = 0
+x1 x2 : BitVec 8
+hE : E.Ok image [(b, 8192)]
+hbd : BitVec.toNat b + 8192 < 2 ^ 32
+halign :
+  ∀ (k : Nat),
+    (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧
+      (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧
+        (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3#32 = 0#32) ∧ b + BitVec.ofNat 32 k &&& 7#32 = BitVec.ofNat 32 (k % 8)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 : Word
+right✝¹ : x2.toNat = 9
+right✝ : x1.toNat < 64
+h✝⁸ : BitVec.setWidth 32 x2 ≤ BitVec.setWidth 32 x1
+h✝⁷ : BitVec.setWidth 32 x2 ≤ BitVec.setWidth 32 x1 >>> 2
+h✝⁶ : BitVec.setWidth 32 x2 ≤ BitVec.setWidth 32 x1 - BitVec.setWidth 32 x2 <<< 2
+h✝⁵ : ¬((BitVec.setWidth 32 x1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2 + 1#32).msb = true
+h✝⁴ :
+  (((BitVec.setWidth 32 x1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2 + 1#32) <<< 1 -
+          BitVec.setWidth 32 x2 <<< 2 +
+        1#32).msb =
+    true
+h✝³ : BitVec.setWidth 32 x2 ≤ BitVec.setWidth 32 54#8
+h✝² : BitVec.setWidth 32 x2 ≤ BitVec.setWidth 32 54#8 >>> 2
+h✝¹ : BitVec.setWidth 32 x2 ≤ BitVec.setWidth 32 54#8 - BitVec.setWidth 32 x2 <<< 2
+h✝ : ¬((BitVec.setWidth 32 54#8 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2 + 1#32).msb = true
+h :
+  (((BitVec.setWidth 32 54#8 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2 + 1#32) <<< 1 -
+          BitVec.setWidth 32 x2 <<< 2 +
+        1#32).msb =
+    true
+⊢ ((4#32 ||| 3#32 &&& ((54#32 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 + 2#32) +
+        (4#32 |||
+          3#32 &&&
+            ((BitVec.setWidth 32 x1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 +
+              2#32)).toNat =
+    6 + x1.toNat / 9
+tt: bits 14, nodes 97, facts 11
+1339978 tt: nodes done
+tt: bits 14, nodes 97, facts 11
+1339989 tt: nodes done
+tt: bits 14, nodes 97, facts 11
+1340000 tt: nodes done
+tt: bits 14, nodes 97, facts 11
+1340012 tt: nodes done
+1345076 value 1 ((4#32 ||| 3#32 &&& ((55#32 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 + 2#32) +       (4#32 |||         3#32 &&&           ((Bit
+tt: div x1.toNat / 9
+omega 2827 ms ((4#32 ||| 3#32 &&& ((55#32 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 + 2#32) +
+      (4#32 |||
+        3#32 &&&
+          ((BitVec.setWidth 32 x1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 +
+            2#32)).toNat =
+  6 + x1.toNat / 9
+open: case refine_3.isFalse.isTrue
+b : Word
+E : CortexM.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 8 = 0
+x1 x2 : BitVec 8
+hE : E.Ok image [(b, 8192)]
+hbd : BitVec.toNat b + 8192 < 2 ^ 32
+halign :
+  ∀ (k : Nat),
+    (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧
+      (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧
+        (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3#32 = 0#32) ∧ b + BitVec.ofNat 32 k &&& 7#32 = BitVec.ofNat 32 (k % 8)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 : Word
+right✝¹ : x2.toNat = 9
+right✝ : x1.toNat < 64
+h✝⁸ : BitVec.setWidth 32 x2 ≤ BitVec.setWidth 32 x1
+h✝⁷ : BitVec.setWidth 32 x2 ≤ BitVec.setWidth 32 x1 >>> 2
+h✝⁶ : BitVec.setWidth 32 x2 ≤ BitVec.setWidth 32 x1 - BitVec.setWidth 32 x2 <<< 2
+h✝⁵ : ¬((BitVec.setWidth 32 x1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2 + 1#32).msb = true
+h✝⁴ :
+  (((BitVec.setWidth 32 x1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2 + 1#32) <<< 1 -
+          BitVec.setWidth 32 x2 <<< 2 +
+        1#32).msb =
+    true
+h✝³ : BitVec.setWidth 32 x2 ≤ BitVec.setWidth 32 55#8
+h✝² : BitVec.setWidth 32 x2 ≤ BitVec.setWidth 32 55#8 >>> 2
+h✝¹ : BitVec.setWidth 32 x2 ≤ BitVec.setWidth 32 55#8 - BitVec.setWidth 32 x2 <<< 2
+h✝ : ¬((BitVec.setWidth 32 55#8 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2 + 1#32).msb = true
+h :
+  (((BitVec.setWidth 32 55#8 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2 + 1#32) <<< 1 -
+          BitVec.setWidth 32 x2 <<< 2 +
+        1#32).msb =
+    true
+⊢ ((4#32 ||| 3#32 &&& ((55#32 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 + 2#32) +
+        (4#32 |||
+          3#32 &&&
+            ((BitVec.setWidth 32 x1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 +
+              2#32)).toNat =
+    6 + x1.toNat / 9
+tt: bits 14, nodes 97, facts 11
+1348010 tt: nodes done
+tt: bits 14, nodes 97, facts 11
+1348021 tt: nodes done
+tt: bits 14, nodes 97, facts 11
+1348032 tt: nodes done
+tt: bits 14, nodes 97, facts 11
+1348043 tt: nodes done
+1353179 value 1 ((4#32 ||| 3#32 &&& ((56#32 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 + 2#32) +       (4#32 |||         3#32 &&&           ((Bit
+tt: div x1.toNat / 9
+omega 2842 ms ((4#32 ||| 3#32 &&& ((56#32 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 + 2#32) +
+      (4#32 |||
+        3#32 &&&
+          ((BitVec.setWidth 32 x1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 +
+            2#32)).toNat =
+  6 + x1.toNat / 9
+open: case refine_3.isFalse.isFalse.isTrue
+b : Word
+E : CortexM.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 8 = 0
+x1 x2 : BitVec 8
+hE : E.Ok image [(b, 8192)]
+hbd : BitVec.toNat b + 8192 < 2 ^ 32
+halign :
+  ∀ (k : Nat),
+    (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧
+      (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧
+        (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3#32 = 0#32) ∧ b + BitVec.ofNat 32 k &&& 7#32 = BitVec.ofNat 32 (k % 8)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 : Word
+right✝¹ : x2.toNat = 9
+right✝ : x1.toNat < 64
+h✝⁸ : BitVec.setWidth 32 x2 ≤ BitVec.setWidth 32 x1
+h✝⁷ : BitVec.setWidth 32 x2 ≤ BitVec.setWidth 32 x1 >>> 2
+h✝⁶ : BitVec.setWidth 32 x2 ≤ BitVec.setWidth 32 x1 - BitVec.setWidth 32 x2 <<< 2
+h✝⁵ : ¬((BitVec.setWidth 32 x1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2 + 1#32).msb = true
+h✝⁴ :
+  (((BitVec.setWidth 32 x1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2 + 1#32) <<< 1 -
+          BitVec.setWidth 32 x2 <<< 2 +
+        1#32).msb =
+    true
+h✝³ : BitVec.setWidth 32 x2 ≤ BitVec.setWidth 32 56#8
+h✝² : BitVec.setWidth 32 x2 ≤ BitVec.setWidth 32 56#8 >>> 2
+h✝¹ : BitVec.setWidth 32 x2 ≤ BitVec.setWidth 32 56#8 - BitVec.setWidth 32 x2 <<< 2
+h✝ : ¬((BitVec.setWidth 32 56#8 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2 + 1#32).msb = true
+h :
+  (((BitVec.setWidth 32 56#8 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2 + 1#32) <<< 1 -
+          BitVec.setWidth 32 x2 <<< 2 +
+        1#32).msb =
+    true
+⊢ ((4#32 ||| 3#32 &&& ((56#32 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 + 2#32) +
+        (4#32 |||
+          3#32 &&&
+            ((BitVec.setWidth 32 x1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 +
+              2#32)).toNat =
+    6 + x1.toNat / 9
+tt: bits 14, nodes 97, facts 11
+1356126 tt: nodes done
+tt: bits 14, nodes 97, facts 11
+1356138 tt: nodes done
+tt: bits 14, nodes 97, facts 11
+1356149 tt: nodes done
+tt: bits 14, nodes 97, facts 11
+1356160 tt: nodes done
+1361202 value 1 ((4#32 ||| 3#32 &&& ((57#32 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 + 2#32) +       (4#32 |||         3#32 &&&           ((Bit
+tt: div x1.toNat / 9
+omega 2776 ms ((4#32 ||| 3#32 &&& ((57#32 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 + 2#32) +
+      (4#32 |||
+        3#32 &&&
+          ((BitVec.setWidth 32 x1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 +
+            2#32)).toNat =
+  6 + x1.toNat / 9
+open: case refine_3.isFalse.isFalse.isFalse.isTrue
+b : Word
+E : CortexM.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 8 = 0
+x1 x2 : BitVec 8
+hE : E.Ok image [(b, 8192)]
+hbd : BitVec.toNat b + 8192 < 2 ^ 32
+halign :
+  ∀ (k : Nat),
+    (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧
+      (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧
+        (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3#32 = 0#32) ∧ b + BitVec.ofNat 32 k &&& 7#32 = BitVec.ofNat 32 (k % 8)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 : Word
+right✝¹ : x2.toNat = 9
+right✝ : x1.toNat < 64
+h✝⁸ : BitVec.setWidth 32 x2 ≤ BitVec.setWidth 32 x1
+h✝⁷ : BitVec.setWidth 32 x2 ≤ BitVec.setWidth 32 x1 >>> 2
+h✝⁶ : BitVec.setWidth 32 x2 ≤ BitVec.setWidth 32 x1 - BitVec.setWidth 32 x2 <<< 2
+h✝⁵ : ¬((BitVec.setWidth 32 x1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2 + 1#32).msb = true
+h✝⁴ :
+  (((BitVec.setWidth 32 x1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2 + 1#32) <<< 1 -
+          BitVec.setWidth 32 x2 <<< 2 +
+        1#32).msb =
+    true
+h✝³ : BitVec.setWidth 32 x2 ≤ BitVec.setWidth 32 57#8
+h✝² : BitVec.setWidth 32 x2 ≤ BitVec.setWidth 32 57#8 >>> 2
+h✝¹ : BitVec.setWidth 32 x2 ≤ BitVec.setWidth 32 57#8 - BitVec.setWidth 32 x2 <<< 2
+h✝ : ¬((BitVec.setWidth 32 57#8 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2 + 1#32).msb = true
+h :
+  (((BitVec.setWidth 32 57#8 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2 + 1#32) <<< 1 -
+          BitVec.setWidth 32 x2 <<< 2 +
+        1#32).msb =
+    true
+⊢ ((4#32 ||| 3#32 &&& ((57#32 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 + 2#32) +
+        (4#32 |||
+          3#32 &&&
+            ((BitVec.setWidth 32 x1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 +
+              2#32)).toNat =
+    6 + x1.toNat / 9
+tt: bits 14, nodes 97, facts 11
+1364087 tt: nodes done
+tt: bits 14, nodes 97, facts 11
+1364099 tt: nodes done
+tt: bits 14, nodes 97, facts 11
+1364110 tt: nodes done
+tt: bits 14, nodes 97, facts 11
+1364121 tt: nodes done
+1369101 value 1 ((4#32 ||| 3#32 &&& ((58#32 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 + 2#32) +       (4#32 |||         3#32 &&&           ((Bit
+tt: div x1.toNat / 9
+omega 2800 ms ((4#32 ||| 3#32 &&& ((58#32 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 + 2#32) +
+      (4#32 |||
+        3#32 &&&
+          ((BitVec.setWidth 32 x1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 +
+            2#32)).toNat =
+  6 + x1.toNat / 9
+open: case refine_3.isFalse.isFalse.isFalse.isFalse.isTrue
+b : Word
+E : CortexM.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 8 = 0
+x1 x2 : BitVec 8
+hE : E.Ok image [(b, 8192)]
+hbd : BitVec.toNat b + 8192 < 2 ^ 32
+halign :
+  ∀ (k : Nat),
+    (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧
+      (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧
+        (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3#32 = 0#32) ∧ b + BitVec.ofNat 32 k &&& 7#32 = BitVec.ofNat 32 (k % 8)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 : Word
+right✝¹ : x2.toNat = 9
+right✝ : x1.toNat < 64
+h✝⁸ : BitVec.setWidth 32 x2 ≤ BitVec.setWidth 32 x1
+h✝⁷ : BitVec.setWidth 32 x2 ≤ BitVec.setWidth 32 x1 >>> 2
+h✝⁶ : BitVec.setWidth 32 x2 ≤ BitVec.setWidth 32 x1 - BitVec.setWidth 32 x2 <<< 2
+h✝⁵ : ¬((BitVec.setWidth 32 x1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2 + 1#32).msb = true
+h✝⁴ :
+  (((BitVec.setWidth 32 x1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2 + 1#32) <<< 1 -
+          BitVec.setWidth 32 x2 <<< 2 +
+        1#32).msb =
+    true
+h✝³ : BitVec.setWidth 32 x2 ≤ BitVec.setWidth 32 58#8
+h✝² : BitVec.setWidth 32 x2 ≤ BitVec.setWidth 32 58#8 >>> 2
+h✝¹ : BitVec.setWidth 32 x2 ≤ BitVec.setWidth 32 58#8 - BitVec.setWidth 32 x2 <<< 2
+h✝ : ¬((BitVec.setWidth 32 58#8 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2 + 1#32).msb = true
+h :
+  (((BitVec.setWidth 32 58#8 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2 + 1#32) <<< 1 -
+          BitVec.setWidth 32 x2 <<< 2 +
+        1#32).msb =
+    true
+⊢ ((4#32 ||| 3#32 &&& ((58#32 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 + 2#32) +
+        (4#32 |||
+          3#32 &&&
+            ((BitVec.setWidth 32 x1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 +
+              2#32)).toNat =
+    6 + x1.toNat / 9
+tt: bits 14, nodes 97, facts 11
+1372011 tt: nodes done
+tt: bits 14, nodes 97, facts 11
+1372022 tt: nodes done
+tt: bits 14, nodes 97, facts 11
+1372033 tt: nodes done
+tt: bits 14, nodes 97, facts 11
+1372044 tt: nodes done
+1377007 value 1 ((4#32 ||| 3#32 &&& ((59#32 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 + 2#32) +       (4#32 |||         3#32 &&&           ((Bit
+tt: div x1.toNat / 9
+omega 2829 ms ((4#32 ||| 3#32 &&& ((59#32 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 + 2#32) +
+      (4#32 |||
+        3#32 &&&
+          ((BitVec.setWidth 32 x1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 +
+            2#32)).toNat =
+  6 + x1.toNat / 9
+open: case refine_3.isFalse.isFalse.isFalse.isFalse.isFalse.isTrue
+b : Word
+E : CortexM.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 8 = 0
+x1 x2 : BitVec 8
+hE : E.Ok image [(b, 8192)]
+hbd : BitVec.toNat b + 8192 < 2 ^ 32
+halign :
+  ∀ (k : Nat),
+    (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧
+      (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧
+        (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3#32 = 0#32) ∧ b + BitVec.ofNat 32 k &&& 7#32 = BitVec.ofNat 32 (k % 8)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 : Word
+right✝¹ : x2.toNat = 9
+right✝ : x1.toNat < 64
+h✝⁸ : BitVec.setWidth 32 x2 ≤ BitVec.setWidth 32 x1
+h✝⁷ : BitVec.setWidth 32 x2 ≤ BitVec.setWidth 32 x1 >>> 2
+h✝⁶ : BitVec.setWidth 32 x2 ≤ BitVec.setWidth 32 x1 - BitVec.setWidth 32 x2 <<< 2
+h✝⁵ : ¬((BitVec.setWidth 32 x1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2 + 1#32).msb = true
+h✝⁴ :
+  (((BitVec.setWidth 32 x1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2 + 1#32) <<< 1 -
+          BitVec.setWidth 32 x2 <<< 2 +
+        1#32).msb =
+    true
+h✝³ : BitVec.setWidth 32 x2 ≤ BitVec.setWidth 32 59#8
+h✝² : BitVec.setWidth 32 x2 ≤ BitVec.setWidth 32 59#8 >>> 2
+h✝¹ : BitVec.setWidth 32 x2 ≤ BitVec.setWidth 32 59#8 - BitVec.setWidth 32 x2 <<< 2
+h✝ : ¬((BitVec.setWidth 32 59#8 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2 + 1#32).msb = true
+h :
+  (((BitVec.setWidth 32 59#8 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2 + 1#32) <<< 1 -
+          BitVec.setWidth 32 x2 <<< 2 +
+        1#32).msb =
+    true
+⊢ ((4#32 ||| 3#32 &&& ((59#32 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 + 2#32) +
+        (4#32 |||
+          3#32 &&&
+            ((BitVec.setWidth 32 x1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 +
+              2#32)).toNat =
+    6 + x1.toNat / 9
+tt: bits 14, nodes 97, facts 11
+1379943 tt: nodes done
+tt: bits 14, nodes 97, facts 11
+1379954 tt: nodes done
+tt: bits 14, nodes 97, facts 11
+1379965 tt: nodes done
+tt: bits 14, nodes 97, facts 11
+1379976 tt: nodes done
+1384827 value 1 ((4#32 ||| 3#32 &&& ((60#32 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 + 2#32) +       (4#32 |||         3#32 &&&           ((Bit
+tt: div x1.toNat / 9
+omega 2804 ms ((4#32 ||| 3#32 &&& ((60#32 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 + 2#32) +
+      (4#32 |||
+        3#32 &&&
+          ((BitVec.setWidth 32 x1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 +
+            2#32)).toNat =
+  6 + x1.toNat / 9
+open: case refine_3.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isTrue
+b : Word
+E : CortexM.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 8 = 0
+x1 x2 : BitVec 8
+hE : E.Ok image [(b, 8192)]
+hbd : BitVec.toNat b + 8192 < 2 ^ 32
+halign :
+  ∀ (k : Nat),
+    (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧
+      (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧
+        (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3#32 = 0#32) ∧ b + BitVec.ofNat 32 k &&& 7#32 = BitVec.ofNat 32 (k % 8)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 : Word
+right✝¹ : x2.toNat = 9
+right✝ : x1.toNat < 64
+h✝⁸ : BitVec.setWidth 32 x2 ≤ BitVec.setWidth 32 x1
+h✝⁷ : BitVec.setWidth 32 x2 ≤ BitVec.setWidth 32 x1 >>> 2
+h✝⁶ : BitVec.setWidth 32 x2 ≤ BitVec.setWidth 32 x1 - BitVec.setWidth 32 x2 <<< 2
+h✝⁵ : ¬((BitVec.setWidth 32 x1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2 + 1#32).msb = true
+h✝⁴ :
+  (((BitVec.setWidth 32 x1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2 + 1#32) <<< 1 -
+          BitVec.setWidth 32 x2 <<< 2 +
+        1#32).msb =
+    true
+h✝³ : BitVec.setWidth 32 x2 ≤ BitVec.setWidth 32 60#8
+h✝² : BitVec.setWidth 32 x2 ≤ BitVec.setWidth 32 60#8 >>> 2
+h✝¹ : BitVec.setWidth 32 x2 ≤ BitVec.setWidth 32 60#8 - BitVec.setWidth 32 x2 <<< 2
+h✝ : ¬((BitVec.setWidth 32 60#8 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2 + 1#32).msb = true
+h :
+  (((BitVec.setWidth 32 60#8 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2 + 1#32) <<< 1 -
+          BitVec.setWidth 32 x2 <<< 2 +
+        1#32).msb =
+    true
+⊢ ((4#32 ||| 3#32 &&& ((60#32 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 + 2#32) +
+        (4#32 |||
+          3#32 &&&
+            ((BitVec.setWidth 32 x1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 +
+              2#32)).toNat =
+    6 + x1.toNat / 9
+tt: bits 14, nodes 97, facts 11
+1387736 tt: nodes done
+tt: bits 14, nodes 97, facts 11
+1387748 tt: nodes done
+tt: bits 14, nodes 97, facts 11
+1387760 tt: nodes done
+tt: bits 14, nodes 97, facts 11
+1387771 tt: nodes done
+1392689 value 1 ((4#32 ||| 3#32 &&& ((61#32 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 + 2#32) +       (4#32 |||         3#32 &&&           ((Bit
+tt: div x1.toNat / 9
+omega 2871 ms ((4#32 ||| 3#32 &&& ((61#32 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 + 2#32) +
+      (4#32 |||
+        3#32 &&&
+          ((BitVec.setWidth 32 x1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 +
+            2#32)).toNat =
+  6 + x1.toNat / 9
+open: case refine_3.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isTrue
+b : Word
+E : CortexM.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 8 = 0
+x1 x2 : BitVec 8
+hE : E.Ok image [(b, 8192)]
+hbd : BitVec.toNat b + 8192 < 2 ^ 32
+halign :
+  ∀ (k : Nat),
+    (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧
+      (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧
+        (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3#32 = 0#32) ∧ b + BitVec.ofNat 32 k &&& 7#32 = BitVec.ofNat 32 (k % 8)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 : Word
+right✝¹ : x2.toNat = 9
+right✝ : x1.toNat < 64
+h✝⁸ : BitVec.setWidth 32 x2 ≤ BitVec.setWidth 32 x1
+h✝⁷ : BitVec.setWidth 32 x2 ≤ BitVec.setWidth 32 x1 >>> 2
+h✝⁶ : BitVec.setWidth 32 x2 ≤ BitVec.setWidth 32 x1 - BitVec.setWidth 32 x2 <<< 2
+h✝⁵ : ¬((BitVec.setWidth 32 x1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2 + 1#32).msb = true
+h✝⁴ :
+  (((BitVec.setWidth 32 x1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2 + 1#32) <<< 1 -
+          BitVec.setWidth 32 x2 <<< 2 +
+        1#32).msb =
+    true
+h✝³ : BitVec.setWidth 32 x2 ≤ BitVec.setWidth 32 61#8
+h✝² : BitVec.setWidth 32 x2 ≤ BitVec.setWidth 32 61#8 >>> 2
+h✝¹ : BitVec.setWidth 32 x2 ≤ BitVec.setWidth 32 61#8 - BitVec.setWidth 32 x2 <<< 2
+h✝ : ¬((BitVec.setWidth 32 61#8 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2 + 1#32).msb = true
+h :
+  (((BitVec.setWidth 32 61#8 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2 + 1#32) <<< 1 -
+          BitVec.setWidth 32 x2 <<< 2 +
+        1#32).msb =
+    true
+⊢ ((4#32 ||| 3#32 &&& ((61#32 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 + 2#32) +
+        (4#32 |||
+          3#32 &&&
+            ((BitVec.setWidth 32 x1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 +
+              2#32)).toNat =
+    6 + x1.toNat / 9
+tt: bits 14, nodes 97, facts 11
+1395665 tt: nodes done
+tt: bits 14, nodes 97, facts 11
+1395677 tt: nodes done
+tt: bits 14, nodes 97, facts 11
+1395688 tt: nodes done
+tt: bits 14, nodes 97, facts 11
+1395699 tt: nodes done
+1400788 value 1 ((4#32 ||| 3#32 &&& ((62#32 - BitVec.setWidth 32 x2 <<< 2) <<< 1 - BitVec.setWidth 32 x2 <<< 2) <<< 1 + 2#32) +       (4#32 |||         3#32 &&&           ((Bit
+tt: div x1.toNat / 9
