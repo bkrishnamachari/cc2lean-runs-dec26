@@ -1,0 +1,12 @@
+== base round 1 awning_rare
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+    return io.open(self, mode, buffering, encoding, errors, newline)
+== head round 1 awning_rare
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+    return io.open(self, mode, buffering, encoding, errors, newline)
+== base round 1 turnstile_rare
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+    return io.open(self, mode, buffering, encoding, errors, newline)
+== head round 1 turnstile_rare
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+    return io.open(self, mode, buffering, encoding, errors, newline)
