@@ -1,0 +1,36 @@
+{
+ "name": "m6div-g7",
+ "tool": "cortexm2lean",
+ "tool_commit": "2c9bf4c0b1fa4aa065501a5004eaac5b2c54ede6",
+ "script": "scratch/diag.sh",
+ "stage": "script",
+ "args": [
+  "armv6m",
+  "D38"
+ ],
+ "build": true,
+ "minutes": 8,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 159.0,
+ "lines_total": 1,
+ "output_bytes_total": 45,
+ "memory_limit_mb": 6144,
+ "peak_mb": 282,
+ "cgroup_peak_mb": 416,
+ "oom_kills": 0,
+ "lines_left_out": 1,
+ "lines_published": 1,
+ "files": [
+  "D38.txt",
+  "axioms.txt",
+  "summary.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53079624837,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53079624837",
+ "runner_result": "success"
+}
