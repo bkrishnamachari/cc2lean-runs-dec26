@@ -1,0 +1,14 @@
+{
+ "tool": "cortexm2lean",
+ "commit": "ddf8fa9f8b1db0de44a00576ef76342f28a438d0",
+ "script": "scratch/own.sh",
+ "args": [
+  "armv6m",
+  "0b06697d626fdab69c07583342eade0e3976b8bc",
+  "shelf3_ok",
+  "shelf9_ok",
+  "shelf5_ok"
+ ],
+ "build": true,
+ "minutes": 40
+}
