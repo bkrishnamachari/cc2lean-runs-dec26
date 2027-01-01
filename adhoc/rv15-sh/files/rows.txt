@@ -1,0 +1,6 @@
+model name	: AMD EPYC 7763 64-Core Processor
+savings1 exit 0 {'label': 'unconditional', 'cause': None, 'claim': 'meets', 'seconds': 2.6, 'rounds_seconds': None, 'check_seconds': 4.0, 'peak_mb': 1628, 'callable': True} limited   
+savings2 exit 0 {'label': 'unconditional', 'cause': None, 'claim': 'meets', 'seconds': 15.6, 'rounds_seconds': None, 'check_seconds': 5.9, 'peak_mb': 2105, 'callable': True} limited   
+savings exit 0 {'label': 'unconditional', 'cause': None, 'claim': 'meets', 'seconds': 139.7, 'rounds_seconds': 33.1, 'check_seconds': 12.8, 'peak_mb': 4591, 'callable': True} limited | reached  
+savings4 exit 1 {'label': 'inconclusive', 'cause': 'memory limit', 'claim': None, 'seconds': 162.3, 'rounds_seconds': 33.2, 'check_seconds': None, 'peak_mb': 6146, 'callable': None} limited | reached  
+savings5 exit 1 {'label': 'inconclusive', 'cause': 'memory limit', 'claim': None, 'seconds': 138.2, 'rounds_seconds': 33.1, 'check_seconds': None, 'peak_mb': 6147, 'callable': None} limited | reached  

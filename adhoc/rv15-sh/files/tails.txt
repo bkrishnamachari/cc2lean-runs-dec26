@@ -1,0 +1,127 @@
+=== savings1
+recursive precondition and a loop: this proof has a limit
+loops: 0 summaries, 0 trial runs, at most 1 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; unconditional; -; Classical.choice, Quot.sound, propext
+callable; no data; -; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 2.6, "peak_mb": 1628, "callable": true, "check_seconds": 4.0, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "89a4c2e9878b03ce98edf0941dc4f6a05236fe2aa0d97671c7f53d649b793027", "bytes_checked": 44, "prover_sha256": "9cc81a1d585d30ed42a1df14770aca7565440b436a15fad3c1d9804e54f05662", "prover_commit": "9391d84197afa988f9357b1d9c1e09d0ad0a07b2", "runner_sha256": "69806a8689e749a0090693cd57fc4ac08c57667136053e57d13c30958790ded6", "runner_commit": "19d1dda81d64996bd1a88ef2cf66719f430f10e0", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/savings1/Proof/Image_callable.lean
+=== savings2
+recursive precondition and a loop: this proof has a limit
+loops: 0 summaries, 1 trial runs, at most 1 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; unconditional; -; Classical.choice, Quot.sound, propext
+callable; no data; -; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 15.6, "peak_mb": 2105, "callable": true, "check_seconds": 5.9, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "89a4c2e9878b03ce98edf0941dc4f6a05236fe2aa0d97671c7f53d649b793027", "bytes_checked": 44, "prover_sha256": "9cc81a1d585d30ed42a1df14770aca7565440b436a15fad3c1d9804e54f05662", "prover_commit": "9391d84197afa988f9357b1d9c1e09d0ad0a07b2", "runner_sha256": "69806a8689e749a0090693cd57fc4ac08c57667136053e57d13c30958790ded6", "runner_commit": "19d1dda81d64996bd1a88ef2cf66719f430f10e0", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/savings2/Proof/Image_callable.lean
+=== savings
+recursive precondition and a loop: this proof has a limit
+the run by rounds is next: this proof has reached its limit
+
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/savings/Proof/Image_meets.lean:10:69: error: not solved: case refine_2.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+x0 x1 x2 x3 : BitVec 64
+hE : E.Ok image [(b, 8192)]
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+h✝² : ¬x2 ≤ x1
+n✝⁴ n✝³ n✝² : BitVec 64
+h✝¹ : n✝² < x2
+n✝¹ n✝ n : BitVec 64
+h✝ : ¬n < x2
+h :
+  savings.done x2.toNat x3.toNat
+      (savings.step x2.toNat x3.toNat (savings.step x2.toNat x3.toNat (x0.toNat + 2 ^ 64 * x1.toNat))) =
+    true
+⊢ n✝¹.toNat =
+    savings.step x2.toNat x3.toNat (savings.step x2.toNat x3.toNat (x0.toNat + 18446744073709551616 * x1.toNat)) %
+      18446744073709551616
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+loops: 0 summaries, 2 trial runs, at most 2 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; unconditional; -; Classical.choice, Quot.sound, propext
+callable; no data; -; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 139.7, "peak_mb": 4591, "rounds_seconds": 33.1, "callable": true, "check_seconds": 12.8, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "89a4c2e9878b03ce98edf0941dc4f6a05236fe2aa0d97671c7f53d649b793027", "bytes_checked": 44, "prover_sha256": "9cc81a1d585d30ed42a1df14770aca7565440b436a15fad3c1d9804e54f05662", "prover_commit": "9391d84197afa988f9357b1d9c1e09d0ad0a07b2", "runner_sha256": "69806a8689e749a0090693cd57fc4ac08c57667136053e57d13c30958790ded6", "runner_commit": "19d1dda81d64996bd1a88ef2cf66719f430f10e0", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/savings/Proof/Image_callable.lean
+=== savings4
+recursive precondition and a loop: this proof has a limit
+the run by rounds is next: this proof has reached its limit
+
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/savings4/Proof/Image_meets.lean:10:70: error: not solved: case refine_2.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+x0 x1 x2 x3 : BitVec 64
+hE : E.Ok image [(b, 8192)]
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+h✝² : ¬x2 ≤ x1
+n✝⁴ n✝³ n✝² : BitVec 64
+h✝¹ : n✝² < x2
+n✝¹ n✝ n : BitVec 64
+h✝ : ¬n < x2
+h :
+  savings4.done x2.toNat x3.toNat
+      (savings4.step x2.toNat x3.toNat (savings4.step x2.toNat x3.toNat (x0.toNat + 2 ^ 64 * x1.toNat))) =
+    true
+⊢ n✝¹.toNat =
+    savings4.step x2.toNat x3.toNat (savings4.step x2.toNat x3.toNat (x0.toNat + 18446744073709551616 * x1.toNat)) %
+      18446744073709551616
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+libc++abi: terminating due to uncaught exception of type lean::memory_exception: excessive memory consumption detected at 'interpreter' (potential solution: increase memory consumption threshold)
+
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/savings4/Proof/Image_fails.lean:10:72: error: no counterexample at the edges of the types
+'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+{"seconds": 162.3, "peak_mb": 6146, "rounds_seconds": 33.2, "label": "inconclusive", "cause": "memory limit", "elf_sha256": "89a4c2e9878b03ce98edf0941dc4f6a05236fe2aa0d97671c7f53d649b793027", "bytes_checked": 44, "prover_sha256": "9cc81a1d585d30ed42a1df14770aca7565440b436a15fad3c1d9804e54f05662", "prover_commit": "9391d84197afa988f9357b1d9c1e09d0ad0a07b2", "runner_sha256": "69806a8689e749a0090693cd57fc4ac08c57667136053e57d13c30958790ded6", "runner_commit": "19d1dda81d64996bd1a88ef2cf66719f430f10e0", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/savings4/Proof/Image_meets.lean
+=== savings5
+recursive precondition and a loop: this proof has a limit
+the run by rounds is next: this proof has reached its limit
+
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/savings5/Proof/Image_meets.lean:10:70: error: not solved: case refine_2.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+x0 x1 x2 x3 : BitVec 64
+hE : E.Ok image [(b, 8192)]
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+h✝² : ¬x2 ≤ x1
+n✝⁴ n✝³ n✝² : BitVec 64
+h✝¹ : n✝² < x2
+n✝¹ n✝ n : BitVec 64
+h✝ : ¬n < x2
+h :
+  savings5.done x2.toNat x3.toNat
+      (savings5.step x2.toNat x3.toNat (savings5.step x2.toNat x3.toNat (x0.toNat + 2 ^ 64 * x1.toNat))) =
+    true
+⊢ n✝¹.toNat =
+    savings5.step x2.toNat x3.toNat (savings5.step x2.toNat x3.toNat (x0.toNat + 18446744073709551616 * x1.toNat)) %
+      18446744073709551616
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+libc++abi: terminating due to uncaught exception of type lean::memory_exception: excessive memory consumption detected at 'interpreter' (potential solution: increase memory consumption threshold)
+
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/savings5/Proof/Image_fails.lean:10:72: error: no counterexample at the edges of the types
+'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+{"seconds": 138.2, "peak_mb": 6147, "rounds_seconds": 33.1, "label": "inconclusive", "cause": "memory limit", "elf_sha256": "89a4c2e9878b03ce98edf0941dc4f6a05236fe2aa0d97671c7f53d649b793027", "bytes_checked": 44, "prover_sha256": "9cc81a1d585d30ed42a1df14770aca7565440b436a15fad3c1d9804e54f05662", "prover_commit": "9391d84197afa988f9357b1d9c1e09d0ad0a07b2", "runner_sha256": "69806a8689e749a0090693cd57fc4ac08c57667136053e57d13c30958790ded6", "runner_commit": "19d1dda81d64996bd1a88ef2cf66719f430f10e0", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/out/savings5/Proof/Image_meets.lean

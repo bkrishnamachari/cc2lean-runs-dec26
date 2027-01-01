@@ -1,0 +1,38 @@
+{
+ "name": "rv15-sh",
+ "tool": "arm2lean",
+ "tool_commit": "f60a4d66ee832c3d573a116826a19a8f300c7a20",
+ "script": "scratch/r/run.sh",
+ "stage": "script",
+ "args": [
+  "savings1",
+  "savings2",
+  "savings",
+  "savings4",
+  "savings5"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 486.6,
+ "lines_total": 6,
+ "output_bytes_total": 1013,
+ "memory_limit_mb": 6144,
+ "peak_mb": 4630,
+ "cgroup_peak_mb": 5142,
+ "oom_kills": 0,
+ "lines_left_out": 6,
+ "lines_published": 1,
+ "files": [
+  "rows.txt",
+  "tails.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53079157568,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53079157568",
+ "runner_result": "success"
+}
