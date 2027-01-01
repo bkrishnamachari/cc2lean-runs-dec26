@@ -1,0 +1,17 @@
+{
+ "tool": "wasm2lean",
+ "commit": "0d3e9b970a684e28ba91113075ca088a109c6ac6",
+ "script": "scratch/rv.sh",
+ "args": [
+  "normal",
+  "strip:1",
+  "strip:2",
+  "strip:3",
+  "topcoin:1",
+  "topcoin:2",
+  "sharecoin:1",
+  "sharecoin:2"
+ ],
+ "build": true,
+ "minutes": 40
+}
