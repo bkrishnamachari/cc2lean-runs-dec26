@@ -1,0 +1,11 @@
+model name	: Intel(R) Xeon(R) 6973P-C
+knit_row armv6m inconclusive None 75.1 1998 a proof step failed [] []
+knit_row armv7m inconclusive None 3.4 1594 a proof step failed [] []
+jam_shelf armv6m unconditional meets 25.2 1842  ['proved by the run with joined calls'] ['3']
+jam_shelf armv7m unconditional meets 8.9 1785  [] ['1']
+tram_bell armv6m unconditional meets 22.8 1753  ['proved by the run with joined calls'] ['4']
+tram_bell armv7m unconditional meets 25.9 1880  ['proved by the run with joined calls'] ['3']
+soup_pot armv6m unconditional meets 19.7 1856  [] ['4']
+soup_pot armv7m unconditional meets 10.7 1708  [] ['3']
+sled_run armv6m unconditional meets 26.5 1865  ['proved by the run with joined calls'] ['3']
+sled_run armv7m unconditional meets 9.3 1779  [] ['1']
