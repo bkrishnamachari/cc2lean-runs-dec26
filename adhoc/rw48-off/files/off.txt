@@ -1,0 +1,159 @@
+test_echo (__main__.Rounds.test_echo) ... /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/bench/test_rounds.py:89: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpjki_khs5/c/Contract.lean' mode='w' encoding='UTF-8'>
+  open(os.path.join(d, 'Contract.lean'), 'w').write(text)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/bench/test_rounds.py:91: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpjki_khs5/c/contract.json' mode='w' encoding='UTF-8'>
+  json.dump({'id': i, 'params': ps, 'returns': c.get('returns', 'u32')}, open(os.path.join(d, 'contract.json'), 'w'))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/wasm2lean/contract.py:118: ResourceWarning: unclosed file <_io.BufferedReader name='/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/bench/contracts/example-rounds/rounds.wasm'>
+  data = open(wasm, 'rb').read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/wasm2lean/contract.py:119: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpjki_khs5/c/contract.json' mode='r' encoding='UTF-8'>
+  c = json.load(open(os.path.join(cdir, 'contract.json')))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/wasm2lean/contract.py:165: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpjki_khs5/out/Proof.lean' mode='w' encoding='UTF-8'>
+  open(lf, 'w').write(src)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/wasm2lean/contract.py:171: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpjki_khs5/out/lean.log' mode='w' encoding='UTF-8'>
+  open(os.path.join(out, 'lean.log'), 'w').write(r['out'])
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/bench/test_rounds.py:94: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpjki_khs5/out/lean.log' mode='r' encoding='UTF-8'>
+  r['log'] = open(log).read() if os.path.exists(log) else ''
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+row echo_count {'id': 'echo_count', 'label': 'inconclusive', 'cause': "libc++abi: terminating due to uncaught exception of type lean::memory_exception: excessive memory consumption detected at 'interpreter' (potential solution: increase memory consumption threshold)", 'seconds': 97.0, 'cpu': 52.7, 'rss_mb': 5503.9921875, 'all_lengths': False, 'by_rounds': False}
+FAIL
+test_ball (__main__.Rounds.test_ball) ... /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/bench/test_rounds.py:89: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpnbmbmr3u/c/Contract.lean' mode='w' encoding='UTF-8'>
+  open(os.path.join(d, 'Contract.lean'), 'w').write(text)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/bench/test_rounds.py:91: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpnbmbmr3u/c/contract.json' mode='w' encoding='UTF-8'>
+  json.dump({'id': i, 'params': ps, 'returns': c.get('returns', 'u32')}, open(os.path.join(d, 'contract.json'), 'w'))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/wasm2lean/contract.py:118: ResourceWarning: unclosed file <_io.BufferedReader name='/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/bench/contracts/example-rounds/rounds.wasm'>
+  data = open(wasm, 'rb').read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/wasm2lean/contract.py:119: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpnbmbmr3u/c/contract.json' mode='r' encoding='UTF-8'>
+  c = json.load(open(os.path.join(cdir, 'contract.json')))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/wasm2lean/contract.py:165: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpnbmbmr3u/out/Proof.lean' mode='w' encoding='UTF-8'>
+  open(lf, 'w').write(src)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/wasm2lean/contract.py:171: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpnbmbmr3u/out/lean.log' mode='w' encoding='UTF-8'>
+  open(os.path.join(out, 'lean.log'), 'w').write(r['out'])
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/bench/test_rounds.py:94: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpnbmbmr3u/out/lean.log' mode='r' encoding='UTF-8'>
+  r['log'] = open(log).read() if os.path.exists(log) else ''
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+row ball_drop {'id': 'ball_drop', 'label': 'inconclusive', 'cause': 'maximum recursion depth has been reached use `set_option maxRecDepth <num>` to increase limit use `set_option diagnostics true` to get diagnostic information', 'seconds': 72.1, 'cpu': 72.2, 'rss_mb': 5521.9375, 'all_lengths': False, 'by_rounds': False}
+FAIL
+test_scarf (__main__.Rounds.test_scarf) ... /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/bench/test_rounds.py:89: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpazd4ph6f/c/Contract.lean' mode='w' encoding='UTF-8'>
+  open(os.path.join(d, 'Contract.lean'), 'w').write(text)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/bench/test_rounds.py:91: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpazd4ph6f/c/contract.json' mode='w' encoding='UTF-8'>
+  json.dump({'id': i, 'params': ps, 'returns': c.get('returns', 'u32')}, open(os.path.join(d, 'contract.json'), 'w'))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/wasm2lean/contract.py:118: ResourceWarning: unclosed file <_io.BufferedReader name='/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/bench/contracts/example-rounds/rounds.wasm'>
+  data = open(wasm, 'rb').read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/wasm2lean/contract.py:119: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpazd4ph6f/c/contract.json' mode='r' encoding='UTF-8'>
+  c = json.load(open(os.path.join(cdir, 'contract.json')))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/wasm2lean/contract.py:165: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpazd4ph6f/out/Proof.lean' mode='w' encoding='UTF-8'>
+  open(lf, 'w').write(src)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/wasm2lean/contract.py:171: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpazd4ph6f/out/lean.log' mode='w' encoding='UTF-8'>
+  open(os.path.join(out, 'lean.log'), 'w').write(r['out'])
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/bench/test_rounds.py:94: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpazd4ph6f/out/lean.log' mode='r' encoding='UTF-8'>
+  r['log'] = open(log).read() if os.path.exists(log) else ''
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+row scarf_rows {'id': 'scarf_rows', 'label': 'inconclusive', 'cause': 'time limit', 'seconds': 149.8, 'cpu': 149.9, 'rss_mb': 1951.75390625, 'all_lengths': False, 'by_rounds': False}
+FAIL
+test_control_peel (__main__.Rounds.test_control_peel) ... /home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/bench/test_rounds.py:89: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp_1jy3x1c/c/Contract.lean' mode='w' encoding='UTF-8'>
+  open(os.path.join(d, 'Contract.lean'), 'w').write(text)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/bench/test_rounds.py:91: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp_1jy3x1c/c/contract.json' mode='w' encoding='UTF-8'>
+  json.dump({'id': i, 'params': ps, 'returns': c.get('returns', 'u32')}, open(os.path.join(d, 'contract.json'), 'w'))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/wasm2lean/contract.py:118: ResourceWarning: unclosed file <_io.BufferedReader name='/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/bench/contracts/example-rounds/rounds.wasm'>
+  data = open(wasm, 'rb').read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/wasm2lean/contract.py:119: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp_1jy3x1c/c/contract.json' mode='r' encoding='UTF-8'>
+  c = json.load(open(os.path.join(cdir, 'contract.json')))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/wasm2lean/contract.py:165: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp_1jy3x1c/out/Proof.lean' mode='w' encoding='UTF-8'>
+  open(lf, 'w').write(src)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/wasm2lean/contract.py:171: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp_1jy3x1c/out/lean.log' mode='w' encoding='UTF-8'>
+  open(os.path.join(out, 'lean.log'), 'w').write(r['out'])
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/wasm2lean/contract.py:180: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp_1jy3x1c/out/check.log' mode='w' encoding='UTF-8'>
+  open(os.path.join(out, 'check.log'), 'w').write(r['out'])
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/bench/test_rounds.py:94: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp_1jy3x1c/out/lean.log' mode='r' encoding='UTF-8'>
+  r['log'] = open(log).read() if os.path.exists(log) else ''
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+row ctl_peel {'id': 'ctl_peel', 'label': 'unconditional', 'cause': '', 'seconds': 41.6, 'cpu': 47.1, 'rss_mb': 4182.328125, 'all_lengths': False, 'axioms': ['Classical.choice', 'Quot.sound', 'propext'], 'premises': [], 'written': [], 'by_rounds': False}
+ok
+
+======================================================================
+FAIL: test_echo (__main__.Rounds.test_echo)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/bench/test_rounds.py", line 124, in test_echo
+    def test_echo(self): self.by_rounds('echo_count')
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/bench/test_rounds.py", line 105, in by_rounds
+    def by_rounds(self, i): self.assertTrue(self.proved(i)['by_rounds'])
+                                            ^^^^^^^^^^^^^^
+  File "/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/bench/test_rounds.py", line 101, in proved
+    self.assertEqual(r['label'], 'unconditional', r['cause'] + '\n' + r['log'][-3000:])
+AssertionError: 'inconclusive' != 'unconditional'
+- inconclusive
++ unconditional
+ : libc++abi: terminating due to uncaught exception of type lean::memory_exception: excessive memory consumption detected at 'interpreter' (potential solution: increase memory consumption threshold)
+libc++abi: terminating due to uncaught exception of type lean::memory_exception: excessive memory consumption detected at 'interpreter' (potential solution: increase memory consumption threshold)
+
+
+======================================================================
+FAIL: test_ball (__main__.Rounds.test_ball)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/bench/test_rounds.py", line 123, in test_ball
+    def test_ball(self): self.by_rounds('ball_drop')
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/bench/test_rounds.py", line 105, in by_rounds
+    def by_rounds(self, i): self.assertTrue(self.proved(i)['by_rounds'])
+                                            ^^^^^^^^^^^^^^
+  File "/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/bench/test_rounds.py", line 101, in proved
+    self.assertEqual(r['label'], 'unconditional', r['cause'] + '\n' + r['log'][-3000:])
+AssertionError: 'inconclusive' != 'unconditional'
+- inconclusive
++ unconditional
+ : maximum recursion depth has been reached use `set_option maxRecDepth <num>` to increase limit use `set_option diagnostics true` to get diagnostic information
+/tmp/tmpnbmbmr3u/out/Proof.lean:140:0: error: maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+/tmp/tmpnbmbmr3u/out/Proof.lean:142:0: error: P_ball_drop is not proved
+
+
+======================================================================
+FAIL: test_scarf (__main__.Rounds.test_scarf)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/bench/test_rounds.py", line 121, in test_scarf
+    def test_scarf(self): self.by_rounds('scarf_rows')
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/bench/test_rounds.py", line 105, in by_rounds
+    def by_rounds(self, i): self.assertTrue(self.proved(i)['by_rounds'])
+                                            ^^^^^^^^^^^^^^
+  File "/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/bench/test_rounds.py", line 101, in proved
+    self.assertEqual(r['label'], 'unconditional', r['cause'] + '\n' + r['log'][-3000:])
+AssertionError: 'inconclusive' != 'unconditional'
+- inconclusive
++ unconditional
+ : time limit
+
+
+----------------------------------------------------------------------
+Ran 4 tests in 361.852s
+
+FAILED (failures=3)
