@@ -1,0 +1,66 @@
+{
+ "label": "start-data",
+ "sha256": "dd8a83c9350a841bbe72e77e11a8c85bf7c5a33df3c8f177d5f2def25d35c433",
+ "seconds": 16.2,
+ "cpu": 23.6,
+ "rss_mb": 3593.8125,
+ "premises": [
+  "the data segments are in memory as in the file, which an earlier call or the host can change"
+ ],
+ "written": [],
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "all_lengths": false,
+ "stages": {
+  "prove": 3.8,
+  "check": 12.4,
+  "prepare": 0.5
+ },
+ "together": 16.7,
+ "peak_mb": 3593.8125,
+ "check_clock": "inside the limit",
+ "id": "D40",
+ "cause": "",
+ "commit": "071e50ca83d8e04cc7ac2b087f1d69b46554f064",
+ "limit": 300,
+ "hosted": {
+  "id": "D40",
+  "tool": "wasm2lean",
+  "profile": "wasm",
+  "tool_commit": "071e50ca83d8e04cc7ac2b087f1d69b46554f064",
+  "label": "start-data",
+  "judge": "accepted",
+  "seconds": 16.2,
+  "judge_seconds": null,
+  "peak_mb": 3594,
+  "image_sha256": "dd8a83c9350a841bbe72e77e11a8c85bf7c5a33df3c8f177d5f2def25d35c433",
+  "wall_seconds": 16.9,
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "cores": "0,2",
+  "log_tail": [
+   "-- check.log",
+   "[1 lines with terms left out]",
+   "-- lean.log",
+   "[1 lines with terms left out]",
+   "assumes the start values of globals [], data segments: true",
+   "[1 lines with terms left out]",
+   "note any contents of the data segments: leaves 8, only steer: false",
+   "[1 lines with terms left out]",
+   "note time simpTarget 80 ms",
+   "note enum: 2 bytes, [2, 3] parts, 1024 cases",
+   "[73 lines with terms left out]",
+   "note enum: 2 bytes, [2, 3] parts, 4096 cases",
+   "[76 lines with terms left out]",
+   "note enum: 2 bytes, [2, 3] parts, 16384 cases",
+   "[76 lines with terms left out]",
+   "note enum: 4 bytes, [2, 2, 2, 2] parts, 16 cases",
+   "[170 lines with terms left out]",
+   "note time splitGoal 1072 ms",
+   "note time leaf 1214 ms",
+   "note time finish 1275 ms"
+  ]
+ }
+}
