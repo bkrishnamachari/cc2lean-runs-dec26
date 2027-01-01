@@ -1,0 +1,39 @@
+{
+ "name": "cmd34-near2-armv7m",
+ "tool": "cortexm2lean",
+ "tool_commit": "afd1ca5370004da33e3ecb32310d21b8b473cbf6",
+ "script": "scratch/cm-d34/diag.sh",
+ "stage": "script",
+ "args": [
+  "armv7m",
+  "D34",
+  "400",
+  "CMSUMM=1",
+  "CMADMIT=1",
+  "CMWIRE=1",
+  "MeetsContract"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 400.9,
+ "lines_total": 22,
+ "output_bytes_total": 1456,
+ "memory_limit_mb": 6144,
+ "peak_mb": 3560,
+ "cgroup_peak_mb": 4639,
+ "oom_kills": 0,
+ "lines_left_out": 21,
+ "lines_published": 3,
+ "files": [
+  "diag.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53058722106,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53058722106",
+ "runner_result": "success"
+}
