@@ -1,0 +1,33 @@
+{
+ "name": "cmd34-y2",
+ "tool": "cortexm2lean",
+ "tool_commit": "461344733567dde4a4b070ef13c60ebb7a3b987f",
+ "script": "scratch/set5/run.sh",
+ "stage": "script",
+ "args": [
+  "none:soup_pot,sled_run,bead_cord"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 180.4,
+ "lines_total": 7,
+ "output_bytes_total": 645,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2381,
+ "cgroup_peak_mb": 2477,
+ "oom_kills": 0,
+ "lines_left_out": 7,
+ "lines_published": 1,
+ "files": [
+  "late.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53080384021,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53080384021",
+ "runner_result": "success"
+}
