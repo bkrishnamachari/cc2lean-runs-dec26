@@ -1,0 +1,9 @@
+model name	: Intel(R) Xeon(R) 6975P-C
+halv6 exit 0 {'label': 'unconditional', 'cause': None, 'claim': 'meets', 'seconds': 3.3, 'rounds_seconds': None, 'check_seconds': 2.6, 'peak_mb': 1636, 'callable': True} no limit   
+halv9 exit 0 {'label': 'unconditional', 'cause': None, 'claim': 'meets', 'seconds': 6.2, 'rounds_seconds': None, 'check_seconds': 2.8, 'peak_mb': 1731, 'callable': True} no limit   
+halv12 exit 0 {'label': 'unconditional', 'cause': None, 'claim': 'meets', 'seconds': 14.4, 'rounds_seconds': None, 'check_seconds': 3.2, 'peak_mb': 1943, 'callable': True} no limit   
+halv15 exit 1 {'label': 'inconclusive', 'cause': 'contract goal not solved', 'claim': None, 'seconds': 82.1, 'rounds_seconds': None, 'check_seconds': None, 'peak_mb': 2740, 'callable': None} no limit   
+halv18 exit 1 {'label': 'inconclusive', 'cause': 'contract goal not solved', 'claim': None, 'seconds': 88.9, 'rounds_seconds': None, 'check_seconds': None, 'peak_mb': 2736, 'callable': None} no limit   
+halv21 exit 1 {'label': 'inconclusive', 'cause': 'contract goal not solved', 'claim': None, 'seconds': 115.4, 'rounds_seconds': None, 'check_seconds': None, 'peak_mb': 2885, 'callable': None} no limit   
+halv24 exit 1 {'label': 'inconclusive', 'cause': 'contract goal not solved', 'claim': None, 'seconds': 147.4, 'rounds_seconds': None, 'check_seconds': None, 'peak_mb': 3184, 'callable': None} no limit   
+halv27 exit 1 {'label': 'inconclusive', 'cause': 'contract goal not solved', 'claim': None, 'seconds': 202.7, 'rounds_seconds': None, 'check_seconds': None, 'peak_mb': 3279, 'callable': None} no limit   
