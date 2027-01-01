@@ -1,0 +1,13 @@
+{
+ "tool": "rv2lean",
+ "commit": "322ce475cfaf7fe8284af48a3b200f4fd3721326",
+ "script": "scratch/rounds.sh",
+ "args": [
+  "echo_count",
+  "wrong_echo",
+  "ball_drop",
+  "scarf_rows"
+ ],
+ "build": true,
+ "minutes": 30
+}
