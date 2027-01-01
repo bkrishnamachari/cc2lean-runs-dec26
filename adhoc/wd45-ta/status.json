@@ -1,0 +1,35 @@
+{
+ "name": "wd45-ta",
+ "tool": "wasm2lean",
+ "tool_commit": "cdde6c4f849676070589731c05956045145d9717",
+ "script": "scratch/bd.sh",
+ "stage": "script",
+ "args": [
+  "D45",
+  "rounds"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 23.0,
+ "lines_total": 123,
+ "output_bytes_total": 6094,
+ "memory_limit_mb": 6144,
+ "peak_mb": 335,
+ "cgroup_peak_mb": 404,
+ "oom_kills": 0,
+ "lines_left_out": 1,
+ "lines_published": 123,
+ "files": [
+  "notes.txt",
+  "rounds.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53061714438,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53061714438",
+ "runner_result": "success"
+}
