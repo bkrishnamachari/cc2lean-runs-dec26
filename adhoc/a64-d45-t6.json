@@ -1,0 +1,12 @@
+{
+ "tool": "arm2lean",
+ "commit": "75636cfa529ccc5082e71ab98283c09f0a1fb179",
+ "script": "scratch/tests.sh",
+ "args": [
+  "test_rounds_alone",
+  "test_limit_before_rounds",
+  "test_rounds_refuse"
+ ],
+ "build": false,
+ "minutes": 40
+}
