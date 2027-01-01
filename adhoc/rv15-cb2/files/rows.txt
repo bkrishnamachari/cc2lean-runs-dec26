@@ -1,0 +1,7 @@
+model name	: AMD EPYC 9V74 80-Core Processor
+count8 exit 0 {'label': 'unconditional', 'cause': None, 'claim': 'meets', 'seconds': 5.0, 'rounds_seconds': None, 'check_seconds': 2.9, 'peak_mb': 1672, 'callable': True} no limit   
+count12 exit 0 {'label': 'unconditional', 'cause': None, 'claim': 'meets', 'seconds': 6.7, 'rounds_seconds': None, 'check_seconds': 3.2, 'peak_mb': 1750, 'callable': True} no limit   
+count16 exit 0 {'label': 'unconditional', 'cause': None, 'claim': 'meets', 'seconds': 9.3, 'rounds_seconds': None, 'check_seconds': 3.6, 'peak_mb': 1829, 'callable': True} no limit   
+count20 exit 0 {'label': 'unconditional', 'cause': None, 'claim': 'meets', 'seconds': 13.0, 'rounds_seconds': None, 'check_seconds': 4.1, 'peak_mb': 1915, 'callable': True} no limit   
+count24 exit 1 {'label': 'inconclusive', 'cause': 'contract goal not solved', 'claim': None, 'seconds': 44.9, 'rounds_seconds': None, 'check_seconds': None, 'peak_mb': 2004, 'callable': None} no limit   
+count28 exit 1 {'label': 'inconclusive', 'cause': 'contract goal not solved', 'claim': None, 'seconds': 44.6, 'rounds_seconds': None, 'check_seconds': None, 'peak_mb': 2012, 'callable': None} no limit   
