@@ -1,0 +1,15 @@
+{
+ "tool": "cortexm2lean",
+ "commit": "f75f6c7685268f29c655eb90d6bc18c8e22d64b6",
+ "script": "scratch/late/ablate.sh",
+ "args": [
+  "armv6m",
+  "none",
+  "wire",
+  "near",
+  "len",
+  "drop"
+ ],
+ "build": true,
+ "minutes": 40
+}
