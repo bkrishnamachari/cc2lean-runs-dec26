@@ -1,0 +1,35 @@
+{
+ "name": "wd45-g4",
+ "tool": "wasm2lean",
+ "tool_commit": "aee7083b1519b6198cc698e018c6a7052f862c0e",
+ "script": "scratch/own.sh",
+ "stage": "script",
+ "args": [
+  "std"
+ ],
+ "build": false,
+ "minutes": 40,
+ "cores": "0,2",
+ "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 356.4,
+ "lines_total": 0,
+ "output_bytes_total": 0,
+ "memory_limit_mb": 6144,
+ "peak_mb": 3663,
+ "cgroup_peak_mb": 4043,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 0,
+ "files": [
+  "errors.txt",
+  "log2.txt",
+  "test.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53069965279,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53069965279",
+ "runner_result": "success"
+}

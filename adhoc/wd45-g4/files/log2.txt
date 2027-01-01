@@ -1,0 +1,4311 @@
+551119 note time hyps 72 ms
+551386 note time search 254 ms
+551386 note tree leaves 42 bad [9] fixed 0
+551390 note split [Wasm2Lean.Contract.Want.scalar 0, Wasm2Lean.Contract.Want.scalar 1] (bad 1, leaves 42)
+551688 note time search 258 ms
+551688 note tree leaves 42 bad [9] fixed 1
+551691 note split [Wasm2Lean.Contract.Want.scalar 1] (bad 1, leaves 42)
+551691 note two ranges of x1
+551952 note time search 258 ms
+551952 note tree leaves 42 bad [9] fixed 1
+551954 note split [Wasm2Lean.Contract.Want.scalar 1] (bad 1, leaves 42)
+552289 note time search 256 ms
+552289 note tree leaves 42 bad [9] fixed 1
+552290 note finish
+552544 note time address 230 ms
+554317 note time hyps 1403 ms
+555455 note time absurdT 2911 ms
+555827 note time normalize 370 ms
+557278 note time hyps 1451 ms
+557278 note time simpHyps 1451 ms
+557331 note time exfalso 46 ms
+557503 note time condNorm 169 ms
+557670 note leaf: x1 : BitVec 64
+ht1 : x1.toNat < 4294967296
+ht0 hle : True
+h✝ : 2147483648 ≤ (16 + x1.toNat + 4294967286) % 4294967296
+hgt : ¬x1.toNat ≤ 16
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc✝³⁹ : Wasm2Lean.Contract.sg32 4294967295 < Wasm2Lean.Contract.sg32 ((x1.toNat + 6) % 4294967296)
+hpc✝³⁸ :
+  Wasm2Lean.Contract.sg32 4294967295 < Wasm2Lean.Contract.sg32 ((x1.toNat + 4294967276 + (x1.toNat + 6)) % 4294967296)
+hpc✝³⁷ :
+  Wasm2Lean.Contract.sg32 4294967295 <
+    Wasm2Lean.Contract.sg32 ((x1.toNat + 4294967266 + (x1.toNat + 4294967276 + (x1.toNat + 6))) % 4294967296)
+hpc✝³⁶ :
+  Wasm2Lean.Contract.sg32 4294967295 <
+    Wasm2Lean.Contract.sg32
+      ((x1.toNat + 4294967256 + (x1.toNat + 4294967266 + (x1.toNat + 4294967276 + (x1.toNat + 6)))) % 4294967296)
+hpc✝³⁵ :
+  Wasm2Lean.Contract.sg32 4294967295 <
+    Wasm2Lean.Contract.sg32
+      ((x1.toNat + 4294967246 +
+          (x1.toNat + 4294967256 + (x1.toNat + 4294967266 + (x1.toNat + 4294967276 + (x1.toNat + 6))))) %
+        4294967296)
+hpc✝³⁴ :
+  Wasm2Lean.Contract.sg32 4294967295 <
+    Wasm2Lean.Contract.sg32
+      ((x1.toNat + 4294967236 +
+          (x1.toNat + 4294967246 +
+            (x1.toNat + 4294967256 + (x1.toNat + 4294967266 + (x1.toNat + 4294967276 + (x1.toNat + 6)))))) %
+        4294967296)
+hpc✝³³ :
+  Wasm2Lean.Contract.sg32 4294967295 <
+    Wasm2Lean.Contract.sg32
+      ((x1.toNat + 4294967226 +
+          (x1.toNat + 4294967236 +
+            (x1.toNat + 4294967246 +
+              (x1.toNat + 4294967256 + (x1.toNat + 4294967266 + (x1.toNat + 4294967276 + (x1.toNat + 6))))))) %
+        4294967296)
+hpc✝³² :
+  Wasm2Lean.Contract.sg32 4294967295 <
+    Wasm2Lean.Contract.sg32
+      ((x1.toNat + 4294967216 +
+          (x1.toNat + 4294967226 +
+            (x1.toNat + 4294967236 +
+              (x1.toNat + 4294967246 +
+                (x1.toNat + 4294967256 + (x1.toNat + 4294967266 + (x1.toNat + 4294967276 + (x1.toNat + 6)))))))) %
+        4294967296)
+hpc✝³¹ :
+  Wasm2Lean.Contract.sg32 4294967295 <
+    Wasm2Lean.Contract.sg32
+      ((x1.toNat + 4294967206 +
+          (x1.toNat + 4294967216 +
+            (x1.toNat + 4294967226 +
+              (x1.toNat + 4294967236 +
+                (x1.toNat + 4294967246 +
+                  (x1.toNat + 4294967256 + (x1.toNat + 4294967266 + (x1.toNat + 4294967276 + (x1.toNat + 6))))))))) %
+        4294967296)
+hpc✝³⁰ :
+  Wasm2Lean.Contract.sg32 4294967295 <
+    Wasm2Lean.Contract.sg32
+      ((x1.toNat + 4294967196 +
+          (x1.toNat + 4294967206 +
+            (x1.toNat + 4294967216 +
+              (x1.toNat + 4294967226 +
+                (x1.toNat + 4294967236 +
+                  (x1.toNat + 4294967246 +
+                    (x1.toNat + 4294967256 + (x1.toNat + 4294967266 + (x1.toNat + 4294967276 + (x1.toNat + 6)))))))))) %
+        4294967296)
+hpc✝²⁹ :
+  Wasm2Lean.Contract.sg32 4294967295 <
+    Wasm2Lean.Contract.sg32
+      ((x1.toNat + 4294967186 +
+          (x1.toNat + 4294967196 +
+            (x1.toNat + 4294967206 +
+              (x1.toNat + 4294967216 +
+                (x1.toNat + 4294967226 +
+                  (x1.toNat + 4294967236 +
+                    (x1.toNat + 4294967246 +
+                      (x1.toNat + 4294967256 +
+                        (x1.toNat + 4294967266 + (x1.toNat + 4294967276 + (x1.toNat + 6))))))))))) %
+        4294967296)
+hpc✝²⁸ :
+  Wasm2Lean.Contract.sg32 4294967295 <
+    Wasm2Lean.Contract.sg32
+      ((x1.toNat + 4294967176 +
+          (x1.toNat + 4294967186 +
+            (x1.toNat + 4294967196 +
+              (x1.toNat + 4294967206 +
+                (x1.toNat + 4294967216 +
+                  (x1.toNat + 4294967226 +
+                    (x1.toNat + 4294967236 +
+                      (x1.toNat + 4294967246 +
+                        (x1.toNat + 4294967256 +
+                          (x1.toNat + 4294967266 + (x1.toNat + 4294967276 + (x1.toNat + 6)))))))))))) %
+        4294967296)
+hpc✝²⁷ :
+  Wasm2Lean.Contract.sg32 4294967295 <
+    Wasm2Lean.Contract.sg32
+      ((x1.toNat + 4294967166 +
+          (x1.toNat + 4294967176 +
+            (x1.toNat + 4294967186 +
+              (x1.toNat + 4294967196 +
+                (x1.toNat + 4294967206 +
+                  (x1.toNat + 4294967216 +
+                    (x1.toNat + 4294967226 +
+                      (x1.toNat + 4294967236 +
+                        (x1.toNat + 4294967246 +
+                          (x1.toNat + 4294967256 +
+                            (x1.toNat + 4294967266 + (x1.toNat + 4294967276 + (x1.toNat + 6))))))))))))) %
+        4294967296)
+hpc✝²⁶ :
+  Wasm2Lean.Contract.sg32 4294967295 <
+    Wasm2Lean.Contract.sg32
+      ((x1.toNat + 4294967156 +
+          (x1.toNat + 4294967166 +
+            (x1.toNat + 4294967176 +
+              (x1.toNat + 4294967186 +
+                (x1.toNat + 4294967196 +
+                  (x1.toNat + 4294967206 +
+                    (x1.toNat + 4294967216 +
+                      (x1.toNat + 4294967226 +
+                        (x1.toNat + 4294967236 +
+                          (x1.toNat + 4294967246 +
+                            (x1.toNat + 4294967256 +
+                              (x1.toNat + 4294967266 + (x1.toNat + 4294967276 + (x1.toNat + 6)))))))))))))) %
+        4294967296)
+hpc✝²⁵ :
+  Wasm2Lean.Contract.sg32 4294967295 <
+    Wasm2Lean.Contract.sg32
+      ((x1.toNat + 4294967146 +
+          (x1.toNat + 4294967156 +
+            (x1.toNat + 4294967166 +
+              (x1.toNat + 4294967176 +
+                (x1.toNat + 4294967186 +
+                  (x1.toNat + 4294967196 +
+                    (x1.toNat + 4294967206 +
+                      (x1.toNat + 4294967216 +
+                        (x1.toNat + 4294967226 +
+                          (x1.toNat + 4294967236 +
+                            (x1.toNat + 4294967246 +
+                              (x1.toNat + 4294967256 +
+                                (x1.toNat + 4294967266 + (x1.toNat + 4294967276 + (x1.toNat + 6))))))))))))))) %
+        4294967296)
+hpc✝²⁴ :
+  Wasm2Lean.Contract.sg32 4294967295 <
+    Wasm2Lean.Contract.sg32
+      ((x1.toNat + 4294967136 +
+          (x1.toNat + 4294967146 +
+            (x1.toNat + 4294967156 +
+              (x1.toNat + 4294967166 +
+                (x1.toNat + 4294967176 +
+                  (x1.toNat + 4294967186 +
+                    (x1.toNat + 4294967196 +
+                      (x1.toNat + 4294967206 +
+                        (x1.toNat + 4294967216 +
+                          (x1.toNat + 4294967226 +
+                            (x1.toNat + 4294967236 +
+                              (x1.toNat + 4294967246 +
+                                (x1.toNat + 4294967256 +
+                                  (x1.toNat + 4294967266 + (x1.toNat + 4294967276 + (x1.toNat + 6)))))))))))))))) %
+        4294967296)
+hpc✝²³ :
+  Wasm2Lean.Contract.sg32 4294967295 <
+    Wasm2Lean.Contract.sg32
+      ((x1.toNat + 4294967126 +
+          (x1.toNat + 4294967136 +
+            (x1.toNat + 4294967146 +
+              (x1.toNat + 4294967156 +
+                (x1.toNat + 4294967166 +
+                  (x1.toNat + 4294967176 +
+                    (x1.toNat + 4294967186 +
+                      (x1.toNat + 4294967196 +
+                        (x1.toNat + 4294967206 +
+                          (x1.toNat + 4294967216 +
+                            (x1.toNat + 4294967226 +
+                              (x1.toNat + 4294967236 +
+                                (x1.toNat + 4294967246 +
+                                  (x1.toNat + 4294967256 +
+                                    (x1.toNat + 4294967266 + (x1.toNat + 4294967276 + (x1.toNat + 6))))))))))))))))) %
+        4294967296)
+hpc✝²² :
+  Wasm2Lean.Contract.sg32 4294967295 <
+    Wasm2Lean.Contract.sg32
+      ((x1.toNat + 4294967116 +
+          (x1.toNat + 4294967126 +
+            (x1.toNat + 4294967136 +
+              (x1.toNat + 4294967146 +
+                (x1.toNat + 4294967156 +
+                  (x1.toNat + 4294967166 +
+                    (x1.toNat + 4294967176 +
+                      (x1.toNat + 4294967186 +
+                        (x1.toNat + 4294967196 +
+                          (x1.toNat + 4294967206 +
+                            (x1.toNat + 4294967216 +
+                              (x1.toNat + 4294967226 +
+                                (x1.toNat + 4294967236 +
+                                  (x1.toNat + 4294967246 +
+                                    (x1.toNat + 4294967256 +
+                                      (x1.toNat + 4294967266 +
+                                        (x1.toNat + 4294967276 + (x1.toNat + 6)))))))))))))))))) %
+        4294967296)
+hpc✝²¹ :
+  Wasm2Lean.Contract.sg32 4294967295 <
+    Wasm2Lean.Contract.sg32
+      ((x1.toNat + 4294967106 +
+          (x1.toNat + 4294967116 +
+            (x1.toNat + 4294967126 +
+              (x1.toNat + 4294967136 +
+                (x1.toNat + 4294967146 +
+                  (x1.toNat + 4294967156 +
+                    (x1.toNat + 4294967166 +
+                      (x1.toNat + 4294967176 +
+                        (x1.toNat + 4294967186 +
+                          (x1.toNat + 4294967196 +
+                            (x1.toNat + 4294967206 +
+                              (x1.toNat + 4294967216 +
+                                (x1.toNat + 4294967226 +
+                                  (x1.toNat + 4294967236 +
+                                    (x1.toNat + 4294967246 +
+                                      (x1.toNat + 4294967256 +
+                                        (x1.toNat + 4294967266 +
+                                          (x1.toNat + 4294967276 + (x1.toNat + 6))))))))))))))))))) %
+        4294967296)
+hpc✝²⁰ :
+  Wasm2Lean.Contract.sg32 4294967295 <
+    Wasm2Lean.Contract.sg32
+      ((x1.toNat + 4294967096 +
+          (x1.toNat + 4294967106 +
+            (x1.toNat + 4294967116 +
+              (x1.toNat + 4294967126 +
+                (x1.toNat + 4294967136 +
+                  (x1.toNat + 4294967146 +
+                    (x1.toNat + 4294967156 +
+                      (x1.toNat + 4294967166 +
+                        (x1.toNat + 4294967176 +
+                          (x1.toNat + 4294967186 +
+                            (x1.toNat + 4294967196 +
+                              (x1.toNat + 4294967206 +
+                                (x1.toNat + 4294967216 +
+                                  (x1.toNat + 4294967226 +
+                                    (x1.toNat + 4294967236 +
+                                      (x1.toNat + 4294967246 +
+                                        (x1.toNat + 4294967256 +
+                                          (x1.toNat + 4294967266 +
+                                            (x1.toNat + 4294967276 + (x1.toNat + 6)))))))))))))))))))) %
+        4294967296)
+hpc✝¹⁹ :
+  Wasm2Lean.Contract.sg32 4294967295 <
+    Wasm2Lean.Contract.sg32
+      ((x1.toNat + 4294967086 +
+          (x1.toNat + 4294967096 +
+            (x1.toNat + 4294967106 +
+              (x1.toNat + 4294967116 +
+                (x1.toNat + 4294967126 +
+                  (x1.toNat + 4294967136 +
+                    (x1.toNat + 4294967146 +
+                      (x1.toNat + 4294967156 +
+                        (x1.toNat + 4294967166 +
+                          (x1.toNat + 4294967176 +
+                            (x1.toNat + 4294967186 +
+                              (x1.toNat + 4294967196 +
+                                (x1.toNat + 4294967206 +
+                                  (x1.toNat + 4294967216 +
+                                    (x1.toNat + 4294967226 +
+                                      (x1.toNat + 4294967236 +
+                                        (x1.toNat + 4294967246 +
+                                          (x1.toNat + 4294967256 +
+                                            (x1.toNat + 4294967266 +
+                                              (x1.toNat + 4294967276 + (x1.toNat + 6))))))))))))))))))))) %
+        4294967296)
+hpc✝¹⁸ :
+  Wasm2Lean.Contract.sg32 4294967295 <
+    Wasm2Lean.Contract.sg32
+      ((x1.toNat + 4294967076 +
+          (x1.toNat + 4294967086 +
+            (x1.toNat + 4294967096 +
+              (x1.toNat + 4294967106 +
+                (x1.toNat + 4294967116 +
+                  (x1.toNat + 4294967126 +
+                    (x1.toNat + 4294967136 +
+                      (x1.toNat + 4294967146 +
+                        (x1.toNat + 4294967156 +
+                          (x1.toNat + 4294967166 +
+                            (x1.toNat + 4294967176 +
+                              (x1.toNat + 4294967186 +
+                                (x1.toNat + 4294967196 +
+                                  (x1.toNat + 4294967206 +
+                                    (x1.toNat + 4294967216 +
+                                      (x1.toNat + 4294967226 +
+                                        (x1.toNat + 4294967236 +
+                                          (x1.toNat + 4294967246 +
+                                            (x1.toNat + 4294967256 +
+                                              (x1.toNat + 4294967266 +
+                                                (x1.toNat + 4294967276 + (x1.toNat + 6)))))))))))))))))))))) %
+        4294967296)
+hpc✝¹⁷ :
+  Wasm2Lean.Contract.sg32 4294967295 <
+    Wasm2Lean.Contract.sg32
+      ((x1.toNat + 4294967066 +
+          (x1.toNat + 4294967076 +
+            (x1.toNat + 4294967086 +
+              (x1.toNat + 4294967096 +
+                (x1.toNat + 4294967106 +
+                  (x1.toNat + 4294967116 +
+                    (x1.toNat + 4294967126 +
+                      (x1.toNat + 4294967136 +
+                        (x1.toNat + 4294967146 +
+                          (x1.toNat + 4294967156 +
+                            (x1.toNat + 4294967166 +
+                              (x1.toNat + 4294967176 +
+                                (x1.toNat + 4294967186 +
+                                  (x1.toNat + 4294967196 +
+                                    (x1.toNat + 4294967206 +
+                                      (x1.toNat + 4294967216 +
+                                        (x1.toNat + 4294967226 +
+                                          (x1.toNat + 4294967236 +
+                                            (x1.toNat + 4294967246 +
+                                              (x1.toNat + 4294967256 +
+                                                (x1.toNat + 4294967266 +
+                                                  (x1.toNat + 4294967276 + (x1.toNat + 6))))))))))))))))))))))) %
+        4294967296)
+hpc✝¹⁶ :
+  Wasm2Lean.Contract.sg32 4294967295 <
+    Wasm2Lean.Contract.sg32
+      ((x1.toNat + 4294967056 +
+          (x1.toNat + 4294967066 +
+            (x1.toNat + 4294967076 +
+              (x1.toNat + 4294967086 +
+                (x1.toNat + 4294967096 +
+                  (x1.toNat + 4294967106 +
+                    (x1.toNat + 4294967116 +
+                      (x1.toNat + 4294967126 +
+                        (x1.toNat + 4294967136 +
+                          (x1.toNat + 4294967146 +
+                            (x1.toNat + 4294967156 +
+                              (x1.toNat + 4294967166 +
+                                (x1.toNat + 4294967176 +
+                                  (x1.toNat + 4294967186 +
+                                    (x1.toNat + 4294967196 +
+                                      (x1.toNat + 4294967206 +
+                                        (x1.toNat + 4294967216 +
+                                          (x1.toNat + 4294967226 +
+                                            (x1.toNat + 4294967236 +
+                                              (x1.toNat + 4294967246 +
+                                                (x1.toNat + 4294967256 +
+                                                  (x1.toNat + 4294967266 +
+                                                    (x1.toNat + 4294967276 + (x1.toNat + 6)))))))))))))))))))))))) %
+        4294967296)
+hpc✝¹⁵ :
+  Wasm2Lean.Contract.sg32 4294967295 <
+    Wasm2Lean.Contract.sg32
+      ((x1.toNat + 4294967046 +
+          (x1.toNat + 4294967056 +
+            (x1.toNat + 4294967066 +
+              (x1.toNat + 4294967076 +
+                (x1.toNat + 4294967086 +
+                  (x1.toNat + 4294967096 +
+                    (x1.toNat + 4294967106 +
+                      (x1.toNat + 4294967116 +
+                        (x1.toNat + 4294967126 +
+                          (x1.toNat + 4294967136 +
+                            (x1.toNat + 4294967146 +
+                              (x1.toNat + 4294967156 +
+                                (x1.toNat + 4294967166 +
+                                  (x1.toNat + 4294967176 +
+                                    (x1.toNat + 4294967186 +
+                                      (x1.toNat + 4294967196 +
+                                        (x1.toNat + 4294967206 +
+                                          (x1.toNat + 4294967216 +
+                                            (x1.toNat + 4294967226 +
+                                              (x1.toNat + 4294967236 +
+                                                (x1.toNat + 4294967246 +
+                                                  (x1.toNat + 4294967256 +
+                                                    (x1.toNat + 4294967266 +
+                                                      (x1.toNat + 4294967276 + (x1.toNat + 6))))))))))))))))))))))))) %
+        4294967296)
+hpc✝¹⁴ :
+  Wasm2Lean.Contract.sg32 4294967295 <
+    Wasm2Lean.Contract.sg32
+      ((x1.toNat + 4294967036 +
+          (x1.toNat + 4294967046 +
+            (x1.toNat + 4294967056 +
+              (x1.toNat + 4294967066 +
+                (x1.toNat + 4294967076 +
+                  (x1.toNat + 4294967086 +
+                    (x1.toNat + 4294967096 +
+                      (x1.toNat + 4294967106 +
+                        (x1.toNat + 4294967116 +
+                          (x1.toNat + 4294967126 +
+                            (x1.toNat + 4294967136 +
+                              (x1.toNat + 4294967146 +
+                                (x1.toNat + 4294967156 +
+                                  (x1.toNat + 4294967166 +
+                                    (x1.toNat + 4294967176 +
+                                      (x1.toNat + 4294967186 +
+                                        (x1.toNat + 4294967196 +
+                                          (x1.toNat + 4294967206 +
+                                            (x1.toNat + 4294967216 +
+                                              (x1.toNat + 4294967226 +
+                                                (x1.toNat + 4294967236 +
+                                                  (x1.toNat + 4294967246 +
+                                                    (x1.toNat + 4294967256 +
+                                                      (x1.toNat + 4294967266 +
+                                                        (x1.toNat + 4294967276 +
+                                                          (x1.toNat + 6)))))))))))))))))))))))))) %
+        4294967296)
+hpc✝¹³ :
+  Wasm2Lean.Contract.sg32 4294967295 <
+    Wasm2Lean.Contract.sg32
+      ((x1.toNat + 4294967026 +
+          (x1.toNat + 4294967036 +
+            (x1.toNat + 4294967046 +
+              (x1.toNat + 4294967056 +
+                (x1.toNat + 4294967066 +
+                  (x1.toNat + 4294967076 +
+                    (x1.toNat + 4294967086 +
+                      (x1.toNat + 4294967096 +
+                        (x1.toNat + 4294967106 +
+                          (x1.toNat + 4294967116 +
+                            (x1.toNat + 4294967126 +
+                              (x1.toNat + 4294967136 +
+                                (x1.toNat + 4294967146 +
+                                  (x1.toNat + 4294967156 +
+                                    (x1.toNat + 4294967166 +
+                                      (x1.toNat + 4294967176 +
+                                        (x1.toNat + 4294967186 +
+                                          (x1.toNat + 4294967196 +
+                                            (x1.toNat + 4294967206 +
+                                              (x1.toNat + 4294967216 +
+                                                (x1.toNat + 4294967226 +
+                                                  (x1.toNat + 4294967236 +
+                                                    (x1.toNat + 4294967246 +
+                                                      (x1.toNat + 4294967256 +
+                                                        (x1.toNat + 4294967266 +
+                                                          (x1.toNat + 4294967276 +
+                                                            (x1.toNat + 6))))))))))))))))))))))))))) %
+        4294967296)
+hpc✝¹² :
+  Wasm2Lean.Contract.sg32 4294967295 <
+    Wasm2Lean.Contract.sg32
+      ((x1.toNat + 4294967016 +
+          (x1.toNat + 4294967026 +
+            (x1.toNat + 4294967036 +
+              (x1.toNat + 4294967046 +
+                (x1.toNat + 4294967056 +
+                  (x1.toNat + 4294967066 +
+                    (x1.toNat + 4294967076 +
+                      (x1.toNat + 4294967086 +
+                        (x1.toNat + 4294967096 +
+                          (x1.toNat + 4294967106 +
+                            (x1.toNat + 4294967116 +
+                              (x1.toNat + 4294967126 +
+                                (x1.toNat + 4294967136 +
+                                  (x1.toNat + 4294967146 +
+                                    (x1.toNat + 4294967156 +
+                                      (x1.toNat + 4294967166 +
+                                        (x1.toNat + 4294967176 +
+                                          (x1.toNat + 4294967186 +
+                                            (x1.toNat + 4294967196 +
+                                              (x1.toNat + 4294967206 +
+                                                (x1.toNat + 4294967216 +
+                                                  (x1.toNat + 4294967226 +
+                                                    (x1.toNat + 4294967236 +
+                                                      (x1.toNat + 4294967246 +
+                                                        (x1.toNat + 4294967256 +
+                                                          (x1.toNat + 4294967266 +
+                                                            (x1.toNat + 4294967276 +
+                                                              (x1.toNat + 6)))))))))))))))))))))))))))) %
+        4294967296)
+hpc✝¹¹ :
+  Wasm2Lean.Contract.sg32 4294967295 <
+    Wasm2Lean.Contract.sg32
+      ((x1.toNat + 4294967006 +
+          (x1.toNat + 4294967016 +
+            (x1.toNat + 4294967026 +
+              (x1.toNat + 4294967036 +
+                (x1.toNat + 4294967046 +
+                  (x1.toNat + 4294967056 +
+                    (x1.toNat + 4294967066 +
+                      (x1.toNat + 4294967076 +
+                        (x1.toNat + 4294967086 +
+                          (x1.toNat + 4294967096 +
+                            (x1.toNat + 4294967106 +
+                              (x1.toNat + 4294967116 +
+                                (x1.toNat + 4294967126 +
+                                  (x1.toNat + 4294967136 +
+                                    (x1.toNat + 4294967146 +
+                                      (x1.toNat + 4294967156 +
+                                        (x1.toNat + 4294967166 +
+                                          (x1.toNat + 4294967176 +
+                                            (x1.toNat + 4294967186 +
+                                              (x1.toNat + 4294967196 +
+                                                (x1.toNat + 4294967206 +
+                                                  (x1.toNat + 4294967216 +
+                                                    (x1.toNat + 4294967226 +
+                                                      (x1.toNat + 4294967236 +
+                                                        (x1.toNat + 4294967246 +
+                                                          (x1.toNat + 4294967256 +
+                                                            (x1.toNat + 4294967266 +
+                                                              (x1.toNat + 4294967276 +
+                                                                (x1.toNat + 6))))))))))))))))))))))))))))) %
+        4294967296)
+hpc✝¹⁰ :
+  Wasm2Lean.Contract.sg32 4294967295 <
+    Wasm2Lean.Contract.sg32
+      ((x1.toNat + 4294966996 +
+          (x1.toNat + 4294967006 +
+            (x1.toNat + 4294967016 +
+              (x1.toNat + 4294967026 +
+                (x1.toNat + 4294967036 +
+                  (x1.toNat + 4294967046 +
+                    (x1.toNat + 4294967056 +
+                      (x1.toNat + 4294967066 +
+                        (x1.toNat + 4294967076 +
+                          (x1.toNat + 4294967086 +
+                            (x1.toNat + 4294967096 +
+                              (x1.toNat + 4294967106 +
+                                (x1.toNat + 4294967116 +
+                                  (x1.toNat + 4294967126 +
+                                    (x1.toNat + 4294967136 +
+                                      (x1.toNat + 4294967146 +
+                                        (x1.toNat + 4294967156 +
+                                          (x1.toNat + 4294967166 +
+                                            (x1.toNat + 4294967176 +
+                                              (x1.toNat + 4294967186 +
+                                                (x1.toNat + 4294967196 +
+                                                  (x1.toNat + 4294967206 +
+                                                    (x1.toNat + 4294967216 +
+                                                      (x1.toNat + 4294967226 +
+                                                        (x1.toNat + 4294967236 +
+                                                          (x1.toNat + 4294967246 +
+                                                            (x1.toNat + 4294967256 +
+                                                              (x1.toNat + 4294967266 +
+                                                                (x1.toNat + 4294967276 +
+                                                                  (x1.toNat + 6)))))))))))))))))))))))))))))) %
+        4294967296)
+hpc✝⁹ :
+  Wasm2Lean.Contract.sg32 4294967295 <
+    Wasm2Lean.Contract.sg32
+      ((x1.toNat + 4294966986 +
+          (x1.toNat + 4294966996 +
+            (x1.toNat + 4294967006 +
+              (x1.toNat + 4294967016 +
+                (x1.toNat + 4294967026 +
+                  (x1.toNat + 4294967036 +
+                    (x1.toNat + 4294967046 +
+                      (x1.toNat + 4294967056 +
+                        (x1.toNat + 4294967066 +
+                          (x1.toNat + 4294967076 +
+                            (x1.toNat + 4294967086 +
+                              (x1.toNat + 4294967096 +
+                                (x1.toNat + 4294967106 +
+                                  (x1.toNat + 4294967116 +
+                                    (x1.toNat + 4294967126 +
+                                      (x1.toNat + 4294967136 +
+                                        (x1.toNat + 4294967146 +
+                                          (x1.toNat + 4294967156 +
+                                            (x1.toNat + 4294967166 +
+                                              (x1.toNat + 4294967176 +
+                                                (x1.toNat + 4294967186 +
+                                                  (x1.toNat + 4294967196 +
+                                                    (x1.toNat + 4294967206 +
+                                                      (x1.toNat + 4294967216 +
+                                                        (x1.toNat + 4294967226 +
+                                                          (x1.toNat + 4294967236 +
+                                                            (x1.toNat + 4294967246 +
+                                                              (x1.toNat + 4294967256 +
+                                                                (x1.toNat + 4294967266 +
+                                                                  (x1.toNat + 4294967276 +
+                                                                    (x1.toNat + 6))))))))))))))))))))))))))))))) %
+        4294967296)
+hpc✝⁸ :
+  Wasm2Lean.Contract.sg32 4294967295 <
+    Wasm2Lean.Contract.sg32
+      ((x1.toNat + 4294966976 +
+          (x1.toNat + 4294966986 +
+            (x1.toNat + 4294966996 +
+              (x1.toNat + 4294967006 +
+                (x1.toNat + 4294967016 +
+                  (x1.toNat + 4294967026 +
+                    (x1.toNat + 4294967036 +
+                      (x1.toNat + 4294967046 +
+                        (x1.toNat + 4294967056 +
+                          (x1.toNat + 4294967066 +
+                            (x1.toNat + 4294967076 +
+                              (x1.toNat + 4294967086 +
+                                (x1.toNat + 4294967096 +
+                                  (x1.toNat + 4294967106 +
+                                    (x1.toNat + 4294967116 +
+                                      (x1.toNat + 4294967126 +
+                                        (x1.toNat + 4294967136 +
+                                          (x1.toNat + 4294967146 +
+                                            (x1.toNat + 4294967156 +
+                                              (x1.toNat + 4294967166 +
+                                                (x1.toNat + 4294967176 +
+                                                  (x1.toNat + 4294967186 +
+                                                    (x1.toNat + 4294967196 +
+                                                      (x1.toNat + 4294967206 +
+                                                        (x1.toNat + 4294967216 +
+                                                          (x1.toNat + 4294967226 +
+                                                            (x1.toNat + 4294967236 +
+                                                              (x1.toNat + 4294967246 +
+                                                                (x1.toNat + 4294967256 +
+                                                                  (x1.toNat + 4294967266 +
+                                                                    (x1.toNat + 4294967276 +
+                                                                      (x1.toNat + 6)))))))))))))))))))))))))))))))) %
+        4294967296)
+hpc✝⁷ :
+  Wasm2Lean.Contract.sg32 4294967295 <
+    Wasm2Lean.Contract.sg32
+      ((x1.toNat + 4294966966 +
+          (x1.toNat + 4294966976 +
+            (x1.toNat + 4294966986 +
+              (x1.toNat + 4294966996 +
+                (x1.toNat + 4294967006 +
+                  (x1.toNat + 4294967016 +
+                    (x1.toNat + 4294967026 +
+                      (x1.toNat + 4294967036 +
+                        (x1.toNat + 4294967046 +
+                          (x1.toNat + 4294967056 +
+                            (x1.toNat + 4294967066 +
+                              (x1.toNat + 4294967076 +
+                                (x1.toNat + 4294967086 +
+                                  (x1.toNat + 4294967096 +
+                                    (x1.toNat + 4294967106 +
+                                      (x1.toNat + 4294967116 +
+                                        (x1.toNat + 4294967126 +
+                                          (x1.toNat + 4294967136 +
+                                            (x1.toNat + 4294967146 +
+                                              (x1.toNat + 4294967156 +
+                                                (x1.toNat + 4294967166 +
+                                                  (x1.toNat + 4294967176 +
+                                                    (x1.toNat + 4294967186 +
+                                                      (x1.toNat + 4294967196 +
+                                                        (x1.toNat + 4294967206 +
+                                                          (x1.toNat + 4294967216 +
+                                                            (x1.toNat + 4294967226 +
+                                                              (x1.toNat + 4294967236 +
+                                                                (x1.toNat + 4294967246 +
+                                                                  (x1.toNat + 4294967256 +
+                                                                    (x1.toNat + 4294967266 +
+                                                                      (x1.toNat + 4294967276 +
+                                                                        (x1.toNat + 6))))))))))))))))))))))))))))))))) %
+        4294967296)
+hpc✝⁶ :
+  Wasm2Lean.Contract.sg32 4294967295 <
+    Wasm2Lean.Contract.sg32
+      ((x1.toNat + 4294966956 +
+          (x1.toNat + 4294966966 +
+            (x1.toNat + 4294966976 +
+              (x1.toNat + 4294966986 +
+                (x1.toNat + 4294966996 +
+                  (x1.toNat + 4294967006 +
+                    (x1.toNat + 4294967016 +
+                      (x1.toNat + 4294967026 +
+                        (x1.toNat + 4294967036 +
+                          (x1.toNat + 4294967046 +
+                            (x1.toNat + 4294967056 +
+                              (x1.toNat + 4294967066 +
+                                (x1.toNat + 4294967076 +
+                                  (x1.toNat + 4294967086 +
+                                    (x1.toNat + 4294967096 +
+                                      (x1.toNat + 4294967106 +
+                                        (x1.toNat + 4294967116 +
+                                          (x1.toNat + 4294967126 +
+                                            (x1.toNat + 4294967136 +
+                                              (x1.toNat + 4294967146 +
+                                                (x1.toNat + 4294967156 +
+                                                  (x1.toNat + 4294967166 +
+                                                    (x1.toNat + 4294967176 +
+                                                      (x1.toNat + 4294967186 +
+                                                        (x1.toNat + 4294967196 +
+                                                          (x1.toNat + 4294967206 +
+                                                            (x1.toNat + 4294967216 +
+                                                              (x1.toNat + 4294967226 +
+                                                                (x1.toNat + 4294967236 +
+                                                                  (x1.toNat + 4294967246 +
+                                                                    (x1.toNat + 4294967256 +
+                                                                      (x1.toNat + 4294967266 +
+                                                                        (x1.toNat + 4294967276 +
+                                                                          (x1.toNat +
+                                                                            6)))))))))))))))))))))))))))))))))) %
+        4294967296)
+hpc✝⁵ :
+  Wasm2Lean.Contract.sg32 4294967295 <
+    Wasm2Lean.Contract.sg32
+      ((x1.toNat + 4294966946 +
+          (x1.toNat + 4294966956 +
+            (x1.toNat + 4294966966 +
+              (x1.toNat + 4294966976 +
+                (x1.toNat + 4294966986 +
+                  (x1.toNat + 4294966996 +
+                    (x1.toNat + 4294967006 +
+                      (x1.toNat + 4294967016 +
+                        (x1.toNat + 4294967026 +
+                          (x1.toNat + 4294967036 +
+                            (x1.toNat + 4294967046 +
+                              (x1.toNat + 4294967056 +
+                                (x1.toNat + 4294967066 +
+                                  (x1.toNat + 4294967076 +
+                                    (x1.toNat + 4294967086 +
+                                      (x1.toNat + 4294967096 +
+                                        (x1.toNat + 4294967106 +
+                                          (x1.toNat + 4294967116 +
+                                            (x1.toNat + 4294967126 +
+                                              (x1.toNat + 4294967136 +
+                                                (x1.toNat + 4294967146 +
+                                                  (x1.toNat + 4294967156 +
+                                                    (x1.toNat + 4294967166 +
+                                                      (x1.toNat + 4294967176 +
+                                                        (x1.toNat + 4294967186 +
+                                                          (x1.toNat + 4294967196 +
+                                                            (x1.toNat + 4294967206 +
+                                                              (x1.toNat + 4294967216 +
+                                                                (x1.toNat + 4294967226 +
+                                                                  (x1.toNat + 4294967236 +
+                                                                    (x1.toNat + 4294967246 +
+                                                                      (x1.toNat + 4294967256 +
+                                                                        (x1.toNat + 4294967266 +
+                                                                          (x1.toNat + 4294967276 +
+                                                                            (x1.toNat +
+                                                                              6))))))))))))))))))))))))))))))))))) %
+        4294967296)
+hpc✝⁴ :
+  Wasm2Lean.Contract.sg32 4294967295 <
+    Wasm2Lean.Contract.sg32
+      ((x1.toNat + 4294966936 +
+          (x1.toNat + 4294966946 +
+            (x1.toNat + 4294966956 +
+              (x1.toNat + 4294966966 +
+                (x1.toNat + 4294966976 +
+                  (x1.toNat + 4294966986 +
+                    (x1.toNat + 4294966996 +
+                      (x1.toNat + 4294967006 +
+                        (x1.toNat + 4294967016 +
+                          (x1.toNat + 4294967026 +
+                            (x1.toNat + 4294967036 +
+                              (x1.toNat + 4294967046 +
+                                (x1.toNat + 4294967056 +
+                                  (x1.toNat + 4294967066 +
+                                    (x1.toNat + 4294967076 +
+                                      (x1.toNat + 4294967086 +
+                                        (x1.toNat + 4294967096 +
+                                          (x1.toNat + 4294967106 +
+                                            (x1.toNat + 4294967116 +
+                                              (x1.toNat + 4294967126 +
+                                                (x1.toNat + 4294967136 +
+                                                  (x1.toNat + 4294967146 +
+                                                    (x1.toNat + 4294967156 +
+                                                      (x1.toNat + 4294967166 +
+                                                        (x1.toNat + 4294967176 +
+                                                          (x1.toNat + 4294967186 +
+                                                            (x1.toNat + 4294967196 +
+                                                              (x1.toNat + 4294967206 +
+                                                                (x1.toNat + 4294967216 +
+                                                                  (x1.toNat + 4294967226 +
+                                                                    (x1.toNat + 4294967236 +
+                                                                      (x1.toNat + 4294967246 +
+                                                                        (x1.toNat + 4294967256 +
+                                                                          (x1.toNat + 4294967266 +
+                                                                            (x1.toNat + 4294967276 +
+                                                                              (x1.toNat +
+                                                                                6)))))))))))))))))))))))))))))))))))) %
+        4294967296)
+hpc✝³ :
+  Wasm2Lean.Contract.sg32 4294967295 <
+    Wasm2Lean.Contract.sg32
+      ((x1.toNat + 4294966926 +
+          (x1.toNat + 4294966936 +
+            (x1.toNat + 4294966946 +
+              (x1.toNat + 4294966956 +
+                (x1.toNat + 4294966966 +
+                  (x1.toNat + 4294966976 +
+                    (x1.toNat + 4294966986 +
+                      (x1.toNat + 4294966996 +
+                        (x1.toNat + 4294967006 +
+                          (x1.toNat + 4294967016 +
+                            (x1.toNat + 4294967026 +
+                              (x1.toNat + 4294967036 +
+                                (x1.toNat + 4294967046 +
+                                  (x1.toNat + 4294967056 +
+                                    (x1.toNat + 4294967066 +
+                                      (x1.toNat + 4294967076 +
+                                        (x1.toNat + 4294967086 +
+                                          (x1.toNat + 4294967096 +
+                                            (x1.toNat + 4294967106 +
+                                              (x1.toNat + 4294967116 +
+                                                (x1.toNat + 4294967126 +
+                                                  (x1.toNat + 4294967136 +
+                                                    (x1.toNat + 4294967146 +
+                                                      (x1.toNat + 4294967156 +
+                                                        (x1.toNat + 4294967166 +
+                                                          (x1.toNat + 4294967176 +
+                                                            (x1.toNat + 4294967186 +
+                                                              (x1.toNat + 4294967196 +
+                                                                (x1.toNat + 4294967206 +
+                                                                  (x1.toNat + 4294967216 +
+                                                                    (x1.toNat + 4294967226 +
+                                                                      (x1.toNat + 4294967236 +
+                                                                        (x1.toNat + 4294967246 +
+                                                                          (x1.toNat + 4294967256 +
+                                                                            (x1.toNat + 4294967266 +
+                                                                              (x1.toNat + 4294967276 +
+                                                                                (x1.toNat +
+                                                                                  6))))))))))))))))))))))))))))))))))))) %
+        4294967296)
+hpc✝² :
+  Wasm2Lean.Contract.sg32 4294967295 <
+    Wasm2Lean.Contract.sg32
+      ((x1.toNat + 4294966916 +
+          (x1.toNat + 4294966926 +
+            (x1.toNat + 4294966936 +
+              (x1.toNat + 4294966946 +
+                (x1.toNat + 4294966956 +
+                  (x1.toNat + 4294966966 +
+                    (x1.toNat + 4294966976 +
+                      (x1.toNat + 4294966986 +
+                        (x1.toNat + 4294966996 +
+                          (x1.toNat + 4294967006 +
+                            (x1.toNat + 4294967016 +
+                              (x1.toNat + 4294967026 +
+                                (x1.toNat + 4294967036 +
+                                  (x1.toNat + 4294967046 +
+                                    (x1.toNat + 4294967056 +
+                                      (x1.toNat + 4294967066 +
+                                        (x1.toNat + 4294967076 +
+                                          (x1.toNat + 4294967086 +
+                                            (x1.toNat + 4294967096 +
+                                              (x1.toNat + 4294967106 +
+                                                (x1.toNat + 4294967116 +
+                                                  (x1.toNat + 4294967126 +
+                                                    (x1.toNat + 4294967136 +
+                                                      (x1.toNat + 4294967146 +
+                                                        (x1.toNat + 4294967156 +
+                                                          (x1.toNat + 4294967166 +
+                                                            (x1.toNat + 4294967176 +
+                                                              (x1.toNat + 4294967186 +
+                                                                (x1.toNat + 4294967196 +
+                                                                  (x1.toNat + 4294967206 +
+                                                                    (x1.toNat + 4294967216 +
+                                                                      (x1.toNat + 4294967226 +
+                                                                        (x1.toNat + 4294967236 +
+                                                                          (x1.toNat + 4294967246 +
+                                                                            (x1.toNat + 4294967256 +
+                                                                              (x1.toNat + 4294967266 +
+                                                                                (x1.toNat + 4294967276 +
+                                                                                  (x1.toNat +
+                                                                                    6)))))))))))))))))))))))))))))))))))))) %
+        4294967296)
+hpc✝¹ :
+  Wasm2Lean.Contract.sg32 4294967295 <
+    Wasm2Lean.Contract.sg32
+      ((x1.toNat + 4294966906 +
+          (x1.toNat + 4294966916 +
+            (x1.toNat + 4294966926 +
+              (x1.toNat + 4294966936 +
+                (x1.toNat + 4294966946 +
+                  (x1.toNat + 4294966956 +
+                    (x1.toNat + 4294966966 +
+                      (x1.toNat + 4294966976 +
+                        (x1.toNat + 4294966986 +
+                          (x1.toNat + 4294966996 +
+                            (x1.toNat + 4294967006 +
+                              (x1.toNat + 4294967016 +
+                                (x1.toNat + 4294967026 +
+                                  (x1.toNat + 4294967036 +
+                                    (x1.toNat + 4294967046 +
+                                      (x1.toNat + 4294967056 +
+                                        (x1.toNat + 4294967066 +
+                                          (x1.toNat + 4294967076 +
+                                            (x1.toNat + 4294967086 +
+                                              (x1.toNat + 4294967096 +
+                                                (x1.toNat + 4294967106 +
+                                                  (x1.toNat + 4294967116 +
+                                                    (x1.toNat + 4294967126 +
+                                                      (x1.toNat + 4294967136 +
+                                                        (x1.toNat + 4294967146 +
+                                                          (x1.toNat + 4294967156 +
+                                                            (x1.toNat + 4294967166 +
+                                                              (x1.toNat + 4294967176 +
+                                                                (x1.toNat + 4294967186 +
+                                                                  (x1.toNat + 4294967196 +
+                                                                    (x1.toNat + 4294967206 +
+                                                                      (x1.toNat + 4294967216 +
+                                                                        (x1.toNat + 4294967226 +
+                                                                          (x1.toNat + 4294967236 +
+                                                                            (x1.toNat + 4294967246 +
+                                                                              (x1.toNat + 4294967256 +
+                                                                                (x1.toNat + 4294967266 +
+                                                                                  (x1.toNat + 4294967276 +
+                                                                                    (x1.toNat +
+                                                                                      6))))))))))))))))))))))))))))))))))))))) %
+        4294967296)
+hpc✝ :
+  Wasm2Lean.Contract.sg32 4294967295 <
+    Wasm2Lean.Contract.sg32
+      ((x1.toNat + 4294966896 +
+          (x1.toNat + 4294966906 +
+            (x1.toNat + 4294966916 +
+              (x1.toNat + 4294966926 +
+                (x1.toNat + 4294966936 +
+                  (x1.toNat + 4294966946 +
+                    (x1.toNat + 4294966956 +
+                      (x1.toNat + 4294966966 +
+                        (x1.toNat + 4294966976 +
+                          (x1.toNat + 4294966986 +
+                            (x1.toNat + 4294966996 +
+                              (x1.toNat + 4294967006 +
+                                (x1.toNat + 4294967016 +
+                                  (x1.toNat + 4294967026 +
+                                    (x1.toNat + 4294967036 +
+                                      (x1.toNat + 4294967046 +
+                                        (x1.toNat + 4294967056 +
+                                          (x1.toNat + 4294967066 +
+                                            (x1.toNat + 4294967076 +
+                                              (x1.toNat + 4294967086 +
+                                                (x1.toNat + 4294967096 +
+                                                  (x1.toNat + 4294967106 +
+                                                    (x1.toNat + 4294967116 +
+                                                      (x1.toNat + 4294967126 +
+                                                        (x1.toNat + 4294967136 +
+                                                          (x1.toNat + 4294967146 +
+                                                            (x1.toNat + 4294967156 +
+                                                              (x1.toNat + 4294967166 +
+                                                                (x1.toNat + 4294967176 +
+                                                                  (x1.toNat + 4294967186 +
+                                                                    (x1.toNat + 4294967196 +
+                                                                      (x1.toNat + 4294967206 +
+                                                                        (x1.toNat + 4294967216 +
+                                                                          (x1.toNat + 4294967226 +
+                                                                            (x1.toNat + 4294967236 +
+                                                                              (x1.toNat + 4294967246 +
+                                                                                (x1.toNat + 4294967256 +
+                                                                                  (x1.toNat + 4294967266 +
+                                                                                    (x1.toNat + 4294967276 +
+                                                                                      (x1.toNat +
+                                                                                        6)))))))))))))))))))))))))))))))))))))))) %
+        4294967296)
+hpc :
+  Wasm2Lean.Contract.sg32
+      ((x1.toNat + 4294966886 +
+          (x1.toNat + 4294966896 +
+            (x1.toNat + 4294966906 +
+              (x1.toNat + 4294966916 +
+                (x1.toNat + 4294966926 +
+                  (x1.toNat + 4294966936 +
+                    (x1.toNat + 4294966946 +
+                      (x1.toNat + 4294966956 +
+                        (x1.toNat + 4294966966 +
+                          (x1.toNat + 4294966976 +
+                            (x1.toNat + 4294966986 +
+                              (x1.toNat + 4294966996 +
+                                (x1.toNat + 4294967006 +
+                                  (x1.toNat + 4294967016 +
+                                    (x1.toNat + 4294967026 +
+                                      (x1.toNat + 4294967036 +
+                                        (x1.toNat + 4294967046 +
+                                          (x1.toNat + 4294967056 +
+                                            (x1.toNat + 4294967066 +
+                                              (x1.toNat + 4294967076 +
+                                                (x1.toNat + 4294967086 +
+                                                  (x1.toNat + 4294967096 +
+                                                    (x1.toNat + 4294967106 +
+                                                      (x1.toNat + 4294967116 +
+                                                        (x1.toNat + 4294967126 +
+                                                          (x1.toNat + 4294967136 +
+                                                            (x1.toNat + 4294967146 +
+                                                              (x1.toNat + 4294967156 +
+                                                                (x1.toNat + 4294967166 +
+                                                                  (x1.toNat + 4294967176 +
+                                                                    (x1.toNat + 4294967186 +
+                                                                      (x1.toNat + 4294967196 +
+                                                                        (x1.toNat + 4294967206 +
+                                                                          (x1.toNat + 4294967216 +
+                                                                            (x1.toNat + 4294967226 +
+                                                                              (x1.toNat + 4294967236 +
+                                                                                (x1.toNat + 4294967246 +
+                                                                                  (x1.toNat + 4294967256 +
+                                                                                    (x1.toNat + 4294967266 +
+                                                                                      (x1.toNat + 4294967276 +
+                                                                                        (x1.toNat +
+                                                                                          6))))))))))))))))))))))))))))))))))))))))) %
+        4294967296) ≤
+    Wasm2Lean.Contract.sg32 4294967295
+⊢ (x1.toNat + 4294966886) % 4294967296 % 18446744073709551616 =
+    (if decide (2147483648 ≤ (16 + x1.toNat + 4294967286) % 4294967296) = true then
+        ((16 + x1.toNat + 4294967286) % 4294967296, (x1.toNat + 4294967286) % 4294967296)
+      else
+        if
+            decide
+                (2147483648 ≤
+                  ((16 + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 + 4294967286) %
+                    4294967296) =
+              true then
+          (((16 + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296,
+            ((x1.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296)
+        else
+          if
+              decide
+                  (2147483648 ≤
+                    (((16 + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 + 4294967286) %
+                            4294967296 +
+                          ((x1.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296 +
+                        4294967286) %
+                      4294967296) =
+                true then
+            ((((16 + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 + 4294967286) %
+                      4294967296 +
+                    ((x1.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296 +
+                  4294967286) %
+                4294967296,
+              (((x1.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296 + 4294967286) % 4294967296)
+          else
+            if
+                decide
+                    (2147483648 ≤
+                      ((((16 + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 +
+                                      4294967286) %
+                                    4294967296 +
+                                  ((x1.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296 +
+                                4294967286) %
+                              4294967296 +
+                            (((x1.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296 + 4294967286) %
+                              4294967296 +
+                          4294967286) %
+                        4294967296) =
+                  true then
+              (((((16 + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 + 4294967286) %
+                              4294967296 +
+                            ((x1.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296 +
+                          4294967286) %
+                        4294967296 +
+                      (((x1.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296 + 4294967286) % 4294967296 +
+                    4294967286) %
+                  4294967296,
+                ((((x1.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296 + 4294967286) % 4294967296 +
+                    4294967286) %
+                  4294967296)
+            else
+              if
+                  decide
+                      (2147483648 ≤
+                        (((((16 + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 +
+                                              4294967286) %
+                                            4294967296 +
+                                          ((x1.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296 +
+                                        4294967286) %
+                                      4294967296 +
+                                    (((x1.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296 + 4294967286) %
+                                      4294967296 +
+                                  4294967286) %
+                                4294967296 +
+                              ((((x1.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296 + 4294967286) %
+                                    4294967296 +
+                                  4294967286) %
+                                4294967296 +
+                            4294967286) %
+                          4294967296) =
+                    true then
+                ((((((16 + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 + 4294967286) %
+                                      4294967296 +
+                                    ((x1.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296 +
+                                  4294967286) %
+                                4294967296 +
+                              (((x1.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296 + 4294967286) %
+                                4294967296 +
+                            4294967286) %
+                          4294967296 +
+                        ((((x1.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296 + 4294967286) % 4294967296 +
+                            4294967286) %
+                          4294967296 +
+                      4294967286) %
+                    4294967296,
+                  (((((x1.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296 + 4294967286) % 4294967296 +
+                          4294967286) %
+                        4294967296 +
+                      4294967286) %
+                    4294967296)
+              else
+                if
+                    decide
+                        (2147483648 ≤
+                          ((((((16 + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 +
+                                                      4294967286) %
+                                                    4294967296 +
+                                                  ((x1.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296 +
+                                                4294967286) %
+                                              4294967296 +
+                                            (((x1.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296 +
+                                                4294967286) %
+                                              4294967296 +
+                                          4294967286) %
+                                        4294967296 +
+                                      ((((x1.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296 + 4294967286) %
+                                            4294967296 +
+                                          4294967286) %
+                                        4294967296 +
+                                    4294967286) %
+                                  4294967296 +
+                                (((((x1.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296 + 4294967286) %
+                                          4294967296 +
+                                        4294967286) %
+                                      4294967296 +
+                                    4294967286) %
+                                  4294967296 +
+                              4294967286) %
+                            4294967296) =
+                      true then
+                  (((((((16 + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 + 4294967286) %
+                                              4294967296 +
+                                            ((x1.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296 +
+                                          4294967286) %
+                                        4294967296 +
+                                      (((x1.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296 + 4294967286) %
+                                        4294967296 +
+                                    4294967286) %
+                                  4294967296 +
+                                ((((x1.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296 + 4294967286) %
+                                      4294967296 +
+                                    4294967286) %
+                                  4294967296 +
+                              4294967286) %
+                            4294967296 +
+                          (((((x1.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296 + 4294967286) %
+                                    4294967296 +
+                                  4294967286) %
+                                4294967296 +
+                              4294967286) %
+                            4294967296 +
+                        4294967286) %
+                      4294967296,
+                    ((((((x1.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296 + 4294967286) % 4294967296 +
+                                4294967286) %
+                              4294967296 +
+                            4294967286) %
+                          4294967296 +
+                        4294967286) %
+                      4294967296)
+                else
+                  ((((((((16 + x1.toNat + 4294967286) % 4294967296 + (x1.toNat + 4294967286) % 4294967296 +
+                                                      4294967286) %
+                                                    4294967296 +
+                                                  ((x1.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296 +
+                                                4294967286) %
+                                              4294967296 +
+                                            (((x1.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296 +
+                                                4294967286) %
+                                              4294967296 +
+                                          4294967286) %
+                                        4294967296 +
+                                      ((((x1.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296 + 4294967286) %
+                                            4294967296 +
+                                          4294967286) %
+                                        4294967296 +
+                                    4294967286) %
+                                  4294967296 +
+                                (((((x1.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296 + 4294967286) %
+                                          4294967296 +
+                                        4294967286) %
+                                      4294967296 +
+                                    4294967286) %
+                                  4294967296 +
+                              4294967286) %
+                            4294967296 +
+                          ((((((x1.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296 + 4294967286) %
+                                        4294967296 +
+                                      4294967286) %
+                                    4294967296 +
+                                  4294967286) %
+                                4294967296 +
+                              4294967286) %
+                            4294967296 +
+                        4294967286) %
+                      4294967296,
+                    (((((((x1.toNat + 4294967286) % 4294967296 + 4294967286) % 4294967296 + 4294967286) % 4294967296 +
+                                    4294967286) %
+                                  4294967296 +
+                                4294967286) %
+                              4294967296 +
+                            4294967286) %
+                          4294967296 +
+                        4294967286) %
+                      4294967296)).snd
+579664 note the cases have used their budget
+579718 note a return
+579718 note regions done
+579744 note round 0
+579763 note round 1
+579807 note round 2
+579843 note round 3
+579865 note round 4
+579888 note round 5
+579914 note round 6
+579945 note round 7
+579963 note the precondition ends the loop
+579965 note a return
+579965 note regions done
+580004 note a return
+580004 note regions done
+580041 note a return
+580041 note regions done
+580073 note a return
+580073 note regions done
+580102 note a return
+580102 note regions done
+580126 note a return
+580126 note regions done
+580145 note a return
+580145 note regions done
+580159 note clock [(precondition, (8, 182530)),
+ (omega all, (16, 5328)),
+ (frame, (8, 329)),
+ (tac, (1, 7779)),
+ (postcondition, (8, 193450)),
+ (omega near, (18, 3877)),
+ (alone, (16, 0)),
+ (rule, (197, 19882)),
+ (omega no, (16, 0)),
+ (close, (16, 13074))]
+580159 note loops: 0 summaries, 0 trial runs, 8 rounds unrolled, 114 steps
+580159 note run done
+580170 note proof of 60953 terms
+580205 note ranges put in
+580205 note time rounds 511 ms
+582841 note time hyps 48 ms
+582903 note time search 49 ms
+582903 note tree leaves 33 bad [] fixed 0
+582903 note finish
+583028 note time normalize 121 ms
+583327 note time hyps 299 ms
+583327 note time simpHyps 299 ms
+583995 note time exfalso 665 ms
+583996 note time leaf 1089 ms
+584130 note time normalize 128 ms
+584443 note time hyps 313 ms
+584443 note time simpHyps 313 ms
+587670 note time exfalso 3208 ms
+587670 note time leaf 3670 ms
+587804 note time normalize 123 ms
+588102 note time hyps 298 ms
+588102 note time simpHyps 298 ms
+588682 note time exfalso 562 ms
+588682 note time leaf 1003 ms
+588807 note time normalize 114 ms
+589085 note time hyps 278 ms
+589085 note time simpHyps 278 ms
+589633 note time exfalso 531 ms
+589633 note time leaf 941 ms
+589752 note time normalize 106 ms
+590013 note time hyps 261 ms
+590013 note time simpHyps 261 ms
+590521 note time exfalso 490 ms
+590521 note time leaf 876 ms
+590640 note time normalize 101 ms
+590886 note time hyps 246 ms
+590886 note time simpHyps 246 ms
+591361 note time exfalso 459 ms
+591361 note time leaf 823 ms
+591473 note time normalize 93 ms
+591702 note time hyps 229 ms
+591702 note time simpHyps 229 ms
+592144 note time exfalso 426 ms
+592144 note time leaf 765 ms
+592251 note time normalize 87 ms
+592462 note time hyps 211 ms
+592462 note time simpHyps 211 ms
+592868 note time exfalso 391 ms
+592868 note time leaf 705 ms
+592971 note time normalize 81 ms
+593170 note time hyps 199 ms
+593170 note time simpHyps 199 ms
+593552 note time exfalso 367 ms
+593552 note time leaf 663 ms
+593651 note time normalize 76 ms
+593835 note time hyps 184 ms
+593835 note time simpHyps 184 ms
+594149 note time exfalso 299 ms
+594149 note time leaf 575 ms
+594250 note time normalize 70 ms
+594422 note time hyps 172 ms
+594422 note time simpHyps 172 ms
+594712 note time exfalso 276 ms
+594712 note time leaf 533 ms
+594809 note time normalize 64 ms
+594966 note time hyps 157 ms
+594966 note time simpHyps 157 ms
+595228 note time exfalso 249 ms
+595229 note time leaf 485 ms
+595316 note time normalize 60 ms
+595460 note time hyps 144 ms
+595460 note time simpHyps 144 ms
+595705 note time exfalso 232 ms
+595705 note time leaf 450 ms
+595789 note time normalize 54 ms
+595922 note time hyps 133 ms
+595922 note time simpHyps 133 ms
+596145 note time exfalso 211 ms
+596145 note time leaf 411 ms
+596224 note time normalize 50 ms
+596348 note time hyps 124 ms
+596348 note time simpHyps 124 ms
+596551 note time exfalso 192 ms
+596551 note time leaf 378 ms
+596627 note time normalize 45 ms
+596740 note time hyps 113 ms
+596740 note time simpHyps 113 ms
+596927 note time exfalso 176 ms
+596927 note time leaf 346 ms
+597000 note time normalize 41 ms
+597101 note time hyps 101 ms
+597101 note time simpHyps 101 ms
+597273 note time exfalso 161 ms
+597273 note time leaf 315 ms
+597434 note time hyps 91 ms
+597434 note time simpHyps 92 ms
+597576 note time exfalso 132 ms
+597576 note time leaf 271 ms
+597722 note time hyps 81 ms
+597722 note time simpHyps 81 ms
+597850 note time exfalso 118 ms
+597850 note time leaf 243 ms
+597985 note time hyps 70 ms
+597985 note time simpHyps 71 ms
+598099 note time exfalso 105 ms
+598099 note time leaf 216 ms
+598220 note time hyps 63 ms
+598220 note time simpHyps 63 ms
+598324 note time exfalso 95 ms
+598324 note time leaf 194 ms
+598438 note time hyps 56 ms
+598438 note time simpHyps 56 ms
+598528 note time exfalso 82 ms
+598528 note time leaf 170 ms
+598635 note time hyps 54 ms
+598635 note time simpHyps 54 ms
+598716 note time exfalso 73 ms
+598716 note time leaf 156 ms
+598810 note time hyps 41 ms
+598810 note time simpHyps 41 ms
+598877 note time exfalso 60 ms
+598877 note time leaf 127 ms
+599018 note time exfalso 51 ms
+599018 note time leaf 108 ms
+599142 note time exfalso 45 ms
+599142 note time leaf 94 ms
+599252 note time leaf 80 ms
+599349 note time leaf 64 ms
+599432 note time leaf 52 ms
+599872 note time condNorm 269 ms
+599875 note leaf: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+H : x0.toNat % 2 = 0 ∨ x0.toNat / 2 % 2 = 0
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc✝ : x0.toNat % 2 = 1
+hpc : x0.toNat % 4294967296 / 2 % 2 = 0
+⊢ x0.toNat % 4294967296 / 2 % 4294967296 % 18446744073709551616 = x0.toNat / 2
+599877 note general: [x0] x0.toNat % 4294967296 / 2 % 4294967296 % 18446744073709551616 = x0.toNat / 2
+599915 note time leaf 332 ms
+599979 note leaf: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+H : x0.toNat % 2 = 0 ∨ x0.toNat / 2 % 2 = 0
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc : x0.toNat % 2 = 0
+⊢ x0.toNat % 4294967296 % 18446744073709551616 = x0.toNat
+599980 note general: [x0] x0.toNat % 4294967296 % 18446744073709551616 = x0.toNat
+600157 note time finish 17254 ms
+611696 note time hyps 56 ms
+611723 note tree leaves 42 bad [9] fixed 0
+611724 note split [Wasm2Lean.Contract.Want.scalar 1, Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 42)
+611749 note tree leaves 5 bad [] fixed 1
+611750 note finish
+611795 note time lastAbsurd 42 ms
+611842 note time leaf 47 ms
+611997 note time condNorm 115 ms
+612003 note leaf: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+ht1 : True
+H :
+  16 ≤ x0.toNat ∨
+    16 ≤ (x0.toNat + 5) % 4294967296 ∨ 16 ≤ (x0.toNat + 5 + 5) % 4294967296 ∨ 16 ≤ (x0.toNat + 5 + 5 + 5) % 4294967296
+hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc✝² : x0.toNat % 4294967296 < 16
+hpc✝¹ : (x0.toNat + 5) % 4294967296 < 16
+hpc✝ : (x0.toNat + 10) % 4294967296 < 16
+hpc : 16 ≤ (x0.toNat + 15) % 4294967296
+⊢ (x0.toNat + 15) % 4294967296 % 18446744073709551616 =
+    if decide (16 ≤ x0.toNat) = true then x0.toNat
+    else
+      if decide (16 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+      else
+        if decide (16 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+          ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+        else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+612011 note general: [x0] (x0.toNat + 15) % 4294967296 % 18446744073709551616 =
+  if decide (16 ≤ x0.toNat) = true then x0.toNat
+  else
+    if decide (16 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+    else
+      if decide (16 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+        ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+      else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+612186 note time splitGoal 182 ms
+612186 note time leaf 343 ms
+612289 note time condNorm 73 ms
+612295 note leaf: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+ht1 : True
+H :
+  16 ≤ x0.toNat ∨
+    16 ≤ (x0.toNat + 5) % 4294967296 ∨ 16 ≤ (x0.toNat + 5 + 5) % 4294967296 ∨ 16 ≤ (x0.toNat + 5 + 5 + 5) % 4294967296
+hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc✝¹ : x0.toNat % 4294967296 < 16
+hpc✝ : (x0.toNat + 5) % 4294967296 < 16
+hpc : 16 ≤ (x0.toNat + 10) % 4294967296
+⊢ (x0.toNat + 10) % 4294967296 % 18446744073709551616 =
+    if decide (16 ≤ x0.toNat) = true then x0.toNat
+    else
+      if decide (16 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+      else
+        if decide (16 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+          ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+        else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+612302 note general: [x0] (x0.toNat + 10) % 4294967296 % 18446744073709551616 =
+  if decide (16 ≤ x0.toNat) = true then x0.toNat
+  else
+    if decide (16 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+    else
+      if decide (16 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+        ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+      else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+612402 note time splitGoal 107 ms
+612403 note time leaf 216 ms
+612470 note leaf: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+ht1 : True
+H :
+  16 ≤ x0.toNat ∨
+    16 ≤ (x0.toNat + 5) % 4294967296 ∨ 16 ≤ (x0.toNat + 5 + 5) % 4294967296 ∨ 16 ≤ (x0.toNat + 5 + 5 + 5) % 4294967296
+hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc✝ : x0.toNat % 4294967296 < 16
+hpc : 16 ≤ (x0.toNat + 5) % 4294967296
+⊢ (x0.toNat + 5) % 4294967296 % 18446744073709551616 =
+    if decide (16 ≤ x0.toNat) = true then x0.toNat
+    else
+      if decide (16 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+      else
+        if decide (16 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+          ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+        else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+612477 note general: [x0] (x0.toNat + 5) % 4294967296 % 18446744073709551616 =
+  if decide (16 ≤ x0.toNat) = true then x0.toNat
+  else
+    if decide (16 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+    else
+      if decide (16 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+        ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+      else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+612550 note time splitGoal 80 ms
+612550 note time leaf 146 ms
+612585 note leaf: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+ht1 : True
+H :
+  16 ≤ x0.toNat ∨
+    16 ≤ (x0.toNat + 5) % 4294967296 ∨ 16 ≤ (x0.toNat + 5 + 5) % 4294967296 ∨ 16 ≤ (x0.toNat + 5 + 5 + 5) % 4294967296
+hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc : 16 ≤ x0.toNat % 4294967296
+⊢ x0.toNat % 4294967296 % 18446744073709551616 =
+    if decide (16 ≤ x0.toNat) = true then x0.toNat
+    else
+      if decide (16 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+      else
+        if decide (16 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+          ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+        else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+612591 note general: [x0] x0.toNat % 4294967296 % 18446744073709551616 =
+  if decide (16 ≤ x0.toNat) = true then x0.toNat
+  else
+    if decide (16 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+    else
+      if decide (16 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+        ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+      else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+612636 note time splitGoal 51 ms
+612637 note time leaf 86 ms
+612638 note time finish 888 ms
+612651 note tree leaves 4 bad [] fixed 1
+612651 note finish
+612815 note time condNorm 101 ms
+612821 note leaf: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+ht1 : True
+H :
+  15 ≤ x0.toNat ∨
+    15 ≤ (x0.toNat + 5) % 4294967296 ∨ 15 ≤ (x0.toNat + 5 + 5) % 4294967296 ∨ 15 ≤ (x0.toNat + 5 + 5 + 5) % 4294967296
+hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc✝¹ : x0.toNat % 4294967296 < 15
+hpc✝ : (x0.toNat + 5) % 4294967296 < 15
+hpc : (x0.toNat + 10) % 4294967296 < 15
+⊢ (x0.toNat + 15) % 4294967296 % 18446744073709551616 =
+    if decide (15 ≤ x0.toNat) = true then x0.toNat
+    else
+      if decide (15 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+      else
+        if decide (15 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+          ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+        else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+612827 note general: [x0] (x0.toNat + 15) % 4294967296 % 18446744073709551616 =
+  if decide (15 ≤ x0.toNat) = true then x0.toNat
+  else
+    if decide (15 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+    else
+      if decide (15 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+        ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+      else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+612959 note time splitGoal 138 ms
+612960 note time leaf 277 ms
+613061 note time condNorm 71 ms
+613066 note leaf: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+ht1 : True
+H :
+  15 ≤ x0.toNat ∨
+    15 ≤ (x0.toNat + 5) % 4294967296 ∨ 15 ≤ (x0.toNat + 5 + 5) % 4294967296 ∨ 15 ≤ (x0.toNat + 5 + 5 + 5) % 4294967296
+hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc✝¹ : x0.toNat % 4294967296 < 15
+hpc✝ : (x0.toNat + 5) % 4294967296 < 15
+hpc : 15 ≤ (x0.toNat + 10) % 4294967296
+⊢ (x0.toNat + 10) % 4294967296 % 18446744073709551616 =
+    if decide (15 ≤ x0.toNat) = true then x0.toNat
+    else
+      if decide (15 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+      else
+        if decide (15 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+          ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+        else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+613073 note general: [x0] (x0.toNat + 10) % 4294967296 % 18446744073709551616 =
+  if decide (15 ≤ x0.toNat) = true then x0.toNat
+  else
+    if decide (15 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+    else
+      if decide (15 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+        ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+      else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+613171 note time splitGoal 105 ms
+613171 note time leaf 210 ms
+613235 note time condNorm 41 ms
+613240 note leaf: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+ht1 : True
+H :
+  15 ≤ x0.toNat ∨
+    15 ≤ (x0.toNat + 5) % 4294967296 ∨ 15 ≤ (x0.toNat + 5 + 5) % 4294967296 ∨ 15 ≤ (x0.toNat + 5 + 5 + 5) % 4294967296
+hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc✝ : x0.toNat % 4294967296 < 15
+hpc : 15 ≤ (x0.toNat + 5) % 4294967296
+⊢ (x0.toNat + 5) % 4294967296 % 18446744073709551616 =
+    if decide (15 ≤ x0.toNat) = true then x0.toNat
+    else
+      if decide (15 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+      else
+        if decide (15 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+          ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+        else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+613247 note general: [x0] (x0.toNat + 5) % 4294967296 % 18446744073709551616 =
+  if decide (15 ≤ x0.toNat) = true then x0.toNat
+  else
+    if decide (15 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+    else
+      if decide (15 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+        ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+      else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+613319 note time splitGoal 79 ms
+613320 note time leaf 148 ms
+613354 note leaf: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+ht1 : True
+H :
+  15 ≤ x0.toNat ∨
+    15 ≤ (x0.toNat + 5) % 4294967296 ∨ 15 ≤ (x0.toNat + 5 + 5) % 4294967296 ∨ 15 ≤ (x0.toNat + 5 + 5 + 5) % 4294967296
+hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc : 15 ≤ x0.toNat % 4294967296
+⊢ x0.toNat % 4294967296 % 18446744073709551616 =
+    if decide (15 ≤ x0.toNat) = true then x0.toNat
+    else
+      if decide (15 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+      else
+        if decide (15 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+          ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+        else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+613360 note general: [x0] x0.toNat % 4294967296 % 18446744073709551616 =
+  if decide (15 ≤ x0.toNat) = true then x0.toNat
+  else
+    if decide (15 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+    else
+      if decide (15 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+        ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+      else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+613405 note time splitGoal 51 ms
+613405 note time leaf 85 ms
+613406 note time finish 755 ms
+613420 note tree leaves 4 bad [] fixed 1
+613420 note finish
+613585 note time condNorm 102 ms
+613590 note leaf: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+ht1 : True
+H :
+  14 ≤ x0.toNat ∨
+    14 ≤ (x0.toNat + 5) % 4294967296 ∨ 14 ≤ (x0.toNat + 5 + 5) % 4294967296 ∨ 14 ≤ (x0.toNat + 5 + 5 + 5) % 4294967296
+hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc✝¹ : x0.toNat % 4294967296 < 14
+hpc✝ : (x0.toNat + 5) % 4294967296 < 14
+hpc : (x0.toNat + 10) % 4294967296 < 14
+⊢ (x0.toNat + 15) % 4294967296 % 18446744073709551616 =
+    if decide (14 ≤ x0.toNat) = true then x0.toNat
+    else
+      if decide (14 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+      else
+        if decide (14 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+          ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+        else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+613596 note general: [x0] (x0.toNat + 15) % 4294967296 % 18446744073709551616 =
+  if decide (14 ≤ x0.toNat) = true then x0.toNat
+  else
+    if decide (14 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+    else
+      if decide (14 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+        ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+      else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+613729 note time splitGoal 139 ms
+613730 note time leaf 278 ms
+613834 note time condNorm 74 ms
+613841 note leaf: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+ht1 : True
+H :
+  14 ≤ x0.toNat ∨
+    14 ≤ (x0.toNat + 5) % 4294967296 ∨ 14 ≤ (x0.toNat + 5 + 5) % 4294967296 ∨ 14 ≤ (x0.toNat + 5 + 5 + 5) % 4294967296
+hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc✝¹ : x0.toNat % 4294967296 < 14
+hpc✝ : (x0.toNat + 5) % 4294967296 < 14
+hpc : 14 ≤ (x0.toNat + 10) % 4294967296
+⊢ (x0.toNat + 10) % 4294967296 % 18446744073709551616 =
+    if decide (14 ≤ x0.toNat) = true then x0.toNat
+    else
+      if decide (14 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+      else
+        if decide (14 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+          ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+        else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+613850 note general: [x0] (x0.toNat + 10) % 4294967296 % 18446744073709551616 =
+  if decide (14 ≤ x0.toNat) = true then x0.toNat
+  else
+    if decide (14 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+    else
+      if decide (14 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+        ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+      else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+613951 note time splitGoal 110 ms
+613951 note time leaf 221 ms
+614016 note time condNorm 42 ms
+614022 note leaf: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+ht1 : True
+H :
+  14 ≤ x0.toNat ∨
+    14 ≤ (x0.toNat + 5) % 4294967296 ∨ 14 ≤ (x0.toNat + 5 + 5) % 4294967296 ∨ 14 ≤ (x0.toNat + 5 + 5 + 5) % 4294967296
+hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc✝ : x0.toNat % 4294967296 < 14
+hpc : 14 ≤ (x0.toNat + 5) % 4294967296
+⊢ (x0.toNat + 5) % 4294967296 % 18446744073709551616 =
+    if decide (14 ≤ x0.toNat) = true then x0.toNat
+    else
+      if decide (14 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+      else
+        if decide (14 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+          ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+        else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+614028 note general: [x0] (x0.toNat + 5) % 4294967296 % 18446744073709551616 =
+  if decide (14 ≤ x0.toNat) = true then x0.toNat
+  else
+    if decide (14 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+    else
+      if decide (14 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+        ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+      else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+614101 note time splitGoal 79 ms
+614101 note time leaf 149 ms
+614136 note leaf: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+ht1 : True
+H :
+  14 ≤ x0.toNat ∨
+    14 ≤ (x0.toNat + 5) % 4294967296 ∨ 14 ≤ (x0.toNat + 5 + 5) % 4294967296 ∨ 14 ≤ (x0.toNat + 5 + 5 + 5) % 4294967296
+hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc : 14 ≤ x0.toNat % 4294967296
+⊢ x0.toNat % 4294967296 % 18446744073709551616 =
+    if decide (14 ≤ x0.toNat) = true then x0.toNat
+    else
+      if decide (14 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+      else
+        if decide (14 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+          ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+        else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+614143 note general: [x0] x0.toNat % 4294967296 % 18446744073709551616 =
+  if decide (14 ≤ x0.toNat) = true then x0.toNat
+  else
+    if decide (14 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+    else
+      if decide (14 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+        ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+      else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+614188 note time splitGoal 52 ms
+614189 note time leaf 87 ms
+614190 note time finish 770 ms
+614204 note tree leaves 4 bad [] fixed 1
+614204 note finish
+614372 note time condNorm 103 ms
+614378 note leaf: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+ht1 : True
+H :
+  13 ≤ x0.toNat ∨
+    13 ≤ (x0.toNat + 5) % 4294967296 ∨ 13 ≤ (x0.toNat + 5 + 5) % 4294967296 ∨ 13 ≤ (x0.toNat + 5 + 5 + 5) % 4294967296
+hle✝² hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc✝¹ : x0.toNat % 4294967296 < 13
+hpc✝ : (x0.toNat + 5) % 4294967296 < 13
+hpc : (x0.toNat + 10) % 4294967296 < 13
+⊢ (x0.toNat + 15) % 4294967296 % 18446744073709551616 =
+    if decide (13 ≤ x0.toNat) = true then x0.toNat
+    else
+      if decide (13 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+      else
+        if decide (13 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+          ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+        else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+614384 note general: [x0] (x0.toNat + 15) % 4294967296 % 18446744073709551616 =
+  if decide (13 ≤ x0.toNat) = true then x0.toNat
+  else
+    if decide (13 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+    else
+      if decide (13 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+        ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+      else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+614518 note time splitGoal 140 ms
+614518 note time leaf 281 ms
+614619 note time condNorm 71 ms
+614624 note leaf: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+ht1 : True
+H :
+  13 ≤ x0.toNat ∨
+    13 ≤ (x0.toNat + 5) % 4294967296 ∨ 13 ≤ (x0.toNat + 5 + 5) % 4294967296 ∨ 13 ≤ (x0.toNat + 5 + 5 + 5) % 4294967296
+hle✝² hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc✝¹ : x0.toNat % 4294967296 < 13
+hpc✝ : (x0.toNat + 5) % 4294967296 < 13
+hpc : 13 ≤ (x0.toNat + 10) % 4294967296
+⊢ (x0.toNat + 10) % 4294967296 % 18446744073709551616 =
+    if decide (13 ≤ x0.toNat) = true then x0.toNat
+    else
+      if decide (13 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+      else
+        if decide (13 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+          ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+        else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+614631 note general: [x0] (x0.toNat + 10) % 4294967296 % 18446744073709551616 =
+  if decide (13 ≤ x0.toNat) = true then x0.toNat
+  else
+    if decide (13 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+    else
+      if decide (13 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+        ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+      else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+614729 note time splitGoal 105 ms
+614729 note time leaf 210 ms
+614793 note time condNorm 42 ms
+614798 note leaf: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+ht1 : True
+H :
+  13 ≤ x0.toNat ∨
+    13 ≤ (x0.toNat + 5) % 4294967296 ∨ 13 ≤ (x0.toNat + 5 + 5) % 4294967296 ∨ 13 ≤ (x0.toNat + 5 + 5 + 5) % 4294967296
+hle✝² hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc✝ : x0.toNat % 4294967296 < 13
+hpc : 13 ≤ (x0.toNat + 5) % 4294967296
+⊢ (x0.toNat + 5) % 4294967296 % 18446744073709551616 =
+    if decide (13 ≤ x0.toNat) = true then x0.toNat
+    else
+      if decide (13 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+      else
+        if decide (13 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+          ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+        else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+614804 note general: [x0] (x0.toNat + 5) % 4294967296 % 18446744073709551616 =
+  if decide (13 ≤ x0.toNat) = true then x0.toNat
+  else
+    if decide (13 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+    else
+      if decide (13 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+        ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+      else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+614877 note time splitGoal 79 ms
+614878 note time leaf 148 ms
+614913 note leaf: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+ht1 : True
+H :
+  13 ≤ x0.toNat ∨
+    13 ≤ (x0.toNat + 5) % 4294967296 ∨ 13 ≤ (x0.toNat + 5 + 5) % 4294967296 ∨ 13 ≤ (x0.toNat + 5 + 5 + 5) % 4294967296
+hle✝² hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc : 13 ≤ x0.toNat % 4294967296
+⊢ x0.toNat % 4294967296 % 18446744073709551616 =
+    if decide (13 ≤ x0.toNat) = true then x0.toNat
+    else
+      if decide (13 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+      else
+        if decide (13 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+          ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+        else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+614920 note general: [x0] x0.toNat % 4294967296 % 18446744073709551616 =
+  if decide (13 ≤ x0.toNat) = true then x0.toNat
+  else
+    if decide (13 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+    else
+      if decide (13 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+        ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+      else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+614965 note time splitGoal 52 ms
+614965 note time leaf 86 ms
+614966 note time finish 762 ms
+614982 note tree leaves 4 bad [] fixed 1
+614982 note finish
+615150 note time condNorm 104 ms
+615155 note leaf: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+ht1 : True
+H :
+  12 ≤ x0.toNat ∨
+    12 ≤ (x0.toNat + 5) % 4294967296 ∨ 12 ≤ (x0.toNat + 5 + 5) % 4294967296 ∨ 12 ≤ (x0.toNat + 5 + 5 + 5) % 4294967296
+hle✝³ hle✝² hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc✝¹ : x0.toNat % 4294967296 < 12
+hpc✝ : (x0.toNat + 5) % 4294967296 < 12
+hpc : (x0.toNat + 10) % 4294967296 < 12
+⊢ (x0.toNat + 15) % 4294967296 % 18446744073709551616 =
+    if decide (12 ≤ x0.toNat) = true then x0.toNat
+    else
+      if decide (12 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+      else
+        if decide (12 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+          ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+        else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+615162 note general: [x0] (x0.toNat + 15) % 4294967296 % 18446744073709551616 =
+  if decide (12 ≤ x0.toNat) = true then x0.toNat
+  else
+    if decide (12 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+    else
+      if decide (12 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+        ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+      else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+615297 note time splitGoal 142 ms
+615298 note time leaf 283 ms
+615400 note time condNorm 71 ms
+615406 note leaf: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+ht1 : True
+H :
+  12 ≤ x0.toNat ∨
+    12 ≤ (x0.toNat + 5) % 4294967296 ∨ 12 ≤ (x0.toNat + 5 + 5) % 4294967296 ∨ 12 ≤ (x0.toNat + 5 + 5 + 5) % 4294967296
+hle✝³ hle✝² hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc✝¹ : x0.toNat % 4294967296 < 12
+hpc✝ : (x0.toNat + 5) % 4294967296 < 12
+hpc : 12 ≤ (x0.toNat + 10) % 4294967296
+⊢ (x0.toNat + 10) % 4294967296 % 18446744073709551616 =
+    if decide (12 ≤ x0.toNat) = true then x0.toNat
+    else
+      if decide (12 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+      else
+        if decide (12 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+          ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+        else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+615412 note general: [x0] (x0.toNat + 10) % 4294967296 % 18446744073709551616 =
+  if decide (12 ≤ x0.toNat) = true then x0.toNat
+  else
+    if decide (12 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+    else
+      if decide (12 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+        ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+      else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+615511 note time splitGoal 105 ms
+615511 note time leaf 212 ms
+615575 note time condNorm 41 ms
+615581 note leaf: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+ht1 : True
+H :
+  12 ≤ x0.toNat ∨
+    12 ≤ (x0.toNat + 5) % 4294967296 ∨ 12 ≤ (x0.toNat + 5 + 5) % 4294967296 ∨ 12 ≤ (x0.toNat + 5 + 5 + 5) % 4294967296
+hle✝³ hle✝² hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc✝ : x0.toNat % 4294967296 < 12
+hpc : 12 ≤ (x0.toNat + 5) % 4294967296
+⊢ (x0.toNat + 5) % 4294967296 % 18446744073709551616 =
+    if decide (12 ≤ x0.toNat) = true then x0.toNat
+    else
+      if decide (12 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+      else
+        if decide (12 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+          ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+        else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+615587 note general: [x0] (x0.toNat + 5) % 4294967296 % 18446744073709551616 =
+  if decide (12 ≤ x0.toNat) = true then x0.toNat
+  else
+    if decide (12 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+    else
+      if decide (12 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+        ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+      else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+615659 note time splitGoal 78 ms
+615660 note time leaf 148 ms
+615695 note leaf: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+ht1 : True
+H :
+  12 ≤ x0.toNat ∨
+    12 ≤ (x0.toNat + 5) % 4294967296 ∨ 12 ≤ (x0.toNat + 5 + 5) % 4294967296 ∨ 12 ≤ (x0.toNat + 5 + 5 + 5) % 4294967296
+hle✝³ hle✝² hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc : 12 ≤ x0.toNat % 4294967296
+⊢ x0.toNat % 4294967296 % 18446744073709551616 =
+    if decide (12 ≤ x0.toNat) = true then x0.toNat
+    else
+      if decide (12 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+      else
+        if decide (12 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+          ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+        else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+615701 note general: [x0] x0.toNat % 4294967296 % 18446744073709551616 =
+  if decide (12 ≤ x0.toNat) = true then x0.toNat
+  else
+    if decide (12 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+    else
+      if decide (12 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+        ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+      else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+615747 note time splitGoal 52 ms
+615747 note time leaf 86 ms
+615748 note time finish 766 ms
+615765 note tree leaves 4 bad [] fixed 1
+615765 note finish
+615932 note time condNorm 103 ms
+615938 note leaf: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+ht1 : True
+H :
+  11 ≤ x0.toNat ∨
+    11 ≤ (x0.toNat + 5) % 4294967296 ∨ 11 ≤ (x0.toNat + 5 + 5) % 4294967296 ∨ 11 ≤ (x0.toNat + 5 + 5 + 5) % 4294967296
+hle✝⁴ hle✝³ hle✝² hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc✝¹ : x0.toNat % 4294967296 < 11
+hpc✝ : (x0.toNat + 5) % 4294967296 < 11
+hpc : (x0.toNat + 10) % 4294967296 < 11
+⊢ (x0.toNat + 15) % 4294967296 % 18446744073709551616 =
+    if decide (11 ≤ x0.toNat) = true then x0.toNat
+    else
+      if decide (11 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+      else
+        if decide (11 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+          ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+        else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+615944 note general: [x0] (x0.toNat + 15) % 4294967296 % 18446744073709551616 =
+  if decide (11 ≤ x0.toNat) = true then x0.toNat
+  else
+    if decide (11 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+    else
+      if decide (11 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+        ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+      else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+616079 note time splitGoal 141 ms
+616080 note time leaf 283 ms
+616183 note time condNorm 73 ms
+616189 note leaf: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+ht1 : True
+H :
+  11 ≤ x0.toNat ∨
+    11 ≤ (x0.toNat + 5) % 4294967296 ∨ 11 ≤ (x0.toNat + 5 + 5) % 4294967296 ∨ 11 ≤ (x0.toNat + 5 + 5 + 5) % 4294967296
+hle✝⁴ hle✝³ hle✝² hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc✝¹ : x0.toNat % 4294967296 < 11
+hpc✝ : (x0.toNat + 5) % 4294967296 < 11
+hpc : 11 ≤ (x0.toNat + 10) % 4294967296
+⊢ (x0.toNat + 10) % 4294967296 % 18446744073709551616 =
+    if decide (11 ≤ x0.toNat) = true then x0.toNat
+    else
+      if decide (11 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+      else
+        if decide (11 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+          ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+        else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+616195 note general: [x0] (x0.toNat + 10) % 4294967296 % 18446744073709551616 =
+  if decide (11 ≤ x0.toNat) = true then x0.toNat
+  else
+    if decide (11 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+    else
+      if decide (11 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+        ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+      else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+616295 note time splitGoal 106 ms
+616295 note time leaf 214 ms
+616360 note time condNorm 42 ms
+616366 note leaf: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+ht1 : True
+H :
+  11 ≤ x0.toNat ∨
+    11 ≤ (x0.toNat + 5) % 4294967296 ∨ 11 ≤ (x0.toNat + 5 + 5) % 4294967296 ∨ 11 ≤ (x0.toNat + 5 + 5 + 5) % 4294967296
+hle✝⁴ hle✝³ hle✝² hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc✝ : x0.toNat % 4294967296 < 11
+hpc : 11 ≤ (x0.toNat + 5) % 4294967296
+⊢ (x0.toNat + 5) % 4294967296 % 18446744073709551616 =
+    if decide (11 ≤ x0.toNat) = true then x0.toNat
+    else
+      if decide (11 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+      else
+        if decide (11 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+          ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+        else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+616372 note general: [x0] (x0.toNat + 5) % 4294967296 % 18446744073709551616 =
+  if decide (11 ≤ x0.toNat) = true then x0.toNat
+  else
+    if decide (11 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+    else
+      if decide (11 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+        ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+      else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+616445 note time splitGoal 79 ms
+616445 note time leaf 149 ms
+616480 note leaf: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+ht1 : True
+H :
+  11 ≤ x0.toNat ∨
+    11 ≤ (x0.toNat + 5) % 4294967296 ∨ 11 ≤ (x0.toNat + 5 + 5) % 4294967296 ∨ 11 ≤ (x0.toNat + 5 + 5 + 5) % 4294967296
+hle✝⁴ hle✝³ hle✝² hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc : 11 ≤ x0.toNat % 4294967296
+⊢ x0.toNat % 4294967296 % 18446744073709551616 =
+    if decide (11 ≤ x0.toNat) = true then x0.toNat
+    else
+      if decide (11 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+      else
+        if decide (11 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+          ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+        else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+616487 note general: [x0] x0.toNat % 4294967296 % 18446744073709551616 =
+  if decide (11 ≤ x0.toNat) = true then x0.toNat
+  else
+    if decide (11 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+    else
+      if decide (11 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+        ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+      else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+616532 note time splitGoal 52 ms
+616532 note time leaf 86 ms
+616533 note time finish 768 ms
+616550 note tree leaves 3 bad [] fixed 1
+616550 note finish
+616664 note time condNorm 63 ms
+616669 note leaf: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+ht1 : True
+H :
+  10 ≤ x0.toNat ∨
+    10 ≤ (x0.toNat + 5) % 4294967296 ∨ 10 ≤ (x0.toNat + 5 + 5) % 4294967296 ∨ 10 ≤ (x0.toNat + 5 + 5 + 5) % 4294967296
+hle✝⁵ hle✝⁴ hle✝³ hle✝² hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc✝ : x0.toNat % 4294967296 < 10
+hpc : (x0.toNat + 5) % 4294967296 < 10
+⊢ (x0.toNat + 10) % 4294967296 % 18446744073709551616 =
+    if decide (10 ≤ x0.toNat) = true then x0.toNat
+    else
+      if decide (10 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+      else
+        if decide (10 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+          ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+        else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+616676 note general: [x0] (x0.toNat + 10) % 4294967296 % 18446744073709551616 =
+  if decide (10 ≤ x0.toNat) = true then x0.toNat
+  else
+    if decide (10 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+    else
+      if decide (10 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+        ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+      else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+616759 note time splitGoal 90 ms
+616760 note time leaf 183 ms
+616828 note leaf: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+ht1 : True
+H :
+  10 ≤ x0.toNat ∨
+    10 ≤ (x0.toNat + 5) % 4294967296 ∨ 10 ≤ (x0.toNat + 5 + 5) % 4294967296 ∨ 10 ≤ (x0.toNat + 5 + 5 + 5) % 4294967296
+hle✝⁵ hle✝⁴ hle✝³ hle✝² hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc✝ : x0.toNat % 4294967296 < 10
+hpc : 10 ≤ (x0.toNat + 5) % 4294967296
+⊢ (x0.toNat + 5) % 4294967296 % 18446744073709551616 =
+    if decide (10 ≤ x0.toNat) = true then x0.toNat
+    else
+      if decide (10 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+      else
+        if decide (10 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+          ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+        else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+616834 note general: [x0] (x0.toNat + 5) % 4294967296 % 18446744073709551616 =
+  if decide (10 ≤ x0.toNat) = true then x0.toNat
+  else
+    if decide (10 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+    else
+      if decide (10 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+        ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+      else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+616897 note time splitGoal 69 ms
+616898 note time leaf 138 ms
+616937 note leaf: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+ht1 : True
+H :
+  10 ≤ x0.toNat ∨
+    10 ≤ (x0.toNat + 5) % 4294967296 ∨ 10 ≤ (x0.toNat + 5 + 5) % 4294967296 ∨ 10 ≤ (x0.toNat + 5 + 5 + 5) % 4294967296
+hle✝⁵ hle✝⁴ hle✝³ hle✝² hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc : 10 ≤ x0.toNat % 4294967296
+⊢ x0.toNat % 4294967296 % 18446744073709551616 =
+    if decide (10 ≤ x0.toNat) = true then x0.toNat
+    else
+      if decide (10 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+      else
+        if decide (10 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+          ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+        else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+616944 note general: [x0] x0.toNat % 4294967296 % 18446744073709551616 =
+  if decide (10 ≤ x0.toNat) = true then x0.toNat
+  else
+    if decide (10 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+    else
+      if decide (10 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+        ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+      else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+616988 note time splitGoal 51 ms
+616988 note time leaf 90 ms
+616989 note time finish 439 ms
+617007 note tree leaves 3 bad [] fixed 1
+617007 note finish
+617123 note time condNorm 65 ms
+617128 note leaf: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+ht1 : True
+H :
+  9 ≤ x0.toNat ∨
+    9 ≤ (x0.toNat + 5) % 4294967296 ∨ 9 ≤ (x0.toNat + 5 + 5) % 4294967296 ∨ 9 ≤ (x0.toNat + 5 + 5 + 5) % 4294967296
+hle✝⁶ hle✝⁵ hle✝⁴ hle✝³ hle✝² hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc✝ : x0.toNat % 4294967296 < 9
+hpc : (x0.toNat + 5) % 4294967296 < 9
+⊢ (x0.toNat + 10) % 4294967296 % 18446744073709551616 =
+    if decide (9 ≤ x0.toNat) = true then x0.toNat
+    else
+      if decide (9 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+      else
+        if decide (9 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+          ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+        else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+617134 note general: [x0] (x0.toNat + 10) % 4294967296 % 18446744073709551616 =
+  if decide (9 ≤ x0.toNat) = true then x0.toNat
+  else
+    if decide (9 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+    else
+      if decide (9 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+        ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+      else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+617219 note time splitGoal 91 ms
+617219 note time leaf 184 ms
+617285 note time condNorm 42 ms
+617290 note leaf: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+ht1 : True
+H :
+  9 ≤ x0.toNat ∨
+    9 ≤ (x0.toNat + 5) % 4294967296 ∨ 9 ≤ (x0.toNat + 5 + 5) % 4294967296 ∨ 9 ≤ (x0.toNat + 5 + 5 + 5) % 4294967296
+hle✝⁶ hle✝⁵ hle✝⁴ hle✝³ hle✝² hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc✝ : x0.toNat % 4294967296 < 9
+hpc : 9 ≤ (x0.toNat + 5) % 4294967296
+⊢ (x0.toNat + 5) % 4294967296 % 18446744073709551616 =
+    if decide (9 ≤ x0.toNat) = true then x0.toNat
+    else
+      if decide (9 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+      else
+        if decide (9 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+          ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+        else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+617297 note general: [x0] (x0.toNat + 5) % 4294967296 % 18446744073709551616 =
+  if decide (9 ≤ x0.toNat) = true then x0.toNat
+  else
+    if decide (9 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+    else
+      if decide (9 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+        ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+      else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+617360 note time splitGoal 70 ms
+617361 note time leaf 141 ms
+617397 note leaf: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+ht1 : True
+H :
+  9 ≤ x0.toNat ∨
+    9 ≤ (x0.toNat + 5) % 4294967296 ∨ 9 ≤ (x0.toNat + 5 + 5) % 4294967296 ∨ 9 ≤ (x0.toNat + 5 + 5 + 5) % 4294967296
+hle✝⁶ hle✝⁵ hle✝⁴ hle✝³ hle✝² hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc : 9 ≤ x0.toNat % 4294967296
+⊢ x0.toNat % 4294967296 % 18446744073709551616 =
+    if decide (9 ≤ x0.toNat) = true then x0.toNat
+    else
+      if decide (9 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+      else
+        if decide (9 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+          ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+        else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+617403 note general: [x0] x0.toNat % 4294967296 % 18446744073709551616 =
+  if decide (9 ≤ x0.toNat) = true then x0.toNat
+  else
+    if decide (9 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+    else
+      if decide (9 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+        ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+      else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+617448 note time splitGoal 51 ms
+617448 note time leaf 86 ms
+617449 note time finish 442 ms
+617468 note tree leaves 3 bad [] fixed 1
+617468 note finish
+617583 note time condNorm 64 ms
+617588 note leaf: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+ht1 : True
+H :
+  8 ≤ x0.toNat ∨
+    8 ≤ (x0.toNat + 5) % 4294967296 ∨ 8 ≤ (x0.toNat + 5 + 5) % 4294967296 ∨ 8 ≤ (x0.toNat + 5 + 5 + 5) % 4294967296
+hle✝⁷ hle✝⁶ hle✝⁵ hle✝⁴ hle✝³ hle✝² hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc✝ : x0.toNat % 4294967296 < 8
+hpc : (x0.toNat + 5) % 4294967296 < 8
+⊢ (x0.toNat + 10) % 4294967296 % 18446744073709551616 =
+    if decide (8 ≤ x0.toNat) = true then x0.toNat
+    else
+      if decide (8 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+      else
+        if decide (8 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+          ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+        else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+617595 note general: [x0] (x0.toNat + 10) % 4294967296 % 18446744073709551616 =
+  if decide (8 ≤ x0.toNat) = true then x0.toNat
+  else
+    if decide (8 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+    else
+      if decide (8 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+        ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+      else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+617678 note time splitGoal 90 ms
+617679 note time leaf 184 ms
+617743 note time condNorm 41 ms
+617749 note leaf: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+ht1 : True
+H :
+  8 ≤ x0.toNat ∨
+    8 ≤ (x0.toNat + 5) % 4294967296 ∨ 8 ≤ (x0.toNat + 5 + 5) % 4294967296 ∨ 8 ≤ (x0.toNat + 5 + 5 + 5) % 4294967296
+hle✝⁷ hle✝⁶ hle✝⁵ hle✝⁴ hle✝³ hle✝² hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc✝ : x0.toNat % 4294967296 < 8
+hpc : 8 ≤ (x0.toNat + 5) % 4294967296
+⊢ (x0.toNat + 5) % 4294967296 % 18446744073709551616 =
+    if decide (8 ≤ x0.toNat) = true then x0.toNat
+    else
+      if decide (8 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+      else
+        if decide (8 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+          ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+        else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+617755 note general: [x0] (x0.toNat + 5) % 4294967296 % 18446744073709551616 =
+  if decide (8 ≤ x0.toNat) = true then x0.toNat
+  else
+    if decide (8 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+    else
+      if decide (8 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+        ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+      else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+617817 note time splitGoal 68 ms
+617817 note time leaf 138 ms
+617852 note leaf: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+ht1 : True
+H :
+  8 ≤ x0.toNat ∨
+    8 ≤ (x0.toNat + 5) % 4294967296 ∨ 8 ≤ (x0.toNat + 5 + 5) % 4294967296 ∨ 8 ≤ (x0.toNat + 5 + 5 + 5) % 4294967296
+hle✝⁷ hle✝⁶ hle✝⁵ hle✝⁴ hle✝³ hle✝² hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc : 8 ≤ x0.toNat % 4294967296
+⊢ x0.toNat % 4294967296 % 18446744073709551616 =
+    if decide (8 ≤ x0.toNat) = true then x0.toNat
+    else
+      if decide (8 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+      else
+        if decide (8 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+          ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+        else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+617859 note general: [x0] x0.toNat % 4294967296 % 18446744073709551616 =
+  if decide (8 ≤ x0.toNat) = true then x0.toNat
+  else
+    if decide (8 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+    else
+      if decide (8 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+        ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+      else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+617903 note time splitGoal 51 ms
+617903 note time leaf 85 ms
+617904 note time finish 436 ms
+617924 note tree leaves 3 bad [] fixed 1
+617924 note finish
+618041 note time condNorm 65 ms
+618046 note leaf: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+ht1 : True
+H :
+  7 ≤ x0.toNat ∨
+    7 ≤ (x0.toNat + 5) % 4294967296 ∨ 7 ≤ (x0.toNat + 5 + 5) % 4294967296 ∨ 7 ≤ (x0.toNat + 5 + 5 + 5) % 4294967296
+hle✝⁸ hle✝⁷ hle✝⁶ hle✝⁵ hle✝⁴ hle✝³ hle✝² hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc✝ : x0.toNat % 4294967296 < 7
+hpc : (x0.toNat + 5) % 4294967296 < 7
+⊢ (x0.toNat + 10) % 4294967296 % 18446744073709551616 =
+    if decide (7 ≤ x0.toNat) = true then x0.toNat
+    else
+      if decide (7 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+      else
+        if decide (7 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+          ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+        else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+618052 note general: [x0] (x0.toNat + 10) % 4294967296 % 18446744073709551616 =
+  if decide (7 ≤ x0.toNat) = true then x0.toNat
+  else
+    if decide (7 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+    else
+      if decide (7 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+        ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+      else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+618136 note time splitGoal 90 ms
+618136 note time leaf 183 ms
+618200 note time condNorm 41 ms
+618205 note leaf: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+ht1 : True
+H :
+  7 ≤ x0.toNat ∨
+    7 ≤ (x0.toNat + 5) % 4294967296 ∨ 7 ≤ (x0.toNat + 5 + 5) % 4294967296 ∨ 7 ≤ (x0.toNat + 5 + 5 + 5) % 4294967296
+hle✝⁸ hle✝⁷ hle✝⁶ hle✝⁵ hle✝⁴ hle✝³ hle✝² hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc✝ : x0.toNat % 4294967296 < 7
+hpc : 7 ≤ (x0.toNat + 5) % 4294967296
+⊢ (x0.toNat + 5) % 4294967296 % 18446744073709551616 =
+    if decide (7 ≤ x0.toNat) = true then x0.toNat
+    else
+      if decide (7 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+      else
+        if decide (7 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+          ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+        else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+618211 note general: [x0] (x0.toNat + 5) % 4294967296 % 18446744073709551616 =
+  if decide (7 ≤ x0.toNat) = true then x0.toNat
+  else
+    if decide (7 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+    else
+      if decide (7 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+        ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+      else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+618273 note time splitGoal 68 ms
+618274 note time leaf 137 ms
+618310 note leaf: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+ht1 : True
+H :
+  7 ≤ x0.toNat ∨
+    7 ≤ (x0.toNat + 5) % 4294967296 ∨ 7 ≤ (x0.toNat + 5 + 5) % 4294967296 ∨ 7 ≤ (x0.toNat + 5 + 5 + 5) % 4294967296
+hle✝⁸ hle✝⁷ hle✝⁶ hle✝⁵ hle✝⁴ hle✝³ hle✝² hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc : 7 ≤ x0.toNat % 4294967296
+⊢ x0.toNat % 4294967296 % 18446744073709551616 =
+    if decide (7 ≤ x0.toNat) = true then x0.toNat
+    else
+      if decide (7 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+      else
+        if decide (7 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+          ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+        else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+618317 note general: [x0] x0.toNat % 4294967296 % 18446744073709551616 =
+  if decide (7 ≤ x0.toNat) = true then x0.toNat
+  else
+    if decide (7 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+    else
+      if decide (7 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+        ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+      else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+618362 note time splitGoal 52 ms
+618362 note time leaf 88 ms
+618363 note time finish 439 ms
+618384 note tree leaves 3 bad [] fixed 1
+618384 note finish
+618501 note time condNorm 65 ms
+618506 note leaf: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+ht1 : True
+H :
+  6 ≤ x0.toNat ∨
+    6 ≤ (x0.toNat + 5) % 4294967296 ∨ 6 ≤ (x0.toNat + 5 + 5) % 4294967296 ∨ 6 ≤ (x0.toNat + 5 + 5 + 5) % 4294967296
+hle✝⁹ hle✝⁸ hle✝⁷ hle✝⁶ hle✝⁵ hle✝⁴ hle✝³ hle✝² hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc✝ : x0.toNat % 4294967296 < 6
+hpc : (x0.toNat + 5) % 4294967296 < 6
+⊢ (x0.toNat + 10) % 4294967296 % 18446744073709551616 =
+    if decide (6 ≤ x0.toNat) = true then x0.toNat
+    else
+      if decide (6 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+      else
+        if decide (6 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+          ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+        else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+618512 note general: [x0] (x0.toNat + 10) % 4294967296 % 18446744073709551616 =
+  if decide (6 ≤ x0.toNat) = true then x0.toNat
+  else
+    if decide (6 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+    else
+      if decide (6 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+        ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+      else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+618596 note time splitGoal 90 ms
+618596 note time leaf 184 ms
+618660 note time condNorm 41 ms
+618665 note leaf: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+ht1 : True
+H :
+  6 ≤ x0.toNat ∨
+    6 ≤ (x0.toNat + 5) % 4294967296 ∨ 6 ≤ (x0.toNat + 5 + 5) % 4294967296 ∨ 6 ≤ (x0.toNat + 5 + 5 + 5) % 4294967296
+hle✝⁹ hle✝⁸ hle✝⁷ hle✝⁶ hle✝⁵ hle✝⁴ hle✝³ hle✝² hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc✝ : x0.toNat % 4294967296 < 6
+hpc : 6 ≤ (x0.toNat + 5) % 4294967296
+⊢ (x0.toNat + 5) % 4294967296 % 18446744073709551616 =
+    if decide (6 ≤ x0.toNat) = true then x0.toNat
+    else
+      if decide (6 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+      else
+        if decide (6 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+          ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+        else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+618672 note general: [x0] (x0.toNat + 5) % 4294967296 % 18446744073709551616 =
+  if decide (6 ≤ x0.toNat) = true then x0.toNat
+  else
+    if decide (6 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+    else
+      if decide (6 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+        ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+      else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+618734 note time splitGoal 69 ms
+618734 note time leaf 137 ms
+618770 note leaf: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+ht1 : True
+H :
+  6 ≤ x0.toNat ∨
+    6 ≤ (x0.toNat + 5) % 4294967296 ∨ 6 ≤ (x0.toNat + 5 + 5) % 4294967296 ∨ 6 ≤ (x0.toNat + 5 + 5 + 5) % 4294967296
+hle✝⁹ hle✝⁸ hle✝⁷ hle✝⁶ hle✝⁵ hle✝⁴ hle✝³ hle✝² hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc : 6 ≤ x0.toNat % 4294967296
+⊢ x0.toNat % 4294967296 % 18446744073709551616 =
+    if decide (6 ≤ x0.toNat) = true then x0.toNat
+    else
+      if decide (6 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+      else
+        if decide (6 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+          ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+        else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+618776 note general: [x0] x0.toNat % 4294967296 % 18446744073709551616 =
+  if decide (6 ≤ x0.toNat) = true then x0.toNat
+  else
+    if decide (6 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+    else
+      if decide (6 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+        ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+      else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+618821 note time splitGoal 51 ms
+618821 note time leaf 86 ms
+618822 note time finish 438 ms
+618843 note tree leaves 2 bad [] fixed 1
+618843 note finish
+618924 note leaf: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+ht1 : True
+H :
+  5 ≤ x0.toNat ∨
+    5 ≤ (x0.toNat + 5) % 4294967296 ∨ 5 ≤ (x0.toNat + 5 + 5) % 4294967296 ∨ 5 ≤ (x0.toNat + 5 + 5 + 5) % 4294967296
+hle✝¹⁰ hle✝⁹ hle✝⁸ hle✝⁷ hle✝⁶ hle✝⁵ hle✝⁴ hle✝³ hle✝² hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc : x0.toNat % 4294967296 < 5
+⊢ (x0.toNat + 5) % 4294967296 % 18446744073709551616 =
+    if decide (5 ≤ x0.toNat) = true then x0.toNat
+    else
+      if decide (5 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+      else
+        if decide (5 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+          ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+        else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+618931 note general: [x0] (x0.toNat + 5) % 4294967296 % 18446744073709551616 =
+  if decide (5 ≤ x0.toNat) = true then x0.toNat
+  else
+    if decide (5 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+    else
+      if decide (5 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+        ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+      else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+618982 note time splitGoal 58 ms
+618983 note time leaf 117 ms
+619019 note leaf: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+ht1 : True
+H :
+  5 ≤ x0.toNat ∨
+    5 ≤ (x0.toNat + 5) % 4294967296 ∨ 5 ≤ (x0.toNat + 5 + 5) % 4294967296 ∨ 5 ≤ (x0.toNat + 5 + 5 + 5) % 4294967296
+hle✝¹⁰ hle✝⁹ hle✝⁸ hle✝⁷ hle✝⁶ hle✝⁵ hle✝⁴ hle✝³ hle✝² hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc : 5 ≤ x0.toNat % 4294967296
+⊢ x0.toNat % 4294967296 % 18446744073709551616 =
+    if decide (5 ≤ x0.toNat) = true then x0.toNat
+    else
+      if decide (5 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+      else
+        if decide (5 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+          ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+        else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+619025 note general: [x0] x0.toNat % 4294967296 % 18446744073709551616 =
+  if decide (5 ≤ x0.toNat) = true then x0.toNat
+  else
+    if decide (5 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+    else
+      if decide (5 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+        ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+      else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+619070 note time splitGoal 51 ms
+619070 note time leaf 87 ms
+619070 note time finish 227 ms
+619093 note tree leaves 2 bad [] fixed 1
+619093 note finish
+619175 note leaf: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+ht1 : True
+H :
+  4 ≤ x0.toNat ∨
+    4 ≤ (x0.toNat + 5) % 4294967296 ∨ 4 ≤ (x0.toNat + 5 + 5) % 4294967296 ∨ 4 ≤ (x0.toNat + 5 + 5 + 5) % 4294967296
+hle✝¹¹ hle✝¹⁰ hle✝⁹ hle✝⁸ hle✝⁷ hle✝⁶ hle✝⁵ hle✝⁴ hle✝³ hle✝² hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc : x0.toNat % 4294967296 < 4
+⊢ (x0.toNat + 5) % 4294967296 % 18446744073709551616 =
+    if decide (4 ≤ x0.toNat) = true then x0.toNat
+    else
+      if decide (4 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+      else
+        if decide (4 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+          ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+        else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+619181 note general: [x0] (x0.toNat + 5) % 4294967296 % 18446744073709551616 =
+  if decide (4 ≤ x0.toNat) = true then x0.toNat
+  else
+    if decide (4 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+    else
+      if decide (4 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+        ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+      else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+619229 note time splitGoal 54 ms
+619230 note time leaf 114 ms
+619266 note leaf: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+ht1 : True
+H :
+  4 ≤ x0.toNat ∨
+    4 ≤ (x0.toNat + 5) % 4294967296 ∨ 4 ≤ (x0.toNat + 5 + 5) % 4294967296 ∨ 4 ≤ (x0.toNat + 5 + 5 + 5) % 4294967296
+hle✝¹¹ hle✝¹⁰ hle✝⁹ hle✝⁸ hle✝⁷ hle✝⁶ hle✝⁵ hle✝⁴ hle✝³ hle✝² hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc : 4 ≤ x0.toNat % 4294967296
+⊢ x0.toNat % 4294967296 % 18446744073709551616 =
+    if decide (4 ≤ x0.toNat) = true then x0.toNat
+    else
+      if decide (4 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+      else
+        if decide (4 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+          ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+        else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+619272 note general: [x0] x0.toNat % 4294967296 % 18446744073709551616 =
+  if decide (4 ≤ x0.toNat) = true then x0.toNat
+  else
+    if decide (4 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+    else
+      if decide (4 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+        ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+      else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+619318 note time splitGoal 51 ms
+619318 note time leaf 88 ms
+619318 note time finish 225 ms
+619342 note tree leaves 2 bad [] fixed 1
+619342 note finish
+619425 note leaf: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+ht1 : True
+H :
+  3 ≤ x0.toNat ∨
+    3 ≤ (x0.toNat + 5) % 4294967296 ∨ 3 ≤ (x0.toNat + 5 + 5) % 4294967296 ∨ 3 ≤ (x0.toNat + 5 + 5 + 5) % 4294967296
+hle✝¹² hle✝¹¹ hle✝¹⁰ hle✝⁹ hle✝⁸ hle✝⁷ hle✝⁶ hle✝⁵ hle✝⁴ hle✝³ hle✝² hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc : x0.toNat % 4294967296 < 3
+⊢ (x0.toNat + 5) % 4294967296 % 18446744073709551616 =
+    if decide (3 ≤ x0.toNat) = true then x0.toNat
+    else
+      if decide (3 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+      else
+        if decide (3 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+          ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+        else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+619431 note general: [x0] (x0.toNat + 5) % 4294967296 % 18446744073709551616 =
+  if decide (3 ≤ x0.toNat) = true then x0.toNat
+  else
+    if decide (3 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+    else
+      if decide (3 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+        ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+      else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+619479 note time splitGoal 54 ms
+619479 note time leaf 114 ms
+619515 note leaf: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+ht1 : True
+H :
+  3 ≤ x0.toNat ∨
+    3 ≤ (x0.toNat + 5) % 4294967296 ∨ 3 ≤ (x0.toNat + 5 + 5) % 4294967296 ∨ 3 ≤ (x0.toNat + 5 + 5 + 5) % 4294967296
+hle✝¹² hle✝¹¹ hle✝¹⁰ hle✝⁹ hle✝⁸ hle✝⁷ hle✝⁶ hle✝⁵ hle✝⁴ hle✝³ hle✝² hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc : 3 ≤ x0.toNat % 4294967296
+⊢ x0.toNat % 4294967296 % 18446744073709551616 =
+    if decide (3 ≤ x0.toNat) = true then x0.toNat
+    else
+      if decide (3 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+      else
+        if decide (3 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+          ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+        else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+619522 note general: [x0] x0.toNat % 4294967296 % 18446744073709551616 =
+  if decide (3 ≤ x0.toNat) = true then x0.toNat
+  else
+    if decide (3 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+    else
+      if decide (3 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+        ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+      else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+619566 note time splitGoal 51 ms
+619566 note time leaf 87 ms
+619567 note time finish 225 ms
+619591 note tree leaves 2 bad [] fixed 1
+619591 note finish
+619672 note leaf: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+ht1 : True
+H :
+  2 ≤ x0.toNat ∨
+    2 ≤ (x0.toNat + 5) % 4294967296 ∨ 2 ≤ (x0.toNat + 5 + 5) % 4294967296 ∨ 2 ≤ (x0.toNat + 5 + 5 + 5) % 4294967296
+hle✝¹³ hle✝¹² hle✝¹¹ hle✝¹⁰ hle✝⁹ hle✝⁸ hle✝⁷ hle✝⁶ hle✝⁵ hle✝⁴ hle✝³ hle✝² hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc : x0.toNat % 4294967296 < 2
+⊢ (x0.toNat + 5) % 4294967296 % 18446744073709551616 =
+    if decide (2 ≤ x0.toNat) = true then x0.toNat
+    else
+      if decide (2 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+      else
+        if decide (2 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+          ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+        else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+619679 note general: [x0] (x0.toNat + 5) % 4294967296 % 18446744073709551616 =
+  if decide (2 ≤ x0.toNat) = true then x0.toNat
+  else
+    if decide (2 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+    else
+      if decide (2 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+        ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+      else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+619727 note time splitGoal 55 ms
+619728 note time leaf 115 ms
+619764 note leaf: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+ht1 : True
+H :
+  2 ≤ x0.toNat ∨
+    2 ≤ (x0.toNat + 5) % 4294967296 ∨ 2 ≤ (x0.toNat + 5 + 5) % 4294967296 ∨ 2 ≤ (x0.toNat + 5 + 5 + 5) % 4294967296
+hle✝¹³ hle✝¹² hle✝¹¹ hle✝¹⁰ hle✝⁹ hle✝⁸ hle✝⁷ hle✝⁶ hle✝⁵ hle✝⁴ hle✝³ hle✝² hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc : 2 ≤ x0.toNat % 4294967296
+⊢ x0.toNat % 4294967296 % 18446744073709551616 =
+    if decide (2 ≤ x0.toNat) = true then x0.toNat
+    else
+      if decide (2 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+      else
+        if decide (2 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+          ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+        else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+619770 note general: [x0] x0.toNat % 4294967296 % 18446744073709551616 =
+  if decide (2 ≤ x0.toNat) = true then x0.toNat
+  else
+    if decide (2 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+    else
+      if decide (2 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+        ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+      else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+619816 note time splitGoal 52 ms
+619817 note time leaf 89 ms
+619817 note time finish 226 ms
+619843 note tree leaves 2 bad [] fixed 1
+619843 note finish
+619921 note leaf: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+ht1 : True
+H :
+  1 ≤ x0.toNat ∨
+    1 ≤ (x0.toNat + 5) % 4294967296 ∨ 1 ≤ (x0.toNat + 5 + 5) % 4294967296 ∨ 1 ≤ (x0.toNat + 5 + 5 + 5) % 4294967296
+hle✝¹⁴ hle✝¹³ hle✝¹² hle✝¹¹ hle✝¹⁰ hle✝⁹ hle✝⁸ hle✝⁷ hle✝⁶ hle✝⁵ hle✝⁴ hle✝³ hle✝² hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc : x0.toNat % 4294967296 = 0
+⊢ (x0.toNat + 5) % 4294967296 % 18446744073709551616 =
+    if decide (1 ≤ x0.toNat) = true then x0.toNat
+    else
+      if decide (1 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+      else
+        if decide (1 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+          ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+        else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+619928 note general: [x0] (x0.toNat + 5) % 4294967296 % 18446744073709551616 =
+  if decide (1 ≤ x0.toNat) = true then x0.toNat
+  else
+    if decide (1 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+    else
+      if decide (1 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+        ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+      else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+619976 note time splitGoal 55 ms
+619977 note time leaf 112 ms
+620030 note leaf: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+ht1 : True
+H :
+  1 ≤ x0.toNat ∨
+    1 ≤ (x0.toNat + 5) % 4294967296 ∨ 1 ≤ (x0.toNat + 5 + 5) % 4294967296 ∨ 1 ≤ (x0.toNat + 5 + 5 + 5) % 4294967296
+hle✝¹⁴ hle✝¹³ hle✝¹² hle✝¹¹ hle✝¹⁰ hle✝⁹ hle✝⁸ hle✝⁷ hle✝⁶ hle✝⁵ hle✝⁴ hle✝³ hle✝² hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc : ¬x0.toNat % 4294967296 = 0
+⊢ x0.toNat % 4294967296 % 18446744073709551616 =
+    if decide (1 ≤ x0.toNat) = true then x0.toNat
+    else
+      if decide (1 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+      else
+        if decide (1 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+          ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+        else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+620037 note general: [x0] x0.toNat % 4294967296 % 18446744073709551616 =
+  if decide (1 ≤ x0.toNat) = true then x0.toNat
+  else
+    if decide (1 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+    else
+      if decide (1 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+        ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+      else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+620124 note time splitGoal 94 ms
+620124 note time leaf 147 ms
+620124 note time finish 281 ms
+620144 note tree leaves 1 bad [] fixed 1
+620144 note finish
+620167 note leaf: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+ht1 H hle✝¹⁵ hle✝¹⁴ hle✝¹³ hle✝¹² hle✝¹¹ hle✝¹⁰ hle✝⁹ hle✝⁸ hle✝⁷ hle✝⁶ hle✝⁵ hle✝⁴ hle✝³ hle✝² hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+⊢ x0.toNat % 4294967296 % 18446744073709551616 =
+    if decide (0 ≤ x0.toNat) = true then x0.toNat
+    else
+      if decide (0 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+      else
+        if decide (0 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+          ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+        else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+620173 note general: [x0] x0.toNat % 4294967296 % 18446744073709551616 =
+  if decide (0 ≤ x0.toNat) = true then x0.toNat
+  else
+    if decide (0 ≤ (x0.toNat + 5) % 4294967296) = true then (x0.toNat + 5) % 4294967296
+    else
+      if decide (0 ≤ ((x0.toNat + 5) % 4294967296 + 5) % 4294967296) = true then
+        ((x0.toNat + 5) % 4294967296 + 5) % 4294967296
+      else (((x0.toNat + 5) % 4294967296 + 5) % 4294967296 + 5) % 4294967296
+620185 note time finish 41 ms
+620209 note tree leaves 42 bad [9] fixed 0
+620209 note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 42)
+620246 note tree leaves 42 bad [9] fixed 1
+620246 note finish
+620311 note time address 60 ms
+620487 note time hyps 135 ms
+620533 note time absurdT 221 ms
+620697 note time hyps 123 ms
+620697 note time simpHyps 123 ms
+620751 note time exfalso 51 ms
+620752 note time leaf 216 ms
+620913 note time hyps 121 ms
+620913 note time simpHyps 121 ms
+620965 note time exfalso 49 ms
+620965 note time leaf 211 ms
+621123 note time hyps 117 ms
+621123 note time simpHyps 117 ms
+621174 note time exfalso 48 ms
+621174 note time leaf 207 ms
+621331 note time hyps 116 ms
+621331 note time simpHyps 116 ms
+621381 note time exfalso 47 ms
+621381 note time leaf 204 ms
+621532 note time hyps 112 ms
+621532 note time simpHyps 112 ms
+621581 note time exfalso 46 ms
+621581 note time leaf 196 ms
+621726 note time hyps 107 ms
+621726 note time simpHyps 107 ms
+621774 note time exfalso 45 ms
+621774 note time leaf 190 ms
+621918 note time hyps 107 ms
+621918 note time simpHyps 107 ms
+621965 note time exfalso 44 ms
+621965 note time leaf 188 ms
+622106 note time hyps 104 ms
+622106 note time simpHyps 104 ms
+622153 note time exfalso 44 ms
+622153 note time leaf 184 ms
+622288 note time hyps 100 ms
+622288 note time simpHyps 100 ms
+622334 note time exfalso 44 ms
+622334 note time leaf 177 ms
+622467 note time hyps 97 ms
+622467 note time simpHyps 97 ms
+622511 note time exfalso 41 ms
+622511 note time leaf 172 ms
+622639 note time hyps 93 ms
+622640 note time simpHyps 94 ms
+622682 note time leaf 166 ms
+622805 note time hyps 89 ms
+622805 note time simpHyps 89 ms
+622847 note time leaf 160 ms
+622967 note time hyps 87 ms
+622967 note time simpHyps 87 ms
+623007 note time leaf 155 ms
+623125 note time hyps 85 ms
+623125 note time simpHyps 85 ms
+623164 note time leaf 152 ms
+623276 note time hyps 81 ms
+623276 note time simpHyps 81 ms
+623315 note time leaf 146 ms
+623423 note time hyps 77 ms
+623423 note time simpHyps 77 ms
+623460 note time leaf 140 ms
+623565 note time hyps 76 ms
+623565 note time simpHyps 76 ms
+623600 note time leaf 135 ms
+623701 note time hyps 71 ms
+623701 note time simpHyps 71 ms
+623736 note time leaf 129 ms
+623832 note time hyps 68 ms
+623832 note time simpHyps 68 ms
+623866 note time leaf 124 ms
+623959 note time hyps 66 ms
+623959 note time simpHyps 66 ms
+623992 note time leaf 120 ms
+624083 note time hyps 65 ms
+624083 note time simpHyps 65 ms
+624114 note time leaf 116 ms
+624200 note time hyps 60 ms
+624200 note time simpHyps 60 ms
+624230 note time leaf 109 ms
+624313 note time hyps 57 ms
+624313 note time simpHyps 57 ms
+624343 note time leaf 106 ms
+624422 note time hyps 54 ms
+624422 note time simpHyps 54 ms
+624450 note time leaf 100 ms
+624524 note time hyps 51 ms
+624524 note time simpHyps 51 ms
+624551 note time leaf 95 ms
+624621 note time hyps 47 ms
+624622 note time simpHyps 48 ms
+624648 note time leaf 90 ms
+624715 note time hyps 44 ms
+624715 note time simpHyps 45 ms
+624740 note time leaf 85 ms
+624802 note time hyps 42 ms
+624802 note time simpHyps 42 ms
+624827 note time leaf 81 ms
+624909 note time leaf 75 ms
+624986 note time leaf 70 ms
+625059 note time leaf 66 ms
+625129 note time leaf 63 ms
+625194 note time leaf 57 ms
+625253 note time leaf 52 ms
+625308 note time leaf 48 ms
+625357 note time leaf 42 ms
+625544 note time condNorm 71 ms
+625548 note leaf: x1 : BitVec 64
+ht1 : x1.toNat < 4294967296
+hgt : ¬x1.toNat ≤ 16
+ht0 : True
+H : x1.toNat ≤ 16 ∨ x1.toNat ≤ 21 ∨ x1.toNat ≤ 26 ∨ x1.toNat ≤ 31
+hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc✝¹ : 21 < x1.toNat % 4294967296
+hpc✝ : 26 < x1.toNat % 4294967296
+hpc : x1.toNat % 4294967296 ≤ 31
+⊢ 31 =
+    if decide (x1.toNat ≤ 16) = true then 16
+    else if decide (x1.toNat ≤ 21) = true then 21 else if decide (x1.toNat ≤ 26) = true then 26 else 31
+625553 note general: [x1] 31 =
+  if decide (x1.toNat ≤ 16) = true then 16
+  else if decide (x1.toNat ≤ 21) = true then 21 else if decide (x1.toNat ≤ 26) = true then 26 else 31
+625644 note time splitGoal 96 ms
+625645 note time leaf 197 ms
+625720 note time condNorm 46 ms
+625724 note leaf: x1 : BitVec 64
+ht1 : x1.toNat < 4294967296
+hgt : ¬x1.toNat ≤ 16
+ht0 : True
+H : x1.toNat ≤ 16 ∨ x1.toNat ≤ 21 ∨ x1.toNat ≤ 26 ∨ x1.toNat ≤ 31
+hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc✝ : 21 < x1.toNat % 4294967296
+hpc : x1.toNat % 4294967296 ≤ 26
+⊢ 26 =
+    if decide (x1.toNat ≤ 16) = true then 16
+    else if decide (x1.toNat ≤ 21) = true then 21 else if decide (x1.toNat ≤ 26) = true then 26 else 31
+625728 note general: [x1] 26 =
+  if decide (x1.toNat ≤ 16) = true then 16
+  else if decide (x1.toNat ≤ 21) = true then 21 else if decide (x1.toNat ≤ 26) = true then 26 else 31
+625765 note time splitGoal 41 ms
+625766 note time leaf 112 ms
+625817 note leaf: x1 : BitVec 64
+ht1 : x1.toNat < 4294967296
+hgt : ¬x1.toNat ≤ 16
+ht0 : True
+H : x1.toNat ≤ 16 ∨ x1.toNat ≤ 21 ∨ x1.toNat ≤ 26 ∨ x1.toNat ≤ 31
+hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc : x1.toNat % 4294967296 ≤ 21
+⊢ 21 =
+    if decide (x1.toNat ≤ 16) = true then 16
+    else if decide (x1.toNat ≤ 21) = true then 21 else if decide (x1.toNat ≤ 26) = true then 26 else 31
+625821 note general: [x1] 21 =
+  if decide (x1.toNat ≤ 16) = true then 16
+  else if decide (x1.toNat ≤ 21) = true then 21 else if decide (x1.toNat ≤ 26) = true then 26 else 31
+625846 note time leaf 71 ms
+625905 note time finish 5659 ms
+625932 note tree leaves 42 bad [9] fixed 1
+625932 note finish
+625996 note time address 58 ms
+626170 note time hyps 135 ms
+626216 note time absurdT 220 ms
+626378 note time hyps 121 ms
+626378 note time simpHyps 121 ms
+626431 note time exfalso 50 ms
+626431 note time leaf 214 ms
+626592 note time hyps 120 ms
+626592 note time simpHyps 120 ms
+626644 note time exfalso 50 ms
+626644 note time leaf 211 ms
+626801 note time hyps 117 ms
+626801 note time simpHyps 117 ms
+626852 note time exfalso 48 ms
+626852 note time leaf 205 ms
+627005 note time hyps 114 ms
+627005 note time simpHyps 114 ms
+627055 note time exfalso 47 ms
+627055 note time leaf 200 ms
+627205 note time hyps 112 ms
+627205 note time simpHyps 112 ms
+627256 note time exfalso 48 ms
+627256 note time leaf 198 ms
+627404 note time hyps 110 ms
+627404 note time simpHyps 110 ms
+627453 note time exfalso 46 ms
+627453 note time leaf 194 ms
+627598 note time hyps 106 ms
+627598 note time simpHyps 106 ms
+627645 note time exfalso 45 ms
+627645 note time leaf 188 ms
+627785 note time hyps 103 ms
+627785 note time simpHyps 103 ms
+627831 note time exfalso 43 ms
+627831 note time leaf 182 ms
+627966 note time hyps 99 ms
+627966 note time simpHyps 99 ms
+628010 note time exfalso 41 ms
+628010 note time leaf 175 ms
+628141 note time hyps 96 ms
+628141 note time simpHyps 96 ms
+628185 note time exfalso 41 ms
+628185 note time leaf 170 ms
+628328 note time hyps 108 ms
+628328 note time simpHyps 108 ms
+628371 note time leaf 181 ms
+628496 note time hyps 90 ms
+628496 note time simpHyps 90 ms
+628537 note time leaf 159 ms
+628657 note time hyps 87 ms
+628657 note time simpHyps 87 ms
+628696 note time leaf 154 ms
+628814 note time hyps 85 ms
+628814 note time simpHyps 85 ms
+628853 note time leaf 151 ms
+628967 note time hyps 82 ms
+628967 note time simpHyps 82 ms
+629005 note time leaf 146 ms
+629113 note time hyps 78 ms
+629113 note time simpHyps 78 ms
+629150 note time leaf 140 ms
+629256 note time hyps 75 ms
+629256 note time simpHyps 75 ms
+629292 note time leaf 136 ms
+629395 note time hyps 73 ms
+629395 note time simpHyps 73 ms
+629431 note time leaf 133 ms
+629528 note time hyps 68 ms
+629528 note time simpHyps 68 ms
+629562 note time leaf 124 ms
+629657 note time hyps 67 ms
+629657 note time simpHyps 67 ms
+629689 note time leaf 120 ms
+629779 note time hyps 63 ms
+629779 note time simpHyps 63 ms
+629811 note time leaf 115 ms
+629897 note time hyps 59 ms
+629898 note time simpHyps 60 ms
+629929 note time leaf 111 ms
+630011 note time hyps 57 ms
+630011 note time simpHyps 57 ms
+630040 note time leaf 105 ms
+630117 note time hyps 54 ms
+630117 note time simpHyps 54 ms
+630146 note time leaf 100 ms
+630222 note time hyps 53 ms
+630222 note time simpHyps 53 ms
+630251 note time leaf 98 ms
+630322 note time hyps 48 ms
+630322 note time simpHyps 48 ms
+630349 note time leaf 91 ms
+630416 note time hyps 45 ms
+630416 note time simpHyps 45 ms
+630442 note time leaf 85 ms
+630505 note time hyps 43 ms
+630505 note time simpHyps 43 ms
+630529 note time leaf 80 ms
+630613 note time leaf 76 ms
+630693 note time leaf 71 ms
+630768 note time leaf 67 ms
+630837 note time leaf 61 ms
+630900 note time leaf 55 ms
+630959 note time leaf 52 ms
+631013 note time leaf 47 ms
+631062 note time leaf 42 ms
+631253 note time condNorm 75 ms
+631257 note leaf: x1 : BitVec 64
+ht1 : x1.toNat < 4294967296
+hgt : ¬x1.toNat ≤ 16
+ht0 : True
+H : x1.toNat ≤ 15 ∨ x1.toNat ≤ 20 ∨ x1.toNat ≤ 25 ∨ x1.toNat ≤ 30
+hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc✝¹ : 20 < x1.toNat % 4294967296
+hpc✝ : 25 < x1.toNat % 4294967296
+hpc : x1.toNat % 4294967296 ≤ 30
+⊢ 30 =
+    if decide (x1.toNat ≤ 15) = true then 15
+    else if decide (x1.toNat ≤ 20) = true then 20 else if decide (x1.toNat ≤ 25) = true then 25 else 30
+631262 note general: [x1] 30 =
+  if decide (x1.toNat ≤ 15) = true then 15
+  else if decide (x1.toNat ≤ 20) = true then 20 else if decide (x1.toNat ≤ 25) = true then 25 else 30
+631360 note time splitGoal 103 ms
+631360 note time leaf 208 ms
+631441 note time condNorm 48 ms
+631445 note leaf: x1 : BitVec 64
+ht1 : x1.toNat < 4294967296
+hgt : ¬x1.toNat ≤ 16
+ht0 : True
+H : x1.toNat ≤ 15 ∨ x1.toNat ≤ 20 ∨ x1.toNat ≤ 25 ∨ x1.toNat ≤ 30
+hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc✝ : 20 < x1.toNat % 4294967296
+hpc : x1.toNat % 4294967296 ≤ 25
+⊢ 25 =
+    if decide (x1.toNat ≤ 15) = true then 15
+    else if decide (x1.toNat ≤ 20) = true then 20 else if decide (x1.toNat ≤ 25) = true then 25 else 30
+631450 note general: [x1] 25 =
+  if decide (x1.toNat ≤ 15) = true then 15
+  else if decide (x1.toNat ≤ 20) = true then 20 else if decide (x1.toNat ≤ 25) = true then 25 else 30
+631489 note time splitGoal 44 ms
+631489 note time leaf 117 ms
+631544 note leaf: x1 : BitVec 64
+ht1 : x1.toNat < 4294967296
+hgt : ¬x1.toNat ≤ 16
+ht0 : True
+H : x1.toNat ≤ 15 ∨ x1.toNat ≤ 20 ∨ x1.toNat ≤ 25 ∨ x1.toNat ≤ 30
+hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc : x1.toNat % 4294967296 ≤ 20
+⊢ 20 =
+    if decide (x1.toNat ≤ 15) = true then 15
+    else if decide (x1.toNat ≤ 20) = true then 20 else if decide (x1.toNat ≤ 25) = true then 25 else 30
+631549 note general: [x1] 20 =
+  if decide (x1.toNat ≤ 15) = true then 15
+  else if decide (x1.toNat ≤ 20) = true then 20 else if decide (x1.toNat ≤ 25) = true then 25 else 30
+631577 note time leaf 76 ms
+631639 note time finish 5707 ms
+631667 note tree leaves 42 bad [9] fixed 1
+631667 note finish
+631731 note time address 59 ms
+631907 note time hyps 137 ms
+631952 note time absurdT 221 ms
+632114 note time hyps 121 ms
+632114 note time simpHyps 121 ms
+632169 note time exfalso 52 ms
+632169 note time leaf 215 ms
+632331 note time hyps 122 ms
+632331 note time simpHyps 122 ms
+632384 note time exfalso 50 ms
+632384 note time leaf 213 ms
+632541 note time hyps 117 ms
+632541 note time simpHyps 117 ms
+632593 note time exfalso 50 ms
+632593 note time leaf 207 ms
+632749 note time hyps 115 ms
+632749 note time simpHyps 115 ms
+632799 note time exfalso 47 ms
+632799 note time leaf 202 ms
+632950 note time hyps 112 ms
+632950 note time simpHyps 112 ms
+632999 note time exfalso 46 ms
+632999 note time leaf 197 ms
+633145 note time hyps 108 ms
+633145 note time simpHyps 108 ms
+633193 note time exfalso 45 ms
+633193 note time leaf 191 ms
+633339 note time hyps 108 ms
+633339 note time simpHyps 108 ms
+633386 note time exfalso 44 ms
+633386 note time leaf 190 ms
+633524 note time hyps 101 ms
+633524 note time simpHyps 101 ms
+633569 note time exfalso 43 ms
+633569 note time leaf 179 ms
+633704 note time hyps 99 ms
+633704 note time simpHyps 99 ms
+633750 note time exfalso 43 ms
+633750 note time leaf 177 ms
+633884 note time hyps 97 ms
+633884 note time simpHyps 97 ms
+633929 note time exfalso 42 ms
+633929 note time leaf 173 ms
+634060 note time hyps 94 ms
+634060 note time simpHyps 94 ms
+634103 note time leaf 168 ms
+634228 note time hyps 90 ms
+634228 note time simpHyps 90 ms
+634269 note time leaf 160 ms
+634392 note time hyps 89 ms
+634392 note time simpHyps 89 ms
+634432 note time leaf 157 ms
+634548 note time hyps 83 ms
+634548 note time simpHyps 84 ms
+634587 note time leaf 150 ms
+634698 note time hyps 80 ms
+634699 note time simpHyps 81 ms
+634737 note time leaf 145 ms
+634847 note time hyps 78 ms
+634847 note time simpHyps 78 ms
+634884 note time leaf 140 ms
+634990 note time hyps 75 ms
+634990 note time simpHyps 75 ms
+635026 note time leaf 136 ms
+635129 note time hyps 73 ms
+635129 note time simpHyps 73 ms
+635164 note time leaf 131 ms
+635262 note time hyps 69 ms
+635262 note time simpHyps 69 ms
+635296 note time leaf 125 ms
+635392 note time hyps 68 ms
+635392 note time simpHyps 68 ms
+635425 note time leaf 123 ms
+635515 note time hyps 63 ms
+635515 note time simpHyps 63 ms
+635547 note time leaf 115 ms
+635634 note time hyps 61 ms
+635634 note time simpHyps 61 ms
+635664 note time leaf 110 ms
+635747 note time hyps 58 ms
+635747 note time simpHyps 58 ms
+635776 note time leaf 105 ms
+635855 note time hyps 55 ms
+635855 note time simpHyps 55 ms
+635883 note time leaf 100 ms
+635957 note time hyps 51 ms
+635958 note time simpHyps 52 ms
+635985 note time leaf 95 ms
+636055 note time hyps 48 ms
+636055 note time simpHyps 48 ms
+636082 note time leaf 91 ms
+636150 note time hyps 46 ms
+636150 note time simpHyps 46 ms
+636175 note time leaf 86 ms
+636238 note time hyps 42 ms
+636238 note time simpHyps 42 ms
+636263 note time leaf 81 ms
+636349 note time leaf 79 ms
+636429 note time leaf 73 ms
+636503 note time leaf 67 ms
+636573 note time leaf 62 ms
+636638 note time leaf 57 ms
+636698 note time leaf 53 ms
+636752 note time leaf 46 ms
+636802 note time leaf 43 ms
+636989 note time condNorm 72 ms
+636993 note leaf: x1 : BitVec 64
+ht1 : x1.toNat < 4294967296
+hgt : ¬x1.toNat ≤ 16
+ht0 : True
+H : x1.toNat ≤ 14 ∨ x1.toNat ≤ 19 ∨ x1.toNat ≤ 24 ∨ x1.toNat ≤ 29
+hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc✝¹ : 19 < x1.toNat % 4294967296
+hpc✝ : 24 < x1.toNat % 4294967296
+hpc : x1.toNat % 4294967296 ≤ 29
+⊢ 29 =
+    if decide (x1.toNat ≤ 14) = true then 14
+    else if decide (x1.toNat ≤ 19) = true then 19 else if decide (x1.toNat ≤ 24) = true then 24 else 29
+636998 note general: [x1] 29 =
+  if decide (x1.toNat ≤ 14) = true then 14
+  else if decide (x1.toNat ≤ 19) = true then 19 else if decide (x1.toNat ≤ 24) = true then 24 else 29
+637090 note time splitGoal 97 ms
+637091 note time leaf 200 ms
+637167 note time condNorm 47 ms
+637171 note leaf: x1 : BitVec 64
+ht1 : x1.toNat < 4294967296
+hgt : ¬x1.toNat ≤ 16
+ht0 : True
+H : x1.toNat ≤ 14 ∨ x1.toNat ≤ 19 ∨ x1.toNat ≤ 24 ∨ x1.toNat ≤ 29
+hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc✝ : 19 < x1.toNat % 4294967296
+hpc : x1.toNat % 4294967296 ≤ 24
+⊢ 24 =
+    if decide (x1.toNat ≤ 14) = true then 14
+    else if decide (x1.toNat ≤ 19) = true then 19 else if decide (x1.toNat ≤ 24) = true then 24 else 29
+637176 note general: [x1] 24 =
+  if decide (x1.toNat ≤ 14) = true then 14
+  else if decide (x1.toNat ≤ 19) = true then 19 else if decide (x1.toNat ≤ 24) = true then 24 else 29
+637213 note time splitGoal 42 ms
+637214 note time leaf 114 ms
+637266 note leaf: x1 : BitVec 64
+ht1 : x1.toNat < 4294967296
+hgt : ¬x1.toNat ≤ 16
+ht0 : True
+H : x1.toNat ≤ 14 ∨ x1.toNat ≤ 19 ∨ x1.toNat ≤ 24 ∨ x1.toNat ≤ 29
+hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc : x1.toNat % 4294967296 ≤ 19
+⊢ 19 =
+    if decide (x1.toNat ≤ 14) = true then 14
+    else if decide (x1.toNat ≤ 19) = true then 19 else if decide (x1.toNat ≤ 24) = true then 24 else 29
+637270 note general: [x1] 19 =
+  if decide (x1.toNat ≤ 14) = true then 14
+  else if decide (x1.toNat ≤ 19) = true then 19 else if decide (x1.toNat ≤ 24) = true then 24 else 29
+637298 note time leaf 75 ms
+637360 note time finish 5693 ms
+637387 note tree leaves 42 bad [9] fixed 1
+637387 note finish
+637451 note time address 59 ms
+637624 note time hyps 135 ms
+637671 note time absurdT 220 ms
+637833 note time hyps 121 ms
+637833 note time simpHyps 121 ms
+637888 note time exfalso 51 ms
+637888 note time leaf 216 ms
+638047 note time hyps 119 ms
+638047 note time simpHyps 119 ms
+638100 note time exfalso 50 ms
+638100 note time leaf 211 ms
+638256 note time hyps 117 ms
+638256 note time simpHyps 117 ms
+638307 note time exfalso 48 ms
+638307 note time leaf 205 ms
+638462 note time hyps 115 ms
+638462 note time simpHyps 115 ms
+638512 note time exfalso 48 ms
+638512 note time leaf 202 ms
+638662 note time hyps 111 ms
+638662 note time simpHyps 111 ms
+638712 note time exfalso 48 ms
+638712 note time leaf 197 ms
+638863 note time hyps 109 ms
+638863 note time simpHyps 109 ms
+638912 note time exfalso 46 ms
+638912 note time leaf 196 ms
+639055 note time hyps 106 ms
+639055 note time simpHyps 106 ms
+639102 note time exfalso 44 ms
+639102 note time leaf 186 ms
+639241 note time hyps 102 ms
+639241 note time simpHyps 102 ms
+639289 note time exfalso 44 ms
+639289 note time leaf 183 ms
+639428 note time hyps 103 ms
+639428 note time simpHyps 103 ms
+639473 note time exfalso 42 ms
+639473 note time leaf 180 ms
+639605 note time hyps 96 ms
+639605 note time simpHyps 96 ms
+639649 note time exfalso 41 ms
+639649 note time leaf 171 ms
+639776 note time hyps 93 ms
+639776 note time simpHyps 93 ms
+639818 note time leaf 165 ms
+639943 note time hyps 91 ms
+639943 note time simpHyps 91 ms
+639985 note time leaf 162 ms
+640106 note time hyps 88 ms
+640106 note time simpHyps 88 ms
+640146 note time leaf 156 ms
+640261 note time hyps 84 ms
+640261 note time simpHyps 84 ms
+640301 note time leaf 151 ms
+640416 note time hyps 83 ms
+640416 note time simpHyps 83 ms
+640455 note time leaf 148 ms
+640565 note time hyps 79 ms
+640565 note time simpHyps 79 ms
+640602 note time leaf 141 ms
+640708 note time hyps 76 ms
+640708 note time simpHyps 76 ms
+640744 note time leaf 136 ms
+640846 note time hyps 72 ms
+640846 note time simpHyps 72 ms
+640881 note time leaf 131 ms
+640978 note time hyps 69 ms
+640978 note time simpHyps 69 ms
+641011 note time leaf 124 ms
+641105 note time hyps 66 ms
+641105 note time simpHyps 66 ms
+641138 note time leaf 120 ms
+641227 note time hyps 63 ms
+641227 note time simpHyps 63 ms
+641259 note time leaf 115 ms
+641346 note time hyps 60 ms
+641346 note time simpHyps 60 ms
+641377 note time leaf 111 ms
+641462 note time hyps 59 ms
+641462 note time simpHyps 59 ms
+641492 note time leaf 108 ms
+641572 note time hyps 55 ms
+641572 note time simpHyps 55 ms
+641600 note time leaf 100 ms
+641676 note time hyps 52 ms
+641676 note time simpHyps 52 ms
+641703 note time leaf 96 ms
+641775 note time hyps 49 ms
+641775 note time simpHyps 49 ms
+641801 note time leaf 91 ms
+641869 note time hyps 46 ms
+641869 note time simpHyps 46 ms
+641894 note time leaf 86 ms
+641957 note time hyps 42 ms
+641957 note time simpHyps 42 ms
+641981 note time leaf 81 ms
+642064 note time leaf 76 ms
+642141 note time leaf 70 ms
+642214 note time leaf 66 ms
+642283 note time leaf 62 ms
+642347 note time leaf 57 ms
+642406 note time leaf 52 ms
+642461 note time leaf 47 ms
+642510 note time leaf 42 ms
+642699 note time condNorm 72 ms
+642703 note leaf: x1 : BitVec 64
+ht1 : x1.toNat < 4294967296
+hgt : ¬x1.toNat ≤ 16
+ht0 : True
+H : x1.toNat ≤ 13 ∨ x1.toNat ≤ 18 ∨ x1.toNat ≤ 23 ∨ x1.toNat ≤ 28
+hle✝² hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc✝¹ : 18 < x1.toNat % 4294967296
+hpc✝ : 23 < x1.toNat % 4294967296
+hpc : x1.toNat % 4294967296 ≤ 28
+⊢ 28 =
+    if decide (x1.toNat ≤ 13) = true then 13
+    else if decide (x1.toNat ≤ 18) = true then 18 else if decide (x1.toNat ≤ 23) = true then 23 else 28
+642708 note general: [x1] 28 =
+  if decide (x1.toNat ≤ 13) = true then 13
+  else if decide (x1.toNat ≤ 18) = true then 18 else if decide (x1.toNat ≤ 23) = true then 23 else 28
+642800 note time splitGoal 97 ms
+642801 note time leaf 200 ms
+642877 note time condNorm 47 ms
+642881 note leaf: x1 : BitVec 64
+ht1 : x1.toNat < 4294967296
+hgt : ¬x1.toNat ≤ 16
+ht0 : True
+H : x1.toNat ≤ 13 ∨ x1.toNat ≤ 18 ∨ x1.toNat ≤ 23 ∨ x1.toNat ≤ 28
+hle✝² hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc✝ : 18 < x1.toNat % 4294967296
+hpc : x1.toNat % 4294967296 ≤ 23
+⊢ 23 =
+    if decide (x1.toNat ≤ 13) = true then 13
+    else if decide (x1.toNat ≤ 18) = true then 18 else if decide (x1.toNat ≤ 23) = true then 23 else 28
+642886 note general: [x1] 23 =
+  if decide (x1.toNat ≤ 13) = true then 13
+  else if decide (x1.toNat ≤ 18) = true then 18 else if decide (x1.toNat ≤ 23) = true then 23 else 28
+642924 note time splitGoal 43 ms
+642924 note time leaf 114 ms
+642976 note leaf: x1 : BitVec 64
+ht1 : x1.toNat < 4294967296
+hgt : ¬x1.toNat ≤ 16
+ht0 : True
+H : x1.toNat ≤ 13 ∨ x1.toNat ≤ 18 ∨ x1.toNat ≤ 23 ∨ x1.toNat ≤ 28
+hle✝² hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc : x1.toNat % 4294967296 ≤ 18
+⊢ 18 =
+    if decide (x1.toNat ≤ 13) = true then 13
+    else if decide (x1.toNat ≤ 18) = true then 18 else if decide (x1.toNat ≤ 23) = true then 23 else 28
+642980 note general: [x1] 18 =
+  if decide (x1.toNat ≤ 13) = true then 13
+  else if decide (x1.toNat ≤ 18) = true then 18 else if decide (x1.toNat ≤ 23) = true then 23 else 28
+643007 note time leaf 73 ms
+643067 note time finish 5680 ms
+643096 note tree leaves 42 bad [9] fixed 1
+643096 note finish
+643160 note time address 59 ms
+643333 note time hyps 135 ms
+643380 note time absurdT 220 ms
+643544 note time hyps 123 ms
+643545 note time simpHyps 124 ms
+643598 note time exfalso 51 ms
+643598 note time leaf 217 ms
+643760 note time hyps 121 ms
+643760 note time simpHyps 121 ms
+643812 note time exfalso 50 ms
+643812 note time leaf 212 ms
+643970 note time hyps 117 ms
+643970 note time simpHyps 117 ms
+644021 note time exfalso 48 ms
+644021 note time leaf 206 ms
+644175 note time hyps 114 ms
+644175 note time simpHyps 114 ms
+644226 note time exfalso 48 ms
+644226 note time leaf 202 ms
+644377 note time hyps 112 ms
+644377 note time simpHyps 112 ms
+644426 note time exfalso 46 ms
+644426 note time leaf 197 ms
+644573 note time hyps 109 ms
+644573 note time simpHyps 109 ms
+644620 note time exfalso 45 ms
+644620 note time leaf 191 ms
+644763 note time hyps 106 ms
+644763 note time simpHyps 106 ms
+644810 note time exfalso 44 ms
+644810 note time leaf 186 ms
+644950 note time hyps 103 ms
+644950 note time simpHyps 103 ms
+644995 note time exfalso 42 ms
+644995 note time leaf 181 ms
+645131 note time hyps 100 ms
+645131 note time simpHyps 100 ms
+645175 note time exfalso 41 ms
+645175 note time leaf 176 ms
+645308 note time hyps 98 ms
+645308 note time simpHyps 98 ms
+645352 note time exfalso 41 ms
+645352 note time leaf 173 ms
+645482 note time hyps 94 ms
+645482 note time simpHyps 94 ms
+645525 note time leaf 168 ms
+645651 note time hyps 91 ms
+645652 note time simpHyps 92 ms
+645693 note time leaf 162 ms
+645814 note time hyps 88 ms
+645814 note time simpHyps 88 ms
+645854 note time leaf 156 ms
+645971 note time hyps 85 ms
+645971 note time simpHyps 85 ms
+646010 note time leaf 151 ms
+646123 note time hyps 81 ms
+646123 note time simpHyps 81 ms
+646161 note time leaf 145 ms
+646271 note time hyps 79 ms
+646271 note time simpHyps 79 ms
+646308 note time leaf 142 ms
+646415 note time hyps 77 ms
+646415 note time simpHyps 77 ms
+646451 note time leaf 137 ms
+646553 note time hyps 73 ms
+646553 note time simpHyps 73 ms
+646588 note time leaf 131 ms
+646687 note time hyps 70 ms
+646687 note time simpHyps 70 ms
+646721 note time leaf 126 ms
+646817 note time hyps 67 ms
+646817 note time simpHyps 67 ms
+646850 note time leaf 121 ms
+646940 note time hyps 63 ms
+646940 note time simpHyps 63 ms
+646972 note time leaf 116 ms
+647059 note time hyps 61 ms
+647059 note time simpHyps 61 ms
+647090 note time leaf 111 ms
+647172 note time hyps 57 ms
+647172 note time simpHyps 57 ms
+647201 note time leaf 105 ms
+647280 note time hyps 54 ms
+647280 note time simpHyps 54 ms
+647308 note time leaf 100 ms
+647383 note time hyps 52 ms
+647383 note time simpHyps 52 ms
+647411 note time leaf 97 ms
+647482 note time hyps 48 ms
+647482 note time simpHyps 48 ms
+647508 note time leaf 90 ms
+647576 note time hyps 46 ms
+647576 note time simpHyps 46 ms
+647601 note time leaf 86 ms
+647665 note time hyps 43 ms
+647665 note time simpHyps 43 ms
+647689 note time leaf 81 ms
+647773 note time leaf 77 ms
+647853 note time leaf 71 ms
+647930 note time leaf 67 ms
+648000 note time leaf 61 ms
+648065 note time leaf 57 ms
+648124 note time leaf 52 ms
+648177 note time leaf 46 ms
+648226 note time leaf 42 ms
+648416 note time condNorm 74 ms
+648420 note leaf: x1 : BitVec 64
+ht1 : x1.toNat < 4294967296
+hgt : ¬x1.toNat ≤ 16
+ht0 : True
+H : x1.toNat ≤ 12 ∨ x1.toNat ≤ 17 ∨ x1.toNat ≤ 22 ∨ x1.toNat ≤ 27
+hle✝³ hle✝² hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc✝¹ : 17 < x1.toNat % 4294967296
+hpc✝ : 22 < x1.toNat % 4294967296
+hpc : x1.toNat % 4294967296 ≤ 27
+⊢ 27 =
+    if decide (x1.toNat ≤ 12) = true then 12
+    else if decide (x1.toNat ≤ 17) = true then 17 else if decide (x1.toNat ≤ 22) = true then 22 else 27
+648425 note general: [x1] 27 =
+  if decide (x1.toNat ≤ 12) = true then 12
+  else if decide (x1.toNat ≤ 17) = true then 17 else if decide (x1.toNat ≤ 22) = true then 22 else 27
+648517 note time splitGoal 97 ms
+648517 note time leaf 200 ms
+648595 note time condNorm 49 ms
+648599 note leaf: x1 : BitVec 64
+ht1 : x1.toNat < 4294967296
+hgt : ¬x1.toNat ≤ 16
+ht0 : True
+H : x1.toNat ≤ 12 ∨ x1.toNat ≤ 17 ∨ x1.toNat ≤ 22 ∨ x1.toNat ≤ 27
+hle✝³ hle✝² hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc✝ : 17 < x1.toNat % 4294967296
+hpc : x1.toNat % 4294967296 ≤ 22
+⊢ 22 =
+    if decide (x1.toNat ≤ 12) = true then 12
+    else if decide (x1.toNat ≤ 17) = true then 17 else if decide (x1.toNat ≤ 22) = true then 22 else 27
+648603 note general: [x1] 22 =
+  if decide (x1.toNat ≤ 12) = true then 12
+  else if decide (x1.toNat ≤ 17) = true then 17 else if decide (x1.toNat ≤ 22) = true then 22 else 27
+648642 note time splitGoal 43 ms
+648642 note time leaf 115 ms
+648696 note leaf: x1 : BitVec 64
+ht1 : x1.toNat < 4294967296
+hgt : ¬x1.toNat ≤ 16
+ht0 : True
+H : x1.toNat ≤ 12 ∨ x1.toNat ≤ 17 ∨ x1.toNat ≤ 22 ∨ x1.toNat ≤ 27
+hle✝³ hle✝² hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc : x1.toNat % 4294967296 ≤ 17
+⊢ 17 =
+    if decide (x1.toNat ≤ 12) = true then 12
+    else if decide (x1.toNat ≤ 17) = true then 17 else if decide (x1.toNat ≤ 22) = true then 22 else 27
+648701 note general: [x1] 17 =
+  if decide (x1.toNat ≤ 12) = true then 12
+  else if decide (x1.toNat ≤ 17) = true then 17 else if decide (x1.toNat ≤ 22) = true then 22 else 27
+648728 note time leaf 75 ms
+648789 note time finish 5693 ms
+648820 note tree leaves 42 bad [9] fixed 1
+648820 note finish
+648892 note time address 66 ms
+649065 note time hyps 134 ms
+649100 note time absurdT 207 ms
+649258 note time hyps 119 ms
+649259 note time simpHyps 120 ms
+649299 note time leaf 198 ms
+649459 note time hyps 118 ms
+649459 note time simpHyps 118 ms
+649499 note time leaf 197 ms
+649657 note time hyps 119 ms
+649657 note time simpHyps 119 ms
+649697 note time leaf 195 ms
+649850 note time hyps 114 ms
+649850 note time simpHyps 114 ms
+649888 note time leaf 189 ms
+650037 note time hyps 110 ms
+650038 note time simpHyps 111 ms
+650075 note time leaf 184 ms
+650220 note time hyps 107 ms
+650220 note time simpHyps 107 ms
+650256 note time leaf 178 ms
+650397 note time hyps 105 ms
+650397 note time simpHyps 105 ms
+650433 note time leaf 174 ms
+650570 note time hyps 101 ms
+650570 note time simpHyps 101 ms
+650606 note time leaf 169 ms
+650744 note time hyps 100 ms
+650744 note time simpHyps 100 ms
+650779 note time leaf 169 ms
+650911 note time hyps 96 ms
+650911 note time simpHyps 96 ms
+650944 note time leaf 160 ms
+651070 note time hyps 92 ms
+651070 note time simpHyps 92 ms
+651102 note time leaf 153 ms
+651223 note time hyps 88 ms
+651224 note time simpHyps 88 ms
+651256 note time leaf 149 ms
+651376 note time hyps 88 ms
+651376 note time simpHyps 88 ms
+651408 note time leaf 147 ms
+651524 note time hyps 83 ms
+651524 note time simpHyps 83 ms
+651556 note time leaf 142 ms
+651669 note time hyps 82 ms
+651669 note time simpHyps 82 ms
+651699 note time leaf 137 ms
+652153 note the cases have used their budget
+652187 note round 0
+652201 note round 1
+652241 note round 2
+652267 note rounds: a value of the code that was not proved
+652268 note rounds: a value of the code that was not proved
+652283 note round 3
+652286 note rounds: a value of the code that was not proved
+652287 note rounds: a value of the code that was not proved
+652306 note rounds: a value of the code that was not proved
+652306 note rounds: a value of the code that was not proved
+652316 note round 4
+652319 note rounds: a value of the code that was not proved
+652320 note rounds: a value of the code that was not proved
+652321 note rounds: a value of the code that was not proved
+652321 note rounds: a value of the code that was not proved
+652343 note rounds: a value of the code that was not proved
+652343 note rounds: a value of the code that was not proved
+652345 note the precondition ends the loop
+652348 note a return
+652348 note regions done
+652367 note rounds: a value of the code that was not proved
+652368 note rounds: a value of the code that was not proved
+652371 note rounds: a value of the code that was not proved
+652372 note rounds: a value of the code that was not proved
+652375 note rounds: a value of the code that was not proved
+652375 note rounds: a value of the code that was not proved
+652379 note a return
+652379 note regions done
+652387 note rounds: a value of the code that was not proved
+652387 note rounds: a value of the code that was not proved
+652390 note rounds: a value of the code that was not proved
+652391 note rounds: a value of the code that was not proved
+652396 note a return
+652396 note regions done
+652404 note rounds: a value of the code that was not proved
+652404 note rounds: a value of the code that was not proved
+652411 note a return
+652411 note regions done
+652420 note clock [(omega all, (8, 2280)),
+ (precondition, (5, 142711)),
+ (frame, (4, 190)),
+ (tac, (1, 7605)),
+ (postcondition, (4, 62244)),
+ (omega near, (10, 3281)),
+ (alone, (8, 0)),
+ (rule, (86, 8997)),
+ (omega no, (8, 0)),
+ (close, (8, 3984))]
+652420 note loops: 0 summaries, 0 trial runs, 5 rounds unrolled, 50 steps
+652420 note run done
+652424 note proof of 20771 terms
+652434 note ranges put in
+652434 note time rounds 268 ms
+655042 note time hyps 49 ms
+655104 note time search 50 ms
+655104 note tree leaves 33 bad [] fixed 0
+655104 note finish
+655227 note time normalize 119 ms
+655529 note time hyps 302 ms
+655530 note time simpHyps 303 ms
+657119 note time exfalso 1586 ms
+657119 note time leaf 2011 ms
+657256 note time normalize 131 ms
+657574 note time hyps 318 ms
+657574 note time simpHyps 318 ms
+667354 note time exfalso 9761 ms
+667354 note time leaf 10231 ms
+667496 note time normalize 130 ms
+667801 note time hyps 305 ms
+667802 note time simpHyps 306 ms
+669317 note time exfalso 1498 ms
+669317 note time leaf 1952 ms
+669448 note time normalize 118 ms
+669733 note time hyps 285 ms
+669733 note time simpHyps 285 ms
+671139 note time exfalso 1388 ms
+671139 note time leaf 1811 ms
+671262 note time normalize 108 ms
+671530 note time hyps 268 ms
+671530 note time simpHyps 268 ms
+672857 note time exfalso 1309 ms
+672857 note time leaf 1704 ms
+672977 note time normalize 102 ms
+673226 note time hyps 249 ms
+673226 note time simpHyps 249 ms
+674447 note time exfalso 1204 ms
+674447 note time leaf 1573 ms
+674561 note time normalize 94 ms
+674795 note time hyps 234 ms
+674795 note time simpHyps 234 ms
+675737 note the cases have used their budget
+675786 note round 0
+675807 note round 1
+675837 note round 2
+675866 note round 3
+675880 note the precondition ends the loop
+675883 note a return
+675883 note regions done
+675926 note a return
+675927 note regions done
+675963 note a return
+675963 note regions done
+675985 note clock [(omega all, (6, 6049)),
+ (precondition, (4, 72932)),
+ (frame, (3, 150)),
+ (tac, (1, 4175)),
+ (postcondition, (3, 94800)),
+ (omega near, (7, 2118)),
+ (alone, (6, 0)),
+ (rule, (71, 7261)),
+ (omega no, (6, 0)),
+ (close, (6, 3042))]
+675985 note loops: 0 summaries, 0 trial runs, 4 rounds unrolled, 41 steps
+675985 note run done
+675991 note proof of 32892 terms
+676007 note ranges put in
+676007 note time rounds 260 ms
+678618 note time hyps 65 ms
+678847 note terms that grow with every round: now by rounds
+678919 note a return
+678919 note regions done
+678935 note round 0
+678956 note round 1
+678984 note round 2
+679008 note round 3
+679028 note round 4
+679049 note round 5
+679064 note the precondition ends the loop
+679066 note a return
+679066 note regions done
+679092 note a return
+679092 note regions done
+679115 note a return
+679116 note regions done
+679135 note a return
+679135 note regions done
+679152 note a return
+679152 note regions done
+679164 note clock [(precondition, (6, 94842)),
+ (omega all, (12, 4079)),
+ (frame, (6, 250)),
+ (tac, (1, 12136)),
+ (postcondition, (6, 95002)),
+ (omega near, (15, 4656)),
+ (alone, (12, 0)),
+ (rule, (183, 18539)),
+ (omega no, (12, 0)),
+ (close, (12, 8072))]
+679164 note loops: 0 summaries, 0 trial runs, 6 rounds unrolled, 103 steps
+679164 note run done
+679171 note proof of 45925 terms
+679194 note ranges put in
+679194 note time rounds 328 ms
+681827 note time hyps 85 ms
+711089 note terms that grow with every round: now by rounds
+711178 note a return
+711185 note regions done
+711351 note round 0
+711400 note round 1
+711492 note rounds: a value of the code that was not proved
+711492 note rounds: a value of the code that was not proved
+711520 note round 2
+711539 note rounds: a value of the code that was not proved
+711540 note rounds: a value of the code that was not proved
+711600 note rounds: a value of the code that was not proved
+711601 note rounds: a value of the code that was not proved
+711624 note round 3
+711646 note rounds: a value of the code that was not proved
+711647 note rounds: a value of the code that was not proved
+711651 note rounds: a value of the code that was not proved
+711651 note rounds: a value of the code that was not proved
+711668 note rounds: a value of the code that was not proved
+711668 note rounds: a value of the code that was not proved
+711690 note round 4
+711709 note rounds: a value of the code that was not proved
+711710 note rounds: a value of the code that was not proved
+711714 note rounds: a value of the code that was not proved
+711715 note rounds: a value of the code that was not proved
+711719 note rounds: a value of the code that was not proved
+711719 note rounds: a value of the code that was not proved
+711731 note rounds: a value of the code that was not proved
+711732 note rounds: a value of the code that was not proved
+711756 note round 5
+711776 note rounds: a value of the code that was not proved
+711777 note rounds: a value of the code that was not proved
+711781 note rounds: a value of the code that was not proved
+711781 note rounds: a value of the code that was not proved
+711786 note rounds: a value of the code that was not proved
+711786 note rounds: a value of the code that was not proved
+711790 note rounds: a value of the code that was not proved
+711791 note rounds: a value of the code that was not proved
+711806 note rounds: a value of the code that was not proved
+711807 note rounds: a value of the code that was not proved
+711829 note round 6
+711851 note rounds: a value of the code that was not proved
+711851 note rounds: a value of the code that was not proved
+711856 note rounds: a value of the code that was not proved
+711856 note rounds: a value of the code that was not proved
+711861 note rounds: a value of the code that was not proved
+711861 note rounds: a value of the code that was not proved
+711865 note rounds: a value of the code that was not proved
+711866 note rounds: a value of the code that was not proved
+711870 note rounds: a value of the code that was not proved
+711871 note rounds: a value of the code that was not proved
+711899 note rounds: a value of the code that was not proved
+711900 note rounds: a value of the code that was not proved
+711902 note the precondition ends the loop
+711907 note a return
+711913 note regions done
+711939 note rounds: a value of the code that was not proved
+711940 note rounds: a value of the code that was not proved
+711946 note rounds: a value of the code that was not proved
+711946 note rounds: a value of the code that was not proved
+711952 note rounds: a value of the code that was not proved
+711953 note rounds: a value of the code that was not proved
+711958 note rounds: a value of the code that was not proved
+711959 note rounds: a value of the code that was not proved
+711965 note rounds: a value of the code that was not proved
+711966 note rounds: a value of the code that was not proved
+711971 note rounds: a value of the code that was not proved
+711972 note rounds: a value of the code that was not proved
+712020 note a return
+712025 note regions done
+712050 note rounds: a value of the code that was not proved
+712051 note rounds: a value of the code that was not proved
+712056 note rounds: a value of the code that was not proved
+712057 note rounds: a value of the code that was not proved
+712063 note rounds: a value of the code that was not proved
+712064 note rounds: a value of the code that was not proved
+712069 note rounds: a value of the code that was not proved
+712070 note rounds: a value of the code that was not proved
+712076 note rounds: a value of the code that was not proved
+712076 note rounds: a value of the code that was not proved
+712093 note a return
+712098 note regions done
+712124 note rounds: a value of the code that was not proved
+712124 note rounds: a value of the code that was not proved
+712130 note rounds: a value of the code that was not proved
+712131 note rounds: a value of the code that was not proved
+712136 note rounds: a value of the code that was not proved
+712137 note rounds: a value of the code that was not proved
+712143 note rounds: a value of the code that was not proved
+712143 note rounds: a value of the code that was not proved
+712161 note a return
+712165 note regions done
+712189 note rounds: a value of the code that was not proved
+712189 note rounds: a value of the code that was not proved
+712195 note rounds: a value of the code that was not proved
+712196 note rounds: a value of the code that was not proved
+712201 note rounds: a value of the code that was not proved
+712202 note rounds: a value of the code that was not proved
+712220 note a return
+712224 note regions done
+712247 note rounds: a value of the code that was not proved
+712247 note rounds: a value of the code that was not proved
+712253 note rounds: a value of the code that was not proved
+712254 note rounds: a value of the code that was not proved
+712272 note a return
+712277 note regions done
+712298 note rounds: a value of the code that was not proved
+712299 note rounds: a value of the code that was not proved
+712315 note clock [(precondition, (7, 496458)),
+ (omega all, (20, 21188)),
+ (frame, (7, 22159)),
+ (tac, (1, 8516)),
+ (postcondition, (7, 477484)),
+ (omega near, (33, 32884)),
+ (alone, (14, 0)),
+ (rule, (279, 30340)),
+ (omega no, (14, 0)),
+ (close, (14, 19921))]
+712315 note loops: 0 summaries, 0 trial runs, 7 rounds unrolled, 153 steps
+712315 note run done
+712330 note proof of 82040 terms
+712373 note ranges put in
+712373 note time rounds 1247 ms
+715404 note time hyps 106 ms
+735124 note terms that grow with every round: now by rounds
+735189 note time hyps 64 ms
+735236 note a return
+735236 note regions done
+735282 note round 0
+735368 note round 1
+735471 note round 2
+735556 note round 3
+735644 note round 4
+735737 note round 5
+735829 note round 6
+735927 note round 7
+736024 note round 8
+736124 note round 9
+736163 note the precondition ends the loop
+736170 note a return
+736170 note regions done
+736375 note a return
+736376 note regions done
+736585 note a return
+736586 note regions done
+736777 note a return
+736777 note regions done
+736949 note a return
+736949 note regions done
+737098 note a return
+737098 note regions done
+737228 note a return
+737228 note regions done
+737335 note a return
+737335 note regions done
+737419 note a return
+737419 note regions done
+737476 note clock [(precondition, (10, 804349)),
+ (omega all, (20, 12086)),
+ (frame, (10, 446)),
+ (tac, (1, 4132)),
+ (postcondition, (10, 1194822)),
+ (omega near, (21, 2557)),
+ (alone, (20, 0)),
+ (rule, (289, 29751)),
+ (omega no, (20, 0)),
+ (close, (20, 130197))]
+737476 note loops: 0 summaries, 0 trial runs, 10 rounds unrolled, 164 steps
+737476 note run done
+738332 note proof of 1467690 terms
+739095 note ranges put in
+739095 note time rounds 3906 ms
+743344 note time hyps 126 ms
+743554 note time search 187 ms
+743555 note tree leaves 95 bad [9] fixed 0
+743745 note split [Wasm2Lean.Contract.Want.scalar 0, Wasm2Lean.Contract.Want.scalar 1] (bad 32, leaves 95)
+743822 note time hyps 63 ms
+744035 note time search 198 ms
+744035 note tree leaves 95 bad [9] fixed 1
+744078 note split [Wasm2Lean.Contract.Want.scalar 1] (bad 32, leaves 95)
+744078 note two ranges of x1
+744084 note tree leaves 1 bad [] fixed 2
+744084 note finish
+744104 note leaf: ht0 hle ht1 h✝ : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+⊢ 16 = (if true = true then (16, 16) else (16, 0)).fst
+744324 note time search 198 ms
+744324 note tree leaves 95 bad [9] fixed 1
+744367 note split [Wasm2Lean.Contract.Want.scalar 1] (bad 32, leaves 95)
+744367 note two ranges of x1
+744569 note time search 199 ms
+744569 note tree leaves 95 bad [9] fixed 1
+744612 note split [Wasm2Lean.Contract.Want.scalar 1] (bad 32, leaves 95)
+744660 note tree leaves 1 bad [] fixed 2
+744660 note finish
+744676 note leaf: ht0 hle✝⁸ ht1 h✝ hle✝⁷ hle✝⁶ hle✝⁵ hle✝⁴ hle✝³ hle✝² hle✝¹ hle✝ hle : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [].length → 66560 ≤ (ps.getD k 0#32).toNat
+⊢ 8 = (if true = true then (8, 8) else (8, 0)).fst
+745041 note time search 328 ms
+745041 note tree leaves 95 bad [9] fixed 1
+745042 note finish
+745196 note time hyps 85 ms
+745212 note time lastAbsurd 126 ms
+745333 note time hyps 92 ms
+756281 note time absurdT 11058 ms
+756383 note time hyps 79 ms
+756383 note time simpHyps 79 ms
+756443 note time exfalso 50 ms
+756444 note time leaf 162 ms
+756558 note time hyps 89 ms
+756609 note time lastAbsurd 164 ms
+756732 note time hyps 94 ms
+767507 note time absurdT 10888 ms
+767611 note time hyps 81 ms
+767611 note time simpHyps 81 ms
+767693 note time exfalso 72 ms
+767693 note time leaf 184 ms
+767772 note time hyps 59 ms
+767772 note time simpHyps 59 ms
+767835 note time exfalso 53 ms
+767835 note time leaf 139 ms
+767957 note time hyps 95 ms
+767983 note time lastAbsurd 145 ms
+768114 note time hyps 101 ms
+776184 note time absurdT 8190 ms
+776294 note time hyps 86 ms
+776294 note time simpHyps 86 ms
+776549 note time exfalso 240 ms
+776549 note time leaf 364 ms
+776668 note time hyps 93 ms
+776707 note time lastAbsurd 156 ms
+776836 note time hyps 100 ms
+785502 note the cases have used their budget
+785588 note time hyps 85 ms
+785612 note a return
+785613 note regions done
+785638 note round 0
+785669 note round 1
+785786 note round 2
+785914 note round 3
+785978 note round 4
+786055 note round 5
+786139 note round 6
+786235 note round 7
+786350 note round 8
+786475 note round 9
+786620 note round 10
+786745 note the precondition ends the loop
+786757 note a return
+786757 note regions done
+786905 note a return
+786905 note regions done
+787048 note a return
+787048 note regions done
+787172 note a return
+787172 note regions done
+787282 note a return
+787282 note regions done
+787379 note a return
+787379 note regions done
+787461 note a return
+787461 note regions done
+787531 note a return
+787531 note regions done
+787589 note a return
+787589 note regions done
+787635 note a return
+787635 note regions done
+787665 note clock [(precondition, (11, 973683)),
+ (omega all, (22, 22971)),
+ (frame, (11, 469)),
+ (tac, (1, 8008)),
+ (postcondition, (11, 800472)),
+ (omega near, (24, 4092)),
+ (alone, (22, 0)),
+ (rule, (535, 56111)),
+ (omega no, (22, 0)),
+ (close, (22, 102842))]
+787666 note loops: 0 summaries, 0 trial runs, 11 rounds unrolled, 289 steps
+787666 note run done
+787736 note proof of 299028 terms
+787889 note ranges put in
+787889 note time rounds 2301 ms
+790967 note time hyps 84 ms
+791055 note a return
+791062 note regions done
+791112 note no proof by rounds: postcondition: ({ ret := BitVec.ofNat 64 x✝, regions := [[w✝ 0, w✝ 1, w✝ 2, w✝ 3]] }.ret.toNat ==
+      (pond_days.step x1.toNat (pond_days.final x1.toNat 6 (x0.toNat, CC2Lean.le [w✝ 0, w✝ 1, w✝ 2, w✝ 3]))).fst &&
+    [w✝ 0, w✝ 1, w✝ 2, w✝ 3] ==
+      CC2Lean.bytes 4
+        (pond_days.step x1.toNat (pond_days.final x1.toNat 6 (x0.toNat, CC2Lean.le [w✝ 0, w✝ 1, w✝ 2, w✝ 3]))).snd) =
+  true
+792507 note time hyps 136 ms
+792602 note time hyps 93 ms
+792651 note a return
+792651 note regions done
+792678 note round 0
+792710 note round 1
+792826 note round 2
+792948 note round 3
+793011 note round 4
+793087 note round 5
+793171 note round 6
+793268 note round 7
+793381 note round 8
+793505 note round 9
+793645 note round 10
+793799 note round 11
+793934 note the precondition ends the loop
+793946 note a return
+793946 note regions done
+794087 note no proof by rounds: postcondition: x = x✝³
