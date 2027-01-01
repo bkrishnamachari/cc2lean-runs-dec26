@@ -1,0 +1,6 @@
+[1 lines with terms left out]
+head settle_ok exit 1 "seconds": 63.0 "peak_mb": 6146 "label": "inconclusive" "cause": "memory limit" "seconds": 300  paths 0 second run 1 proof 0 
+head sweets_ok exit 1 "seconds": 3.5 "peak_mb": 1664 "label": "inconclusive" "cause": "contract goal not solved" "seconds": 300  paths 0 second run 1 proof 0       2 division at 134217768: unsigned 
+head bucket_ok exit 1 "seconds": 3.1 "peak_mb": 1663 "label": "inconclusive" "cause": "contract goal not solved" "seconds": 300  paths 0 second run 1 proof 0       2 division at 134217740: unsigned 
+head usage_ok exit 0 "seconds": 2.3 "peak_mb": 1665 "label": "unconditional" "seconds": 300  paths 4 second run 1 proof 1       1 division at 134217756: unsigned 
+head sweets_bad exit 1 "seconds": 3.4 "peak_mb": 1666 "label": "contradicted" "seconds": 300  paths 0 second run 1 proof 0       2 division at 134217768: unsigned 

@@ -1,0 +1,119 @@
+179375 pc 134217728 steps 0
+179407 pc 134217730 steps 1
+179410 pc 134217732 steps 2
+179412 pc 134217734 steps 3
+179413 pc 134217736 steps 4
+179415 pc 134217738 steps 5
+179417 pc 134217740 steps 6
+179419 pc 134218144 steps 7
+179432 pc 134218146 steps 8
+179434 pc 134218148 steps 9
+179436 pc 134218150 steps 10
+179437 pc 134218152 steps 11
+179439 pc 134218154 steps 12
+179441 pc 134218156 steps 13
+179444 pc 134218158 steps 14
+179447 pc 134218160 steps 15
+179449 pc 134218162 steps 16
+179450 pc 134218164 steps 17
+179453 pc 134218166 steps 18
+179456 pc 134218168 steps 19
+179460 pc 134217754 steps 20
+179475 pc 134217756 steps 21
+179478 pc 134217758 steps 22
+179480 pc 134217760 steps 23
+179482 pc 134217762 steps 24
+179485 pc 134217764 steps 25
+179629 pc 134217766 steps 26
+179631 pc 134217774 steps 26
+179631 pc 134217768 steps 27
+179633 pc 134217770 steps 28
+179635 pc 134217776 steps 27
+179636 pc 134217772 steps 29
+179637 pc 134217778 steps 28
+179639 pc 134217780 steps 29
+179642 pc 134217782 steps 30
+179645 pc 134217784 steps 31
+179654 pc 134218172 steps 30
+179656 pc 134218174 steps 31
+179997 pc 134217884 steps 32
+180000 pc 134217886 steps 33
+180017 pc 134217888 steps 34
+180020 pc 134217890 steps 35
+180039 pc 134217892 steps 36
+180042 pc 134217894 steps 37
+180046 pc 134217896 steps 38
+180048 pc 134217898 steps 39
+180050 pc 134217900 steps 40
+180628 pc 134217800 steps 41
+180631 pc 134217802 steps 42
+180635 pc 134217806 steps 43
+180652 pc 134217808 steps 44
+180656 pc 134217810 steps 45
+180658 pc 134217812 steps 46
+180661 pc 134217814 steps 47
+omega 579 ms ¬(x1 ^^^ x1.sshiftRight 31) - x1.sshiftRight 31 ≤ ((x0 ^^^ x0.sshiftRight 31) - x0.sshiftRight 31) >>> 20
+omega 590 ms (x1 ^^^ x1.sshiftRight 31) - x1.sshiftRight 31 ≤ ((x0 ^^^ x0.sshiftRight 31) - x0.sshiftRight 31) >>> 20
+181848 pc 134217910 steps 48
+181852 pc 134217912 steps 49
+181855 pc 134217914 steps 50
+181877 pc 134217916 steps 51
+181880 pc 134217918 steps 52
+181884 pc 134217920 steps 53
+181886 pc 134217922 steps 54
+181889 pc 134217924 steps 55
+omega 1060 ms ¬((x0 ^^^ x0.sshiftRight 31) - x0.sshiftRight 31) >>> 22 < (x1 ^^^ x1.sshiftRight 31) - x1.sshiftRight 31
+omega 1028 ms ((x0 ^^^ x0.sshiftRight 31) - x0.sshiftRight 31) >>> 22 < (x1 ^^^ x1.sshiftRight 31) - x1.sshiftRight 31
+183995 pc 134217828 steps 56
+183999 pc 134217830 steps 57
+184002 pc 134217834 steps 58
+184020 pc 134217836 steps 59
+184023 pc 134217838 steps 60
+184026 pc 134217840 steps 61
+184028 pc 134217842 steps 62
+184031 pc 134217844 steps 63
+omega 4335 ms ¬(x1 ^^^ x1.sshiftRight 31) - x1.sshiftRight 31 ≤ ((x0 ^^^ x0.sshiftRight 31) - x0.sshiftRight 31) >>> 21
+omega 4986 ms (x1 ^^^ x1.sshiftRight 31) - x1.sshiftRight 31 ≤ ((x0 ^^^ x0.sshiftRight 31) - x0.sshiftRight 31) >>> 21
+193371 pc 134217848 steps 64
+193390 pc 134217850 steps 65
+193406 pc 134217852 steps 66
+193409 pc 134217854 steps 67
+193422 pc 134217856 steps 68
+193425 pc 134217858 steps 69
+193428 pc 134217860 steps 70
+193431 pc 134217862 steps 71
+193433 pc 134217864 steps 72
+193436 pc 134217866 steps 73
+193439 pc 134217868 steps 74
+193444 pc 134217870 steps 75
+193447 pc 134217872 steps 76
+omega 11678 ms ¬(x1 ^^^ x1.sshiftRight 31) - x1.sshiftRight 31 ≤
+    (x0 ^^^ x0.sshiftRight 31) - x0.sshiftRight 31 - ((x1 ^^^ x1.sshiftRight 31) - x1.sshiftRight 31) <<< 21
+omega 11981 ms (x1 ^^^ x1.sshiftRight 31) - x1.sshiftRight 31 ≤
+  (x0 ^^^ x0.sshiftRight 31) - x0.sshiftRight 31 - ((x1 ^^^ x1.sshiftRight 31) - x1.sshiftRight 31) <<< 21
+217132 pc 134217934 steps 77
+217134 pc 134217936 steps 78
+omega 11900 ms ¬(((x1 ^^^ x1.sshiftRight 31) - x1.sshiftRight 31) <<< 21).msb = true
+omega 11894 ms (((x1 ^^^ x1.sshiftRight 31) - x1.sshiftRight 31) <<< 21).msb = true
+240956 8 splits in the division routine
+240956 the other run starts
+240966 pc 134217728 steps 0
+241000 pc 134217730 steps 1
+241006 pc 134217732 steps 2
+241010 pc 134217734 steps 3
+241013 pc 134217736 steps 4
+241017 pc 134217738 steps 5
+241021 pc 134217740 steps 6
+241026 pc 134218144 steps 7
+241043 pc 134218146 steps 8
+241048 pc 134218148 steps 9
+241052 pc 134218150 steps 10
+241053 pc 134218152 steps 11
+241057 pc 134218154 steps 12
+241062 pc 134218156 steps 13
+241066 pc 134218158 steps 14
+241074 pc 134218160 steps 15
+241076 pc 134218162 steps 16
+241082 pc 134218164 steps 17
+241084 pc 134218166 steps 18
+241094 pc 134218168 steps 19
