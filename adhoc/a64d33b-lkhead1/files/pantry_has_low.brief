@@ -1,0 +1,6 @@
+split on #[x0, x1]: case refine_2.right
+split on #[x1]: case refine_2.right
+split on #[x0]: b : Word
+split on #[x1]: case refine_2.right.isTrue
+split on #[x0]: b : Word
+split on #[x1]: case refine_2.right
