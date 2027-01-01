@@ -1,0 +1,6 @@
+h1 : 0 < x1.toNat becomes 0 < x1.toNat
+h : x0 % x1 ≤ x2 becomes x0.toNat % x1.toNat ≤ x2.toNat
+h' : ¬x0 % x1 ≤ x2 becomes ¬x0.toNat % x1.toNat ≤ x2.toNat
+h2 : x0 / x1 ≤ x2 becomes x0.toNat / x1.toNat ≤ x2.toNat
+goal becomes x0.toNat % x1.toNat ≤ x2.toNat
+scratch/t.lean:12:0: warning: declaration uses `sorry`
