@@ -1,0 +1,10 @@
+{
+ "tool": "cortexm2lean",
+ "commit": "461344733567dde4a4b070ef13c60ebb7a3b987f",
+ "script": "scratch/set5/run.sh",
+ "args": [
+  "none:ctl_mushroom,ctl_postbox,jam_shelf_wrong,kite_tail_wrong"
+ ],
+ "build": true,
+ "minutes": 45
+}
