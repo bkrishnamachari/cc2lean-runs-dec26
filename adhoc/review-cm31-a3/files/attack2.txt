@@ -1,0 +1,15 @@
+OK    start, meets, start witness (control) -> ('start-data', '-')
+OK    start, meets, plain witness -> ('conditional', 'no input is shown to fit beside the start data')
+OK    start, meets, no witness -> ('refused', 'these theorems give no label for this attempt')
+OK    start, meets, start witness in an attempt to refute -> ('refused', 'these theorems give no label for this attempt')
+OK    the witness first -> ('refused', 'these theorems give no label for this attempt')
+OK    meets first, start and its witness behind -> ('refused', 'these theorems give no label for this attempt')
+     compiled start None
+     compiled callable_start None
+OK    list brought by the contract for an image without one, witness Proof.Image_callable -> ('meets other data', 'data', 'conditional', 'premise: a list that is not the generated start data')
+OK    list brought by the contract for an image without one, witness Proof.Image_callable_start -> ('-', '-', 'refused', 'refused: Proof.Image.callable claims something else')
+     compiled None 
+OK    a theorem about no input, alone -> ('refused', 'these theorems give no label for this attempt')
+OK    its witness, start=False -> error
+OK    its witness, start=True -> error
+WRONG cases: 0

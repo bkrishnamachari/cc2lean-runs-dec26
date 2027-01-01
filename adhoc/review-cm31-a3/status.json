@@ -1,0 +1,31 @@
+{
+ "name": "review-cm31-a3",
+ "tool": "cortexm2lean",
+ "tool_commit": "b1bb541a5baebb991e136dd907c3c4e1d38e25de",
+ "script": "scratch/review-cm31/run2.sh",
+ "stage": "script",
+ "args": [],
+ "build": true,
+ "minutes": 15,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 36.9,
+ "lines_total": 0,
+ "output_bytes_total": 0,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2312,
+ "cgroup_peak_mb": 2370,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 0,
+ "files": [
+  "attack2.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53062167181,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53062167181",
+ "runner_result": "success"
+}
