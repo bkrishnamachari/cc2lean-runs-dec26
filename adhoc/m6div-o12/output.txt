@@ -1,0 +1,7 @@
+[1 lines with terms left out]
+head sweets_ok exit 1 "seconds": 17.4 "peak_mb": 1715 "label": "inconclusive" "cause": "contract goal not solved" "seconds": 300  paths 2 second run 2 proof 0       3 division at 134217768: signs none       3 division at 134217768: unsigned       3 division at 134217768: x0 by x1 
+head bucket_ok exit 0 "seconds": 5.7 "peak_mb": 1669 "label": "unconditional" "seconds": 300  paths 1 second run 2 proof 1       2 division at 134217740: signs none       2 division at 134217740: unsigned       2 division at 134217740: x0 by x1 
+head usage_ok exit 0 "seconds": 3.8 "peak_mb": 1671 "label": "unconditional" "seconds": 300  paths 3 second run 1 proof 1       1 division at 134217756: signs none       1 division at 134217756: unsigned       1 division at 134217756: x0 by x1 
+[1 lines with terms left out]
+head sweets_zero exit 1 "seconds": 4.3 "peak_mb": 1668 "label": "contradicted" "seconds": 300  paths 0 second run 2 proof 0       3 division at 134217768 not used: division: the divisor may be 0; of x0 by x1       3 division at 134217768: signs none       3 division at 134217768: x0 by x1 
+head sweets_bad exit 1 "seconds": 15.3 "peak_mb": 1710 "label": "contradicted" "seconds": 300  paths 2 second run 2 proof 0       3 division at 134217768: signs none       3 division at 134217768: unsigned       3 division at 134217768: x0 by x1 

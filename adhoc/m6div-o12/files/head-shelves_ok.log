@@ -1,0 +1,158 @@
+266907 pc 134217728 steps 0
+266945 pc 134217730 steps 1
+266948 pc 134217732 steps 2
+266951 pc 134217738 steps 3
+266970 pc 134217740 steps 4
+266973 pc 134217742 steps 5
+266977 pc 134217748 steps 6
+266996 pc 134217750 steps 7
+266999 pc 134217752 steps 8
+267002 pc 134217754 steps 9
+267004 pc 134217756 steps 10
+267007 pc 134217758 steps 11
+267042 pc 134217760 steps 12
+267044 pc 134217768 steps 12
+267045 pc 134217762 steps 13
+267047 pc 134217764 steps 14
+267048 pc 134217770 steps 13
+267050 pc 134217766 steps 15
+267051 pc 134217772 steps 14
+267054 pc 134217774 steps 15
+267057 pc 134217776 steps 16
+267060 pc 134217778 steps 17
+267072 pc 134217746 steps 16
+267081 pc 134217780 steps 18
+267092 pc 134217736 steps 17
+267101 pc 134217782 steps 19
+267104 pc 134217784 steps 20
+267110 pc 0 steps 18
+267122 pc 134217786 steps 21
+267125 pc 134217788 steps 22
+267128 pc 134217790 steps 23
+267131 pc 134217792 steps 24
+267149 pc 134217794 steps 25
+267152 pc 134217796 steps 26
+267153 value 0 0 = x0.toNat / x1.toNat
+tt: div x0.toNat / x1.toNat
+open: case refine_3
+b : Word
+E : CortexM.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 8 = 0
+x0 x1 : BitVec 8
+hE : E.Ok image [(b, 8192)]
+hbd : BitVec.toNat b + 8192 < 2 ^ 32
+halign :
+  ∀ (k : Nat),
+    (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧
+      (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧
+        (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3#32 = 0#32) ∧ b + BitVec.ofNat 32 k &&& 7#32 = BitVec.ofNat 32 (k % 8)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 : Word
+right✝¹ : x1.toNat < 256
+left✝ : x0.toNat < 128
+right✝ : 8 ≤ x1.toNat
+h : ¬BitVec.setWidth 32 x1 ≤ BitVec.setWidth 32 x0
+⊢ 0 = x0.toNat / x1.toNat
+267189 pc 134217800 steps 27
+267209 pc 134217802 steps 28
+267213 pc 134217804 steps 29
+267215 pc 134217806 steps 30
+267219 pc 134217808 steps 31
+267243 pc 134217810 steps 32
+267246 pc 134217812 steps 33
+267264 pc 134217814 steps 34
+267268 pc 134217816 steps 35
+267271 pc 134217818 steps 36
+267274 pc 134217820 steps 37
+267316 pc 134217920 steps 38
+267319 pc 134217922 steps 39
+267322 pc 134217924 steps 40
+267326 pc 134217826 steps 41
+267329 pc 134217828 steps 42
+267351 pc 134217830 steps 43
+267355 pc 134217832 steps 44
+267358 pc 134217834 steps 45
+267361 pc 134217836 steps 46
+267364 pc 134217838 steps 47
+267408 pc 134217842 steps 48
+267430 pc 134217844 steps 49
+267450 pc 134217846 steps 50
+267453 pc 134217848 steps 51
+267472 pc 134217850 steps 52
+267475 pc 134217852 steps 53
+267479 pc 134217854 steps 54
+267483 pc 134217856 steps 55
+267487 pc 134217858 steps 56
+267490 pc 134217860 steps 57
+267494 pc 134217862 steps 58
+267499 pc 134217864 steps 59
+267502 pc 134217866 steps 60
+267584 4 splits in the division routine
+267584 the other run starts
+267592 pc 134217728 steps 0
+267629 pc 134217730 steps 1
+267635 pc 134217732 steps 2
+267642 pc 134217738 steps 3
+267670 pc 134217740 steps 4
+267678 pc 134217742 steps 5
+division at 134217748: BitVec.setWidth 32 x0 by BitVec.setWidth 32 x1
+division at 134217748: signs none
+tt: bits 8, nodes 11, facts 2
+267696 tt: nodes done
+division at 134217748: unsigned
+267744 pc 134217746 steps 6
+fnf of: True
+fnf goal: True
+fnf of: True
+fnf goal: True
+fnf of: True
+fnf goal: True
+fnf of: True
+fnf goal: True
+fnf of: True
+fnf goal: True
+fnf of: True
+fnf goal: True
+fnf of: True
+fnf goal: True
+fnf of: False
+fnf goal: False
+fnf of: True
+fnf goal: True
+fnf of: False
+fnf goal: False
+fnf of: True
+fnf goal: True
+268815 pc 134217736 steps 7
+fnf of: True
+fnf goal: True
+fnf of: True
+fnf goal: True
+fnf of: True
+fnf goal: True
+fnf of: True
+fnf goal: True
+fnf of: True
+fnf goal: True
+fnf of: True
+fnf goal: True
+fnf of: True
+fnf goal: True
+fnf of: False
+fnf goal: False
+fnf of: True
+fnf goal: True
+fnf of: False
+fnf goal: False
+fnf of: True
+fnf goal: True
+269633 pc 0 steps 8
+269693 value 0 BitVec.toNat q = x0.toNat / x1.toNat
+tt: too many input bits: BitVec.toNat q
+fnf of: BitVec.toNat q = x0.toNat / x1.toNat
+fnf goal: ↑(BitVec.toNat q) = ↑(x0.toNat / x1.toNat)
+269786 path 1 ends
+269815 the other run has a proof
+272791 path 1 ends

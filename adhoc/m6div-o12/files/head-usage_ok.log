@@ -1,0 +1,119 @@
+258057 pc 134217728 steps 0
+258095 pc 134217730 steps 1
+258098 pc 134217732 steps 2
+258100 pc 134217734 steps 3
+258138 pc 134217736 steps 4
+258140 pc 134217746 steps 5
+258142 pc 134217742 steps 4
+258148 pc 134217744 steps 5
+258159 pc 134217748 steps 6
+258162 pc 134217750 steps 7
+258167 pc 134217756 steps 8
+258187 pc 134217758 steps 9
+258191 pc 134217760 steps 10
+258194 pc 134217762 steps 11
+258194 pc 0 steps 6
+258196 pc 134217764 steps 12
+258199 pc 134217766 steps 13
+258224 pc 134217776 steps 14
+258227 pc 134217778 steps 15
+258230 pc 134217780 steps 16
+258232 pc 134217782 steps 17
+258235 pc 134217784 steps 18
+258238 pc 134217786 steps 19
+258246 path 1 ends
+258274 pc 134217788 steps 20
+258279 pc 134217886 steps 20
+258283 pc 134217888 steps 21
+258295 pc 134217790 steps 21
+258297 pc 134217792 steps 22
+258300 pc 134217794 steps 23
+258303 pc 134217796 steps 24
+258306 pc 134217798 steps 25
+258309 pc 134217800 steps 26
+258309 pc 134217890 steps 22
+258313 pc 134217892 steps 23
+258330 pc 134217894 steps 24
+258333 pc 134217896 steps 25
+258339 pc 134217898 steps 26
+258342 pc 134217900 steps 27
+258344 pc 134217904 steps 27
+258346 pc 134217902 steps 28
+258347 pc 134217906 steps 28
+258350 pc 134217908 steps 29
+258353 pc 134217806 steps 30
+258355 pc 134217808 steps 31
+258380 pc 134217810 steps 32
+258385 pc 134217812 steps 33
+258389 pc 134217814 steps 34
+258392 4 splits in the division routine
+258392 the other run starts
+258393 pc 134217816 steps 35
+258402 pc 134217728 steps 0
+258451 pc 134217730 steps 1
+258457 pc 134217732 steps 2
+258461 pc 134217734 steps 3
+258511 pc 134217736 steps 4
+258514 pc 134217742 steps 4
+258517 pc 134217746 steps 5
+258517 pc 134217744 steps 5
+258554 pc 0 steps 6
+258557 pc 134217748 steps 6
+258568 pc 134217750 steps 7
+division at 134217756: x0 by x1
+division at 134217756: signs none
+division at 134217756: unsigned
+258604 pc 134217754 steps 8
+258624 path 1 ends
+fnf of: True
+fnf goal: True
+fnf of: True
+fnf goal: True
+fnf of: True
+fnf goal: True
+fnf of: True
+fnf goal: True
+fnf of: True
+fnf goal: True
+fnf of: True
+fnf goal: True
+fnf of: True
+fnf goal: True
+fnf of: False
+fnf goal: False
+fnf of: True
+fnf goal: True
+fnf of: False
+fnf goal: False
+fnf of: True
+fnf goal: True
+259379 pc 134217740 steps 9
+fnf of: True
+fnf goal: True
+fnf of: True
+fnf goal: True
+fnf of: True
+fnf goal: True
+fnf of: True
+fnf goal: True
+fnf of: True
+fnf goal: True
+fnf of: True
+fnf goal: True
+fnf of: True
+fnf goal: True
+fnf of: False
+fnf goal: False
+fnf of: True
+fnf goal: True
+fnf of: False
+fnf goal: False
+fnf of: True
+fnf goal: True
+260101 pc 0 steps 10
+260156 value 0 BitVec.toNat q = x0.toNat / x1.toNat
+tt: too many input bits: BitVec.toNat q
+fnf of: BitVec.toNat q = x0.toNat / x1.toNat
+fnf goal: ↑(BitVec.toNat q) = ↑(x0.toNat / x1.toNat)
+260243 path 2 ends
+260270 the other run has a proof
