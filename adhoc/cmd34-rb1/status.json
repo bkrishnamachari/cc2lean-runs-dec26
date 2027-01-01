@@ -1,0 +1,31 @@
+{
+ "name": "cmd34-rb1",
+ "tool": "cortexm2lean",
+ "tool_commit": "f75da99dcdd28756aeceef27ab75946647632afa",
+ "script": "scratch/cm-d34/build.sh",
+ "stage": "script",
+ "args": [],
+ "build": false,
+ "minutes": 10,
+ "cores": "0,2",
+ "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 64.5,
+ "lines_total": 1,
+ "output_bytes_total": 13,
+ "memory_limit_mb": 6144,
+ "peak_mb": 474,
+ "cgroup_peak_mb": 843,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 1,
+ "files": [
+  "build.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53061027586,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53061027586",
+ "runner_result": "success"
+}
