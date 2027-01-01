@@ -1,0 +1,37 @@
+{
+ "name": "cmd45-h1-save_up-armv7m",
+ "tool": "cortexm2lean",
+ "tool_commit": "43d39c44406c995243482ca5ad6ccd928b9053a4",
+ "script": "scratch/many.sh",
+ "stage": "script",
+ "args": [
+  "60",
+  "save_up:armv7m"
+ ],
+ "build": false,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 84.9,
+ "lines_total": 3,
+ "output_bytes_total": 107,
+ "memory_limit_mb": 6144,
+ "peak_mb": 450,
+ "cgroup_peak_mb": 844,
+ "oom_kills": 0,
+ "lines_left_out": 1,
+ "lines_published": 2,
+ "files": [
+  "build.txt",
+  "save_up-armv7m.dbg.txt",
+  "save_up-armv7m.key.txt",
+  "save_up-armv7m.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53058819541,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53058819541",
+ "runner_result": "success"
+}
