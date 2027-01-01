@@ -1,0 +1,7 @@
+row normal tallest:0:wrong inconclusive 2.1 1971.58203125 - leaf open: tallest.contract.post { scalars := [], regions := [ofF w✝ 4 0] } { ret := BitVec.ofNat 64 ((w✝ 0).t ['failed: now by rounds', 'no proof by rounds']
+row normal drip:1:late inconclusive 1.2 1961.25390625 - leaf open: drip.contract.post { scalars := [x0], regions := [] } { ret := BitVec.ofNat 64 (x0.toNat % 42949672 ['failed: now by rounds', 'no proof by rounds']
+row normal drip:1:one inconclusive 1.2 1957.26953125 - leaf open: drip.contract.post { scalars := [x0], regions := [] } { ret := BitVec.ofNat 64 (x0.toNat % 42949672 ['failed: now by rounds', 'no proof by rounds']
+row normal quarter:1:one inconclusive 1.0 1965.2265625 - leaf open: quarter.contract.post { scalars := [x0], regions := [] } { ret := BitVec.ofNat 64 (0 % 4294967296), ['failed: now by rounds', 'no proof by rounds']
+row normal halves:1:short inconclusive 180.5 6271.515625 - libc++abi: terminating due to uncaught exception of type lean::memory_exception: excessive memory consumption  []
+row normal halves:1:one inconclusive 177.7 6273.38671875 - libc++abi: terminating due to uncaught exception of type lean::memory_exception: excessive memory consumption  []
+row normal topcoin:1:less inconclusive 299.8 1956.78515625 - time limit []

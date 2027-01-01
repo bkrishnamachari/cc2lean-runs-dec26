@@ -1,0 +1,217 @@
+/tmp/tmpuefxu7_o/out/Proof.lean:144:0: error: leaf open: tallest.contract.post { scalars := [], regions := [ofF w✝ 4 0] }
+    { ret := BitVec.ofNat 64 ((w✝ 0).toNat % 256 % 4294967296), regions := [[w✝ 0, w✝ 1, w✝ 2, w✝ 3]] } =
+  true
+steps [(bounds, (1, 0)), (absurdQ, (1, 1)), (commit, (1, 6)), (splitGoal, (2, 526)), (condNorm, (2, 3)), (allExcluded, (1, 0)), (facts, (2, 1)), (simpTarget, (2, 10)), (leaf, (2, 733)), (hyps, (9, 71)), (exfalso, (2, 9)), (kernel run, (1, 0)), (normalize, (2, 7)), (simpHyps, (2, 13)), (lastAbsurd, (1, 7)), (search, (1, 0))]
+note enum: 4 bytes, [3, 2, 2, 3] parts, 4294967296 cases
+note no enum y✝².toNat < 100 →
+  y✝.toNat < 100 →
+    y.toNat < 100 →
+      y✝¹.toNat % 256 % 4294967296 < y✝².toNat % 256 % 4294967296 →
+        y✝.toNat % 256 % 4294967296 < y✝².toNat % 256 % 4294967296 →
+          y.toNat % 256 % 4294967296 < y✝².toNat % 256 % 4294967296 →
+            y✝².toNat % 256 % 4294967296 % 18446744073709551616 =
+              Nat.instMax.1 y✝².toNat (Nat.instMax.1 y✝¹.toNat (Nat.instMax.1 y✝.toNat (Nat.instMax.1 y.toNat 0))) + 1
+note open:y✝² y✝¹ y✝ y : BitVec 8
+h✝¹ : y✝².toNat < 100
+h✝ : y✝.toNat < 100
+h : y.toNat < 100
+hpc✝¹ : y✝¹.toNat < y✝².toNat
+hpc✝ : y✝.toNat < y✝².toNat
+hpc : y.toNat < y✝².toNat
+⊢ y✝².toNat = Nat.instMax.1 y✝².toNat (Nat.instMax.1 y✝¹.toNat (Nat.instMax.1 y✝.toNat (Nat.instMax.1 y.toNat 0))) + 1
+note general open: ∀ (y y_1 y_2 y_3 : BitVec 8),
+  y.toNat < 100 →
+    y_2.toNat < 100 →
+      y_3.toNat < 100 →
+        y_1.toNat % 256 % 4294967296 < y.toNat % 256 % 4294967296 →
+          y_2.toNat % 256 % 4294967296 < y.toNat % 256 % 4294967296 →
+            y_3.toNat % 256 % 4294967296 < y.toNat % 256 % 4294967296 →
+              y.toNat % 256 % 4294967296 % 18446744073709551616 =
+                Nat.instMax.1 y.toNat (Nat.instMax.1 y_1.toNat (Nat.instMax.1 y_2.toNat (Nat.instMax.1 y_3.toNat 0))) +
+                  1
+note open:w✝ : Nat → BitVec 8
+left✝² : (w✝ 0).toNat < 100
+left✝¹ : (w✝ 1).toNat < 100
+left✝ : (w✝ 2).toNat < 100
+right✝ : (w✝ 3).toNat < 100
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hpc✝¹ : (w✝ 1).toNat < (w✝ 0).toNat
+hpc✝ : (w✝ 2).toNat < (w✝ 0).toNat
+hpc : (w✝ 3).toNat < (w✝ 0).toNat
+⊢ (w✝ 0).toNat = max (w✝ 0).toNat (max (w✝ 1).toNat (max (w✝ 2).toNat (w✝ 3).toNat)) + 1
+note enum: 1 bytes, [1] parts, 256 cases
+note enum: false
+note no enum y.toNat < 100 → ¬y.toNat = 0
+note open:y : BitVec 8
+h : y.toNat < 100
+⊢ ¬y.toNat = 0
+note general open: ∀ (y : BitVec 8), y.toNat < 100 → ¬y.toNat = 0
+note open:w✝ : Nat → BitVec 8
+left✝² : (w✝ 0).toNat < 100
+left✝¹ : (w✝ 1).toNat < 100
+left✝ : (w✝ 2).toNat < 100
+right✝ : (w✝ 3).toNat < 100
+ps : List (BitVec 32)
+m0 : Nat → Nat
+h : (w✝ 0).toNat = 1
+hpc✝ : (w✝ 1).toNat = 0
+hpc : (w✝ 2).toNat = 0
+⊢ ¬(w✝ 3).toNat = 0
+note open:w✝ : Nat → BitVec 8
+left✝³ : True
+left✝² : (w✝ 0).toNat < 100
+left✝¹ : (w✝ 1).toNat < 100
+left✝ : (w✝ 2).toNat < 100
+right✝ : (w✝ 3).toNat < 100
+ps : List (BitVec 32)
+m0 : Nat → Nat
+h✝ : (w✝ 0).toNat = 1
+hpc✝ : (w✝ 1).toNat = 0
+hpc : (w✝ 2).toNat = 0
+h : (w✝ 3).toNat = 0
+hp : 66560 ≤ (ps[0]?.getD 0#32).toNat
+⊢ False
+note open:w✝ : Nat → BitVec 8
+left✝³ : True
+left✝² : (w✝ 0).toNat < 100
+left✝¹ : (w✝ 1).toNat < 100
+left✝ : (w✝ 2).toNat < 100
+right✝ : (w✝ 3).toNat < 100
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [{ b := w✝, n := 4, rest := none }].length → 66560 ≤ (ps.getD k 0#32).toNat
+h : (w✝ 0).toNat = 1
+hpc✝ : (w✝ 1).toNat = 0
+hpc : (w✝ 2).toNat = 0
+⊢ ¬(w✝ 3).toNat = 0
+note open:w✝ : Nat → BitVec 8
+left✝³ : True
+left✝² : (w✝ 0).toNat < 100
+left✝¹ : (w✝ 1).toNat < 100
+left✝ : (w✝ 2).toNat < 100
+right✝ : (w✝ 3).toNat < 100
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [{ b := w✝, n := 4, rest := none }].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc✝¹ : (w✝ 1).toNat < (w✝ 0).toNat
+hpc✝ : (w✝ 2).toNat < (w✝ 0).toNat
+hpc : (w✝ 3).toNat < (w✝ 0).toNat
+⊢ (w✝ 0).toNat = max (w✝ 0).toNat (max (w✝ 1).toNat (max (w✝ 2).toNat (w✝ 3).toNat)) + 1
+note slow 334 ms false: ⊢ (w✝ 0).toNat % 256 % 4294967296 % 18446744073709551616 =
+  tallest.top (Wasm2Lean.Contract.ofF w✝ 4 0) + 1
+note time splitGoal 334 ms
+note not excluded: w✝ : Nat → BitVec 8
+left✝³ : True
+left✝² : (w✝ 0).toNat < 100
+left✝¹ : (w✝ 1).toNat < 100
+left✝ : (w✝ 2).toNat < 100
+right✝ : (w✝ 3).toNat < 100
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : 66560 ≤ (ps[0]?.getD 0#32).toNat
+hpc✝¹ : (w✝ 1).toNat < (w✝ 0).toNat
+hpc✝ : (w✝ 2).toNat < (w✝ 0).toNat
+hpc : (w✝ 3).toNat < (w✝ 0).toNat
+⊢ (w✝ 0).toNat = tallest.top (Wasm2Lean.Contract.ofF w✝ 4 0) + 1 ∧
+    [w✝ 0, w✝ 1, w✝ 2, w✝ 3] = Wasm2Lean.Contract.ofF w✝ 4 0
+note time leaf 440 ms
+note open:w✝ : Nat → BitVec 8
+left✝² : (w✝ 0).toNat < 100
+left✝¹ : (w✝ 1).toNat < 100
+left✝ : (w✝ 2).toNat < 100
+right✝ : (w✝ 3).toNat < 100
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hpc✝¹ : (w✝ 1).toNat < (w✝ 0).toNat
+hpc✝ : (w✝ 2).toNat < (w✝ 0).toNat
+hpc : (w✝ 3).toNat < (w✝ 0).toNat
+⊢ (w✝ 0).toNat = max (w✝ 0).toNat (max (w✝ 1).toNat (max (w✝ 2).toNat (w✝ 3).toNat)) + 1
+note open:w✝ : Nat → BitVec 8
+left✝² : (w✝ 0).toNat < 100
+left✝¹ : (w✝ 1).toNat < 100
+left✝ : (w✝ 2).toNat < 100
+right✝ : (w✝ 3).toNat < 100
+ps : List (BitVec 32)
+m0 : Nat → Nat
+h : (w✝ 0).toNat = 1
+hpc✝ : (w✝ 1).toNat = 0
+hpc : (w✝ 2).toNat = 0
+⊢ ¬(w✝ 3).toNat = 0
+note open:w✝ : Nat → BitVec 8
+left✝³ : True
+left✝² : (w✝ 0).toNat < 100
+left✝¹ : (w✝ 1).toNat < 100
+left✝ : (w✝ 2).toNat < 100
+right✝ : (w✝ 3).toNat < 100
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hpc✝¹ : True
+h✝ : (w✝ 0).toNat = 1
+hpc✝ : (w✝ 1).toNat = 0
+hpc : (w✝ 2).toNat = 0
+h : (w✝ 3).toNat = 0
+hp : 66560 ≤ (ps[0]?.getD 0#32).toNat
+⊢ False
+note open:w✝ : Nat → BitVec 8
+left✝³ : True
+left✝² : (w✝ 0).toNat < 100
+left✝¹ : (w✝ 1).toNat < 100
+left✝ : (w✝ 2).toNat < 100
+right✝ : (w✝ 3).toNat < 100
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [{ b := w✝, n := 4, rest := none }].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc✝¹ : True
+h : (w✝ 0).toNat = 1
+hpc✝ : (w✝ 1).toNat = 0
+hpc : (w✝ 2).toNat = 0
+⊢ ¬(w✝ 3).toNat = 0
+note open:w✝ : Nat → BitVec 8
+left✝³ : True
+left✝² : (w✝ 0).toNat < 100
+left✝¹ : (w✝ 1).toNat < 100
+left✝ : (w✝ 2).toNat < 100
+right✝ : (w✝ 3).toNat < 100
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [{ b := w✝, n := 4, rest := none }].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc✝² : True
+hpc✝¹ : (w✝ 1).toNat < (w✝ 0).toNat
+hpc✝ : (w✝ 2).toNat < (w✝ 0).toNat
+hpc : (w✝ 3).toNat < (w✝ 0).toNat
+⊢ (w✝ 0).toNat = max (w✝ 0).toNat (max (w✝ 1).toNat (max (w✝ 2).toNat (w✝ 3).toNat)) + 1
+note time splitGoal 192 ms
+note not excluded: w✝ : Nat → BitVec 8
+left✝³ : True
+left✝² : (w✝ 0).toNat < 100
+left✝¹ : (w✝ 1).toNat < 100
+left✝ : (w✝ 2).toNat < 100
+right✝ : (w✝ 3).toNat < 100
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hpc✝² : True
+hp : 66560 ≤ (ps[0]?.getD 0#32).toNat
+hpc✝¹ : (w✝ 1).toNat < (w✝ 0).toNat
+hpc✝ : (w✝ 2).toNat < (w✝ 0).toNat
+hpc : (w✝ 3).toNat < (w✝ 0).toNat
+⊢ (w✝ 0).toNat = tallest.top (Wasm2Lean.Contract.ofF w✝ 4 0) + 1 ∧
+    [w✝ 0, w✝ 1, w✝ 2, w✝ 3] = Wasm2Lean.Contract.ofF w✝ 4 0
+note time leaf 293 ms
+note failed: now all lengths at once
+note no summary: a loop of 4 iterations is unrolled
+note a return
+note regions done
+note simp done
+note simp 2 done
+note no proof with loops: postcondition: (w✝ 0).toNat % 4294967296 % 18446744073709551616 =
+  max (w✝ 0).toNat (max (w✝ 1).toNat (max (w✝ 2).toNat (w✝ 3).toNat)) + 1
+note failed: now by rounds
+note round 0
+note round 1
+note round 2
+note round 3
+note a return
+note regions done
+note no proof by rounds: postcondition: x = max (w✝ 0).toNat (max (w✝ 1).toNat (max (w✝ 2).toNat (w✝ 3).toNat)) + 1
+/tmp/tmpuefxu7_o/out/Proof.lean:146:0: error: P_tallest is not proved
