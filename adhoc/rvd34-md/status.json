@@ -1,0 +1,35 @@
+{
+ "name": "rvd34-md",
+ "tool": "rv2lean",
+ "tool_commit": "fc50f080450db61c914dc45ac4c349dc983c16f4",
+ "script": "scratch/l3log.sh",
+ "stage": "script",
+ "args": [
+  "beehive_honey",
+  "tram_battery"
+ ],
+ "build": true,
+ "minutes": 30,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V74 80-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 348.8,
+ "lines_total": 0,
+ "output_bytes_total": 0,
+ "memory_limit_mb": 6144,
+ "peak_mb": 4643,
+ "cgroup_peak_mb": 4737,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 0,
+ "files": [
+  "late3.txt",
+  "tram_battery.log"
+ ],
+ "files_skipped": [],
+ "run_id": 53076323781,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53076323781",
+ "runner_result": "success"
+}
