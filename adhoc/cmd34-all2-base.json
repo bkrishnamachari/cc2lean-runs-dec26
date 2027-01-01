@@ -1,0 +1,12 @@
+{
+ "tool": "cortexm2lean",
+ "commit": "cfa020041a12cfebe27c3a8cffcfe4923243190c",
+ "script": "scratch/all/run.sh",
+ "args": [
+  "water_plan",
+  "hive_round",
+  "ctl_parcel"
+ ],
+ "build": true,
+ "minutes": 45
+}
