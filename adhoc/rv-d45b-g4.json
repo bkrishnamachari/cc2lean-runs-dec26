@@ -1,0 +1,13 @@
+{
+ "tool": "rv2lean",
+ "commit": "e8bf8d0c5fd79cf6804ddb79d963894f16ddfaea",
+ "script": "scratch/rounds.sh",
+ "args": [
+  "ctl_peel",
+  "ctl_coins",
+  "crest",
+  "ridge"
+ ],
+ "build": true,
+ "minutes": 20
+}
