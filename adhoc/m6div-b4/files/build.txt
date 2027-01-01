@@ -1,0 +1,32 @@
+build exit 1 seconds 36
+error: CortexM/Prove/Drive.lean:654:55: failed to synthesize instance of type class
+  MonadReaderOf Cx MetaM
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+Some required targets logged failures:
+- CortexM.Prove.Drive
+error: build failed
+✔ [10/81] Built CortexM.Prove.ShiftSub (705ms)
+✔ [12/81] Built CortexM.Prove.Attr (1.4s)
+✔ [14/81] Built CortexM.Machine.State (1.9s)
+✔ [16/81] Built CortexM.Machine.Image (383ms)
+✔ [18/81] Built CheckMain (2.9s)
+✔ [20/81] Built CortexM.Machine.Decode (1.7s)
+✔ [22/81] Built CortexM.Machine.Exec (629ms)
+✔ [24/81] Built CheckMain:c.o (945ms)
+✔ [25/81] Built CortexM.Machine.Aapcs (708ms)
+✔ [27/81] Built CortexM.Machine.AnyData (389ms)
+✔ [29/81] Built CortexM.Machine.Lemmas (1.6s)
+✔ [48/81] Built CortexM.Prove.Routine (2.4s)
+⚠ [50/81] Built CortexM.Prove.Start (3.2s)
+✔ [60/81] Built CortexM.Prove.Exec (2.6s)
+✔ [62/81] Built CortexM.Prove.Floor (6.3s)
+✔ [64/81] Built CortexM.Prove.Blocks (2.0s)
+✔ [66/81] Built CortexM.Prove.Chunks (5.6s)
+⚠ [68/81] Built CortexM.Prove.SoftDiv (7.8s)
+warning: CortexM/Prove/SoftDiv.lean:97:54: Variable name `hx` is not explicitly referenced.
+warning: CortexM/Prove/SoftDiv.lean:523:0: automatically included section variable(s) unused in theorem `CortexM.Prove.Udiv.ls_t`:
+warning: CortexM/Prove/SoftDiv.lean:524:0: automatically included section variable(s) unused in theorem `CortexM.Prove.Udiv.ls_f`:
+warning: CortexM/Prove/SoftDiv.lean:525:0: automatically included section variable(s) unused in theorem `CortexM.Prove.Udiv.hi_f`:
+warning: CortexM/Prove/SoftDiv.lean:526:0: automatically included section variable(s) unused in theorem `CortexM.Prove.Udiv.hi_t`:
+warning: CortexM/Prove/SoftDiv.lean:805:69: This simp argument is unused:
