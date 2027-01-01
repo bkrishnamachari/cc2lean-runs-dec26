@@ -1,0 +1,44 @@
+build exit 1 seconds 73
+error: CortexM/Prove/Main.lean:838:67: Type mismatch
+  __do_lift✝.imgE
+has type
+  Expr
+but is expected to have type
+  Option (Array MVarId)
+error: CortexM/Prove/Main.lean:852:47: Unknown constant `Bool.eq_false_iff.mpr`
+Some required targets logged failures:
+- CortexM.Prove.Main
+error: build failed
+✔ [10/79] Built CortexM.Prove.ShiftSub (1.2s)
+✔ [12/79] Built CheckMain (722ms)
+✔ [14/79] Built CortexM.Prove.Attr (2.2s)
+✔ [16/79] Built CortexM.Machine.State (2.5s)
+✔ [18/79] Built CheckMain:c.o (972ms)
+✔ [19/79] Built CortexM.Machine.Image (467ms)
+✔ [21/79] Built checkproof:exe (1.2s)
+✔ [22/79] Built CortexM.Machine.Decode (2.1s)
+✔ [24/79] Built CortexM.Machine.Exec (727ms)
+✔ [26/79] Built CortexM.Machine.Aapcs (976ms)
+✔ [28/79] Built CortexM.Machine.AnyData (497ms)
+✔ [30/79] Built CortexM.Machine.Lemmas (1.7s)
+✔ [48/79] Built CortexM.Prove.Routine (3.7s)
+⚠ [50/79] Built CortexM.Prove.Values (6.2s)
+✔ [58/79] Built CortexM.Prove.Exec (4.5s)
+✔ [60/79] Built CortexM.Prove.Floor (9.4s)
+✔ [62/79] Built CortexM.Prove.Blocks (3.6s)
+✔ [64/79] Built CortexM.Prove.Chunks (8.3s)
+⚠ [66/79] Built CortexM.Prove.SoftDiv (11s)
+warning: CortexM/Prove/SoftDiv.lean:97:54: Variable name `hx` is not explicitly referenced.
+warning: CortexM/Prove/SoftDiv.lean:523:0: automatically included section variable(s) unused in theorem `CortexM.Prove.Udiv.ls_t`:
+warning: CortexM/Prove/SoftDiv.lean:524:0: automatically included section variable(s) unused in theorem `CortexM.Prove.Udiv.ls_f`:
+warning: CortexM/Prove/SoftDiv.lean:525:0: automatically included section variable(s) unused in theorem `CortexM.Prove.Udiv.hi_f`:
+warning: CortexM/Prove/SoftDiv.lean:526:0: automatically included section variable(s) unused in theorem `CortexM.Prove.Udiv.hi_t`:
+warning: CortexM/Prove/SoftDiv.lean:795:135: `cond_true` has been deprecated: Use `Bool.cond_true` instead
+warning: CortexM/Prove/SoftDiv.lean:795:146: `cond_false` has been deprecated: Use `Bool.cond_false` instead
+warning: CortexM/Prove/SoftDiv.lean:795:135: `cond_true` has been deprecated: Use `Bool.cond_true` instead
+warning: CortexM/Prove/SoftDiv.lean:795:146: `cond_false` has been deprecated: Use `Bool.cond_false` instead
+warning: CortexM/Prove/SoftDiv.lean:795:135: `cond_true` has been deprecated: Use `Bool.cond_true` instead
+warning: CortexM/Prove/SoftDiv.lean:795:146: `cond_false` has been deprecated: Use `Bool.cond_false` instead
+warning: CortexM/Prove/SoftDiv.lean:795:135: `cond_true` has been deprecated: Use `Bool.cond_true` instead
+warning: CortexM/Prove/SoftDiv.lean:795:146: `cond_false` has been deprecated: Use `Bool.cond_false` instead
+warning: CortexM/Prove/SoftDiv.lean:795:69: This simp argument is unused:
