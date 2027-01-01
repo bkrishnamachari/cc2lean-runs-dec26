@@ -1,0 +1,7 @@
+model name	: AMD EPYC 9V45 96-Core Processor
+head armv7m g_wrap unconditional seconds 6.7 peak 1616 cause None axioms Classical.choice,Quot.sound,propext
+base armv7m w_wrap2 inconclusive seconds 3.2 peak 1565 cause load from a table at an unknown index axioms 
+base armv7m g_wrap unconditional seconds 10.3 peak 1670 cause None axioms Classical.choice,Quot.sound,propext
+head armv7m w_wrap2 inconclusive seconds 2.9 peak 1572 cause load from a table at an unknown index axioms 
+base armv7m w_step inconclusive seconds 285.6 peak 1664 cause time limit axioms 
+head armv7m w_step inconclusive seconds 285.6 peak 1649 cause time limit axioms 

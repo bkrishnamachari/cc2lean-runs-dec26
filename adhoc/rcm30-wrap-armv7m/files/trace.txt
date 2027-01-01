@@ -1,0 +1,31 @@
+head g_wrap       1 165258 tt: runs: start, 3 stretches
+head g_wrap       1 165287 tt: runs: checked
+head g_wrap       2 tt: block rule used by [25]
+head g_wrap       1 tt: block rule used by [33]
+head g_wrap       1 tt: block rule, node 20: blocks of 2^8, 12 of them, 3072 entries, 4 planes
+head g_wrap       1 tt: block rule, node 22: blocks of 2^8, 12 of them, 3072 entries, 4 planes
+head g_wrap       1 tt: block rule, node 24: blocks of 2^8, 12 of them, 3072 entries, 4 planes
+base g_wrap       2 tt: block rule not used: block: the table is not inside one piece of the image
+base g_wrap       1 tt: block rule, node 20: blocks of 2^3, 375 of them, 3000 entries, 4 planes
+base g_wrap       1 tt: block rule, node 22: blocks of 2^3, 375 of them, 3000 entries, 4 planes
+base g_wrap       1 tt: block rule, node 24: blocks of 2^3, 375 of them, 3000 entries, 4 planes
+head w_wrap2       1 stride 4 from 0
+base w_step       1 path end, table route true: not solved: case refine_3.isTrue.isTrue.isTrue.isTrue.isTrue.isTrue.isTrue.isTrue.isTrue b : Word E : CortexM.Prove.Env r : Reg → Word f : Flags fS : Nat → Byte hb : (BitVec.toNat b + 8192
+base w_step       2 tt: block rule not used: block: the table is not inside one piece of the image
+base w_step       1 tt: block rule, node 20: blocks of 2^3, 375 of them, 3000 entries, 4 planes
+base w_step       1 tt: block rule, node 22: blocks of 2^3, 375 of them, 3000 entries, 4 planes
+base w_step       1 tt: block rule, node 24: blocks of 2^3, 375 of them, 3000 entries, 4 planes
+head w_step       1 187149 tt: runs: start, 3 stretches
+head w_step       1 187180 tt: runs: checked
+head w_step       1 187849 tt: runs: start, 3 stretches
+head w_step       1 187866 tt: runs: checked
+head w_step       1 188440 tt: runs: start, 3 stretches
+head w_step       1 188464 tt: runs: checked
+head w_step       2 cut: the values are not equal
+head w_step       1 path end, table route true: not solved: case refine_3.isTrue.isTrue.isTrue.isTrue.isTrue.isTrue.isTrue.isTrue.isTrue b : Word E : CortexM.Prove.Env r : Reg → Word f : Flags fS : Nat → Byte hb : (BitVec.toNat b + 8192
+head w_step       2 tt: block rule used by [25]
+head w_step       1 tt: block rule used by [26, 28]
+head w_step       1 tt: block rule used by [30, 32]
+head w_step       1 tt: block rule used by [33]
+head w_step       2 tt: block rule, node 19: blocks of 2^8, 12 of them, 3072 entries, 4 planes
+head w_step       1 tt: block rule, node 20: blocks of 2^8, 12 of them, 3072 entries, 4 planes
