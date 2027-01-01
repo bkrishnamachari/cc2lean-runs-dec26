@@ -1,0 +1,17 @@
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/build/l3/bell_tower/out/Meetsbell_tower.lean:28:35: error: contract_arith: open
+case right.refine_2
+v0✝ v2✝ : BitVec 64
+r0✝ r1✝ : List (BitVec 8)
+p0✝ p1✝ : Nat
+s✝ : Machine.RiscV.State
+--
+⊢ V.xor (j - 0) v2✝.toNat % 2 ^ 8 = v2✝.toNat % 2 ^ 8 ^^^ j % 2 ^ 8
+omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  m ≥ 0
+  0 ≤ m - 256*n ≤ 255
+--
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/build/l3/bell_tower/out/Meetsbell_tower.lean:28:12: error: (kernel) declaration has metavariables 'RV2Lean.Meetsbell_tower.run.part_1_201'
+'RV2Lean.Meetsbell_tower.meets' depends on axioms: [propext, Classical.choice, Quot.sound, run.part_1_201]
+'RV2Lean.Meetsbell_tower.inhabited' depends on axioms: [propext, Classical.choice, Quot.sound]
+contract-run {"frame":0,"leaf_ms":8927,"loaded":[],"loop_trials":8,"loops":8,"ms":61722,"omega":407,"omega_ms":52083,"paths":16,"spared":0,"steps":178,"tables":0,"written":[]}

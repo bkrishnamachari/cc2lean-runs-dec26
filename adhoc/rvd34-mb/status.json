@@ -1,0 +1,36 @@
+{
+ "name": "rvd34-mb",
+ "tool": "rv2lean",
+ "tool_commit": "fc50f080450db61c914dc45ac4c349dc983c16f4",
+ "script": "scratch/l3log.sh",
+ "stage": "script",
+ "args": [
+  "bell_tower",
+  "ski_lift_wrong"
+ ],
+ "build": true,
+ "minutes": 30,
+ "cores": "0,2",
+ "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 261.6,
+ "lines_total": 0,
+ "output_bytes_total": 0,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2903,
+ "cgroup_peak_mb": 3555,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 0,
+ "files": [
+  "bell_tower.log",
+  "late3.txt",
+  "ski_lift_wrong.log"
+ ],
+ "files_skipped": [],
+ "run_id": 53076316282,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53076316282",
+ "runner_result": "success"
+}

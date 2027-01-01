@@ -1,0 +1,31 @@
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/build/l3/ski_lift_wrong/out/Meetsski_lift.lean:28:35: error: contract_arith: open
+case right.refine_2.isFalse.isTrue
+v0✝ : BitVec 64
+r0✝ r1✝ : List (BitVec 8)
+p0✝ p1✝ : Nat
+s✝ : Machine.RiscV.State
+--
+⊢ V.add (V.shl (j - 1) 1) 1 % 2 ^ 8 = (456 - (j - 1) % 256) % 2 ^ 8
+omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  j ≥ 0
+  0 ≤ j - 256*k ≤ 255
+--
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/build/l3/ski_lift_wrong/out/Meetsski_lift.lean:28:35: error: contract_arith: open
+case right.refine_2.isFalse.isTrue
+v0✝ : BitVec 64
+r0✝ r1✝ : List (BitVec 8)
+p0✝ p1✝ : Nat
+s✝ : Machine.RiscV.State
+--
+⊢ V.sub 4294967240 (j - 1) % 2 ^ 8 = (2 * (j - 1) + 1) % 2 ^ 8
+omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  0 ≤ k ≤ 8589934536
+  0 ≤ k - 4294967296*l ≤ 4294967295
+--
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/build/l3/ski_lift_wrong/out/Meetsski_lift.lean:28:12: error: (kernel) declaration has metavariables 'RV2Lean.Meetsski_lift.run.part_1_97'
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/build/l3/ski_lift_wrong/out/Meetsski_lift.lean:28:12: error: (kernel) declaration has metavariables 'RV2Lean.Meetsski_lift.run.part_1_113'
+'RV2Lean.Meetsski_lift.meets' depends on axioms: [propext, Classical.choice, Quot.sound, run.part_1_113, run.part_1_97]
+'RV2Lean.Meetsski_lift.inhabited' depends on axioms: [propext, Classical.choice, Quot.sound]
+contract-run {"frame":0,"leaf_ms":12561,"loaded":[],"loop_trials":4,"loops":4,"ms":45437,"omega":242,"omega_ms":32515,"paths":8,"spared":0,"steps":109,"tables":0,"written":[]}
