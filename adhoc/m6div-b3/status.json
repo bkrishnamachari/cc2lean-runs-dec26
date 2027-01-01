@@ -1,0 +1,31 @@
+{
+ "name": "m6div-b3",
+ "tool": "cortexm2lean",
+ "tool_commit": "361545fda31d37d4fc8e63a8c65c6de81c33d8e0",
+ "script": "scratch/build.sh",
+ "stage": "script",
+ "args": [],
+ "build": false,
+ "minutes": 25,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 57.3,
+ "lines_total": 1,
+ "output_bytes_total": 24,
+ "memory_limit_mb": 6144,
+ "peak_mb": 480,
+ "cgroup_peak_mb": 894,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 1,
+ "files": [
+  "build.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53064741329,
+ "run_attempt": 1,
+ "run_url": "https://github.com/bkrishnamachari/cc2lean-runs-dec26/actions/runs/53064741329",
+ "runner_result": "success"
+}

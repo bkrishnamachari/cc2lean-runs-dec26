@@ -1,0 +1,25 @@
+build exit 0 seconds 57
+✔ [10/81] Built CortexM.Prove.ShiftSub (824ms)
+✔ [12/81] Built CortexM.Prove.Attr (1.5s)
+✔ [14/81] Built CortexM.Machine.State (1.0s)
+✔ [16/81] Built CortexM.Machine.Image (397ms)
+✔ [20/81] Built CheckMain (3.2s)
+✔ [22/81] Built CortexM.Machine.Exec (681ms)
+✔ [24/81] Built CheckMain:c.o (1.0s)
+✔ [25/81] Built CortexM.Machine.Aapcs (905ms)
+✔ [27/81] Built CortexM.Machine.AnyData (398ms)
+✔ [29/81] Built CortexM.Machine.Lemmas (1.7s)
+✔ [50/81] Built CortexM.Prove.Routine (2.7s)
+⚠ [52/81] Built CortexM.Prove.Values (4.5s)
+✔ [60/81] Built CortexM.Prove.Exec (3.2s)
+✔ [62/81] Built CortexM.Prove.Floor (7.1s)
+✔ [64/81] Built CortexM.Prove.Blocks (3.0s)
+✔ [66/81] Built CortexM.Prove.Chunks (5.8s)
+⚠ [68/81] Built CortexM.Prove.SoftDiv (8.3s)
+warning: CortexM/Prove/SoftDiv.lean:97:54: Variable name `hx` is not explicitly referenced.
+warning: CortexM/Prove/SoftDiv.lean:523:0: automatically included section variable(s) unused in theorem `CortexM.Prove.Udiv.ls_t`:
+warning: CortexM/Prove/SoftDiv.lean:524:0: automatically included section variable(s) unused in theorem `CortexM.Prove.Udiv.ls_f`:
+warning: CortexM/Prove/SoftDiv.lean:525:0: automatically included section variable(s) unused in theorem `CortexM.Prove.Udiv.hi_f`:
+warning: CortexM/Prove/SoftDiv.lean:526:0: automatically included section variable(s) unused in theorem `CortexM.Prove.Udiv.hi_t`:
+warning: CortexM/Prove/SoftDiv.lean:795:69: This simp argument is unused:
+⚠ [78/81] Built CortexM.Prove.Main (12s)
