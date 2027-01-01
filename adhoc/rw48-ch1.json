@@ -1,0 +1,16 @@
+{
+ "tool": "wasm2lean",
+ "commit": "0d3e9b970a684e28ba91113075ca088a109c6ac6",
+ "script": "scratch/rv.sh",
+ "args": [
+  "normal",
+  "tallest:0",
+  "drip:1",
+  "drip:3",
+  "quarter:1",
+  "quarter:2",
+  "quarter:3"
+ ],
+ "build": true,
+ "minutes": 40
+}
