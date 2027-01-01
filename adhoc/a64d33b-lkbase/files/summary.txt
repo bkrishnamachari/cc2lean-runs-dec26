@@ -1,0 +1,5 @@
+garden_first_wide exit 1 {'label': 'inconclusive', 'cause': 'memory bound not proved', 'seconds': 4.2, 'peak_mb': 1583} wall 5 steps 40
+pantry_has_low exit 1 {'label': 'inconclusive', 'cause': 'time limit', 'seconds': 285.6, 'peak_mb': 1594} wall 286 steps 17
+choir_badge exit 1 {} wall 1
+relay_first_fast exit 1 {'label': 'inconclusive', 'cause': 'time limit', 'seconds': 285.5, 'peak_mb': 1965} wall 286 steps 2
+shelf_find exit 1 {'label': 'inconclusive', 'cause': 'memory bound not proved', 'seconds': 14.4, 'peak_mb': 1757} wall 15 steps 18
