@@ -1,0 +1,19 @@
+{
+ "tool": "arm2lean",
+ "commit": "067776c9c2a6482441b27e74d0f21dd256bf5218",
+ "script": "scratch/r/run.sh",
+ "args": [
+  "tile_square",
+  "scarf_rows",
+  "pond_days",
+  "ball_drop",
+  "echo_count",
+  "ctl_peel",
+  "ctl_coins",
+  "low_ones",
+  "first_used",
+  "halvings"
+ ],
+ "build": true,
+ "minutes": 45
+}
