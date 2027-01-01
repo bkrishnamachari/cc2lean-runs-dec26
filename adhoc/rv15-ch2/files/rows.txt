@@ -1,0 +1,7 @@
+model name	: Intel(R) Xeon(R) 6975P-C
+count8 exit 0 {'label': 'unconditional', 'cause': None, 'claim': 'meets', 'seconds': 4.4, 'rounds_seconds': None, 'check_seconds': 2.7, 'peak_mb': 1686, 'callable': True} limited   
+count12 exit 0 {'label': 'unconditional', 'cause': None, 'claim': 'meets', 'seconds': 6.3, 'rounds_seconds': None, 'check_seconds': 2.9, 'peak_mb': 1751, 'callable': True} limited   
+count16 exit 0 {'label': 'unconditional', 'cause': None, 'claim': 'meets', 'seconds': 8.3, 'rounds_seconds': None, 'check_seconds': 3.4, 'peak_mb': 1850, 'callable': True} limited   
+count20 exit 0 {'label': 'unconditional', 'cause': None, 'claim': 'meets', 'seconds': 11.6, 'rounds_seconds': None, 'check_seconds': 3.9, 'peak_mb': 1918, 'callable': True} limited   
+count24 exit 1 {'label': 'inconclusive', 'cause': 'contract goal not solved', 'claim': None, 'seconds': 41.2, 'rounds_seconds': 1.0, 'check_seconds': None, 'peak_mb': 2011, 'callable': None} limited  | failed 
+count28 exit 1 {'label': 'inconclusive', 'cause': 'contract goal not solved', 'claim': None, 'seconds': 40.3, 'rounds_seconds': 1.0, 'check_seconds': None, 'peak_mb': 2022, 'callable': None} limited  | failed 
