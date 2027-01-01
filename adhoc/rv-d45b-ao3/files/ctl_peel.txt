@@ -1,0 +1,7 @@
+Build completed successfully (28 jobs).
+accepted {"frame": 0, "elf_sha256": "2a2bc5aabe45d1fd9907f552ebdc1a08a53a643265f9ef391b9dce490d209f6c", "class": "unconditional"}
+rounds: ok
+== build/rounds/ctl_peel/out/ctl_peel.probe.log
+contract-run {"frame":0,"leaf_ms":0,"loaded":[],"loop_trials":2,"loops":0,"ms":75,"omega":16,"omega_ms":66,"paths":3,"steps":16,"tables":0,"written":[]}
+/home/runner/work/cc2lean-runs-dec26/cc2lean-runs-dec26/tool/build/rounds/ctl_peel/out/Probectl_peel.lean:23:8: warning: declaration uses `sorry`
+== build/rounds/ctl_peel/out/*.rounds.log
